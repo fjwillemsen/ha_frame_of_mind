@@ -927,17 +927,18 @@ class FrameOfMindPanel extends HTMLElement {
       // On a wide screen the settings take the right-hand column; on a phone everything follows in this order.
       main.append(
         this._card(FrameOfMindCard, { entity: sensor, layout: "stacked", frame: "modern", show_credit: true }),
-        this._controls(sensor),
+        this._controls(sensor, ["buttons"]),
         this._card(FrameOfMindUpNextCard, { entity: sensor, count: 6, show_rules: true }),
         this._card(FrameOfMindRecentCard, { entity: sensor, count: 8 }),
+        this._controls(sensor, ["pick"]),
       );
       side.append(this._card(FrameOfMindSettingsCard, { entity: sensor, title: "Settings" }));
       content.append(main, side);
     }
   }
 
-  /** Next artwork, Never show this and Pick an artwork, as Home Assistant's own tile cards. */
-  _controls(sensor) {
+  /** Next artwork and Never show this ("buttons"), and Pick an artwork ("pick"), as Home Assistant's tile cards. */
+  _controls(sensor, parts) {
     const holder = document.createElement("div");
     const find = (key) => entryEntities(this._hass, sensor).find((e) => e.translation_key === key)?.entity_id;
     const next = find("next");
@@ -960,8 +961,12 @@ class FrameOfMindPanel extends HTMLElement {
       });
     }
     const cards = [];
-    if (tiles.length) cards.push({ type: "grid", columns: tiles.length, square: false, cards: tiles });
-    if (pick) cards.push({ type: "tile", entity: pick, name: "Pick an artwork", features: [{ type: "select-options" }] });
+    if (parts.includes("buttons") && tiles.length) {
+      cards.push({ type: "grid", columns: tiles.length, square: false, cards: tiles });
+    }
+    if (parts.includes("pick") && pick) {
+      cards.push({ type: "tile", entity: pick, name: "Pick an artwork", features: [{ type: "select-options" }] });
+    }
     if (!cards.length) return holder;
     const list = this._cards; // replaced when the page is drawn again
     cardHelpers().then((helpers) => {

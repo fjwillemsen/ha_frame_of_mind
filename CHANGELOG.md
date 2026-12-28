@@ -10,6 +10,11 @@ new release.
 
 ## [Unreleased]
 
+### Changed
+
+- On the Frame of Mind page, *Pick an artwork* is now below the recently
+  shown works; *Next artwork* and *Never show this* stay below the painting.
+
 ## [0.2.2] - 2026-12-28
 
 ### Added
