@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2126064
   sha256: 77da408936b1726057abc695b790797d4826e07f7c410b0b087b878348943c04
+image_full:
+  file: daubigny-washerwomen-at-the-oise-river-near-valmondois.jpg
+  width: 6168
+  height: 3199
+  bytes: 5625273
+  sha256: f5b032617c26265884f1383918523a81aa010f734c7dbb3b4c667eaf716268ac
 colors:
   dominant:
     - hex: '#d5d4c3'

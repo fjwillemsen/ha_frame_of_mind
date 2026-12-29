@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 2842321
   sha256: 338f77c7b32de966f4b5f5f2de31e9833c492908239c52b9182b03db6dfd8aea
+image_full:
+  file: constable-wivenhoe-park-essex.jpg
+  width: 7680
+  height: 4159
+  bytes: 8559248
+  sha256: 3147fdb0901b601ac575125ee7a3e2981f8ddb5f486781f3402134a1df4aaea9
 colors:
   dominant:
     - hex: '#89857d'

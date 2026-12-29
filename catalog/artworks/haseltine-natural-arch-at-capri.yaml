@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 3066340
   sha256: 0582cb6f2093e9c1468473675836a5bb42af10efeb2b7ce2f6d79197e72d19c2
+image_full:
+  file: haseltine-natural-arch-at-capri.jpg
+  width: 5221
+  height: 3253
+  bytes: 6352216
+  sha256: 9070971a7a4d8ef5d0813d1f3afc6f1f7c129379307a544ea6aa3023cecfefff
 colors:
   dominant:
     - hex: '#7b9ea0'

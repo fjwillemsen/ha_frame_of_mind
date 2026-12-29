@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3500636
   sha256: c087f25430c929658d0d10084859572f15235a1a005d8c5b5ef3b0dfe4dc99aa
+image_full:
+  file: van-kessel-study-of-birds-and-monkey.jpg
+  width: 7097
+  height: 4320
+  bytes: 9900985
+  sha256: 64cb37d2bcb3689cdd2c04217957c6bbf01c79d4c1ca669b3fcc3f032f8261ba
 colors:
   dominant:
     - hex: '#c0baaa'

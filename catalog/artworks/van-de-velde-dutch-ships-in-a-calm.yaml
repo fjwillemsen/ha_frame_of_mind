@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 2235609
   sha256: 36d4b6a5a85077bb813f642e0c07ec8427591b47e30da813f1d4dc58e29b3cd9
+image_full:
+  file: van-de-velde-dutch-ships-in-a-calm.jpg
+  width: 5960
+  height: 4320
+  bytes: 5500821
+  sha256: 7a7063e459936e5d3711da9b68c1dbe618178bb29eca78baa64b96d6449515b8
 colors:
   dominant:
     - hex: '#b9bcbe'

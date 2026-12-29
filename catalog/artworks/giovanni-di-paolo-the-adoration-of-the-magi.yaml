@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 4424886
   sha256: c29ab72d223297af07c6a17608365932436e4ddf97b4cbbfd74364617f2ba174
+image_full:
+  file: giovanni-di-paolo-the-adoration-of-the-magi.jpg
+  width: 6321
+  height: 3598
+  bytes: 8537353
+  sha256: ca0594a9654b6439805623de8197a7827c1cf0529887806cbd8511b14ab9f0b1
 colors:
   dominant:
     - hex: '#865530'

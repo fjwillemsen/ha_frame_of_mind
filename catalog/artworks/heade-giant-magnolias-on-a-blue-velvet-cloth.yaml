@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3130827
   sha256: 97b8f39d4c50b53663b4b146d0a382326a024d80b1230def1d16da15bd9ca98a
+image_full:
+  file: heade-giant-magnolias-on-a-blue-velvet-cloth.jpg
+  width: 7013
+  height: 4320
+  bytes: 10309556
+  sha256: 57865135ab97be5f702d8d2bec88152b0000579ac503f57d51ce999f325545cf
 colors:
   dominant:
     - hex: '#16292b'

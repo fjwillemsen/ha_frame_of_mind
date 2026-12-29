@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 3496176
   sha256: 0b00d5e0eef58cfe29b038100b38ea74a8652db646a15811fe583b7392fd5d03
+image_full:
+  file: monet-bridge-at-argenteuil.jpg
+  width: 5761
+  height: 4320
+  bytes: 9300779
+  sha256: 638decef0271bcbc26fb7afd50503f879a2b3ce098440fc54dbe49410aad1af3
 colors:
   dominant:
     - hex: '#c3c0b0'

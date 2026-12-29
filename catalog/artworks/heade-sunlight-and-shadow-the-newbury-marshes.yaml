@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2351371
   sha256: da3d203f7af6d06bcdc2394d84dec73869b4d00d03f5693f96df55f1024bb0fa
+image_full:
+  file: heade-sunlight-and-shadow-the-newbury-marshes.jpg
+  width: 7680
+  height: 3489
+  bytes: 7637504
+  sha256: b54a21f4a6ce8aafb4aecc1bfad361953c45ae0602ed0d7ad9e4eb54bd9cf12e
 colors:
   dominant:
     - hex: '#86957d'

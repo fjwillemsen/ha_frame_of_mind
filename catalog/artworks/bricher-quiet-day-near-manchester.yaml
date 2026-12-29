@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2317745
   sha256: 24aa9b80a9c6f7ebcd0de58c44030705fae17b91ab42bfa0dc722eaddbe35cd2
+image_full:
+  file: bricher-quiet-day-near-manchester.jpg
+  width: 5148
+  height: 2676
+  bytes: 3935568
+  sha256: b0dfdc13ae2f91078f6de7850bfd2299d47d3df62124ce83810a77e9b3fc68e6
 colors:
   dominant:
     - hex: '#dfddca'

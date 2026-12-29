@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 2519971
   sha256: e80e22c741f249e3e2c1c67c863b8b6dc3ad5cd83656d7c09c80168945a996bb
+image_full:
+  file: daubigny-auvers-washerwomen.jpg
+  width: 7680
+  height: 4031
+  bytes: 7613945
+  sha256: 775b6beb0c362ed66718c3846d15dd7639d2f4121042164b8566003bc7231f6b
 colors:
   dominant:
     - hex: '#776f5e'

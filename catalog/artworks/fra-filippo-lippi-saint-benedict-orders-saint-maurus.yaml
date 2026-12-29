@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 2992295
   sha256: d175c6bba0aa6fe3ead1f249eb03f50bf35e30fd86264a5e8ef744a02c84cba4
+image_full:
+  file: fra-filippo-lippi-saint-benedict-orders-saint-maurus.jpg
+  width: 7494
+  height: 4320
+  bytes: 9415376
+  sha256: 5d0ad1c189943887f51596b755110d6bb842041687b1888d201e8af1aa4e79e7
 colors:
   dominant:
     - hex: '#ca6857'

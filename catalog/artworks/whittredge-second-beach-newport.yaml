@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2273108
   sha256: bdab353c09d76ed9be2979670a0209fcde19880a5f79fcb87fddc92a7c7bd94e
+image_full:
+  file: whittredge-second-beach-newport.jpg
+  width: 7258
+  height: 4320
+  bytes: 8735320
+  sha256: 133bfb56eeede713a25ab4efc21e471ab097c4c3a174ed114bbaa176e7721bcd
 colors:
   dominant:
     - hex: '#d2bb9a'

@@ -44,6 +44,12 @@ image:
   bytes: 3477463
   sha256: 492708866ed498354dfa74c86ebf8c369597fe733d0c3191a06cde70c27f7586
   upscaled: false
+image_full:
+  file: monet-cliffs-at-pourville.jpg
+  width: 7243
+  height: 4320
+  bytes: 10009353
+  sha256: 7662cfbdd31428b0cb2dc79342730fb452f546eb4674be12e7a0b97d15290f77
 colors:
   dominant:
     - hex: '#b2bca6'

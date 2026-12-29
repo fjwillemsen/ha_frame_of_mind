@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 4625139
   sha256: 691e7d67fbfc2e7d072b869877e10bbec05bc46127d90d90eae0133a92d60d65
+image_full:
+  file: pissarro-young-peasant-girls-resting-in-the-fields.jpg
+  width: 5401
+  height: 4320
+  bytes: 11998396
+  sha256: 0d49ff1990db422c647a0a282e38071b6536cac952dc2ce6b56404cbb060f354
 colors:
   dominant:
     - hex: '#8b9a63'

@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 1910362
   sha256: 1f0a2a90b548c65723fa5701e0cf999115af73bd914b3815a96b5c2d1ea28fdb
+image_full:
+  file: monet-magpie.jpg
+  width: 4289
+  height: 2909
+  bytes: 1552772
+  sha256: d84517340bf11a01d7e041335b69f4cb8159c63e0d754a04cd36b28f5fd034f8
 colors:
   dominant:
     - hex: '#aeb5b1'

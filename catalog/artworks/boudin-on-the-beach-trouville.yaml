@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2543080
   sha256: 79cb3c76787e73171281379afc3e985ac52477efade1f19aeb197c78935a4423
+image_full:
+  file: boudin-on-the-beach-trouville.jpg
+  width: 4939
+  height: 2766
+  bytes: 4489032
+  sha256: c0e0095dd622f86948bbc5bf0ecfa7ddbf998fc1333ec568cd6052aaa2f8c5a6
 colors:
   dominant:
     - hex: '#bfbdaf'

@@ -44,6 +44,12 @@ image:
   bytes: 9837302
   sha256: b40c4cc9b6d62f077c8c85237a3dd3f6bd2085db00549dd61011bcef55c38277
   upscaled: false
+image_full:
+  file: seurat-sunday-on-la-grande-jatte-1884.jpg
+  width: 6490
+  height: 4320
+  bytes: 14614618
+  sha256: 9391fb15a24ed2772fc313af106c25cd5c893bed5ac17c87afed2c67b9fbb8e8
 colors:
   dominant:
     - hex: '#b4b06e'

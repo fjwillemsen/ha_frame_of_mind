@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3309830
   sha256: 8a868acd87a9a43fa04cfd3de8e6b3b5bed5eaf5283b687975bf70483b8782da
+image_full:
+  file: french-the-rape-of-the-sabine-women.jpg
+  width: 7654
+  height: 3960
+  bytes: 7692357
+  sha256: bf971f8660752b58c5668210096e3403a28b746375aa96fa0b28bc0494d1f0f3
 colors:
   dominant:
     - hex: '#99661d'

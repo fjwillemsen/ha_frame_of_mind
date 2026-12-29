@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 2122667
   sha256: c799e8bdacde0faddc1d77d757bbd1a7197ebe63d7468a2f0eb14b3efe2563b8
+image_full:
+  file: leutze-washington-crossing-the-delaware.jpg
+  width: 3874
+  height: 2269
+  bytes: 1537060
+  sha256: 14535f392522198ce077bd2f9a447bbdafdeb22b7e4607249343661e30121758
 colors:
   dominant:
     - hex: '#6c6757'

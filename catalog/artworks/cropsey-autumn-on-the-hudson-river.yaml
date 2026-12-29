@@ -43,6 +43,12 @@ image:
   height: 2160
   bytes: 4232293
   sha256: b72daf1bc697acaf1b08e3879d5b8650926248bda81e31cccf7d4d42f9a3b2d2
+image_full:
+  file: cropsey-autumn-on-the-hudson-river.jpg
+  width: 7680
+  height: 4234
+  bytes: 13130601
+  sha256: 9abd4454261f8a36bebffd0eea92d43363d1310c9fee40eb2b4ca544b98aa667
 colors:
   dominant:
     - hex: '#4a341d'

@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 2839569
   sha256: 5d34130b818d5bcedde835b09c321c6bbdacacd0d795e68f4f5f7611f5d7004e
+image_full:
+  file: bazille-the-western-ramparts-at-aigues-mortes.jpg
+  width: 7288
+  height: 4320
+  bytes: 9183436
+  sha256: f5d2fecd140fce1a61df4fa24aeb4235d0f91aa896f133ebe312078e290c856a
 colors:
   dominant:
     - hex: '#7daecc'

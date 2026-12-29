@@ -43,6 +43,12 @@ image:
   height: 2160
   bytes: 3313708
   sha256: 953744dee9b5f016ced19998407ce66031c2e29004cf97f140ef999ef188521d
+image_full:
+  file: vroom-a-fleet-at-sea.jpg
+  width: 7471
+  height: 4320
+  bytes: 11057567
+  sha256: 42c5a9a600c9a5093531f8ba608e753f6190c325c51ef68fc6567837980037e7
 colors:
   dominant:
     - hex: '#99a3a1'

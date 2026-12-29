@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3939823
   sha256: d26c25733e6a784b6c1809c81cba5715791638a490756c71114f089f8756fdf9
+image_full:
+  file: sodring-view-of-bregentved-forest-sjaeeland.jpg
+  width: 4942
+  height: 2964
+  bytes: 5581142
+  sha256: 61434f892bc757d39870d9efe54c120a97ca08c4f1c75b4072d8f32fff123454
 colors:
   dominant:
     - hex: '#3d2d1a'

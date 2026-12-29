@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 4744435
   sha256: 2c9540a196567fa689c60c6d35749f0dd575779c39205e45f66a5144c63018a1
+image_full:
+  file: humphreys-the-trotter.jpg
+  width: 6952
+  height: 3785
+  bytes: 14119696
+  sha256: 65c4e8151ae7ca2b21f332dd8c3c5a91d2260dcc5516486877e3766dac6e5941
 colors:
   dominant:
     - hex: '#c0a76f'

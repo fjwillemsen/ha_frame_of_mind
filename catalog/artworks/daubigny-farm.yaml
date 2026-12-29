@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2605567
   sha256: 96387bdf0e12abcc1baa2ad3dcf4e9f486a5bc96a9887cf512664d8036ab233d
+image_full:
+  file: daubigny-farm.jpg
+  width: 6887
+  height: 4320
+  bytes: 11427335
+  sha256: d090e52fa2f5a966b5ff1dcfe3b65b248107a0afbac35ecaad938d43fcadb88a
 colors:
   dominant:
     - hex: '#a6b7b9'

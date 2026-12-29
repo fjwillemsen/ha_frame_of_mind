@@ -44,6 +44,12 @@ image:
   bytes: 3286770
   sha256: 580113de407777baade4908299fd3312101b728afe95194e98bdbd24097f6d0b
   upscaled: false
+image_full:
+  file: monet-poppy-field.jpg
+  width: 5209
+  height: 3809
+  bytes: 4889052
+  sha256: 5d7e9428dd6dbbb08669495848311b5f81ebde48fb2a1e126552f7495aad26dc
 colors:
   dominant:
     - hex: '#abb2ab'

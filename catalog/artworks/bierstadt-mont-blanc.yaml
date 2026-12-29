@@ -40,6 +40,12 @@ image:
   bytes: 1709288
   sha256: ff6ae8211684c4d6d3b6acf276bfca0300a8190533ad51f13d91b3e55a6faee3
   upscaled: true
+image_full:
+  file: bierstadt-mont-blanc.jpg
+  width: 3000
+  height: 2190
+  bytes: 1357851
+  sha256: 0db5b48212800435e4ffab737469fcc9adb042ffa9221944ce970bf7ee8a7b09
 colors:
   dominant:
     - hex: '#c5c6b7'

@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 3729796
   sha256: 30a53eb5ced2d303a0cbbf8a2e9b861dec7729108d4c3a230e8a995cf50d81c9
+image_full:
+  file: carracci-river-landscape.jpg
+  width: 5970
+  height: 3510
+  bytes: 9290525
+  sha256: ca35f79dbec14b283edf2c961f00ead77d4ea85bdd3aa1a6de53b0fdf4fccce5
 colors:
   dominant:
     - hex: '#2b2e1d'

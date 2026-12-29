@@ -43,6 +43,12 @@ image:
   height: 2160
   bytes: 2521390
   sha256: e06b043f304a050d0744a733723061bcabc035ae190e051241c04478b1725d1f
+image_full:
+  file: johansen-merry-christmas.jpg
+  width: 5365
+  height: 4320
+  bytes: 6190646
+  sha256: 057a51fcb3576fd3e72812397989d4c5a6b438d026da28fc99c1ff893e9ac931
 colors:
   dominant:
     - hex: '#141517'

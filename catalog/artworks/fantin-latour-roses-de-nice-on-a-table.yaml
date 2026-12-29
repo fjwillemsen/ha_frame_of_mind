@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 4367310
   sha256: 33e66a20bc7d6064fac94a1cd5f3e9a1ce5052b07fec6a25f43a691ac1c3d208
+image_full:
+  file: fantin-latour-roses-de-nice-on-a-table.jpg
+  width: 7114
+  height: 4320
+  bytes: 11460902
+  sha256: 6b4100d810cea5e2c02c18e3db678f201522f8ed3882b9c59f60ff550a8e01fa
 colors:
   dominant:
     - hex: '#37261c'

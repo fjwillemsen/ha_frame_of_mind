@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 2869712
   sha256: cabe07892a1ffc407ceab9939016653352f21b3089071347dd45ee128c88de4d
+image_full:
+  file: huet-le-bas-meudon-a-curve-of-the-seine-near.jpg
+  width: 7680
+  height: 4287
+  bytes: 9315446
+  sha256: a9e08b8f8dc08c2427d5c69ae253f5a6bcb6ebe6084ea109be7357ff7d38a4f5
 colors:
   dominant:
     - hex: '#2c251d'

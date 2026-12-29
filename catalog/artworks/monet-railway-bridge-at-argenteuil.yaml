@@ -44,6 +44,12 @@ image:
   bytes: 3132260
   sha256: 062dfe66926aa6e1239346f84667556080ae613ec6090ff81d2b0120c9ba3af0
   upscaled: false
+image_full:
+  file: monet-railway-bridge-at-argenteuil.jpg
+  width: 5348
+  height: 4024
+  bytes: 6722982
+  sha256: 22b9131690609af04ad3626d2f5a2e9a38877f298f2977e5695dd441395d7866
 colors:
   dominant:
     - hex: '#c8c7b8'

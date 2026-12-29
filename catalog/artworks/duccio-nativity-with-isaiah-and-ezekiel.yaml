@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 4177905
   sha256: f8004bc4fe61452577955cec01776ee5aeecfa5604e133722fbfad70e94f8bf1
+image_full:
+  file: duccio-nativity-with-isaiah-and-ezekiel.jpg
+  width: 7680
+  height: 4278
+  bytes: 12982631
+  sha256: 5686ad53a9c865278b88cc30bb650dd7f451336dd52a27a1f87607893aa3bc26
 colors:
   dominant:
     - hex: '#4d3528'

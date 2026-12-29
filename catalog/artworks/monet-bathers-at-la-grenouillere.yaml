@@ -44,6 +44,12 @@ image:
   bytes: 2414584
   sha256: 147324b4eb41e3771babd4f372c9f75e1e557d2fa046980dd06e6d09d5308fc0
   upscaled: false
+image_full:
+  file: monet-bathers-at-la-grenouillere.jpg
+  width: 5319
+  height: 4226
+  bytes: 4507465
+  sha256: b9800258807223ea03af26541896cd3d42abe3eb99a7a008459cf8551c393d66
 colors:
   dominant:
     - hex: '#454e42'

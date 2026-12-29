@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2472855
   sha256: 9993ce9f5709063885c44148d142741b5a067d2aaaca3c586d9a4852f1da8d01
+image_full:
+  file: troyon-approaching-storm.jpg
+  width: 5832
+  height: 4320
+  bytes: 7094672
+  sha256: 981701c61bc6c422dac749809d605ee29dadcdf17fb47491733e2073724726bf
 colors:
   dominant:
     - hex: '#3b2a21'

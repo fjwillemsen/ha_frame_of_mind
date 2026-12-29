@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 1870755
   sha256: 8521a2cc7225d17e37a818157034be6d2f53d8231faaaaa21061e7b4ee66d601
+image_full:
+  file: vernet-calm-at-a-mediterranean-port.jpg
+  width: 4255
+  height: 3287
+  bytes: 2144587
+  sha256: fadb39ff81728d525231e761d3a6af5f2340331d54ab0db2daf8479d713bcd42
 colors:
   dominant:
     - hex: '#9a9b7f'

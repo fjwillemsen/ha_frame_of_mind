@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 3201389
   sha256: 771bf557fd750336b1623bd53744a4e94b66a1d883b81ffe35fb165080d464d3
+image_full:
+  file: monet-ice-floes.jpg
+  width: 3811
+  height: 2522
+  bytes: 3112254
+  sha256: cc778630722051cebd4e029494987c8b275ac627a4ae2a1b4b1ddf89a00d5e73
 colors:
   dominant:
     - hex: '#c9c5c2'

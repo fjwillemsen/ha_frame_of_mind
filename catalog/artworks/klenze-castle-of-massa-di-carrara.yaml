@@ -44,6 +44,12 @@ image:
   bytes: 2659988
   sha256: bcb59e329c25e566f40a3792188a6a2247ebbeadd67ac404b86c71bef5419e38
   upscaled: false
+image_full:
+  file: klenze-castle-of-massa-di-carrara.jpg
+  width: 5695
+  height: 4320
+  bytes: 6355899
+  sha256: b9bfa68abb4d10d2dfecd1c685d8e65663647b780e07453eedd37d2c3c353d98
 colors:
   dominant:
     - hex: '#331f0c'

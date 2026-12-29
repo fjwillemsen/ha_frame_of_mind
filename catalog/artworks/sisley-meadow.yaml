@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2837167
   sha256: cc1ea1fbe85a6500d0dd707a840b49c7d2a0552f58ed5d4bacb50f7d751c2688
+image_full:
+  file: sisley-meadow.jpg
+  width: 5808
+  height: 4320
+  bytes: 8465327
+  sha256: 5893d453ffbbc9be0ba99ef212b35c3d8bf9df53c795e92796c4e212097278f0
 colors:
   dominant:
     - hex: '#98b59e'

@@ -43,6 +43,12 @@ image:
   height: 2160
   bytes: 2917957
   sha256: 681abcbe8803e023e025dc903bfaafddc948e556c6bc0fe6ba98151ee64609c0
+image_full:
+  file: church-heart-of-the-andes.jpg
+  width: 6400
+  height: 3503
+  bytes: 4689987
+  sha256: f88dcd5fd84b9904da2363c95c581f41c17e79647910c4d88cbd15e1b31c2b3d
 colors:
   dominant:
     - hex: '#b5b7b9'

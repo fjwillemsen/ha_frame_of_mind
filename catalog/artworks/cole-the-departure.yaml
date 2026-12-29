@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3543025
   sha256: c110f6cc9e10204b0ec13b3a3dbf802482833bbce498d7ea992fb82369f96858
+image_full:
+  file: cole-the-departure.jpg
+  width: 6966
+  height: 4320
+  bytes: 9571094
+  sha256: 4468502163bdb487cf46d4271a995675e400dbc0a20a0d421853d41bdef90878
 colors:
   dominant:
     - hex: '#b9c5c1'

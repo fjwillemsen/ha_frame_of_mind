@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 3844371
   sha256: 63f538807015b565041ad5f7f9859ad026d253bcb74f2bc1be240ff8da3143e9
+image_full:
+  file: sargent-gassed.jpg
+  width: 7680
+  height: 2856
+  bytes: 8791685
+  sha256: e15d677ad44943662c2f390fb1005e9651b2cb2f49412e32b3a2c9c02b90c1d3
 colors:
   dominant:
     - hex: '#d6cb99'

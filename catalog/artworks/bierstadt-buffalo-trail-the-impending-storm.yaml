@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2374372
   sha256: ee915e1060cee50191d490b15cd971643b71e0e5b84fe700c80b45048f2312cf
+image_full:
+  file: bierstadt-buffalo-trail-the-impending-storm.jpg
+  width: 7250
+  height: 4320
+  bytes: 10158152
+  sha256: 69b5936eb716a4a4a12f97d456f5fbcacfd48f3ace85847c8825cf51f0aefbb1
 colors:
   dominant:
     - hex: '#292224'

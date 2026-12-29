@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2890806
   sha256: ff70e77f4ea7d5fad42fa0be531d9887b4f8245cc2cc02f19ff615a2016da8d8
+image_full:
+  file: gifford-artist-sketching-at-mount-desert-maine.jpg
+  width: 4984
+  height: 2869
+  bytes: 4615055
+  sha256: 3c580fd3d1de95f1bf561a31897431254798715ef136f7e644e04e7070007387
 colors:
   dominant:
     - hex: '#b0a48c'

@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 1568616
   sha256: a73169d44cf4c7c99e53697670c7270709d361a29d53452c4767b7ff42876faa
+image_full:
+  file: falat-snow.jpg
+  width: 4000
+  height: 3203
+  bytes: 2197418
+  sha256: f74e6827c3e1604d28ef920a75a2d4ca7aa3dffc60349b192b380a890cf39c4b
 colors:
   dominant:
     - hex: '#b5ae9b'

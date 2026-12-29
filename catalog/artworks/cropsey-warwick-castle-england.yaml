@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 3182773
   sha256: 9823143d5cd53ca43b8dff1d4873c26a256b26d011c219b11b34eae21e46cfd6
+image_full:
+  file: cropsey-warwick-castle-england.jpg
+  width: 7069
+  height: 4320
+  bytes: 11107559
+  sha256: eba097cbb683bb36725f13b008008c32f3b5c8e0e4739fa20e17cf12441ea2bd
 colors:
   dominant:
     - hex: '#a7a4a0'

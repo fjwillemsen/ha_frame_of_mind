@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2429716
   sha256: 7bcad215561cb1b8229eb60143f66b43a5c5ac16193c9c1b7dbdf26b6048db96
+image_full:
+  file: gerome-view-of-medinet-el-fayoum.jpg
+  width: 6320
+  height: 4320
+  bytes: 7928017
+  sha256: a2d520acfe4c0f9a02f623fe7fb775cd9e9f976580d88ee43aaf4ef00452a765
 colors:
   dominant:
     - hex: '#6d8795'

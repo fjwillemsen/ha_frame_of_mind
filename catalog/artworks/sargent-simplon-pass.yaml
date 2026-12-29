@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 3116462
   sha256: c3ecd04e11a5cb4da2eefcb83721b9affc28c6f5d338434d0552e1635d569721
+image_full:
+  file: sargent-simplon-pass.jpg
+  width: 5574
+  height: 4320
+  bytes: 8801509
+  sha256: 6736dd41ce7a1d46be3c065506b2e1791b8ffb12f7c432723bdfb9b6887f56ea
 colors:
   dominant:
     - hex: '#504438'

@@ -44,6 +44,12 @@ image:
   bytes: 8948413
   sha256: 8fd0abafabbe0a369b648ede19041a2e749785d64485e770fba56934f357b872
   upscaled: false
+image_full:
+  file: van-gogh-almond-blossom.jpg
+  width: 5467
+  height: 4320
+  bytes: 8895477
+  sha256: b5c34a0a958db35969065b3219c98b3d7cd34e2ad78ee73eb13fabb6c71e3ed1
 colors:
   dominant:
     - hex: '#79a6a8'

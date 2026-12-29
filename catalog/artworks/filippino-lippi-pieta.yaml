@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3866643
   sha256: a3708dfe87b5ce73be42029e9fa44dd3c1fb47a621f6d1e5419201bdaae7f14b
+image_full:
+  file: filippino-lippi-pieta.jpg
+  width: 7680
+  height: 4063
+  bytes: 10999891
+  sha256: ef03e08fa58df8f0e7d56cebb8a8a0dd2bf72f82ff2fcdf671d83f25b9884db0
 colors:
   dominant:
     - hex: '#24221d'

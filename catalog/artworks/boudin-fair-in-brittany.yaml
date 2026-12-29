@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3200765
   sha256: 4c3826a4339a5091e52b8068cf90d7c9c990fbf85bfccaba94354c858d564ab5
+image_full:
+  file: boudin-fair-in-brittany.jpg
+  width: 7490
+  height: 4320
+  bytes: 9534785
+  sha256: ce3281b20b82b89cab2b948005b74c50d663d7eb1c2f4bec8e2b2e54c2dbabea
 colors:
   dominant:
     - hex: '#aead9e'

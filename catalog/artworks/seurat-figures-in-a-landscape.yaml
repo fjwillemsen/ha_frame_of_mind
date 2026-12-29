@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 3334599
   sha256: 689e867cfa1ccb538171e0dbd09b3888862e9659d238565c6ec0d96fc8d88d31
+image_full:
+  file: seurat-figures-in-a-landscape.jpg
+  width: 6436
+  height: 3951
+  bytes: 10497584
+  sha256: 546190a13d226c95390d64c4c3501ce3dd953176501bb4b03643231f92c56f93
 colors:
   dominant:
     - hex: '#8e9650'

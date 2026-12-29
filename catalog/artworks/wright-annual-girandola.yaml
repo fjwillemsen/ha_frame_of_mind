@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 2090309
   sha256: 69ebf11d6eef7d23ad1d771d9e2f45806cf013145dad50f9dc1b872e37b3bfc7
+image_full:
+  file: wright-annual-girandola.jpg
+  width: 2767
+  height: 2219
+  bytes: 1183750
+  sha256: 60e4e145cc63a82615ea91b759209837da8b942b25c9465c4e2457a841b4c0ae
 colors:
   dominant:
     - hex: '#31261a'

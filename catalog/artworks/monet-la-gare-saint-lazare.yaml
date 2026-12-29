@@ -43,6 +43,12 @@ image:
   bytes: 2598230
   sha256: 7f5defa18fe79363090a14c250f742f5600b596182c83742dcb9f66e785de290
   upscaled: true
+image_full:
+  file: monet-la-gare-saint-lazare.jpg
+  width: 3606
+  height: 2637
+  bytes: 2811442
+  sha256: 83525134caae41ed78fcb023fb87a45615809e44fe9b3a4fa573e6e572ee02d8
 colors:
   dominant:
     - hex: '#aaa49e'

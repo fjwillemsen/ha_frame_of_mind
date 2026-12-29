@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 2706368
   sha256: 071f043bf1b6f7028339a03e1ecafd9a0b71ea3df396bda332177a6a78feaee5
+image_full:
+  file: avercamp-ice-scene.jpg
+  width: 6000
+  height: 3010
+  bytes: 5711397
+  sha256: 7214c33ae1f6ceccb79c50458571aab1ac8e57651279c8781189c5d86516498d
 colors:
   dominant:
     - hex: '#b2aa97'

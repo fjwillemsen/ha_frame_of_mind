@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 3476075
   sha256: 61f072f30dbca2d036b4a77c3e681161700ac800a154e939cbd64569473e3246
+image_full:
+  file: boudin-figures-on-the-beach.jpg
+  width: 6952
+  height: 4320
+  bytes: 9632913
+  sha256: dddc1f91996b0eff33f73fbbfebcb5217a4d644ee7d96dbfa69ba5231669c6e7
 colors:
   dominant:
     - hex: '#c0bfac'

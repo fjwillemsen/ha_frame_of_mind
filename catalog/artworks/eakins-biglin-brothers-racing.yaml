@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 3157445
   sha256: 1dd06f8628266179e48167d0daf8f85795a14ca9f25486d4eece76529f2dac7a
+image_full:
+  file: eakins-biglin-brothers-racing.jpg
+  width: 6519
+  height: 4320
+  bytes: 10702140
+  sha256: 22f7b923f84e2196a590eeb4748200b7daee8852598455d5c0852968a7840a69
 colors:
   dominant:
     - hex: '#3f3829'

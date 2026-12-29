@@ -37,6 +37,12 @@ image:
   height: 2160
   bytes: 2659279
   sha256: 4ec10fae2341c7490a086f0f6554836f717d62ff56a2160eabdc6a4690dbe2cb
+image_full:
+  file: hokusai-under-the-wave-off-kanagawa.jpg
+  width: 3859
+  height: 2594
+  bytes: 2355754
+  sha256: 530cef0c7f4b516e5a0aea566cbf2616711bfde0d2e341bb94b14756094d682a
 colors:
   dominant:
     - hex: '#f4e9d0'

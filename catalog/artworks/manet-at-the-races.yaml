@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3922909
   sha256: 47099ed410ad936cae2b719645ab6e1889b95156c10abf9ac49c94bd4c165772
+image_full:
+  file: manet-at-the-races.jpg
+  width: 6472
+  height: 3729
+  bytes: 8554137
+  sha256: 6a67caef71c5444292a8e57c20e7318a853714460d9a4b0eee3a92807a552208
 colors:
   dominant:
     - hex: '#5b825e'

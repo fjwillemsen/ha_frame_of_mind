@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 3553629
   sha256: d40ec5d65ec2c955e55eb96a4fdbd297aa2024a8df23ecdba08bfd823fc403e6
+image_full:
+  file: seurat-summer-landscape.jpg
+  width: 6969
+  height: 4320
+  bytes: 12636017
+  sha256: 6c8f3e202149c995a8fa426ab78a41c54aa6d34d82e41e360c93c665fd7bb2f7
 colors:
   dominant:
     - hex: '#a8a08e'

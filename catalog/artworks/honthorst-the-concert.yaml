@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3062926
   sha256: c85acdaa80e62622e0206545b34ae7dd1c92bb8fa54553f71c3b60bd6fcd2016
+image_full:
+  file: honthorst-the-concert.jpg
+  width: 7249
+  height: 4320
+  bytes: 9518737
+  sha256: ff1c1949cbbec1c6fb466177e362d4417f0ba526661d62dbced541aef72f786e
 colors:
   dominant:
     - hex: '#1f1712'

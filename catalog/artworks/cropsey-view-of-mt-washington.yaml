@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3872745
   sha256: 2172e1cfd800bd927bba6971537daf649084627d374b2fc600b6dfdf28651927
+image_full:
+  file: cropsey-view-of-mt-washington.jpg
+  width: 7680
+  height: 4173
+  bytes: 11428286
+  sha256: eb71af2a66cee163f5c94df517e32a72709f940f222a6d3b01cf20b494614fd7
 colors:
   dominant:
     - hex: '#653e19'

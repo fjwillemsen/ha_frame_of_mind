@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3756092
   sha256: dd1ffa03b04975b5d89187576b7b3973280dcba8083d0f444be38adaf834b0a7
+image_full:
+  file: renoir-maison-de-la-poste-cagnes.jpg
+  width: 6512
+  height: 3599
+  bytes: 6193861
+  sha256: 6f4814f0aff26026863409788f4c6b7cb3f033277a1d16d98dd57b903bac51f4
 colors:
   dominant:
     - hex: '#61694e'

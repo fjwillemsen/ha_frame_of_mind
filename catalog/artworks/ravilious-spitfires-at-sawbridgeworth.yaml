@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 2729998
   sha256: 91de40372a94d6e5bc3054d57b3bb1b17af5de141a27ccfa29987d411e86e7b3
+image_full:
+  file: ravilious-spitfires-at-sawbridgeworth.jpg
+  width: 5868
+  height: 4320
+  bytes: 6119139
+  sha256: 9623be87f3541033755f4138edabc1e5ed39309eb048d555fea0020eb652ed03
 colors:
   dominant:
     - hex: '#b1afaf'

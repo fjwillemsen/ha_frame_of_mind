@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 4000149
   sha256: 60fa153d02310ab8eeb76ca35722ad513c135b8f83c9886728c0f241ef3be6b3
+image_full:
+  file: peto-the-blue-envelope.jpg
+  width: 6661
+  height: 4163
+  bytes: 8989307
+  sha256: ed1312e689edfd0416b5719030353e9d68dee6d53193ab1b812f7760e7333656
 colors:
   dominant:
     - hex: '#383429'

@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 2350526
   sha256: 34f1f7e1a04c63a300661119a54d160b1c138131350914f9fa7e937e75d3eaed
+image_full:
+  file: de-verwer-view-of-hoorn.jpg
+  width: 7680
+  height: 4149
+  bytes: 7351532
+  sha256: c4e30bd57a96bbc40c480955c4c6186b3ebde5e58b084d7fccb8431058b9ab64
 colors:
   dominant:
     - hex: '#a99274'

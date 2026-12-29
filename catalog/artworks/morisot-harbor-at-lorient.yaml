@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 3379969
   sha256: fa8dde2cb95781d01ffec2eb6d387ea352356e446ec2e8773b0d48fb73f5e79b
+image_full:
+  file: morisot-harbor-at-lorient.jpg
+  width: 7288
+  height: 4320
+  bytes: 11676699
+  sha256: 0168b7125195813a6482712e052ffdb88b7f2c729c1c8aabe307430c885e48f2
 colors:
   dominant:
     - hex: '#d1caad'

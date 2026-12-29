@@ -44,6 +44,12 @@ image:
   bytes: 2096188
   sha256: f8f7286a03a3f7dc9b541e9a747fdf670c155c3df3fce7d40f94f3ccd5a4c4df
   upscaled: true
+image_full:
+  file: cezanne-poplars.jpg
+  width: 3531
+  height: 2801
+  bytes: 2321707
+  sha256: cff33790488ae524ac3eae061bc40fe727a38c63b487bef8849efe5b06c4489d
 colors:
   dominant:
     - hex: '#31352b'

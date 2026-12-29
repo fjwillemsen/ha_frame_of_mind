@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 3424772
   sha256: 40fd0e6703edcfaaf6d29a3390c0891e2a3835284ee1cf956175d4fad2aa3cfc
+image_full:
+  file: boudin-concert-at-the-casino-of-deauville.jpg
+  width: 7676
+  height: 4320
+  bytes: 10119975
+  sha256: 5349c34b7ec1a8cec695fcdeac18ba3629927d97d8b0ed7b41b6c2aadc018faa
 colors:
   dominant:
     - hex: '#a1aba5'

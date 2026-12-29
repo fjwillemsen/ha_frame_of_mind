@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 2394751
   sha256: 2d313f95dfa28d25db06d148a823cf2262e0866129f7d57c310ae2043647fff3
+image_full:
+  file: homer-right-and-left.jpg
+  width: 7464
+  height: 4320
+  bytes: 8705444
+  sha256: cde5646e336dd87b99e57947c6c78bd603cdc29a0acb6ca6cad6d5cdd78186ec
 colors:
   dominant:
     - hex: '#696967'

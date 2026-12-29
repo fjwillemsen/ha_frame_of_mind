@@ -44,6 +44,12 @@ image:
   bytes: 3904034
   sha256: 1ceab2397a07b0c0649b2d29939ebb5f346fdabc246042c742bab6e8fc86206f
   upscaled: false
+image_full:
+  file: van-gogh-undergrowth-with-two-figures.jpg
+  width: 7680
+  height: 3715
+  bytes: 11717117
+  sha256: 224ae7922b96099ec78c246eabbd0d7971f2f7a59b301f92830f90bd73fa138e
 colors:
   dominant:
     - hex: '#657c38'

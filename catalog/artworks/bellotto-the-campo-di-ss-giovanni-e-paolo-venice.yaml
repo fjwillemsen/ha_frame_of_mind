@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3524947
   sha256: 60d39d9cefb28ca09e9c4a21c41411c30a0cd0838f23264ae456264e0abd5463
+image_full:
+  file: bellotto-the-campo-di-ss-giovanni-e-paolo-venice.jpg
+  width: 6956
+  height: 4320
+  bytes: 7343550
+  sha256: 183f2ed73cb6304435c6175ffb2133ecd79476a4a0bf5ed0e1a02ba1944e4d95
 colors:
   dominant:
     - hex: '#87c4e5'

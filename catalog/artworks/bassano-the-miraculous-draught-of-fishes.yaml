@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 2847954
   sha256: 0985270429e3ed10ee25013b51c6fd1d27cfc03da0d81493d00bfa78e8c5096e
+image_full:
+  file: bassano-the-miraculous-draught-of-fishes.jpg
+  width: 7389
+  height: 4320
+  bytes: 9265293
+  sha256: a3d51c0c69e33ee376f976f7b4f0ca50abab7bae83b1049e7189ed72448076ad
 colors:
   dominant:
     - hex: '#2b261b'

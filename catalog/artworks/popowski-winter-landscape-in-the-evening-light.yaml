@@ -41,6 +41,12 @@ image:
   bytes: 2952701
   sha256: d1230ed49f26d3d115d64c419b2111d3cc96ad0daa4e2e8a6c688eb1e299f66a
   upscaled: false
+image_full:
+  file: popowski-winter-landscape-in-the-evening-light.jpg
+  width: 4984
+  height: 3618
+  bytes: 4243427
+  sha256: a958f38bf10319c4df84290643b6cb46e6101bcc4bbb43511a4ad211a76da590
 colors:
   dominant:
     - hex: '#b7c4c9'

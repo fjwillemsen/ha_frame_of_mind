@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 3226384
   sha256: 5906d2e819c60ca58d0d358d16e9ea30579f9c0092beee686f85aa269a215fe1
+image_full:
+  file: pissarro-orchard-in-bloom-louveciennes.jpg
+  width: 5276
+  height: 4320
+  bytes: 8215134
+  sha256: 89e0980a060a40add656ae9d95f4d4fedcd2c0b25c19da8fce8717298226ea17
 colors:
   dominant:
     - hex: '#a6c7d7'

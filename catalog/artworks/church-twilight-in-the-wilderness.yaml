@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 1280098
   sha256: af015d015d425323a2a827cb40135362ffd68b89a6ee8e1ceb8535d591e0683b
+image_full:
+  file: church-twilight-in-the-wilderness.jpg
+  width: 5000
+  height: 3115
+  bytes: 1243495
+  sha256: e5e88744b8d07f98dd3aba0b4b20a730608757e102b25ea0c8291d9eea182c57
 colors:
   dominant:
     - hex: '#3e3029'

@@ -44,6 +44,12 @@ image:
   bytes: 2008804
   sha256: c1490a829e3dc671b67257fb0b6a11d3ac3223812cfb2343fb17401e2c0d9c73
   upscaled: false
+image_full:
+  file: bierstadt-outlet-at-lake-tahoe.jpg
+  width: 4664
+  height: 3200
+  bytes: 3344612
+  sha256: f4f3c21a181ca122372e392106d7b6fc1d964bd4726d9a42e631d58db4eec3f1
 colors:
   dominant:
     - hex: '#7a7a5e'

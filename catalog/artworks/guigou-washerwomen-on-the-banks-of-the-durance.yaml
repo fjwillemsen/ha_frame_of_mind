@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 2666064
   sha256: 5ce12e116be0ee3c054f1a383a07a568022614cb6edb171b5c7f209af3ad2c03
+image_full:
+  file: guigou-washerwomen-on-the-banks-of-the-durance.jpg
+  width: 7680
+  height: 4278
+  bytes: 8653391
+  sha256: b945d1bd69144512f10eed943b23453022e5fd233491d4e9d397206e7d9fb700
 colors:
   dominant:
     - hex: '#afccc0'

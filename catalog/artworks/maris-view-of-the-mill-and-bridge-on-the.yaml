@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3003210
   sha256: ff944b1e3841dc7102d7918c711e6b94a3e44b0f35c42f723a36198b92ef8e2d
+image_full:
+  file: maris-view-of-the-mill-and-bridge-on-the.jpg
+  width: 7680
+  height: 4194
+  bytes: 8253658
+  sha256: e83f848630ba86261a837dcc58311b6c7f6136eb4f8e0f6f797242fac0cddeb0
 colors:
   dominant:
     - hex: '#d4d0bc'

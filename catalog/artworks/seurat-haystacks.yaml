@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 3594724
   sha256: 11fd0511bb164cd7e25b14c7c16b48efc17288031290471e67a1fa2a5de4c4ac
+image_full:
+  file: seurat-haystacks.jpg
+  width: 6889
+  height: 4320
+  bytes: 12725777
+  sha256: 684fbe87d8d43ea4fca5db4f532c276f7f1ecb468e3b1d70b639ac12f28d353f
 colors:
   dominant:
     - hex: '#96794a'

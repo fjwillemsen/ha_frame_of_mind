@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2272360
   sha256: 16079df3e97c833911680bb313e48874e65c1cdc43975cce5a29248595a95afa
+image_full:
+  file: horace-vernet-departure-for-the-hunt-in-the-pontine.jpg
+  width: 5929
+  height: 4320
+  bytes: 6957396
+  sha256: 66aef9ce6dd468e36755e76d649ed5d95536e88fc9821eecfa3ac6497cc5330e
 colors:
   dominant:
     - hex: '#18160f'

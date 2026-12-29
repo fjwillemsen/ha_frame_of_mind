@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2068717
   sha256: 136438fb54d45714f02adab3a101331323fc632adadff99d7ccd9b90b555abe5
+image_full:
+  file: kensett-beacon-rock-newport-harbor.jpg
+  width: 6999
+  height: 4320
+  bytes: 8677179
+  sha256: e1e081daeabddcce594a692589c449f628f7b8394c5ba9844482029c10c054c2
 colors:
   dominant:
     - hex: '#759f9d'

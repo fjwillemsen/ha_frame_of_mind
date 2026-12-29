@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 2361501
   sha256: f6b073099d090bd8cb55b8848076abb34867bd212139ca93bb441fb40d983bfe
+image_full:
+  file: cuyp-a-pier-overlooking-dordrecht.jpg
+  width: 7486
+  height: 4320
+  bytes: 7948183
+  sha256: 0d4e704c6ade1b62dd0f4a6ef46c07c938debaceab901c46bc14ee325e917d15
 colors:
   dominant:
     - hex: '#cbc1a5'

@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 3779330
   sha256: b6b844e8da265e4e893748a2940899c6d9a5c33b9e5f97022eb3867c2fcf8e22
+image_full:
+  file: van-gogh-wheatfield-under-thunderclouds.jpg
+  width: 7680
+  height: 3771
+  bytes: 11635041
+  sha256: ebad5257d011c844b943d19716d04a13856910cbe7bb3961bacc0160c1b7711c
 colors:
   dominant:
     - hex: '#6680b3'

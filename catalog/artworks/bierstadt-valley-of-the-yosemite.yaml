@@ -48,6 +48,12 @@ image:
   height: 2160
   bytes: 3448602
   sha256: 0e13705d6d23285f3dd07061e9b255bcf5a09910ff800a79129aaa0cca4327a0
+image_full:
+  file: bierstadt-valley-of-the-yosemite.jpg
+  width: 6301
+  height: 3898
+  bytes: 5838200
+  sha256: 8fc31c8a69d77a8faa5db515602fca6500a0b76fcc4b7f430e6fda8e81ff40fa
 colors:
   dominant:
     - hex: '#605441'

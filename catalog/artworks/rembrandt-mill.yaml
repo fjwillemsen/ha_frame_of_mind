@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2133666
   sha256: 77e662d1b12b0f5703b7b11385fa40fe4d290103951d6502d8fd97eace970342
+image_full:
+  file: rembrandt-mill.jpg
+  width: 5172
+  height: 4320
+  bytes: 5623220
+  sha256: 54485f05c7d649627493c2048d5b52b9cbab64eac2130863e01e32cd4addc97b
 colors:
   dominant:
     - hex: '#292521'

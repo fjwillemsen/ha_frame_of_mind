@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2040020
   sha256: f90d9466370dee4e827bf93c64d7205c12f92651ecf0e0a53e6010244e06cb59
+image_full:
+  file: church-niagara.jpg
+  width: 7680
+  height: 3565
+  bytes: 7463195
+  sha256: 4367a5e9ec3655674e46e62f169682bb0b53b19921d2e7ab62333b347533f8fc
 colors:
   dominant:
     - hex: '#6e645f'

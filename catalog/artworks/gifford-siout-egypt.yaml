@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 2887436
   sha256: 6b3daa7ccfb8365380595c11386689019a3e5a0c2615f711131d3ac7b2dbd6b6
+image_full:
+  file: gifford-siout-egypt.jpg
+  width: 7680
+  height: 3972
+  bytes: 8106569
+  sha256: 1f805b66c73a6ed7e4a9fb557c43ec137957675655390cc5cdf6499744f8ee85
 colors:
   dominant:
     - hex: '#e7d2ba'

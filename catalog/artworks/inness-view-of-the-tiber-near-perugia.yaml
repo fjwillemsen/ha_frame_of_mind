@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 2797112
   sha256: b60f9b1ca973564937e98f702136b47d0a2051e57da0613c9b1a38647ef309b2
+image_full:
+  file: inness-view-of-the-tiber-near-perugia.jpg
+  width: 7167
+  height: 4320
+  bytes: 8498206
+  sha256: 4dd290f32b4a03b17d9db7e29ab8308ca76c32a2f993f5add7c6159c4bb98fd0
 colors:
   dominant:
     - hex: '#bbc2a4'

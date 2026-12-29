@@ -43,6 +43,12 @@ image:
   height: 2160
   bytes: 2884458
   sha256: ee179c12c35efb473dabbde2e81cdaaf8704caab64a84a7165522c2ebc0c8c96
+image_full:
+  file: van-gogh-first-steps-after-millet.jpg
+  width: 5447
+  height: 4320
+  bytes: 6544179
+  sha256: 8d243493bf936c3dffcca568ba1a5b3b2940ce56c20e2be10d6ee29efcca2fd8
 colors:
   dominant:
     - hex: '#8c9272'

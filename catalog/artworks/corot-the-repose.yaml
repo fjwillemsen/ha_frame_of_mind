@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 2907759
   sha256: b3760ac52b91d24f9b0bcf82b89356b014a74335ccf25939d0cee2ac7dab5c2f
+image_full:
+  file: corot-the-repose.jpg
+  width: 7582
+  height: 4320
+  bytes: 10567366
+  sha256: f57b870600285e08aeb829eddebe4c7aeaa909e52731cfb86ff3decf615d7e52
 colors:
   dominant:
     - hex: '#46362a'

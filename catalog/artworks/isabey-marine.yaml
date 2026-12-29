@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3033716
   sha256: caaac160a2bf62c1f748d829d02c9948746252795eabde5197f332643d8765ed
+image_full:
+  file: isabey-marine.jpg
+  width: 7079
+  height: 4320
+  bytes: 9744808
+  sha256: ec2daaa31474068fe64a6a335e3f27e746f9bc1ed80718b5ac7b3e84ad7e9980
 colors:
   dominant:
     - hex: '#655a45'

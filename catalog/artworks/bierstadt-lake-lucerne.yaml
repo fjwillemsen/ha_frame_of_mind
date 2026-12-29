@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 1976611
   sha256: 40b95c4c1e91c2c5df0b2cf2e131072151474e3d47c51dc8ec027d9aee486ed3
+image_full:
+  file: bierstadt-lake-lucerne.jpg
+  width: 7153
+  height: 4272
+  bytes: 7336120
+  sha256: bc48c36f6120d60ce1097f8f771429f14cb1e558f621c36ef51c563718471e93
 colors:
   dominant:
     - hex: '#342b25'

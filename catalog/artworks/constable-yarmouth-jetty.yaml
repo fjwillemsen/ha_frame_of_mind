@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3266190
   sha256: 9bb107c741ff2a742318a02dcf53f33b757f4712016b0ec7f5a596d69b020fbe
+image_full:
+  file: constable-yarmouth-jetty.jpg
+  width: 6932
+  height: 4320
+  bytes: 8770712
+  sha256: 7012e58f3394addbfbda00087623589f23afe20d06448081089ac1b7689ae267
 colors:
   dominant:
     - hex: '#bda383'

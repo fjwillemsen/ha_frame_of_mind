@@ -44,6 +44,12 @@ image:
   bytes: 4353088
   sha256: 203345246b2d139696fe48b502fd5328c607cdc0deb1d42db47327995c700328
   upscaled: true
+image_full:
+  file: wisinger-florian-falling-leaves.jpg
+  width: 3508
+  height: 2617
+  bytes: 5040195
+  sha256: 129a9f624ca429e9accd51f09bee0f78e0a530e6e05757863507619340c78d5a
 colors:
   dominant:
     - hex: '#502c13'

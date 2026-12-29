@@ -43,6 +43,12 @@ image:
   height: 2160
   bytes: 2600386
   sha256: 45ff3f282a99abd38fb1b3a5610e981c01dda5841eddee9795d0aafda561f507
+image_full:
+  file: nash-the-menin-road.jpg
+  width: 5338
+  height: 3078
+  bytes: 4091687
+  sha256: 24105492612674c0bd34f874087af8d93e0ac69e77bb3005e21a2b7a59671e8c
 colors:
   dominant:
     - hex: '#4f4332'

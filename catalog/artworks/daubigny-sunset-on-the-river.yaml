@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3086244
   sha256: 5cf355da4674604aba019fcc2c1afbe1c743ed4d1a76d28c2e3465da59caf1b3
+image_full:
+  file: daubigny-sunset-on-the-river.jpg
+  width: 7471
+  height: 4320
+  bytes: 9310105
+  sha256: bae7f5a64d25be2c44e95d3011e8e52c13bfc34c6cf7b5154822d825faa107c8
 colors:
   dominant:
     - hex: '#9e8c76'

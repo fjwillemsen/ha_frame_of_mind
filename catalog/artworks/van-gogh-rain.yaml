@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 3861246
   sha256: dbd651aa24281d78a79685b519b78312a9f85639b99f784f0881397d92115729
+image_full:
+  file: van-gogh-rain.jpg
+  width: 5025
+  height: 3908
+  bytes: 5976016
+  sha256: b6813a4355868ffb8b8f28399250121c90f809cef568b4ce8fd6e7265d5d6bca
 colors:
   dominant:
     - hex: '#646852'

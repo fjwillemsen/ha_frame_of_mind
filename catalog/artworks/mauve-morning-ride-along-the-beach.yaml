@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 2621070
   sha256: fadc8c0c70ecfd57918f35bdf33339268a809f945cfa829028eca22d036aa121
+image_full:
+  file: mauve-morning-ride-along-the-beach.jpg
+  width: 5700
+  height: 3648
+  bytes: 4121136
+  sha256: 6bf527fb4ea7ed9911d84d325463e64b40b4e7e78addc47eb6d42ace76af340a
 colors:
   dominant:
     - hex: '#d2c2a9'

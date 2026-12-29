@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2611739
   sha256: d3d7217c11bc775fd8192fd9dd54d49dadca1f57db16866c053356e6b414ce78
+image_full:
+  file: corot-moored-boatman-souvenir-of-an-italian-lake.jpg
+  width: 6508
+  height: 4320
+  bytes: 8743965
+  sha256: dd7c8e9a261b0c6ba954d9eaa459c0596c67554bdf15ca34551e851e2c30b7bd
 colors:
   dominant:
     - hex: '#cec8b4'

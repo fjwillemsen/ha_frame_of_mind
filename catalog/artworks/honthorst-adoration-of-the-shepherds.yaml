@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 1379448
   sha256: 7015d1288e65174bf97c5ca371d1f0ccb2a3940bc0ca399e85f64f9fbdc5d487
+image_full:
+  file: honthorst-adoration-of-the-shepherds.jpg
+  width: 2057
+  height: 1690
+  bytes: 454717
+  sha256: 8d2b1126dc9fdea05bcd7f1675247f8e067aa9e264ca1748025e1eab92ff1061
 colors:
   dominant:
     - hex: '#1b100d'

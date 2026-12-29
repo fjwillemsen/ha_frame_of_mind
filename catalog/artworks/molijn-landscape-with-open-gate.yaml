@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2372421
   sha256: 516955ea86082bad998547f33c5c584b14d07e8c5daf23041a2de45804e85edf
+image_full:
+  file: molijn-landscape-with-open-gate.jpg
+  width: 6203
+  height: 4320
+  bytes: 8295695
+  sha256: f81f3a20b1974f539ab38f080beaad58f08a6adba39798970e25a4a44684aa02
 colors:
   dominant:
     - hex: '#b1a485'

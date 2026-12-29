@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3579615
   sha256: 96b4d806357097fc6c1c4134133ce31da8b773c799023226289913c4e4bea7eb
+image_full:
+  file: bellotto-the-fortress-of-konigstein-courtyard.jpg
+  width: 6641
+  height: 3972
+  bytes: 8023958
+  sha256: 0cde5cbbae43b0ed057fe2a646d9c1c45c7621958dc1f1f7d3abe9541c76f3b3
 colors:
   dominant:
     - hex: '#3c3a16'

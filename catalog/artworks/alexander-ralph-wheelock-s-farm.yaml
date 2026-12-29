@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 2248179
   sha256: 9fee80b8365362208d5d07c835399effe1493b1ea39c79e1f2473d52ebf8c9d0
+image_full:
+  file: alexander-ralph-wheelock-s-farm.jpg
+  width: 7680
+  height: 3946
+  bytes: 5733190
+  sha256: f007fa68daae56d7195d75eff311d3cf888ccf6fafae208a03b3f67017cd9f29
 colors:
   dominant:
     - hex: '#747f79'

@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2615711
   sha256: 3b9581a99b879ad731bc7d768a494b06a1ca2260e714e6e7a1c2753c7cedef18
+image_full:
+  file: courbet-beach-in-normandy.jpg
+  width: 5993
+  height: 4014
+  bytes: 6356516
+  sha256: 44a7868afd52afe1188cc04c5e8a0dfe84270e936bff466e1b2759172d011789
 colors:
   dominant:
     - hex: '#b7bcb2'

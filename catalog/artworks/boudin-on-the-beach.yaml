@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3079682
   sha256: 0f038fab25e1158d6b108efbe57dd11a66cc833241cab9112b3d0840e1d6c44e
+image_full:
+  file: boudin-on-the-beach.jpg
+  width: 5176
+  height: 2969
+  bytes: 4221648
+  sha256: 8526d3adf599ee789df36487e8d7dcc149580a7c3b744f8d928cb4ee13345848
 colors:
   dominant:
     - hex: '#989f9f'

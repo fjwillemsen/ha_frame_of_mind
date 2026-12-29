@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3088530
   sha256: 6f4e1bbea2073e2bc7423c2dc91b1d98b210e3b0b094cb48f021b6446a7c2746
+image_full:
+  file: wouwerman-battle-scene.jpg
+  width: 7446
+  height: 4320
+  bytes: 8916109
+  sha256: 1007533aa7b0d71188454433c9867f904d3de67f0f24e52e5fcd462f01fd0d49
 colors:
   dominant:
     - hex: '#372e18'

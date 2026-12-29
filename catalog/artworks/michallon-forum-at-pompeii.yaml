@@ -43,6 +43,12 @@ image:
   height: 2160
   bytes: 2472084
   sha256: 0bf870062d8be995d349f00e39943e9e4ecf0aa5763255937881d6ad9e996f4e
+image_full:
+  file: michallon-forum-at-pompeii.jpg
+  width: 6114
+  height: 4320
+  bytes: 7317290
+  sha256: 64df08f6f521e8213ddf64e805ad918a8167ed2677c5f83148688f733a32f443
 colors:
   dominant:
     - hex: '#645245'

@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 3874368
   sha256: d5d895b207521e640208820a2df6a280cb8c185868eb7f2e1361aab3edda785e
+image_full:
+  file: monet-japanese-footbridge.jpg
+  width: 5359
+  height: 4320
+  bytes: 10576470
+  sha256: d8d16ae11e7bd3ea42345732d8c7ba9e183af07cf57a5fb773c965b8b8033958
 colors:
   dominant:
     - hex: '#5b7453'

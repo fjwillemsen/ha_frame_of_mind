@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 3196002
   sha256: 70e71456717fda7a16af1f71e74a66a626335000eff86192a8ddf7fa6caddb0c
+image_full:
+  file: brush-an-aztec-sculptor.jpg
+  width: 5130
+  height: 2745
+  bytes: 4596701
+  sha256: 9c08335b67855e9d519a33514d4bb29f1130239e08213c42130eed978e8a4324
 colors:
   dominant:
     - hex: '#b2a480'

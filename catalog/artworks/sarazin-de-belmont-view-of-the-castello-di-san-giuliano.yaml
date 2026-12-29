@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2881000
   sha256: 3744688b23e88e8eb91cc7a82bf7c49da82772ae19e0cf381162c4952f03f83c
+image_full:
+  file: sarazin-de-belmont-view-of-the-castello-di-san-giuliano.jpg
+  width: 5766
+  height: 4320
+  bytes: 8742253
+  sha256: 980bbad17d7c5681544532cea99b7a50b0c5895312eff8a12950a6cb246b94d9
 colors:
   dominant:
     - hex: '#aebdbd'

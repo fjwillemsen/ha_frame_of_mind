@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 3136496
   sha256: ea54418c2ee95f13c0db33720c320725acf16bdbf364e5945d333a76b74b6562
+image_full:
+  file: constable-white-horse.jpg
+  width: 6179
+  height: 4320
+  bytes: 9919573
+  sha256: ce3d6c40ad0d755bd2a862655a0609ec03a2149e8eaa074048d1e6b458017bfb
 colors:
   dominant:
     - hex: '#3e3022'

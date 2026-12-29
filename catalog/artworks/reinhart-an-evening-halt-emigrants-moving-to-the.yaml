@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 2440856
   sha256: a83d8238dd5b3826225e2678458885ad86d989f4ea5d1b6c1222b1f1970c8b8e
+image_full:
+  file: reinhart-an-evening-halt-emigrants-moving-to-the.jpg
+  width: 7636
+  height: 4320
+  bytes: 7959002
+  sha256: 07dffbbc55038b1a0e28e4431155df16c93e3b45a0d6a5112188c870b60b996e
 colors:
   dominant:
     - hex: '#999f97'

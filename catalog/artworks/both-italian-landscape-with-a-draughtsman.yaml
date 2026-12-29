@@ -37,6 +37,12 @@ image:
   height: 2160
   bytes: 2087327
   sha256: 389173c34c32ff1d85e595f9427d479bc1865b53a6704e4f29efe720d23855d8
+image_full:
+  file: both-italian-landscape-with-a-draughtsman.jpg
+  width: 3840
+  height: 3009
+  bytes: 2969248
+  sha256: 2408673f97321700875aa6d812818ecc912a33a52167ac7ec7bf0c3b420c706c
 colors:
   dominant:
     - hex: '#261e15'

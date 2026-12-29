@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2222354
   sha256: bdfe93fbf3ec1bde0bb3b15495417cf5ffea6431077da979652f5c791da22b23
+image_full:
+  file: turner-dogana-and-santa-maria-della-salute-venice.jpg
+  width: 6521
+  height: 4320
+  bytes: 7195578
+  sha256: 841acb00cd3abda30c1ee27c5840b3c7530088292ea136a2183da8cb7ee2d30d
 colors:
   dominant:
     - hex: '#e2dbb7'

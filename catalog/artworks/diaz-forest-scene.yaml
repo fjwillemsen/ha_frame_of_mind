@@ -38,6 +38,12 @@ image:
   height: 2160
   bytes: 2520907
   sha256: 43e50ce7fcc69f97d4f1420eb098d1dd51c467c75db7ba7803168b19ff65a0f2
+image_full:
+  file: diaz-forest-scene.jpg
+  width: 5131
+  height: 3693
+  bytes: 4562318
+  sha256: 288b025542bbfa33e7e9c02ead337e31e4979d28f702449cab949fa05165b095
 colors:
   dominant:
     - hex: '#2f2308'

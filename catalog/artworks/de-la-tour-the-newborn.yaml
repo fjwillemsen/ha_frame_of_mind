@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 2310325
   sha256: 76ec80762f611781d9e7e45d2f4c62e8b99b05f6e7efe1fd5beb9324f6014f63
+image_full:
+  file: de-la-tour-the-newborn.jpg
+  width: 4075
+  height: 3357
+  bytes: 2896221
+  sha256: a531dbf11d94cc1ced69c5051b40e3f3b3795a271892a2d47aec316fbde5a57b
 colors:
   dominant:
     - hex: '#1b1512'

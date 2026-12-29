@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2526969
   sha256: 981a30a4d53f8c36f293d980c16d6ec69b8255add333461aaece789c4815ed8e
+image_full:
+  file: pissarro-landscape-at-les-patis-pontoise.jpg
+  width: 5328
+  height: 4320
+  bytes: 6231694
+  sha256: 02219ae5b6800fc9ebfd038e01c33acc4d2c7f4108b9f06747060ab6ccdf3bce
 colors:
   dominant:
     - hex: '#57683c'

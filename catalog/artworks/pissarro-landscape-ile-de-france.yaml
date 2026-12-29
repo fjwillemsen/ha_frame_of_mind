@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 3063204
   sha256: 23335b27eb6c860e42ddb772b3f4015f36d5cf13b16a069147f7e3ed021877d2
+image_full:
+  file: pissarro-landscape-ile-de-france.jpg
+  width: 6405
+  height: 4320
+  bytes: 10524140
+  sha256: bd813dac55bdf4737dd3295c75cd3285e26303e9bcca17d67140bfad73cdbea8
 colors:
   dominant:
     - hex: '#c4d2cb'

@@ -45,6 +45,12 @@ image:
   bytes: 2378463
   sha256: 7ad886f0a07ad8a63e98529cfc433b88e2567dc7e0e1fa4b62bdd5c666016df3
   upscaled: false
+image_full:
+  file: turner-van-tromp-going-about.jpg
+  width: 4312
+  height: 3241
+  bytes: 3682284
+  sha256: 6c604bd69ea7a3d60f06a89bbd4d4a5394700bfba62651af5e8cd0ab168fd4f7
 colors:
   dominant:
     - hex: '#c4b68c'

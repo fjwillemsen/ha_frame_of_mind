@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 2888114
   sha256: 432fc087dbaf90b31736d2cabcd229e790645bde1e9f4b1fb1f8cae0af6cad5d
+image_full:
+  file: boudin-washerwoman-near-trouville.jpg
+  width: 5218
+  height: 3494
+  bytes: 5997555
+  sha256: f33c01f97697ed102884b27e6868ac687233e4b7d12087498c608fa2314ca8c3
 colors:
   dominant:
     - hex: '#b8baa8'

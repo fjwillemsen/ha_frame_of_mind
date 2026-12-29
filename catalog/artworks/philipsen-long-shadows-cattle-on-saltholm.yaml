@@ -44,6 +44,12 @@ image:
   bytes: 2761697
   sha256: 1447d08413c56a1bb1bdf64d4af559af357c2f6c14b2b475b68c7e15bd806a72
   upscaled: false
+image_full:
+  file: philipsen-long-shadows-cattle-on-saltholm.jpg
+  width: 4134
+  height: 3094
+  bytes: 3467742
+  sha256: 6a97a657239cd3090afd92a652a076648c02235189c5e434521cc6c05a2dba72
 colors:
   dominant:
     - hex: '#6d644c'

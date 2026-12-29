@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 3139378
   sha256: 1d50d404a89f376cbafc824fd5ea315d55db6053cd82fa529d45b6b61a23ebd9
+image_full:
+  file: trumbull-declaration-of-independence.jpg
+  width: 3000
+  height: 1970
+  bytes: 1653492
+  sha256: f1b37434cd0bcf6f5951bbfc9d8334ad467af56a917eb672c3d3c87a61817fd8
 colors:
   dominant:
     - hex: '#121117'

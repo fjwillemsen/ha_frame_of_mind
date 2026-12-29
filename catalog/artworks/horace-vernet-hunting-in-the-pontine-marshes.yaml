@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2771930
   sha256: ffa2d5fcff6d2299a621d4201fb3a6f47b7ff4dcb77127a4a1b48f4b00300dee
+image_full:
+  file: horace-vernet-hunting-in-the-pontine-marshes.jpg
+  width: 5959
+  height: 4320
+  bytes: 8224152
+  sha256: 3f3ca73ce2dfbe24f334da6a9dc5b7fd057eec917184f54922a4b466a3eeb6a4
 colors:
   dominant:
     - hex: '#262523'

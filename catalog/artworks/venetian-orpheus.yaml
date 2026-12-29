@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3866083
   sha256: 172724bcf5ddc1a2c589a85ec0cbbe791c088d3444544d916ec430dbdff7ec3c
+image_full:
+  file: venetian-orpheus.jpg
+  width: 7520
+  height: 4320
+  bytes: 10387240
+  sha256: 942f956e3ceb1bc4d8ce57cc6f68869f3c241b61ad9d178039c40b8a98b59bb5
 colors:
   dominant:
     - hex: '#413821'

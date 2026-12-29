@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3635238
   sha256: 49d4863f774b07fd16e32643cb0111a7d9b1a99e230613b6ec8e1a8418bafc6a
+image_full:
+  file: corot-view-near-epernon.jpg
+  width: 6630
+  height: 3983
+  bytes: 8076405
+  sha256: e4968ae8a16970084d43cc0d149f19fe0f6481c94040e5ef96dc3257285aff08
 colors:
   dominant:
     - hex: '#ded9c0'

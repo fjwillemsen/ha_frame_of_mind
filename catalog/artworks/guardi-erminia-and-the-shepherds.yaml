@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 4066749
   sha256: 124835a4670fdce1b171f9f21b1f4a98c3500a0dde2e70f70d4f437c5cee896b
+image_full:
+  file: guardi-erminia-and-the-shepherds.jpg
+  width: 6205
+  height: 3479
+  bytes: 6979513
+  sha256: 05c37bf7e7feea73f96bdeb46f8e6fa3e699563ee768a9dbec0bb006c487ac1b
 colors:
   dominant:
     - hex: '#a3c5b1'

@@ -44,6 +44,12 @@ image:
   bytes: 2358868
   sha256: b10d4ec80b43fd85181b0c2be647e8592356ff78a2bf41017712b8e58027b965
   upscaled: true
+image_full:
+  file: bierstadt-evening-on-the-prairie.jpg
+  width: 3000
+  height: 1996
+  bytes: 1885212
+  sha256: 4c18f1797bc209c4b829027ddae08f3c9566b166b15282ee323be2cadbe74bbf
 colors:
   dominant:
     - hex: '#2e2b30'

@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3163266
   sha256: 585c4d1dfc9ba130689db0f0d2b2c19096f1086c810a998c9141358445378aae
+image_full:
+  file: galizia-still-life-with-apples-pears-cucumbers.jpg
+  width: 7457
+  height: 4320
+  bytes: 10598027
+  sha256: 5cf05dbfd71ea7ddfcc8644986fda79c8c7aaad26195683a5774a483f2397b18
 colors:
   dominant:
     - hex: '#291815'

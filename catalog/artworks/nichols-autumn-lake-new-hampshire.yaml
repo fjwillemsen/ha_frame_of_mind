@@ -41,6 +41,12 @@ image:
   bytes: 2327978
   sha256: 149300953a388db8a4b452b2b7a28dda7b23955a217c38842ea8bed17e8bd7aa
   upscaled: true
+image_full:
+  file: nichols-autumn-lake-new-hampshire.jpg
+  width: 3000
+  height: 1698
+  bytes: 1210527
+  sha256: d1f1aa9323230a9dd6a5bd6ae123dd454edf2b5b2d169c8fcfd85cd469ea310b
 colors:
   dominant:
     - hex: '#705b4e'

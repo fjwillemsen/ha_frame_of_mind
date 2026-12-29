@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2542582
   sha256: d69abbcf3a6c104cac343646c9ff8ff7898ebcca5a7ea6a87e017ad46bd0797c
+image_full:
+  file: church-el-rio-de-luz.jpg
+  width: 6684
+  height: 4320
+  bytes: 8750840
+  sha256: cc6e8718c4caf96e25f83230839d6f524462c0055cf2360012a47b8b15ab812b
 colors:
   dominant:
     - hex: '#8e796d'

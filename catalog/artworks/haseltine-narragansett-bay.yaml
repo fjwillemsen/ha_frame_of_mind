@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 2839780
   sha256: 227dc20cac135ab567594352adab8961284ca65ad6de7316bba4d3cf83b39cfc
+image_full:
+  file: haseltine-narragansett-bay.jpg
+  width: 6989
+  height: 4320
+  bytes: 9363934
+  sha256: 7d988ba8b27b06b5810a09495281c139ad4e094b0253ffa69e78f6b75b85798e
 colors:
   dominant:
     - hex: '#c3ccbd'

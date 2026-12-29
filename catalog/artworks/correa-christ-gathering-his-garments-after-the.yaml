@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 2407334
   sha256: 02b799d5e41343da2f5d143f78452ff6eb20a500578bf3184e055d593d502faf
+image_full:
+  file: correa-christ-gathering-his-garments-after-the.jpg
+  width: 7077
+  height: 4320
+  bytes: 7664401
+  sha256: f3d53a1ae4e68a0a2f1bb244b1c86c7aa264a4089b058c986ee5fea002e347f0
 colors:
   dominant:
     - hex: '#2c1a0d'

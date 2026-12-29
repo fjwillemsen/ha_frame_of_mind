@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3588525
   sha256: 47c9dc01cb6a8fe0a651f63b4c94e27e20dd5923dd0f42d8242d923c44e3e92e
+image_full:
+  file: bierstadt-the-last-of-the-buffalo.jpg
+  width: 7326
+  height: 4320
+  bytes: 14105103
+  sha256: 7c3cef2d9d0922b6c70b377ef437cae2cecfea9d92cfbb1715914d64a94a3880
 colors:
   dominant:
     - hex: '#9ab2a9'

@@ -43,6 +43,12 @@ image:
   bytes: 2231978
   sha256: 86f4f525e6402ff14bc90bf98c27ccab62c22ff5cf8b4f24a2bc85d3bfac5457
   upscaled: true
+image_full:
+  file: brett-kynance.jpg
+  width: 3901
+  height: 1944
+  bytes: 1916865
+  sha256: 8f3683f8323bc3c5044ef2230dc1174eb6c65df74fea316b09f10562ff3e0af1
 colors:
   dominant:
     - hex: '#dbccba'

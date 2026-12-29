@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 2615122
   sha256: 5d3f301ae07beb18475ac4a93cc49f33461b3e0b8ef753ef73b5dec9fa58481c
+image_full:
+  file: lane-lumber-schooners-at-evening-on-penobscot-bay.jpg
+  width: 6753
+  height: 4320
+  bytes: 8029026
+  sha256: 80e663577e0e32f86a6f84bd6512e974c6d4d5230c3084d588337998115dade8
 colors:
   dominant:
     - hex: '#98969e'

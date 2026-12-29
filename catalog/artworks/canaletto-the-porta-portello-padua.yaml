@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 2949933
   sha256: 9e9af2f86a6681d2434a2f3441e9cb6d7fe3e9cdafcd21f17b81e6e6c36dcddb
+image_full:
+  file: canaletto-the-porta-portello-padua.jpg
+  width: 7613
+  height: 4320
+  bytes: 10355836
+  sha256: f521fdf50f988cbaffa458ff979e47d7b717956a9ef50241377a0344de663236
 colors:
   dominant:
     - hex: '#a5b5ad'

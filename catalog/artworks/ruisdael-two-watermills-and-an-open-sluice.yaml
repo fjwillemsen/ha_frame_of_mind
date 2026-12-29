@@ -44,6 +44,12 @@ image:
   bytes: 3213691
   sha256: a9196f2380410ad2c694887cc7242b98067c33b6c5a035dafb626ca98426d717
   upscaled: false
+image_full:
+  file: ruisdael-two-watermills-and-an-open-sluice.jpg
+  width: 4204
+  height: 3340
+  bytes: 4481349
+  sha256: 3f48b27a2b5cb8ccb8904b4ea8f45eb291189c2f239001d93b788306294190d6
 colors:
   dominant:
     - hex: '#29271b'

@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 2470841
   sha256: c37106fc6b0209c094c0df49289616efe787d8b08a1e785b1395d85c129206ed
+image_full:
+  file: boudin-festival-in-the-harbor-of-honfleur.jpg
+  width: 6332
+  height: 4320
+  bytes: 7975505
+  sha256: 2eae186b634bc4c015dce3d40011a0c535179e346969885d53000bac5c75ef86
 colors:
   dominant:
     - hex: '#aaa795'

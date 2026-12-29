@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2656845
   sha256: 459d94cde907ff797443fb177a372c2ea882882a75253d6bca7b7ecacebc1015
+image_full:
+  file: cole-italian-coast-scene-with-ruined-tower.jpg
+  width: 5103
+  height: 3751
+  bytes: 5767833
+  sha256: f5652e985a96686efd13c07c70a7694957d180a9bc49ac192807038f80717a8c
 colors:
   dominant:
     - hex: '#adabac'

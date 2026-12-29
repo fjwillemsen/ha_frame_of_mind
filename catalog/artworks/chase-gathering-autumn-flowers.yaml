@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 4304799
   sha256: d19ee4a915731a4a4eb63421725ac645a67051910b7a166208f4b68a452bdd22
+image_full:
+  file: chase-gathering-autumn-flowers.jpg
+  width: 7680
+  height: 4179
+  bytes: 12266905
+  sha256: a5cb1bde2f4b367c2934002ea481cf6a7cc8f8934d0fc741864c81de8839602a
 colors:
   dominant:
     - hex: '#c1d0c4'

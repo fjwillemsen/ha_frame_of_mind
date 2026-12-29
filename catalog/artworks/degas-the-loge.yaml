@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 4374019
   sha256: dc5f68f78816a2c3db006e6d09f73fa423299a655105ded5de7a5ffe6349db36
+image_full:
+  file: degas-the-loge.jpg
+  width: 5954
+  height: 3413
+  bytes: 8745118
+  sha256: 57710a034d9057631663e005ad9f57a547727a5a2851bfbbc3a3d30cc80e6ae3
 colors:
   dominant:
     - hex: '#2d2721'

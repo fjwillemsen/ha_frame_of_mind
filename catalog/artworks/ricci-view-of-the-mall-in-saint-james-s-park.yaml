@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3719140
   sha256: e9b794a86280d878dc37e54fc4930ccef915c3b87ec165fe7d8617fba89b92f9
+image_full:
+  file: ricci-view-of-the-mall-in-saint-james-s-park.jpg
+  width: 7526
+  height: 4320
+  bytes: 9237624
+  sha256: 507f99bda5aacd96d3a5cf0c915261f9b28f5a981240489929c4270dee574917
 colors:
   dominant:
     - hex: '#cedace'

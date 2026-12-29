@@ -44,6 +44,12 @@ image:
   bytes: 3474052
   sha256: 18d624117ba1d65ffdd356ad30133c16d73f4e69dbf864df3b77e17335d2d869
   upscaled: false
+image_full:
+  file: monet-coal-dockers.jpg
+  width: 4912
+  height: 4042
+  bytes: 7100726
+  sha256: 74a8aded236219f6aa3c97f61a5bd0fc16b2fce421d87993de0cd5f35b37008b
 colors:
   dominant:
     - hex: '#b0ab94'

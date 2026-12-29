@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 3528978
   sha256: c12d2fd22da939809f0b5abee0b395ac1df1e92c73923448ff7e2d4601a3c1b1
+image_full:
+  file: bruegel-census-at-bethlehem.jpg
+  width: 6234
+  height: 4320
+  bytes: 7928921
+  sha256: 7e4fcbd56af0202acd1851ea5c19b8ae2517f29c4eb0d631fddf499d9f0faf53
 colors:
   dominant:
     - hex: '#504234'

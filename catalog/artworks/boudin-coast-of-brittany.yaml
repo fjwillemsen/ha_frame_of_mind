@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 2586742
   sha256: de16ba9c7ab8538e13a554beffa7a9275a8ddcebc3f77cf3c6d2d93c8d135f41
+image_full:
+  file: boudin-coast-of-brittany.jpg
+  width: 6105
+  height: 4320
+  bytes: 7439988
+  sha256: f40f6cf005a997e74599451582063d54b0a727917419d4045b0f82294a150918
 colors:
   dominant:
     - hex: '#aaac99'

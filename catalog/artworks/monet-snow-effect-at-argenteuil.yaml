@@ -46,6 +46,12 @@ image:
   bytes: 3530876
   sha256: 496c7c020ffb769d135fb9f973f970668eb4525337112b11eb6543974b8b70f7
   upscaled: false
+image_full:
+  file: monet-snow-effect-at-argenteuil.jpg
+  width: 5851
+  height: 4320
+  bytes: 9813787
+  sha256: 1e5e5dab6e48df7f75c4bb2955cfe46d57dfa65477131d46aacb74ef8713fd7e
 colors:
   dominant:
     - hex: '#afbeb9'

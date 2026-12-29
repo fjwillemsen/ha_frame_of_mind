@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 3191277
   sha256: e1e547840a8c15a2121420015b5b396a9e6b33efb676913d87b0d812217256d7
+image_full:
+  file: diaz-edge-of-the-forest-at-les-monts.jpg
+  width: 5810
+  height: 4320
+  bytes: 8960221
+  sha256: ce5c0b7201d165f067d41ddbbc8c22ae333769a19cd87f4379df22df814a0a04
 colors:
   dominant:
     - hex: '#332b1e'

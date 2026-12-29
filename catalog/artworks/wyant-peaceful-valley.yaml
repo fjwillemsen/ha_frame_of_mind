@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3075556
   sha256: 05c0b94cc094e77119a19493d1e26bbc5b10424c20142189244891acd8fe6f6a
+image_full:
+  file: wyant-peaceful-valley.jpg
+  width: 7442
+  height: 4294
+  bytes: 8347178
+  sha256: 59dde0f74bca0cd54dc98856ea35503362bcebe257af39b7397824a4e754387d
 colors:
   dominant:
     - hex: '#eabe82'

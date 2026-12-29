@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3534270
   sha256: 584dc86a04ffe6fb28c4bad929aef5fbed85695af53d7e0130fb87074a80094e
+image_full:
+  file: chase-a-friendly-call.jpg
+  width: 6926
+  height: 4320
+  bytes: 9442848
+  sha256: 3b645a03002020bd797d89cc01ddea9f3a844d11ac476c39faad18a629de7181
 colors:
   dominant:
     - hex: '#c6b07f'

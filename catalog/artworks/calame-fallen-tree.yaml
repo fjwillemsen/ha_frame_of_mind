@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3676440
   sha256: e82a6642bbd298f735023583c9335f7f7127e262e61f347f49cb8282560faf93
+image_full:
+  file: calame-fallen-tree.jpg
+  width: 7296
+  height: 4320
+  bytes: 9113006
+  sha256: 0ba76f1fe8e36dd65e879d5881970b8890b1490d724cb82d5792ab5952898de3
 colors:
   dominant:
     - hex: '#2a231b'

@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 2804956
   sha256: 1d362f53c0e20f08e2bbb28e58ec1f976e8aae412f89ce34b837123cea826fda
+image_full:
+  file: vallee-silvio-with-the-wounded-dorinda.jpg
+  width: 7318
+  height: 4320
+  bytes: 8772192
+  sha256: 610629a38a20e38ef60a98297e7ab4fdb15853e331e19fa6e3f0a0d16da73502
 colors:
   dominant:
     - hex: '#2d1d14'

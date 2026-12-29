@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2316898
   sha256: 3ed3e28293955679483d75189c813d34f123ed98af442aa9ab79f3b9b97796a2
+image_full:
+  file: robert-ponte-salario.jpg
+  width: 5741
+  height: 4320
+  bytes: 7553771
+  sha256: 2aeaae00946ad5757df899a2c4d1a2af5d3ca8f5ee4a86c79112b8839f06dff4
 colors:
   dominant:
     - hex: '#d4ddda'

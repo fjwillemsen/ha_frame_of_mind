@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2501514
   sha256: 28b976dd52836b9167c889d14565911bf7434a184f8f6d9d8d60c79242223c58
+image_full:
+  file: libert-view-of-sommerspiret-the-cliffs-of-mon.jpg
+  width: 5980
+  height: 4320
+  bytes: 7688399
+  sha256: b33d74bf7d5cb40ad5ea7bcbadf2a9943b420bb6134e05d1c3270ef57f46042f
 colors:
   dominant:
     - hex: '#6297a3'

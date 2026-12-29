@@ -44,6 +44,12 @@ image:
   bytes: 2868640
   sha256: 96f22fbc711471b66555fecf3a12aa35263701adc664808cd5521485a776c800
   upscaled: true
+image_full:
+  file: cole-garden-of-eden.jpg
+  width: 1855
+  height: 1331
+  bytes: 588066
+  sha256: 4e14b3c935a43518310bffcb81fcd2aae2eed89e05a182430fd26e8e15c50e14
 colors:
   dominant:
     - hex: '#22211a'

@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 3835516
   sha256: 2e633b0159dde0f549db3d26fabf3ca13350aae85b6334e2f5e39b0f13ebe313
+image_full:
+  file: van-gogh-farmhouse-in-provence.jpg
+  width: 5760
+  height: 4320
+  bytes: 9617728
+  sha256: ccb2840c7516a4013d9c1d8f5b72a2fa2c9a530102a94d834c0b3555498ef9b7
 colors:
   dominant:
     - hex: '#c69b2f'

@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 4285208
   sha256: ffce9c5074cb5909f0058e5582f2243871ec7995f1312554bee2a50204b38b5c
+image_full:
+  file: guardi-carlo-and-ubaldo-resisting-the.jpg
+  width: 6589
+  height: 3513
+  bytes: 7837776
+  sha256: 74a3bad6b0443c905cc243f154b30ebeb5b452271a9fcc4cc71795244b7fb284
 colors:
   dominant:
     - hex: '#c0c396'

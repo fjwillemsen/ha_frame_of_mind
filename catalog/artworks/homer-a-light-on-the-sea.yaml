@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 2431508
   sha256: 4792a776bb646e580b373773a4324900dd28fec36b68a74997c48d8c0b5991d5
+image_full:
+  file: homer-a-light-on-the-sea.jpg
+  width: 7429
+  height: 4320
+  bytes: 8848415
+  sha256: 7beba7e18902fcdbd6608d945ea8f1a763686a86f86e273029b24c2e205069aa
 colors:
   dominant:
     - hex: '#828477'

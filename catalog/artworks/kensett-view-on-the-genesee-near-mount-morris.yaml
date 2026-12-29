@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3646042
   sha256: 8c70eda9a953d1618feaec5c54790a6bc6e7a08b7612dd5e56b7a0e8ca4cee8d
+image_full:
+  file: kensett-view-on-the-genesee-near-mount-morris.jpg
+  width: 7013
+  height: 4320
+  bytes: 10939984
+  sha256: 67ccf73ee67c598d6cd2c75399d50c681a3cadd53bec687b85a9240afc247f9b
 colors:
   dominant:
     - hex: '#d9d3ad'

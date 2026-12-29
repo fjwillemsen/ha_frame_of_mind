@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 2667892
   sha256: f600345b775d952f9899ea92fad97a9e7391d85b4044a3844f7fdb5cca819f0a
+image_full:
+  file: cole-view-of-the-mountain-pass-called-the.jpg
+  width: 6634
+  height: 4320
+  bytes: 8501657
+  sha256: 64c0a946317b6771c7a3b2a2d0d9872e59f3dbec6c3ee5a4c93c2e9bebce8897
 colors:
   dominant:
     - hex: '#714f20'

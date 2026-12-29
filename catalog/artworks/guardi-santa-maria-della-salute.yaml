@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3936188
   sha256: 43814e0f5c3f399236d36784f5f9ffabc7605673a17ba59a90850db2f6ecaacd
+image_full:
+  file: guardi-santa-maria-della-salute.jpg
+  width: 7179
+  height: 4320
+  bytes: 11466452
+  sha256: 1f2eac3a363c7cfb609eb14c4131890d00732755e19d226fc9bd30ad395821e1
 colors:
   dominant:
     - hex: '#6d7a66'

@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 3212503
   sha256: e3883715a36550d2617bb2b97329359d6f2f7c58ebe9f23ea3b712571dec770a
+image_full:
+  file: sisley-boulevard-heloise-argenteuil.jpg
+  width: 6615
+  height: 4320
+  bytes: 10212440
+  sha256: a3b7bebd38b1830d92bb730c5b16d67639a721360200b9034cb9f6a8e7ea72a3
 colors:
   dominant:
     - hex: '#c7c3ba'

@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3094553
   sha256: 1d5d963548c3cd9957a9f3735c4afd860f69d17911c8a5504bd0093daa5e2c12
+image_full:
+  file: lamb-emancipation-proclamation.jpg
+  width: 7266
+  height: 4320
+  bytes: 9530050
+  sha256: 7f77ca25319dc4147c19af0d928e34666d2548c41b7f2622bab780c7e9ba937a
 colors:
   dominant:
     - hex: '#a8b0b4'

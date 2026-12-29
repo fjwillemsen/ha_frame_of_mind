@@ -44,6 +44,12 @@ image:
   bytes: 3626373
   sha256: 0d8269327d0ceff1bc2d415ab036d437aa37bf7195cc53b47df6aa89f4f57270
   upscaled: false
+image_full:
+  file: bruegel-winter-landscape-with-skaters-and-a-bird.jpg
+  width: 6517
+  height: 4320
+  bytes: 11775913
+  sha256: 381ae5c952d2e4252c8111c8f8f4c2b6a671213a874c4c33bffa63d67cd78f13
 colors:
   dominant:
     - hex: '#d0b378'

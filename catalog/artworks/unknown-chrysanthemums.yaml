@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 4936813
   sha256: 6c77bec3e5200e1a9ba7ffa51f7b05170037af4b29a270d43d32a98b7857ef2b
+image_full:
+  file: unknown-chrysanthemums.jpg
+  width: 6894
+  height: 4128
+  bytes: 14596884
+  sha256: ab68f78ebb4eb7f1d44a41d093e3aec3ff8c6048df09e42e36927a03cc033e1a
 colors:
   dominant:
     - hex: '#272825'

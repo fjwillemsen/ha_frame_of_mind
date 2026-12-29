@@ -44,6 +44,12 @@ image:
   bytes: 3774708
   sha256: 5e56b4f17bb66073dae19a0a27f3dde8d0ad0ff7be10ca9652a0522e3a7840b0
   upscaled: true
+image_full:
+  file: segantini-alpine-pasture-with-shepherd-and-sheep.jpg
+  width: 1200
+  height: 726
+  bytes: 359686
+  sha256: 32a6d31fc1ab5b2ed1b22dd5bf4b25df910cdd76f850db475ae7e4d3f5723ee4
 colors:
   dominant:
     - hex: '#9ebbd5'

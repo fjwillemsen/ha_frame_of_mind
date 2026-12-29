@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 3544403
   sha256: a10eefc3763fb641ddf3267c460438eea1357d3f5ebc4a4a922f9e4a6227dfb6
+image_full:
+  file: seurat-haymakers-at-montfermeil.jpg
+  width: 6554
+  height: 4106
+  bytes: 12073986
+  sha256: eda47bab2bc80e22264e4d397f6689f7727f97e26c9b474ca4cb18f59110efb9
 colors:
   dominant:
     - hex: '#829451'

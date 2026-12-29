@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 3386482
   sha256: a42e9c329b0c3d98ad0ddf13f860c8d9a4eb01dfa568ef021179b4754bab4d03
+image_full:
+  file: monet-willows.jpg
+  width: 5389
+  height: 4320
+  bytes: 8731683
+  sha256: 0fa4634a708837e51ccdcb28a0e7ecc8fe25c6a005659c25e6bbb20888544c65
 colors:
   dominant:
     - hex: '#b8b898'

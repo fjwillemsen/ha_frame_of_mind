@@ -41,6 +41,12 @@ image:
   bytes: 3061935
   sha256: c5d0d5624475e9d4608f99ee340c6415c8427405e3e5d000e4f3285c92b19c13
   upscaled: true
+image_full:
+  file: hiroshige-yui-satta-peak-from-the-fifty-three.jpg
+  width: 4096
+  height: 2662
+  bytes: 2955642
+  sha256: d3da3da3bab307d111292ae9403d8755e4bd212829b5709ca6ea6b27067075ed
 colors:
   dominant:
     - hex: '#dfccac'

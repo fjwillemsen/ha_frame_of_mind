@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 1845599
   sha256: b1830625708f5c8df06bf5c4e2c2b078f4ba19500adaf0a904fcae79c540ea4a
+image_full:
+  file: cole-view-from-mount-holyoke-northampton-massachusetts-after.jpg
+  width: 4000
+  height: 2733
+  bytes: 2378713
+  sha256: 1b7f62ba2e3017d4cf0a5acafb0e633c61894c2c9f001160cf920668f5bb6b5f
 colors:
   dominant:
     - hex: '#332e18'

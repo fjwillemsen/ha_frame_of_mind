@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 2437486
   sha256: 05469f3b018f5858fe230a6c0603193d2bca729edd195cbafe53c379fdf02b14
+image_full:
+  file: lepine-view-of-the-louvre.jpg
+  width: 7032
+  height: 4320
+  bytes: 5183550
+  sha256: dad346fcf085869512f729dd73af2dd1d74a0b2c58eda008afcf7adceef440b1
 colors:
   dominant:
     - hex: '#bfb99f'

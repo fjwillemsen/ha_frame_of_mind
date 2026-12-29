@@ -44,6 +44,12 @@ image:
   bytes: 2742213
   sha256: 7abb641414ad071e6e8b9787489ea0df20ea855267e509b4cb30b4e3af1fe800
   upscaled: false
+image_full:
+  file: avercamp-winter-landscape-with-ice-skaters.jpg
+  width: 6278
+  height: 3626
+  bytes: 4752852
+  sha256: 3ddd5dd00a5c725d233a3a44e9894dc47034438b8db5a9bf1abcdc88e5e0cb57
 colors:
   dominant:
     - hex: '#aba48a'

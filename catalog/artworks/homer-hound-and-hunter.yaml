@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 2551595
   sha256: 884443fcca008b00531e4bad398d005be1724e201f4d34312d2543068835ff7f
+image_full:
+  file: homer-hound-and-hunter.jpg
+  width: 7425
+  height: 4320
+  bytes: 7863108
+  sha256: 7e1a8c651b5f31670ae47ebaab4b97c66bb5e458ecdf7375c8785c959c206694
 colors:
   dominant:
     - hex: '#2d2112'

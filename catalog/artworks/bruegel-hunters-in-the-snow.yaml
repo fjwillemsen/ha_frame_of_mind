@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 2417270
   sha256: c63b306e515d017e6275edf243c948b1a70a14b4a3e8d10287a67ada64d64267
+image_full:
+  file: bruegel-hunters-in-the-snow.jpg
+  width: 6070
+  height: 4320
+  bytes: 5745694
+  sha256: ce2d4c79fa59855c4b532fd37680f97b2b3113d9da10c70d467d2c244e161912
 colors:
   dominant:
     - hex: '#6c7257'

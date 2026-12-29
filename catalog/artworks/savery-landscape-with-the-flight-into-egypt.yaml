@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 4287998
   sha256: 647e0b831007255b62e166204154a386bd0aae818dd5517eeaf06ab4d8b70841
+image_full:
+  file: savery-landscape-with-the-flight-into-egypt.jpg
+  width: 7220
+  height: 4320
+  bytes: 10953428
+  sha256: cb73ec35a754f765c34c3ced0f0adb0872963906ab1974543c240e0299af7845
 colors:
   dominant:
     - hex: '#322919'

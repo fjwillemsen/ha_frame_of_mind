@@ -40,6 +40,12 @@ image:
   bytes: 2708462
   sha256: 078d6253e1ad3f52f2537954f942360dd84bea0cfea739b978f34a6823e70113
   upscaled: true
+image_full:
+  file: bierstadt-jungfrau.jpg
+  width: 3200
+  height: 2084
+  bytes: 1297157
+  sha256: 50202b894d2d56f52e2d287a70ee9bd05c631d400fdfa18a033c1223679cd43f
 colors:
   dominant:
     - hex: '#a7aba3'

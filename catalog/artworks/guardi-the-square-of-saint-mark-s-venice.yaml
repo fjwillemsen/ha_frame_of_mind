@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 5152996
   sha256: 1e0f6dbe8b8c2748f0ed3853b3763ef18e6bf32a2b0b1e8a508d963562eb6beb
+image_full:
+  file: guardi-the-square-of-saint-mark-s-venice.jpg
+  width: 6961
+  height: 3954
+  bytes: 11727741
+  sha256: de4a046f59189abe9d8be598fdef192faee5078c20e8e801892ca8a445d7d5dc
 colors:
   dominant:
     - hex: '#a9c2ba'

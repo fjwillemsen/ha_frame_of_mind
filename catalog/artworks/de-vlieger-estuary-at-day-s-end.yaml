@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 2923274
   sha256: 1f3f32022bd0cffa7be183042ce07a3fe989abff0a7154d110a9864ac4120797
+image_full:
+  file: de-vlieger-estuary-at-day-s-end.jpg
+  width: 7065
+  height: 4320
+  bytes: 8785446
+  sha256: bcb5a779ad89fedae2cbf7bfb756702c405b2a33d316093c6f3639459959b352
 colors:
   dominant:
     - hex: '#8b8e8d'

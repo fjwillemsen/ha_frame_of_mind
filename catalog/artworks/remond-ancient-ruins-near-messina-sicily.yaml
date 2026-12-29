@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2534869
   sha256: 265af4b9eee7b53392fbe5ab851c64d8146179711e7c2554d3c4f15e3669cab5
+image_full:
+  file: remond-ancient-ruins-near-messina-sicily.jpg
+  width: 6042
+  height: 4320
+  bytes: 8057761
+  sha256: 07453dd313aeb4884aa93ac9540f6ef4747d2a67c5911573935ace4e17c7b9cf
 colors:
   dominant:
     - hex: '#c6c0a7'

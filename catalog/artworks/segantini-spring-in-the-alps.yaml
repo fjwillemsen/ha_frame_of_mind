@@ -44,6 +44,12 @@ image:
   bytes: 5546147
   sha256: 4e9a1cd61dc5618bed3c765906f1a23d3a40a2340843a3e76bd0e9460a256efe
   upscaled: true
+image_full:
+  file: segantini-spring-in-the-alps.jpg
+  width: 3000
+  height: 1565
+  bytes: 2289199
+  sha256: 2e36718cfc8a1f560474ac4c71e2a4331e7f83a228b8415f56814c9eed8144a6
 colors:
   dominant:
     - hex: '#6e7e50'

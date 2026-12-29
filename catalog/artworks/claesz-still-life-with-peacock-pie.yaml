@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 2867764
   sha256: bd5ee63904887c51f4e3d54e2785e19f45a5f109323e942de8a69bb18c52cbe1
+image_full:
+  file: claesz-still-life-with-peacock-pie.jpg
+  width: 7252
+  height: 4320
+  bytes: 8882701
+  sha256: b175c59ccc15734497bf15d75a0030f0de32fa24cc4cd89611e2a060e39b29f2
 colors:
   dominant:
     - hex: '#2a1f18'

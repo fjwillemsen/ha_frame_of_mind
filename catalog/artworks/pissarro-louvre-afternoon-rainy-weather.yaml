@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 3198226
   sha256: 65289b267bc71af1dc9e09b570e1cb8756697d25e09c708225f23777b6994fa4
+image_full:
+  file: pissarro-louvre-afternoon-rainy-weather.jpg
+  width: 5379
+  height: 4320
+  bytes: 7795884
+  sha256: bbf02a4cb40ab5207327084f19ab1168a6a08f78293f4164a5f2751dc2954794
 colors:
   dominant:
     - hex: '#a8ad9b'

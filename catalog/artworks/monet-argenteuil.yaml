@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2728757
   sha256: 63025bb1105b8f64dd8a1f6099bb75afc669c79fac3f89d9f188f6cff41209d3
+image_full:
+  file: monet-argenteuil.jpg
+  width: 5652
+  height: 4320
+  bytes: 7662014
+  sha256: 1bf9ba126d95407a07869c2b3fe5d92b6861a6f75cde4eb8fc7468806edc7503
 colors:
   dominant:
     - hex: '#bac1b5'

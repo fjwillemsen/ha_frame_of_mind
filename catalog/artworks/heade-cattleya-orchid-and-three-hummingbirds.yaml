@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2470750
   sha256: 6db8e5a7869ba17a0bd8f6e85c9f948038fdad048dcca4628aac1c0efe42a86d
+image_full:
+  file: heade-cattleya-orchid-and-three-hummingbirds.jpg
+  width: 5690
+  height: 4320
+  bytes: 7085516
+  sha256: a7b1b31141915dbf089a6788d05cde6f7395382cdde0ee88446e5842d4b3a36f
 colors:
   dominant:
     - hex: '#5e5443'

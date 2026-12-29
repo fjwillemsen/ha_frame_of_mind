@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 3559416
   sha256: 050fb92cdd05d7b5e7c1a86e146dc0120cb8c3431c16d536c64a76dbe6cc3d6a
+image_full:
+  file: pissarro-artist-s-garden-at-eragny.jpg
+  width: 5429
+  height: 4320
+  bytes: 8521131
+  sha256: 2f274ab9f045a77f592cfca9a8bab7b27eb668475305cde1692683186beb65b3
 colors:
   dominant:
     - hex: '#455241'

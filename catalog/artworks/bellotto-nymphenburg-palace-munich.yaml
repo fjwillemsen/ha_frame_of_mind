@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3729469
   sha256: ca0a8ef38e4d3cf78bfe3b81db894cec5f531256f6adef3ab339967a430582ce
+image_full:
+  file: bellotto-nymphenburg-palace-munich.jpg
+  width: 5979
+  height: 3381
+  bytes: 6182637
+  sha256: 4f97be45b394886e7aaf948b3efd5bd717550ccb5346220b67eea3e8d2a4a6b9
 colors:
   dominant:
     - hex: '#c1cfcd'

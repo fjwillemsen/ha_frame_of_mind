@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3817130
   sha256: 4773d6707d98f641b6f8751afb8d950e95a391706872a3e39c5f20e5351675b2
+image_full:
+  file: renoir-peaches-on-a-plate.jpg
+  width: 6042
+  height: 3735
+  bytes: 7619111
+  sha256: 4dea37eb45c31072d74ee95da62cf695a58156fe3b0e2c36ab7f23d797f65a87
 colors:
   dominant:
     - hex: '#af7a49'

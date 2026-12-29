@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 3903827
   sha256: d07cee785f66ab5bd95a5cb8ab46fc2a8c86a2aa93e69868d3e9d7b9a549a906
+image_full:
+  file: van-gogh-wheat-field-with-cypresses.jpg
+  width: 3811
+  height: 3016
+  bytes: 4051588
+  sha256: 5451db74875a8d3945de1f0d984bd12c1ffa0c4be58d9e9f299febe5e4b55696
 colors:
   dominant:
     - hex: '#b5bbb2'

@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3402482
   sha256: 2f9911dd3c37f23196689883d63c39ce62b711a86145c3b5e60de638c20b7513
+image_full:
+  file: corot-the-island-and-bridge-of-san-bartolomeo.jpg
+  width: 6947
+  height: 4320
+  bytes: 9868893
+  sha256: 423d94aa99baeca791237d60965c94417297f5e352dbf4838991291414c40354
 colors:
   dominant:
     - hex: '#93b0bc'

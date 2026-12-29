@@ -43,6 +43,12 @@ image:
   bytes: 1930325
   sha256: 05dfb6e68697efcb52d57103760de9049a295b87cfb7c18154c6968e93b0b94e
   upscaled: false
+image_full:
+  file: bierstadt-rocky-mountains-lander-s-peak.jpg
+  width: 5444
+  height: 3266
+  bytes: 3577194
+  sha256: f2656749a071f791327843793c6ae413573e1b01ddd387d57adef039bc2cdf1c
 colors:
   dominant:
     - hex: '#cdd7e2'

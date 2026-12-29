@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 2002008
   sha256: 2ceb1764cce7070b652b6ce4820ba694a6c609db9d7d3a3277c902c16bbc653f
+image_full:
+  file: caillebotte-paris-street-rainy-day.jpg
+  width: 5703
+  height: 4320
+  bytes: 5190375
+  sha256: 80bc1867a73d3dfdc391ed90d871e0191ae3501219e58bb3899c63fecc0fc0c4
 colors:
   dominant:
     - hex: '#aeada4'

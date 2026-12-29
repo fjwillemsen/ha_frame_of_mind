@@ -44,6 +44,12 @@ image:
   bytes: 2826515
   sha256: 09fcdb166392a010524fb3de33ecb45d5ec954d263f881656768b9dfe9060ca5
   upscaled: false
+image_full:
+  file: van-gogh-starry-night-over-the-rhone.jpg
+  width: 4331
+  height: 3346
+  bytes: 3935611
+  sha256: acc9bf9ddac16b5c1a74417722bae695ff25efad94f74ad1154de0b5b06e6eca
 colors:
   dominant:
     - hex: '#2a3436'

@@ -44,6 +44,12 @@ image:
   bytes: 3042204
   sha256: 7504ee73eced62cc3a4c84ecaeaf69122d6b82538518cc95b833d97271aa6b65
   upscaled: false
+image_full:
+  file: monet-wheatstacks-snow-effect-morning.jpg
+  width: 4651
+  height: 2996
+  bytes: 2761382
+  sha256: d061d9f9f17f2edae5377786b5cd29159d08dcbccdeb8b96125bee2a7510abc7
 colors:
   dominant:
     - hex: '#d2bba7'

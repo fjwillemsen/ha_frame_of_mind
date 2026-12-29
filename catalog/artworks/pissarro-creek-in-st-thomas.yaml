@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 3076837
   sha256: 1b30517d3915be160298085485d2e2b357832f9100c02c509e9df443c393f918
+image_full:
+  file: pissarro-creek-in-st-thomas.jpg
+  width: 5770
+  height: 4320
+  bytes: 8840727
+  sha256: 8a55232bd6e7ef10689bf1380d22091c2eff72d8052916ee4b88713d32cd7fcd
 colors:
   dominant:
     - hex: '#8e7b68'

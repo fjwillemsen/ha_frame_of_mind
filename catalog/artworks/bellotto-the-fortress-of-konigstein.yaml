@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 2503313
   sha256: dc5d537b18cce911c33f2e2639341d5b52a71287f775d6bc6932354b5d69a9c6
+image_full:
+  file: bellotto-the-fortress-of-konigstein.jpg
+  width: 7680
+  height: 4271
+  bytes: 8792381
+  sha256: 99358375347a2d7fdabc143ed5061acfd4f85acee363283f2c91bd6cd7c40fd8
 colors:
   dominant:
     - hex: '#9eacae'

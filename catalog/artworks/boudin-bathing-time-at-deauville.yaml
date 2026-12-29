@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 2916503
   sha256: 823b13441aaa2cab65ccd95d59cdccfaa3b3609727af7a136669b356af224b73
+image_full:
+  file: boudin-bathing-time-at-deauville.jpg
+  width: 7113
+  height: 4320
+  bytes: 8720843
+  sha256: 203ef640f014dcb8a9ca76bf8f848f1e95fb0f5ae6971e2b1e9cfd2a259c183c
 colors:
   dominant:
     - hex: '#777e7f'

@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2750753
   sha256: b7427bd6a65117fc410ba2cfd4e48bd4426a93d6a39ebc96603bef63a571f9ec
+image_full:
+  file: whistler-battersea-reach.jpg
+  width: 6526
+  height: 4320
+  bytes: 9409259
+  sha256: 81410d25c16ee4f56cea706b2751cfd04b23a072b7f1fc4ad13dc502b0dd95b4
 colors:
   dominant:
     - hex: '#bbad98'

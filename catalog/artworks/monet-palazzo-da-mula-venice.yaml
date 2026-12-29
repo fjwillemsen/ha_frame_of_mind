@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 3302050
   sha256: 137075690cee66826a128a192055aa943f6b38d5bf6b0a1ac9786197e160d506
+image_full:
+  file: monet-palazzo-da-mula-venice.jpg
+  width: 5690
+  height: 4320
+  bytes: 10429840
+  sha256: e6096aaae90d7618d858a1dde840a88023bd4daf77fe15fc6bc429631cbacc45
 colors:
   dominant:
     - hex: '#518085'

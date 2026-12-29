@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 2857163
   sha256: 5c1f82e0f633ce08d3cb5429fa9b13bef854d14989221b4797a58ec26bcfcd59
+image_full:
+  file: casilear-lake-george.jpg
+  width: 7680
+  height: 4256
+  bytes: 8562883
+  sha256: cedc063030f6175904f0de9b975a3fe48c11e177176c92b209c646ea83a2c429
 colors:
   dominant:
     - hex: '#d0c8a1'

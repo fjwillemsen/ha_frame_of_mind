@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 4018788
   sha256: bcd4e807f707842618a191e1945657d5b0e5a0aae0c7fb253a9f4390802eb8ce
+image_full:
+  file: french-roses-in-a-vase.jpg
+  width: 6984
+  height: 4080
+  bytes: 9007696
+  sha256: 4820c4ff22905912262a094abace691cd870c4b2af3a81a9c9590bd15467f377
 colors:
   dominant:
     - hex: '#2d2a12'

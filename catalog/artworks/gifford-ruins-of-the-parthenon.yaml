@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2323440
   sha256: bb2f053d2dbd406e6180efc47d34f476319d48d1b2d62e65f5760d8a61aa819c
+image_full:
+  file: gifford-ruins-of-the-parthenon.jpg
+  width: 7680
+  height: 4012
+  bytes: 10769635
+  sha256: 54ffb6bee38b2cdbdd7686447d87a25d9f78385e8bd72afe96acdde3f823ae64
 colors:
   dominant:
     - hex: '#c49c7e'

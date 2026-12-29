@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 4161148
   sha256: cf4572cf02ceef3c10f06edb7feb0a2e3d2dbd6770635752910cd4bb4b0e4cfd
+image_full:
+  file: american-imaginary-regatta-of-america-s-cup.jpg
+  width: 7222
+  height: 4024
+  bytes: 9960734
+  sha256: 0aae0e69a58e110b7bdde2ddf9e1ec85f53243b11ac17e8a4479ee53c5c84870
 colors:
   dominant:
     - hex: '#d2c79d'

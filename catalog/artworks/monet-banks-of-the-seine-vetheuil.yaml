@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 4239766
   sha256: 3f2646c93446ef9dd23a9d119260f4872d77d3970b0b6910d1618c37e8fc62a2
+image_full:
+  file: monet-banks-of-the-seine-vetheuil.jpg
+  width: 4000
+  height: 2915
+  bytes: 5743593
+  sha256: fe6367ee1d674cdef18478c1507ca522341fff89b85a859adc04c3eb3882cda2
 colors:
   dominant:
     - hex: '#92a29c'

@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3887777
   sha256: 81b67c63c4b5b446463e5f2896e8f2f9d3bd87e93b7a960014c644690841e8b1
+image_full:
+  file: ferneley-heaton-park-races.jpg
+  width: 6924
+  height: 4101
+  bytes: 9423567
+  sha256: cdaa2ce3ebe6de9d9e900cc7ba3712f76d8d593080226c1a3eaf1bdf767df595
 colors:
   dominant:
     - hex: '#c4b787'

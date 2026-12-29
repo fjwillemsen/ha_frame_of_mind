@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 2990649
   sha256: 9503c466d79da22b7696d840d320fe95fd70bfb9e34d5fe8eb89d240f5e7d173
+image_full:
+  file: ravilious-de-icing-aircraft.jpg
+  width: 5809
+  height: 4320
+  bytes: 7199852
+  sha256: 32702750b6ce422e8a9b81b9ac4792d95ce025aaf23d1b454456a0f35e0b9eda
 colors:
   dominant:
     - hex: '#b1b8b6'

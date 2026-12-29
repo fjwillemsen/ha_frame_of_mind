@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 2199846
   sha256: 9afeae311cc95940e4c8dd68bfe9610278f58bda6b6b05b61cef440d995bbccf
+image_full:
+  file: moran-green-river-cliffs-wyoming.jpg
+  width: 7680
+  height: 3055
+  bytes: 7489264
+  sha256: a831b7f5c6882c5be646b3d3f9cc5cf94e13d59aafb97414cb873ca884f0dc7f
 colors:
   dominant:
     - hex: '#868f83'

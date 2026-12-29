@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 3716889
   sha256: cac6eaeff6f12d08bc40abc9145e4747abb30d838f165c05baf2315df11db334
+image_full:
+  file: van-gogh-green-wheat-fields-auvers.jpg
+  width: 5504
+  height: 4320
+  bytes: 9809184
+  sha256: ea1dd64128fedd0652791dab172ff198edea79a9235bcfa8c33f680f77c497c0
 colors:
   dominant:
     - hex: '#accebb'

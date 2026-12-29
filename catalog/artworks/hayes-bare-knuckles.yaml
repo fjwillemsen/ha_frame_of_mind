@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3710481
   sha256: a97a934b255eea381ad02100f1c31c7b05994479a717a1565461389ceb7b65d3
+image_full:
+  file: hayes-bare-knuckles.jpg
+  width: 6638
+  height: 4077
+  bytes: 8308014
+  sha256: 2035ae460aab5c12e787c7f9a18f2dfeb376232b24d90081c74a5257f45a5171
 colors:
   dominant:
     - hex: '#cbc1a2'

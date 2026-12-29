@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 3415878
   sha256: 6460bf08de82f1b07997f157f7c6101e2f2927f74c0077601fb5a6013bf0d2b5
+image_full:
+  file: redon-breton-village.jpg
+  width: 6328
+  height: 4320
+  bytes: 10366974
+  sha256: 0c91435109d0c3d0ddfa8f071395223df37fb50201557b8ebb8d54edfdaf53b2
 colors:
   dominant:
     - hex: '#4e99af'

@@ -43,6 +43,12 @@ image:
   bytes: 1925991
   sha256: 7512915db7adb0e5c74404e56268946f306bffecca50700d4d3a0200c13cddf1
   upscaled: true
+image_full:
+  file: hamilton-beach-scene.jpg
+  width: 2064
+  height: 1530
+  bytes: 895661
+  sha256: ac4912af42e54f97d3221f8d8895940d3a24dc3eaaa6118dbec10019ef4cce8e
 colors:
   dominant:
     - hex: '#b8bab9'

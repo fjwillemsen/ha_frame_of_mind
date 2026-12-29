@@ -46,6 +46,12 @@ image:
   bytes: 2990462
   sha256: 49ebb6b8f47540d52fc443e2855c019fee6e12dbfea8a2d1e4a5aafabc340a3e
   upscaled: true
+image_full:
+  file: corot-houses-near-orleans.jpg
+  width: 2221
+  height: 1600
+  bytes: 1121967
+  sha256: c985ddc398ee9da8cb6f4d28ca91a824f0474633df94fd78d53aefc8a1fee491
 colors:
   dominant:
     - hex: '#b4b5c2'

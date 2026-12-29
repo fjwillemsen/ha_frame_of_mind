@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2844857
   sha256: 14827871a4a118c8aefd327a99d58332a53b0d365e06a81da21cf01cdd921ab7
+image_full:
+  file: calame-swiss-landscape.jpg
+  width: 5636
+  height: 4320
+  bytes: 8621896
+  sha256: 8e0dc942a6e0117e1ecfdc4709f49969760fa1ca5bd1a982330ac22259f47b28
 colors:
   dominant:
     - hex: '#d0d1c7'

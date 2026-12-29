@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2719871
   sha256: 349256ba28641048402767ffe6e4ced945c8184543e7bad31c6ee7340cd94c2e
+image_full:
+  file: gauguin-haystacks-in-brittany.jpg
+  width: 5421
+  height: 4320
+  bytes: 7119272
+  sha256: 92a4b721f30068d6e625228ebe69feb9097119b38d8e96cdc7a4353a9e27bab1
 colors:
   dominant:
     - hex: '#84a6ab'

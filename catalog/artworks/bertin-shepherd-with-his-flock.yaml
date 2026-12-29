@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2795763
   sha256: 380df06e1fa20a1a7b2fc238a3c92053456cd2d059ce5d14b3a90c7f8d0a0939
+image_full:
+  file: bertin-shepherd-with-his-flock.jpg
+  width: 4332
+  height: 2908
+  bytes: 3920830
+  sha256: 5d61a14a62883585e5cc783f27b85637effc22bde482b07b813bb33a361961dc
 colors:
   dominant:
     - hex: '#52431d'

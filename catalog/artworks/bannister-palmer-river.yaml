@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 2543979
   sha256: 0b8da41fa2693661f3d6492d5978da4af9a01b94c324bced8e1d0dde29a3a802
+image_full:
+  file: bannister-palmer-river.jpg
+  width: 6201
+  height: 4320
+  bytes: 7695543
+  sha256: 4669be03983c2e81da8e8b6c018c086b392089f86742c0fe139e860900bd44e5
 colors:
   dominant:
     - hex: '#9c9f8d'

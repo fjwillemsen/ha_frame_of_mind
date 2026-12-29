@@ -49,6 +49,12 @@ image:
   height: 2160
   bytes: 2536836
   sha256: 4a23494e888a3fa0a63e328f77321d81b3ec73fa9ae847517196f3aee96f0b9b
+image_full:
+  file: bierstadt-among-the-sierra-nevada-california.jpg
+  width: 7202
+  height: 4320
+  bytes: 8195090
+  sha256: 96ecbefe8ce4a5bf2856c4fbab04f4b8ea38cdc3a283be83f4b85441778bdab1
 colors:
   dominant:
     - hex: '#252624'

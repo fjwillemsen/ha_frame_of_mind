@@ -44,6 +44,12 @@ image:
   bytes: 2469016
   sha256: 2b0c5a4c622c80cceb1a2f17de2e172326f07932fcb2e34dac282f52f6596238
   upscaled: false
+image_full:
+  file: van-gogh-noon-rest-from-work.jpg
+  width: 3877
+  height: 3056
+  bytes: 4257863
+  sha256: 4c8f5a8b3a600afc26f04ef871ff175cd8e3cde2ca2117d8fd0418c2b020750b
 colors:
   dominant:
     - hex: '#87713d'

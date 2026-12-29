@@ -44,6 +44,12 @@ image:
   bytes: 4017232
   sha256: 0490f9e9caf9003c973f8284fe3b849cf6df4ab606d11b01ee6973c627ed89d4
   upscaled: false
+image_full:
+  file: van-gogh-enclosed-field-with-peasant.jpg
+  width: 5384
+  height: 4320
+  bytes: 8642955
+  sha256: 7e70e2751b50de87b74db7b71ede324d7f8fc218d052731260494c68b62508e9
 colors:
   dominant:
     - hex: '#c3bb99'

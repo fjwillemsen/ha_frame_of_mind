@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 2718711
   sha256: 01ed0074331c295192e7a6c1d0a8ada708617583ba1ed4ab48f9829785a555b9
+image_full:
+  file: turner-approach-to-venice.jpg
+  width: 4000
+  height: 2651
+  bytes: 3430633
+  sha256: 4b325b32624161bc8055b2a6cbf2ea77e0857c3033db92015f0289b6851b883c
 colors:
   dominant:
     - hex: '#c5bea8'

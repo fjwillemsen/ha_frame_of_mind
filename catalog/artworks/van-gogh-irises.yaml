@@ -43,6 +43,12 @@ image:
   bytes: 13171129
   sha256: ebd16a8800fd3217343d2b0009beeaebbb1b08e1478dd7a95db56a4eed66e2b4
   upscaled: false
+image_full:
+  file: van-gogh-irises.jpg
+  width: 5653
+  height: 4320
+  bytes: 7882571
+  sha256: 978377bc7b39d21609c666919b2dcb733fec6458c567d3773c66b35c60c572a2
 colors:
   dominant:
     - hex: '#759f8b'

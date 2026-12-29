@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2544454
   sha256: 55eb659f837ea9e228033937a8100eff98b21dd26864a59d95181f4e758899a5
+image_full:
+  file: inness-lackawanna-valley.jpg
+  width: 5132
+  height: 3443
+  bytes: 5296944
+  sha256: ca183d3dfc6e52e122ca4e871af3537095f276acb89925ca347b000bbe05aae8
 colors:
   dominant:
     - hex: '#ddcaa1'

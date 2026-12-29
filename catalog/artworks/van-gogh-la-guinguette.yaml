@@ -44,6 +44,12 @@ image:
   bytes: 3130045
   sha256: 63ef555779ddc5274945f4b3f6f2bd7be28eac247de23243e5a73f80bfaf40dd
   upscaled: true
+image_full:
+  file: van-gogh-la-guinguette.jpg
+  width: 3264
+  height: 2448
+  bytes: 2124026
+  sha256: 6095091ea3cdcb2dea2c6bf5a3abc07c50662c5d9f72d7c5286d7832d2efcd03
 colors:
   dominant:
     - hex: '#3f3321'

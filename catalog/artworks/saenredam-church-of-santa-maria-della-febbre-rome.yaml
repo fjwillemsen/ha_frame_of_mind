@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3365995
   sha256: f39b1593e15a74ea9adad718153855b7e00c1a65022eeac50503e030f22f5095
+image_full:
+  file: saenredam-church-of-santa-maria-della-febbre-rome.jpg
+  width: 7680
+  height: 4127
+  bytes: 9558760
+  sha256: fb6737d1b650b20b9b332736b2d20320d276e508a1f500426b1b659b133f675c
 colors:
   dominant:
     - hex: '#c3ccbc'

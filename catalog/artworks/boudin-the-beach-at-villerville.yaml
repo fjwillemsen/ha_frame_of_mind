@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3312869
   sha256: fff8f64785745636e96adba0dff10c72c4b3b0235616320e607948694a790641
+image_full:
+  file: boudin-the-beach-at-villerville.jpg
+  width: 7283
+  height: 4320
+  bytes: 9654424
+  sha256: faf9bf3533d6ee350955b16e96783d7a1f316c572039e76fe2fc09a71250fbd7
 colors:
   dominant:
     - hex: '#948e84'

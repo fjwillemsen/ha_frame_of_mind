@@ -44,6 +44,12 @@ image:
   bytes: 3249242
   sha256: fc297992140e04f524b586f617b3203daf0d199e5d8e2be073b98cf26d8a0352
   upscaled: false
+image_full:
+  file: monet-regattas-at-argenteuil.jpg
+  width: 5978
+  height: 3852
+  bytes: 7862502
+  sha256: 3bbf34ecb92151da9a5e9a9955be1e90c12e17c56da29b783e391a96c8eb7b2a
 colors:
   dominant:
     - hex: '#a1a6a1'

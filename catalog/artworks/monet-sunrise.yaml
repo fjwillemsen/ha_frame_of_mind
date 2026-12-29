@@ -44,6 +44,12 @@ image:
   bytes: 2563473
   sha256: f18649e221b3ddb950cafc7ddcdd56d47d312f5bdcb7aa5f0884f5180d6dfdc3
   upscaled: false
+image_full:
+  file: monet-sunrise.jpg
+  width: 5287
+  height: 4320
+  bytes: 5634010
+  sha256: 5b8b835f296229c71af9b914734ed79e9437e812e2c8062820340382f12dd3f1
 colors:
   dominant:
     - hex: '#808b7f'

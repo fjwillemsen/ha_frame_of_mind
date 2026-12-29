@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 3230432
   sha256: 3213b746289b1279edfb36a8db3dbd6502c9b63447ab8a4eefc8ed44543baad0
+image_full:
+  file: rousseau-landscape-with-boatman.jpg
+  width: 5875
+  height: 4320
+  bytes: 8855912
+  sha256: 6d88654528d1e52f3f2be293c5afe5521decdc4f7ec4f7b697962a33827690a9
 colors:
   dominant:
     - hex: '#38291c'

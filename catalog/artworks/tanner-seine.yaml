@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2486715
   sha256: 5dc67e4f8627d5267264668ac7d001c32f59e22885415cc6b8a9c7953b668bfb
+image_full:
+  file: tanner-seine.jpg
+  width: 6072
+  height: 4320
+  bytes: 7493004
+  sha256: 8f65d172100251432f2da20d112c224bac78aec3d433de872173e0d92f509d6e
 colors:
   dominant:
     - hex: '#edc1a0'

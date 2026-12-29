@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 2990251
   sha256: f6af3f49ba68f209a00e14ccced8cc005029300ed96009758091e8b25b188127
+image_full:
+  file: lane-becalmed-off-halfway-rock.jpg
+  width: 6618
+  height: 3813
+  bytes: 6725498
+  sha256: e04b17106ca94158fffe0fe8f12e1cfce6ebe8a185faec566156738b0c00339d
 colors:
   dominant:
     - hex: '#eedcc4'

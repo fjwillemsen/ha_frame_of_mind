@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 2798484
   sha256: 5d1f4e417e5c0600214fe21c8ee43b1e5a7d7d2913f214d871216aec553a6b87
+image_full:
+  file: boudin-jetty-and-wharf-at-trouville.jpg
+  width: 7156
+  height: 4320
+  bytes: 8053261
+  sha256: e459b7d4b6f6e3a5b1e2c970c058b838dead697d3f78f15c4e0e7a93bf2c0a48
 colors:
   dominant:
     - hex: '#aab8a8'

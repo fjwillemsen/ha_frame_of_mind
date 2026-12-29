@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 3282572
   sha256: aa5b83c68d7ac23cb5e4b1605822ef97bc5736ac89fcdf50509f65067588908b
+image_full:
+  file: cezanne-landscape-near-paris.jpg
+  width: 5338
+  height: 4320
+  bytes: 9063613
+  sha256: 5c703fd1a4b2061215b3730140b5bf61f0f6e16ad1abc94b877b91cb927af8b6
 colors:
   dominant:
     - hex: '#b0b5a3'

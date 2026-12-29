@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 4325598
   sha256: 77886040acd240020b9a39d580f87dd224e5edde927dac89a9814ae5af33e254
+image_full:
+  file: renoir-odalisque.jpg
+  width: 7680
+  height: 4300
+  bytes: 13614659
+  sha256: ae41e08eeed5da9ad7f4a08973e8f2ebbd7858d8c3cc0a97a235ab8e23fe41c5
 colors:
   dominant:
     - hex: '#2a2920'

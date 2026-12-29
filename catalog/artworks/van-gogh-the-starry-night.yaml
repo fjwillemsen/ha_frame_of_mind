@@ -46,6 +46,12 @@ image:
   height: 2160
   bytes: 5143039
   sha256: 08e71042ecae608ef135c60ff25b24394a173970a9acbf469e9237eaf2c2d600
+image_full:
+  file: van-gogh-the-starry-night.jpg
+  width: 5455
+  height: 4320
+  bytes: 10268522
+  sha256: 2945459eb7e73f6cd1930ffd58f129b6b53b947c50b22126f38ee734b3dc1afb
 colors:
   dominant:
     - hex: '#4c6992'

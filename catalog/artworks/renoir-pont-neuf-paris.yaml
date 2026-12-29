@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 3204723
   sha256: de1d3cfaba8b12a309951bff6f483d31866ee379fa23583837e4e67ae378b1bc
+image_full:
+  file: renoir-pont-neuf-paris.jpg
+  width: 5425
+  height: 4320
+  bytes: 7713603
+  sha256: 5eff3445412209831cfa395d48cdfa5504aa42eda46525ce910ae720b6649407
 colors:
   dominant:
     - hex: '#576b69'

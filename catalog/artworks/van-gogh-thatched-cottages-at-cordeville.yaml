@@ -44,6 +44,12 @@ image:
   bytes: 3087447
   sha256: 3cd0c930871c51648e77cc0407a85d7ce8d8858166df7ed84dbdaa2cafd55001
   upscaled: false
+image_full:
+  file: van-gogh-thatched-cottages-at-cordeville.jpg
+  width: 5067
+  height: 4007
+  bytes: 6269243
+  sha256: 8c7049b0176a9c3c2a66b6d700bcd37d7634cfd6168f3d282c7cdb7eb79a19dc
 colors:
   dominant:
     - hex: '#868c7a'

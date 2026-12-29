@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 2671819
   sha256: bb2653fc81306c0fee39592daef5dbd15d97b61d62738223deabe212891956cb
+image_full:
+  file: delacroix-liberty-leading-the-people.jpg
+  width: 5384
+  height: 4320
+  bytes: 5445514
+  sha256: 9de8d3a6f1bca90f8e0b435f343769e2df0d1aa9a39cb8725a1d1a8e36ef5316
 colors:
   dominant:
     - hex: '#57452b'

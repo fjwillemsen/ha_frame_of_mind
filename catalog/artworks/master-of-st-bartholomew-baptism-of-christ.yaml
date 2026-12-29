@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 4036541
   sha256: e2a7870619e0f19950b3c128060cfe99ca6de4358fefdee0b1d7de40d7a8e577
+image_full:
+  file: master-of-st-bartholomew-baptism-of-christ.jpg
+  width: 7008
+  height: 4320
+  bytes: 10963825
+  sha256: 3cec2de255cf284e75af9f7c6d4d2361060b36048f38aeee6f848aaa2cf3e62a
 colors:
   dominant:
     - hex: '#4c3f2e'

@@ -41,6 +41,12 @@ image:
   height: 2160
   bytes: 3055460
   sha256: 6fc142bf386dc318c8732eace28cfc271dcd8a8fe831342187ffcd5f83048504
+image_full:
+  file: jongkind-towpath.jpg
+  width: 5993
+  height: 4320
+  bytes: 9862425
+  sha256: 27c9cc2a8197f6d6c9fc78cf5c886f211c0ce11eea764a01269ca63a74da4f13
 colors:
   dominant:
     - hex: '#b2b8a3'

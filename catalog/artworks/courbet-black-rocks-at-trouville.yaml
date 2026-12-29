@@ -40,6 +40,12 @@ image:
   height: 2160
   bytes: 2051334
   sha256: fdcf3899920bb23c4118ad7d1b4075287309ffda3bba311e1341b033a4d3e845
+image_full:
+  file: courbet-black-rocks-at-trouville.jpg
+  width: 5238
+  height: 4320
+  bytes: 5425013
+  sha256: f29a304a7f41b9f001bcbe102f02f8733d973bea8f3edc6fd7cd72264bc4a244
 colors:
   dominant:
     - hex: '#884f34'

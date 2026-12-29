@@ -44,6 +44,12 @@ image:
   height: 2160
   bytes: 3329625
   sha256: 5557fc02be7094b0a9d3345230b3826454ddff8469c5770a34d03a1d844a98be
+image_full:
+  file: van-der-neer-winter-landscape-with-ice-skaters-at-sunset.jpg
+  width: 4821
+  height: 3501
+  bytes: 6130886
+  sha256: 2ccbd059c56acee4ac70a2b668c2c284268275d16a9f80c12cbee5c09541763a
 colors:
   dominant:
     - hex: '#7a7764'

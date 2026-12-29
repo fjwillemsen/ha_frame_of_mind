@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2257363
   sha256: c80e4e4bd854947187785b0055cea6f3732e6b146368d7a82b4c09a7dface4ce
+image_full:
+  file: cranch-castle-gondolfo-lake-albano-italy.jpg
+  width: 6500
+  height: 4320
+  bytes: 8206390
+  sha256: 7abe5cee565e03767a01a847a7d14f28f294e3bb341b40e67ef94e97f0f1c73c
 colors:
   dominant:
     - hex: '#5b4025'

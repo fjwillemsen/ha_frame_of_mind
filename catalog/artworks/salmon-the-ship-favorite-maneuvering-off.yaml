@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 2760839
   sha256: 9ef7b3602f1061edd9fadb13ff8532d04370ad52549ebf1d7bb80bfe2c5fef70
+image_full:
+  file: salmon-the-ship-favorite-maneuvering-off.jpg
+  width: 7263
+  height: 4197
+  bytes: 7171471
+  sha256: 5ffda602cef6296feed8b8c4a4c3f48a390d22f5f8c11d6587d9a09d6dc2cc9d
 colors:
   dominant:
     - hex: '#d7d0ba'

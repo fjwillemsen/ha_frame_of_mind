@@ -47,6 +47,12 @@ image:
   height: 2160
   bytes: 3362207
   sha256: 90ad65825ab4d8a39b379b230c53749ae41b6d3dc86d4fe1479bd62ac155887a
+image_full:
+  file: jerome-american-landscape.jpg
+  width: 7245
+  height: 4320
+  bytes: 9906397
+  sha256: 98105f65afbcbb23c2e3027641497d6d0f03de017e9674fcbad980291acabf83
 colors:
   dominant:
     - hex: '#4f3620'

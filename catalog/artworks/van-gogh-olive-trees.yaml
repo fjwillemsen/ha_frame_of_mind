@@ -43,6 +43,12 @@ image:
   bytes: 2734586
   sha256: 6578e27ff57aac2ae3c95211c54e7ade1ea5f72429db0e15aeb4cfdd91ea369f
   upscaled: false
+image_full:
+  file: van-gogh-olive-trees.jpg
+  width: 4500
+  height: 3580
+  bytes: 3775069
+  sha256: 5d55dd66ed3493a851f16279bff8440d8a0772a53b6d6f4b65623bd0413d66ad
 colors:
   dominant:
     - hex: '#4a6958'

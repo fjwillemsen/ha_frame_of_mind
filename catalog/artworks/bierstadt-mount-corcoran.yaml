@@ -42,6 +42,12 @@ image:
   height: 2160
   bytes: 2560887
   sha256: c3f4a02c4370ba2d79852e31e4908bac1b751627b4c608c8e5e6f20fd770f111
+image_full:
+  file: bierstadt-mount-corcoran.jpg
+  width: 6879
+  height: 4320
+  bytes: 10263505
+  sha256: 7e784d840fb356856a199c69964ad7be7e445c8710d38fddfb667814319474a6
 colors:
   dominant:
     - hex: '#3a3021'

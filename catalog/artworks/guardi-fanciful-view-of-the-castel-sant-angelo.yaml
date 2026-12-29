@@ -45,6 +45,12 @@ image:
   height: 2160
   bytes: 3595995
   sha256: f8a21a2afbb38e26a2301fe8dbcb2b84ba394b49dce542eb137884b7b2c5d894
+image_full:
+  file: guardi-fanciful-view-of-the-castel-sant-angelo.jpg
+  width: 7122
+  height: 4320
+  bytes: 11176977
+  sha256: 8975fbf2564569a5703aac5fd324d5bdf1775977a47bdc85fc3706622cdc6e68
 colors:
   dominant:
     - hex: '#a2a085'
