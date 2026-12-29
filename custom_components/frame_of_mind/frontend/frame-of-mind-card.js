@@ -812,6 +812,18 @@ const GROUPS = {
 // What the confirmations say, so the two buttons point at each other.
 const CONFIRM_HIDE =
   "Never show this artwork again? It is left out from now on. Allow hidden works again, in the settings, lets every work you left out be chosen again.";
+// Settings that need a word of explanation: an info button beside the row shows it.
+const SETTING_HELP = {
+  whole_painting:
+    "With a matte, the TV shows the whole painting inside it instead of a 16:9 crop, and the matte fills the space " +
+    "beside it. This only applies to paintings no wider than the screen, so most landscapes. Without a matte the TV " +
+    "always fills the screen, and wider paintings stay cropped too: a much wider painting with a matte can make " +
+    "the TV stop with an error.",
+  change_time: "When the daily change happens. Only used while Daily change is on.",
+};
+// Settings that only matter while another one is on, and are shown dimmed while it is off.
+const SETTING_DEPENDS = { change_time: "rotation" };
+
 const CONFIRM_UNHIDE_ALL =
   "Allow hidden works again? This resets every Never show this artwork, so all the works you left out can be chosen again.";
 
@@ -915,7 +927,17 @@ class FrameOfMindSettingsCard extends HTMLElement {
   /** A row of the entities card; Allow hidden works again asks first, as it cannot be undone. */
   _row(entity) {
     const row = { entity: entity.entity_id, name: this._name(entity) };
-    if (entity.translation_key !== "unhide_all") return row;
+    const key = entity.translation_key;
+    if (SETTING_HELP[key] || SETTING_DEPENDS[key]) {
+      const depends = SETTING_DEPENDS[key];
+      const switchEntity = depends
+        ? entryEntities(this._hass, this._config.entity || findArtworkSensor(this._hass)).find(
+            (e) => e.translation_key === depends,
+          )
+        : undefined;
+      return { type: "custom:frame-of-mind-setting-row", row, help: SETTING_HELP[key], depends: switchEntity?.entity_id };
+    }
+    if (key !== "unhide_all") return row;
     return {
       ...row,
       type: "button",
@@ -938,6 +960,87 @@ class FrameOfMindSettingsCard extends HTMLElement {
     let name = prefix && full.startsWith(`${prefix} `) ? full.slice(prefix.length + 1) : full;
     name = name.replace(/^(Season|Weather): /, ""); // older releases put the group in the name
     return name.charAt(0).toUpperCase() + name.slice(1);
+  }
+}
+
+/**
+ * A row of the settings card with an info button that shows what the setting does, and dimmed while
+ * the setting it depends on is off. It wraps Home Assistant's own row for the entity.
+ */
+class FrameOfMindSettingRow extends HTMLElement {
+  setConfig(config) {
+    this._config = config;
+    this._open = false;
+  }
+
+  set hass(hass) {
+    this._hass = hass;
+    if (!this._row) {
+      this._build();
+      return;
+    }
+    this._row.hass = hass;
+    this._update();
+  }
+
+  async _build() {
+    if (this._building) return;
+    this._building = true;
+    if (!this.shadowRoot) this.attachShadow({ mode: "open" });
+    const style = document.createElement("style");
+    style.textContent = `
+      :host { display: block; }
+      .line { display: flex; align-items: center; gap: 4px; }
+      .row { flex: 1; min-width: 0; transition: opacity 0.2s; }
+      .row.dim { opacity: 0.45; }
+      button { border: none; background: none; padding: 6px; margin-right: -6px; cursor: pointer; border-radius: 50%;
+        color: var(--secondary-text-color); display: flex; }
+      button:hover { background: var(--secondary-background-color); }
+      button[aria-expanded="true"] { color: var(--primary-color); }
+      .help { font-size: 0.875em; line-height: 1.45; color: var(--secondary-text-color); margin: 2px 40px 8px 56px; }
+      .help[hidden] { display: none; }
+    `;
+    const line = document.createElement("div");
+    line.className = "line";
+    const holder = document.createElement("div");
+    holder.className = "row";
+    const helpers = await cardHelpers();
+    this._row = helpers.createRowElement(this._config.row);
+    this._row.hass = this._hass;
+    holder.append(this._row);
+    line.append(holder);
+    this._holder = holder;
+    this._help = document.createElement("div");
+    this._help.className = "help";
+    this._help.hidden = true;
+    if (this._config.help) {
+      const info = document.createElement("button");
+      info.type = "button";
+      info.title = "What does this do?";
+      info.setAttribute("aria-label", "What does this do?");
+      info.setAttribute("aria-expanded", "false");
+      const icon = document.createElement("ha-icon");
+      icon.icon = "mdi:information-outline";
+      info.append(icon);
+      info.addEventListener("click", () => {
+        this._open = !this._open;
+        info.setAttribute("aria-expanded", String(this._open));
+        this._update();
+      });
+      line.append(info);
+    }
+    this.shadowRoot.replaceChildren(style, line, this._help);
+    this._update();
+  }
+
+  _update() {
+    if (!this._holder) return;
+    const depends = this._config.depends && this._hass?.states[this._config.depends];
+    const off = depends?.state === "off";
+    this._holder.classList.toggle("dim", off);
+    const text = this._config.help ?? "";
+    this._help.textContent = text;
+    this._help.hidden = !(this._open && text);
   }
 }
 
@@ -1099,6 +1202,9 @@ const CARDS = [
 
 if (!customElements.get("frame-of-mind-panel")) customElements.define("frame-of-mind-panel", FrameOfMindPanel);
 if (!customElements.get("frame-of-mind-dialog")) customElements.define("frame-of-mind-dialog", FrameOfMindDialog);
+if (!customElements.get("frame-of-mind-setting-row")) {
+  customElements.define("frame-of-mind-setting-row", FrameOfMindSettingRow);
+}
 
 window.customCards = window.customCards || [];
 for (const [tag, element, name, description] of CARDS) {

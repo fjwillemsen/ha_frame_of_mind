@@ -10,6 +10,12 @@ new release.
 
 ## [Unreleased]
 
+### Changed
+
+- In the settings card, *Whole painting with a matte* has an info button that
+  explains what it does, and *Daily change at* is dimmed while *Daily change*
+  is off.
+
 ## [0.3.0b5] - 2026-12-29
 
 ### Added
