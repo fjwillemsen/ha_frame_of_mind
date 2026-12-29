@@ -10,6 +10,8 @@ new release.
 
 ## [Unreleased]
 
+## [0.3.0b1] - 2026-12-29
+
 ### Added
 
 - *Matte* and *Matte colour* settings, also in the settings card: the TV can
@@ -147,7 +149,8 @@ behaviour may still change between 0.x versions.
 - Catalogue of 145 works with sources, licences, colours and descriptions.
 - Icon and logo for Home Assistant and the Marketplace.
 
-[Unreleased]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.2.2...HEAD
+[Unreleased]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.0b1...HEAD
+[0.3.0b1]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.2.2...v0.3.0b1
 [0.2.2]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.1.0...v0.2.0
