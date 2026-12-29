@@ -74,6 +74,7 @@ from .selection import (
     too_few_works,
 )
 
+WHOLE_MATTES = ("flexible", "shadowbox")  # the mattes that fit their opening to a whole painting
 MATTE_SETTLE = 1  # seconds between a new matte and showing the work again, as SamsungTV Smart waits
 _LOGGER = logging.getLogger(__name__)
 
@@ -652,8 +653,14 @@ class FrameManager:
     # ----- the whole painting ----------------------------------------------------
 
     def shows_whole(self, artwork: Artwork) -> bool:
-        """Whether the TV gets the whole painting: when asked for, with a matte, and when it fits."""
-        if not (self.state.whole_painting and artwork.can_show_whole) or self.matte_id(artwork) == "none":
+        """Whether the TV gets the whole painting: when asked for, with a matte that fits it, and when it fits.
+
+        Only the Flexible and Shadowbox mattes fit their opening to the painting. The Modern ones have a
+        fixed opening that the TV fills, cropping the painting itself, so they keep getting our crop.
+        """
+        if not (self.state.whole_painting and artwork.can_show_whole):
+            return False
+        if self.matte_id(artwork).split("_")[0] not in WHOLE_MATTES:
             return False
         return artwork.id not in self._whole_failed
 

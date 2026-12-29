@@ -12,9 +12,10 @@ new release.
 
 ### Changed
 
-- In the settings card, *Whole painting with a matte* has an info button that
-  explains what it does, and *Daily change at* is dimmed while *Daily change*
-  is off.
+- *Whole painting with a matte* is now *Whole painting (Flexible or Shadowbox
+  matte)*. In the settings card it has an info button that explains what it
+  does, and it is dimmed while another matte is chosen; *Daily change at* is
+  dimmed while *Daily change* is off.
 - The dialog for a work in *up next* or *recently shown* has its buttons in
   two rows: *Show next* and *Show now* side by side, then *Never show*, now
   in red, and *Cancel*.
@@ -23,8 +24,12 @@ new release.
 
 - When the whole painting cannot be fetched, the log says when the host
   answered with something other than an image, such as a page from a
-  redirect, instead of only reporting a checksum mismatch. Turning *Whole
-  painting with a matte* off and on again tries the whole paintings again.
+  redirect, instead of only reporting a checksum mismatch. Turning the
+  whole painting setting off and on again tries the whole paintings again.
+- The whole painting is used only with the Flexible and Shadowbox mattes. The Modern mattes have a fixed opening that
+  the TV fills by cropping the painting, so they keep getting the crop.
+- With the whole painting, the artwork card keeps the screen's 16:9 beside
+  the label too, instead of taking the painting's shape.
 
 ## [0.3.0b5] - 2026-12-29
 

@@ -805,8 +805,12 @@ async def test_whole_painting(hass, catalog, tv, forecast, monkeypatch):
     assert not manager.shows_whole(manager.current)  # no matte: the TV would crop it anyway
     assert manager.state.on_tv == "monet-harbour"
 
-    calls = len(tv)
     await manager.async_set_matte(style="modern")
+    await hass.async_block_till_done()
+    assert not manager.shows_whole(manager.current)  # a fixed opening: the TV would crop it itself
+
+    calls = len(tv)
+    await manager.async_set_matte(style="flexible")
     await hass.async_block_till_done()
     assert manager.shows_whole(manager.current)
     whole_upload = next(c for c in tv[calls:] if c.service == "art_upload")  # another image: uploaded
@@ -822,12 +826,13 @@ async def test_whole_painting(hass, catalog, tv, forecast, monkeypatch):
     calls = len(tv)
     await manager.async_set_matte(style="none")  # back to the crop, which the TV still has
     await hass.async_block_till_done()
-    assert [c.service for c in tv[calls:]] == ["art_select_image"]
+    # The crop had the Modern matte: it gets none, then is shown again.
+    assert [c.service for c in tv[calls:]] == ["art_change_matte", "art_select_image"]
     assert tv[-1].data["content_id"] == manager.state.uploads["monet-harbour"]
     assert sensor(hass, entry).attributes["whole"] is False
 
     # A painting much wider than the screen stays cropped: it made a TV fail.
-    await manager.async_set_matte(style="modern")
+    await manager.async_set_matte(style="shadowbox")
     await manager.async_show("bierstadt-yosemite")
     await hass.async_block_till_done()
     assert manager.current.full is not None and not manager.current.can_show_whole

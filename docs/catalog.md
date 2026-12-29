@@ -105,13 +105,17 @@ answers with a page instead, and the integration then shows the crop and logs
 that the file "is not an image".
 
 The integration uses the whole painting only for works no wider than 16:9, and
-only when a matte is set. This follows tests on a 2022 Frame (QE55LS03B, with
-SamsungTV Smart):
+only with the Flexible or Shadowbox matte. This follows tests on a 2022 Frame
+(QE55LS03B, with SamsungTV Smart):
 
 - With no matte, the TV crops any picture to fill the screen, so a whole
   painting shows no more than our crop, and is cut less carefully.
-- With a matte, the TV fits a painting narrower than 16:9 inside the opening
-  and fills the sides with the matte, so the whole painting shows.
+- With the Flexible or Shadowbox matte, the TV fits a painting narrower than
+  16:9 inside the opening and fills the sides with the matte, so the whole
+  painting shows.
+- The Modern mattes (modern thin, modern, modern wide) have a fixed opening,
+  which the TV fills by cropping the painting, so a whole painting shows no
+  more than our crop there either.
 - A painting much wider than 16:9 (*Green River Cliffs, Wyoming*, 2.5:1) with a
   matte made the TV fail with error 40000 and ask for a restart, at 7680 and
   at 3840 pixels wide, and again whenever it was selected. How much wider than

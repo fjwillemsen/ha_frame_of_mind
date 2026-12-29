@@ -74,7 +74,9 @@ const STYLE = `
   .tvmatte.shadowbox { box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.3); }
   .tvmatte.shadowbox img { box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45); }
   /* The whole painting: the TV fits it inside a thin border and fills the sides with the matte. */
-  .tvmatte.whole { display: flex; align-items: center; justify-content: center; }
+  .tvmatte.whole { display: flex; align-items: center; justify-content: center; min-height: 0; overflow: hidden; }
+  /* The screen keeps its 16:9 also beside the label, whatever the painting's shape. */
+  .side .tvmatte.whole { height: auto; aspect-ratio: 16 / 9; }
   .tvmatte.whole img, .side .tvmatte.whole img, .framed .tvmatte.whole img {
     width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; }
 `;
@@ -821,14 +823,17 @@ const CONFIRM_HIDE =
 // Settings that need a word of explanation: an info button beside the row shows it.
 const SETTING_HELP = {
   whole_painting:
-    "With a matte, the TV shows the whole painting inside it instead of a 16:9 crop, and the matte fills the space " +
-    "beside it. This only applies to paintings no wider than the screen, so most landscapes. Without a matte the TV " +
-    "always fills the screen, and wider paintings stay cropped too: a much wider painting with a matte can make " +
-    "the TV stop with an error.",
+    "With the Flexible or Shadowbox matte, the TV shows the whole painting inside the matte instead of a 16:9 " +
+    "crop, and the matte fills the space beside it. With the other mattes, or none, the TV fills a fixed opening " +
+    "or the screen, so the painting stays cropped and this setting is dimmed. It applies to paintings no wider " +
+    "than the screen, so most landscapes: a much wider painting with a matte can make the TV stop with an error.",
   change_time: "When the daily change happens. Only used while Daily change is on.",
 };
-// Settings that only matter while another one is on, and are shown dimmed while it is off.
-const SETTING_DEPENDS = { change_time: "rotation" };
+// Settings that only matter while another setting has one of some values, and are shown dimmed otherwise.
+const SETTING_DEPENDS = {
+  change_time: { key: "rotation", when: ["on"] },
+  whole_painting: { key: "matte_style", when: ["flexible", "shadowbox"] },
+};
 
 const CONFIRM_UNHIDE_ALL =
   "Allow hidden works again? This resets every Never show this artwork, so all the works you left out can be chosen again.";
@@ -936,12 +941,18 @@ class FrameOfMindSettingsCard extends HTMLElement {
     const key = entity.translation_key;
     if (SETTING_HELP[key] || SETTING_DEPENDS[key]) {
       const depends = SETTING_DEPENDS[key];
-      const switchEntity = depends
+      const other = depends
         ? entryEntities(this._hass, this._config.entity || findArtworkSensor(this._hass)).find(
-            (e) => e.translation_key === depends,
+            (e) => e.translation_key === depends.key,
           )
         : undefined;
-      return { type: "custom:frame-of-mind-setting-row", row, help: SETTING_HELP[key], depends: switchEntity?.entity_id };
+      return {
+        type: "custom:frame-of-mind-setting-row",
+        row,
+        help: SETTING_HELP[key],
+        depends: other?.entity_id,
+        when: depends?.when,
+      };
     }
     if (key !== "unhide_all") return row;
     return {
@@ -1042,7 +1053,7 @@ class FrameOfMindSettingRow extends HTMLElement {
   _update() {
     if (!this._holder) return;
     const depends = this._config.depends && this._hass?.states[this._config.depends];
-    const off = depends?.state === "off";
+    const off = Boolean(depends) && !(this._config.when ?? ["on"]).includes(depends.state);
     this._holder.classList.toggle("dim", off);
     const text = this._config.help ?? "";
     this._help.textContent = text;

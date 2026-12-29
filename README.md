@@ -29,8 +29,8 @@ Samsung The Frame TV every day, chosen to suit the season and the weather.
 - **A matte, if you like.** By default the painting fills the screen. Choose a
   matte (modern thin, modern, modern wide, flexible or shadowbox) and a
   colour, or let Frame of Mind match the colour to each painting. A manually
-  calibrated preview shows what to expect. With a matte, it can show the
-  whole painting inside it instead of a 16:9 crop.
+  calibrated preview shows what to expect. With the Flexible or Shadowbox
+  matte, it can show the whole painting inside it instead of a 16:9 crop.
 - **You stay in charge.** Skip today's work, pick one by hand, star your
   favourites so they come back more often, or pause the rotation.
   A *Candidates* sensor lists the works the next change would choose from, with
