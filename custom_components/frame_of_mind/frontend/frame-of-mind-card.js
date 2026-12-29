@@ -64,15 +64,20 @@ const STYLE = `
                     box-shadow: 0 0 0 1px #2b1d06, inset 0 0 0 1px rgba(255, 230, 160, 0.35); }
   .classical img { box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.5); }
 
-  /* The matte the TV draws, in its colour; framed, it takes the place of the card's own mat. */
-  .tvmatte img { box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12); }
-  .tvmatte.shadowbox img { box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15), 0 3px 10px rgba(0, 0, 0, 0.45); }
-  .side .tvmatte { height: 100%; box-sizing: border-box; display: flex; align-items: center; }
+  /* The matte the TV draws, in its colour; framed, it takes the place of the card's own mat. Like the TV,
+     the matte keeps the screen's shape and the painting is cropped to the opening. */
+  .tvmatte { box-sizing: border-box; width: 100%; aspect-ratio: 16 / 9; }
+  .side .tvmatte { height: 100%; aspect-ratio: auto; }
+  .tvmatte img, .side .tvmatte img, .framed .tvmatte img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; }
+  /* A thin white bevel around the opening, as on the TV; the shadowbox has a shadow instead. */
+  .tvmatte img { box-shadow: 0 0 0 2px #efeee9, 0 0 0 3px rgba(0, 0, 0, 0.12); }
+  .tvmatte.shadowbox { box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.3); }
+  .tvmatte.shadowbox img { box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45); }
 `;
 
-// Samsung's matte styles, as the width of the border relative to the picture, and its colours,
-// as near as a screen shows them.
-const MATTE_WIDTH = { modernthin: 3, modern: 6, modernwide: 9, flexible: 6, shadowbox: 6 };
+// Samsung's matte styles, as the width of the border in percent of the screen's width (the same on
+// every side), measured on a 2022 Frame, and its colours, as near as a screen shows them.
+const MATTE_WIDTH = { modernthin: 4.3, modern: 7.8, modernwide: 11.2, flexible: 2.5, shadowbox: 2.5 };
 const MATTE_COLOR = {
   polar: "#f3f2ed", neutral: "#b0b1b9", antique: "#dfd5d5", warm: "#f0eadf", sand: "#d1ae9b", black: "#302d35",
   seafoam: "#748497", sage: "#9da794", burgandy: "#6a2430", navy: "#1f2c4b", apricot: "#efb464",

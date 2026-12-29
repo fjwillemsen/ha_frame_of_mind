@@ -19,6 +19,10 @@ new release.
   to the painting's colours, instead of the closest, so a clear blue or red in
   a painting gets its matte rather than the muted sage or sand that are close
   to many paintings.
+- The artwork card draws the TV's matte as the TV does, measured on a Frame:
+  the screen keeps its shape and the painting is cropped to the opening, each
+  style has the TV's border width, and all but the shadowbox have the thin
+  white bevel around the opening.
 
 ## [0.3.0b3] - 2026-12-29
 
