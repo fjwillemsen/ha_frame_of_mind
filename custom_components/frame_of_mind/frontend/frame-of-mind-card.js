@@ -63,7 +63,28 @@ const STYLE = `
   .classical .mat { padding: 5px; background: linear-gradient(135deg, #3a2a10, #7a5a1e 50%, #2e200b);
                     box-shadow: 0 0 0 1px #2b1d06, inset 0 0 0 1px rgba(255, 230, 160, 0.35); }
   .classical img { box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.5); }
+
+  /* The matte the TV draws, in its colour; framed, it takes the place of the card's own mat. */
+  .tvmatte img { box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12); }
+  .tvmatte.shadowbox img { box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15), 0 3px 10px rgba(0, 0, 0, 0.45); }
+  .side .tvmatte { height: 100%; box-sizing: border-box; display: flex; align-items: center; }
 `;
+
+// Samsung's matte styles, as the width of the border relative to the picture, and its colours,
+// as near as a screen shows them.
+const MATTE_WIDTH = { modernthin: 3, modern: 6, modernwide: 9, flexible: 6, shadowbox: 6 };
+const MATTE_COLOR = {
+  polar: "#f3f2ed", neutral: "#d8d3c6", antique: "#e4d9bf", warm: "#e8d5b5", sand: "#ccb795", black: "#1d1d1d",
+  seafoam: "#a8c3b9", sage: "#9dab90", burgandy: "#6a2430", navy: "#1f2c4b", apricot: "#efb388",
+  byzantine: "#7c3e69", lavender: "#b6a8cd", redorange: "#d1532f", skyblue: "#8db7da", turquoise: "#3ea2a5",
+};
+
+/** The matte in `matte` (such as "modernthin_polar") as a style and padding, or null for none. */
+function matteLook(matte) {
+  const [style, color] = String(matte ?? "none").split("_");
+  if (!MATTE_WIDTH[style] || !MATTE_COLOR[color]) return null;
+  return { style, padding: `${MATTE_WIDTH[style]}%`, background: MATTE_COLOR[color] };
+}
 
 class FrameOfMindCard extends HTMLElement {
   static getStubConfig(hass) {
@@ -107,6 +128,7 @@ class FrameOfMindCard extends HTMLElement {
             { name: "show_palette", selector: { boolean: {} } },
             { name: "show_credit", selector: { boolean: {} } },
             { name: "show_favorite", selector: { boolean: {} } },
+            { name: "show_matte", selector: { boolean: {} } },
           ],
         },
       ],
@@ -119,6 +141,7 @@ class FrameOfMindCard extends HTMLElement {
           show_palette: "Colour strip",
           show_credit: "Collection and credit",
           show_favorite: "Favourite button",
+          show_matte: "The TV's matte",
         })[s.name],
     };
   }
@@ -143,7 +166,7 @@ class FrameOfMindCard extends HTMLElement {
     const id = this._config?.entity || findArtworkSensor(hass);
     const state = id ? hass.states[id] : undefined;
     const key = state
-      ? `${state.last_changed}|${state.attributes.artwork_id}|${state.attributes.entity_picture}|${state.attributes.favorite}`
+      ? `${state.last_changed}|${state.attributes.artwork_id}|${state.attributes.entity_picture}|${state.attributes.favorite}|${state.attributes.matte}`
       : "none";
     if (key !== this._key) {
       this._key = key;
@@ -203,12 +226,25 @@ class FrameOfMindCard extends HTMLElement {
           img.src = `${src}${src.includes("?") ? "&" : "?"}retry=${tries}`;
         }, 2000 * tries);
       });
+      const matte = this._config.show_matte === false ? null : matteLook(a.matte);
+      let holder = img;
+      if (matte) {
+        holder = el("div", `tvmatte ${matte.style}`);
+        holder.style.padding = matte.padding;
+        holder.style.background = matte.background;
+        holder.append(img);
+      }
       if (frameStyle) {
         const mat = el("div", "mat");
-        mat.append(img);
+        if (matte) {
+          // The TV's matte takes the place of the card's own mat.
+          mat.style.padding = "0";
+          mat.style.background = "none";
+        }
+        mat.append(holder);
         picture.append(mat);
       } else {
-        picture.append(img);
+        picture.append(holder);
       }
     }
     const colors = this._config.show_palette && Array.isArray(a.colors) ? a.colors.filter((c) => /^#[0-9a-f]{6}$/i.test(c)) : [];

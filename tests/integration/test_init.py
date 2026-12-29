@@ -272,6 +272,8 @@ async def test_matte(hass, catalog, tv, forecast):
 
     await hass.services.async_call("select", "select_option", {"entity_id": color, "option": "navy"}, blocking=True)
     assert tv[-1].data["matte_id"] == "modernthin_navy"
+    await hass.async_block_till_done()
+    assert sensor(hass, entry).attributes["matte"] == "modernthin_navy"  # for the card
     other = next(work_id for work_id in manager.works if work_id not in (first, "cabanel-venus"))
     await manager.async_show(other)
     await hass.async_block_till_done()

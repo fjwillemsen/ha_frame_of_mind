@@ -61,6 +61,7 @@ class ArtworkSensor(FrameOfMindEntity, SensorEntity):
         artwork = self.manager.current
         if artwork is None:
             return attrs
+        attrs["matte"] = self.manager.matte_id(artwork)  # the dashboard card draws the same matte
         data = artwork.data
         collection = data.get("collection") or {}
         rights = data.get("rights") or {}

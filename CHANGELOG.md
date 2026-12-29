@@ -16,6 +16,8 @@ new release.
   draw a matte around the painting (modern thin, modern, modern wide,
   flexible or shadowbox), in one of its 16 colours or in a colour that matches
   each painting. Off by default.
+- The artwork card draws the same matte around the painting as the TV does.
+  Turn it off in the card's options with *The TV's matte*.
 
 ### Changed
 
