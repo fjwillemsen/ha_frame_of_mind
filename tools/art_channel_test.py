@@ -31,6 +31,7 @@ async def probe(tv: str, port: int, secure: bool) -> None:
     print(f"\n== port {port} ==")
     try:
         async with websockets.connect(url, ssl=context, open_timeout=10) as ws:
+
             async def read():
                 async for raw in ws:
                     msg = json.loads(raw)
@@ -45,14 +46,19 @@ async def probe(tv: str, port: int, secure: bool) -> None:
                     if event == "ms.channel.ready":
                         rid = str(uuid.uuid4())
                         request = {"request": "get_artmode_status", "id": rid, "request_id": rid}
-                        await ws.send(json.dumps({
-                            "method": "ms.channel.emit",
-                            "params": {"event": "art_app_request", "to": "host", "data": json.dumps(request)},
-                        }))
+                        await ws.send(
+                            json.dumps(
+                                {
+                                    "method": "ms.channel.emit",
+                                    "params": {"event": "art_app_request", "to": "host", "data": json.dumps(request)},
+                                }
+                            )
+                        )
                         print("  sent get_artmode_status")
                     if event == "d2d_service_message":
                         print(f"  ANSWER: {data}")
                         return
+
             await asyncio.wait_for(read(), timeout=20)
     except TimeoutError:
         print("  no answer within 20 seconds")
