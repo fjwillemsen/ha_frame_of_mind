@@ -15,10 +15,10 @@ new release.
 - The matte colours the artwork card draws, and *Match the painting: a colour*
   matches against, are now measured on a Frame and checked by eye next to the
   real mattes, instead of estimated.
-- *Match the painting: a colour* picks the most colourful of the mattes close
-  to the painting's colours, instead of the closest, so a clear blue or red in
-  a painting gets its matte rather than the muted sage or sand that are close
-  to many paintings.
+- *Match the painting: a colour* weighs how colourful each close matte is
+  against how close it is, instead of taking the closest, so a clear blue or
+  red in a painting gets its matte rather than the muted sage or sand that are
+  close to many paintings, and sage, sand and seafoam share the rest.
 - The artwork card draws the TV's matte as the TV does, measured on a Frame:
   the screen keeps its shape and the painting is cropped to the opening, each
   style has the TV's border width, and all but the shadowbox have the thin

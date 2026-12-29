@@ -962,13 +962,15 @@ _COLOURED_MATTES = (
 )
 _MIN_SHARE = 0.08  # a colour must cover this much of the painting to be matched
 _MAX_DISTANCE = 20  # and lie this close to a matte colour (CIE76 ΔE); otherwise a white is chosen
+_CLOSENESS = 1.5  # how much chroma one unit of ΔE closer is worth, among the close mattes
 
 
 def matched_matte_colour_from_palette(artwork: Artwork) -> str:
     """A coloured matte close to one of the painting's main colours, or a suitable white if none is close.
 
-    Of the mattes close enough, the most colourful wins, so a clear blue or red in a painting gets
-    its matte rather than the muted sage or sand that are close to many paintings' mid-tones.
+    Of the mattes close enough, the one that is most colourful for how close it is wins: a clear blue
+    or red in a painting gets its matte rather than the muted sage or sand that are close to many
+    paintings' mid-tones, and between those muted ones the closer one counts for more.
     """
     dominant = [c for c in (artwork.data.get("colors") or {}).get("dominant", []) if c.get("share", 0) >= _MIN_SHARE]
     close: dict[str, float] = {}  # matte -> its smallest distance to one of the colours
@@ -983,7 +985,7 @@ def matched_matte_colour_from_palette(artwork: Artwork) -> str:
                 close[matte] = min(distance, close.get(matte, distance))
     if not close:
         return matched_matte_color(artwork)
-    return max(close, key=lambda matte: (_chroma(MATTE_HEX[matte]), -close[matte]))
+    return max(close, key=lambda matte: _chroma(MATTE_HEX[matte]) - _CLOSENESS * close[matte])
 
 
 def _chroma(hex_color: str) -> float:
