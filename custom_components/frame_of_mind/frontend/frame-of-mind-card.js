@@ -804,7 +804,7 @@ const CONFIRM_HIDE =
 const CONFIRM_UNHIDE_ALL =
   "Allow hidden works again? This resets every Never show this artwork, so all the works you left out can be chosen again.";
 
-const GENERAL = ["rotation", "selection", "palette", "matte_style", "matte_color", "repeat_days", "forget_recent", "unhide_all"];
+const GENERAL = ["rotation", "change_time", "selection", "palette", "matte_style", "matte_color", "repeat_days", "forget_recent", "unhide_all"];
 const CONTENT = ["allow_nudity", "allow_violence", "allow_religious", "allow_mythology"];
 const OCCASION_CONTENT = ["occasion_nudity", "occasion_violence", "occasion_religious"];
 

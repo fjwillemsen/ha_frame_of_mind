@@ -112,6 +112,8 @@ class FrameManager:
         self._lock = asyncio.Lock()
         self._listeners: list[Callable[[], None]] = []
         self._unsubscribe: list[CALLBACK_TYPE] = []
+        self._unsubscribe_change: CALLBACK_TYPE | None = None
+        self._own_options: dict[str, Any] | None = None
         self.state = State()
         self.settings = Settings()
         self.works: dict[str, Artwork] = {}
@@ -140,9 +142,8 @@ class FrameManager:
         self._latest_forecast = await self._forecast()
         await self.async_refresh_catalog()
 
-        hour, minute, second = (int(part) for part in self._option(CONF_CHANGE_TIME, DEFAULT_CHANGE_TIME).split(":"))
+        self._schedule_change()
         self._unsubscribe += [
-            async_track_time_change(self.hass, self._scheduled_change, hour=hour, minute=minute, second=second),
             async_track_time_interval(self.hass, self._scheduled_refresh, dt.timedelta(hours=CATALOG_REFRESH_HOURS)),
             async_track_state_change_event(self.hass, [self._option(CONF_TV)], self._tv_changed),
             async_track_time_interval(self.hass, self._retry, RETRY_INTERVAL),
@@ -160,11 +161,44 @@ class FrameManager:
         for unsubscribe in self._unsubscribe:
             unsubscribe()
         self._unsubscribe.clear()
+        if self._unsubscribe_change is not None:
+            self._unsubscribe_change()
+            self._unsubscribe_change = None
+
+    @property
+    def change_time(self) -> dt.time:
+        """The time of the daily change, from the integration's options."""
+        try:
+            return dt.time.fromisoformat(self._option(CONF_CHANGE_TIME, DEFAULT_CHANGE_TIME))
+        except (TypeError, ValueError):
+            return dt.time.fromisoformat(DEFAULT_CHANGE_TIME)
+
+    def _schedule_change(self) -> None:
+        if self._unsubscribe_change is not None:
+            self._unsubscribe_change()
+        at = self.change_time
+        self._unsubscribe_change = async_track_time_change(
+            self.hass, self._scheduled_change, hour=at.hour, minute=at.minute, second=at.second
+        )
+
+    async def async_set_change_time(self, at: dt.time) -> None:
+        """Change the time of the daily change, kept in the options, without reloading the integration."""
+        value = at.replace(microsecond=0).isoformat()
+        self._own_options = {**self.entry.options, CONF_CHANGE_TIME: value}
+        if not self.hass.config_entries.async_update_entry(self.entry, options=self._own_options):
+            self._own_options = None  # unchanged: no update follows
+        self._schedule_change()
+        self._notify()
+
+    def is_own_options_update(self) -> bool:
+        """Whether the options just changed only by ``async_set_change_time``, which needs no reload."""
+        own, self._own_options = self._own_options, None
+        return own is not None and dict(self.entry.options) == own
 
     def _change_due(self) -> bool:
         now = dt_util.now()
-        hour, minute, second = (int(part) for part in self._option(CONF_CHANGE_TIME, DEFAULT_CHANGE_TIME).split(":"))
-        change_today = now.replace(hour=hour, minute=minute, second=second, microsecond=0)
+        at = self.change_time
+        change_today = now.replace(hour=at.hour, minute=at.minute, second=at.second, microsecond=0)
         last = dt.date.fromisoformat(self.state.shown_on) if self.state.shown_on else None
         return self.state.current is None or (now >= change_today and last != now.date())
 

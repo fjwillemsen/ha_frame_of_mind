@@ -17,7 +17,7 @@ from .const import CARD_URL, DOMAIN, PANEL_URL
 from .entity import async_create_devices
 from .manager import FrameManager
 
-PLATFORMS = [Platform.BUTTON, Platform.NUMBER, Platform.SELECT, Platform.SENSOR, Platform.SWITCH]
+PLATFORMS = [Platform.BUTTON, Platform.NUMBER, Platform.SELECT, Platform.SENSOR, Platform.SWITCH, Platform.TIME]
 
 type FrameOfMindConfigEntry = ConfigEntry[FrameManager]
 
@@ -127,4 +127,6 @@ async def async_remove_entry(hass: HomeAssistant, entry: FrameOfMindConfigEntry)
 
 
 async def _reload(hass: HomeAssistant, entry: FrameOfMindConfigEntry) -> None:
+    if entry.runtime_data.is_own_options_update():  # the Daily change at setting: already applied
+        return
     await hass.config_entries.async_reload(entry.entry_id)

@@ -21,6 +21,8 @@ new release.
 - *Never show this artwork* and *Allow hidden works again* ask first, in the
   dialog, the settings card and on the Frame of Mind page, and each says how
   the other undoes or resets it.
+- A *Daily change at* setting, also in the settings card below *Daily change*,
+  so the time of the daily change no longer needs the integration's options.
 - *Matte colour* has two ways to match the painting: *a white*, as before,
   picks polar, neutral or warm white by the painting's warmth; *a colour*
   picks the TV colour closest to one of the painting's own colours, and a

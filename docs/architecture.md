@@ -139,6 +139,7 @@ evening) is mapped as follows:
 | Button *Allow hidden works again* | Let every work left out with *Never show this artwork* be chosen again. |
 | Select *Artwork* | Show a work of your choice until the next daily change. |
 | Switch *Daily change* | Pause or resume the daily change. |
+| Time *Daily change at* | When the daily change happens. The same setting as *Daily change at* in the integration's options, where it is kept; changing it here applies at once, without reloading the integration. |
 | Switches *Season mode*, *Weather mode* | Turn either mode on or off. |
 | Switches *Show nudity*, *Show violence* | Off by default. Allow works marked with nudity or violence to be chosen. A work you pick by hand is always shown. |
 | Select *Palette* | *Any* (the default), *Warm*, *Cool*, *Light* or *Dark*. Works in that palette are three times as likely to be chosen; none are left out. |
@@ -175,7 +176,8 @@ with the title and description of each new work, with *Skip* and *Never show
 again* buttons.
 
 The daily change time, weather entity, catalogue address and the freezing and
-hot thresholds are set in the integration's options.
+hot thresholds are set in the integration's options; the daily change time is
+also the *Daily change at* setting.
 
 ## Images and the TV
 

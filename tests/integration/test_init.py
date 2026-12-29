@@ -610,3 +610,19 @@ async def test_top_picks_start_as_favourites(hass, catalog, tv, forecast):
     await hass.services.async_call(DOMAIN, "favorite", {"artwork_id": "bierstadt-yosemite"}, blocking=True)
     assert entry.runtime_data.is_favorite("bierstadt-yosemite")
     assert entry.runtime_data.state.unfavorites == [] and entry.runtime_data.state.favorites == []
+
+
+async def test_change_time(hass, catalog, tv, forecast):
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    registry = er.async_get(hass)
+    entity_id = registry.async_get_entity_id("time", DOMAIN, f"{entry.entry_id}_change_time")
+    assert hass.states.get(entity_id).state == "07:00:00"
+
+    await hass.services.async_call("time", "set_value", {"entity_id": entity_id, "time": "06:30:00"}, blocking=True)
+    await hass.async_block_till_done()
+    assert entry.options[CONF_CHANGE_TIME] == "06:30:00"  # the same setting as in the options
+    assert entry.runtime_data is manager  # applied without reloading the integration
+    assert hass.states.get(entity_id).state == "06:30:00"
+
+    assert manager.change_time.isoformat() == "06:30:00"  # the daily change follows it

@@ -163,6 +163,11 @@
         "name": "Favourite"
       }
     },
+    "time": {
+      "change_time": {
+        "name": "Daily change at"
+      }
+    },
     "number": {
       "repeat_days": {
         "name": "Do not repeat within"

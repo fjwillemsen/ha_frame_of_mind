@@ -120,6 +120,11 @@
         }
       }
     },
+    "time": {
+      "change_time": {
+        "default": "mdi:clock-outline"
+      }
+    },
     "number": {
       "repeat_days": {
         "default": "mdi:repeat-off"
