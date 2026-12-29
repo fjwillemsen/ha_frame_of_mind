@@ -55,7 +55,7 @@ Samsung The Frame TV every day, chosen to suit the season and the weather.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/page-dark.jpg">
-  <img alt="The Frame of Mind page: Sisley's Boulevard Héloïse, Argenteuil in a modern frame with its label, the works up next and the recently shown works below it, and the settings beside it" src="docs/screenshots/page-light.jpg">
+  <img alt="The Frame of Mind page: Hokusai's Great Wave in a flexible white matte with its label, the works up next and the recently shown works below it, and the settings beside it" src="docs/screenshots/page-light.jpg">
 </picture>
 
 ## Requirements
@@ -93,7 +93,7 @@ for the entities it creates.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/card-dark.jpg">
-  <img alt="The Frame of Mind dashboard card showing Bierstadt's Valley of the Yosemite in a modern frame, with its title, artist, date and description beside it" src="docs/screenshots/card-light.jpg">
+  <img alt="The Frame of Mind dashboard card showing Hokusai's Great Wave in a flexible white matte, with its palette, title, artist, date and description beside it" src="docs/screenshots/card-light.jpg">
 </picture>
 
 *The card with* `layout: side` *and* `frame: modern`*. You see its light or dark version to match your own theme.*
