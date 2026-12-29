@@ -74,9 +74,9 @@ const STYLE = `
 // as near as a screen shows them.
 const MATTE_WIDTH = { modernthin: 3, modern: 6, modernwide: 9, flexible: 6, shadowbox: 6 };
 const MATTE_COLOR = {
-  polar: "#f3f2ed", neutral: "#d8d3c6", antique: "#e4d9bf", warm: "#e8d5b5", sand: "#ccb795", black: "#1d1d1d",
-  seafoam: "#a8c3b9", sage: "#9dab90", burgandy: "#6a2430", navy: "#1f2c4b", apricot: "#efb388",
-  byzantine: "#7c3e69", lavender: "#b6a8cd", redorange: "#d1532f", skyblue: "#8db7da", turquoise: "#3ea2a5",
+  polar: "#f3f2ed", neutral: "#b0b1b9", antique: "#dfd5d5", warm: "#f0eadf", sand: "#d1ae9b", black: "#302d35",
+  seafoam: "#748497", sage: "#9da794", burgandy: "#6a2430", navy: "#1f2c4b", apricot: "#efb464",
+  byzantine: "#7c3e69", lavender: "#dcbcdb", redorange: "#d1532f", skyblue: "#8db7da", turquoise: "#3ea2a5",
 };
 
 /** The matte in `matte` (such as "modernthin_polar") as a style and padding, or null for none. */

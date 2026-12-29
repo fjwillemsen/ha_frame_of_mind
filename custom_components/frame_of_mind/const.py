@@ -65,21 +65,22 @@ MATTE_COLORS: Final = (
     "turquoise",
 )
 
-# The TV's matte colours as a screen shows them, near enough to compare with a painting's colours.
+# The TV's matte colours as a screen shows them: measured on a 2022 Frame, with the camera's colour cast
+# taken out and checked by eye next to the mattes.
 MATTE_HEX: Final = {
     "polar": "#f3f2ed",
-    "neutral": "#d8d3c6",
-    "antique": "#e4d9bf",
-    "warm": "#e8d5b5",
-    "sand": "#ccb795",
-    "black": "#1d1d1d",
-    "seafoam": "#a8c3b9",
-    "sage": "#9dab90",
+    "neutral": "#b0b1b9",
+    "antique": "#dfd5d5",
+    "warm": "#f0eadf",
+    "sand": "#d1ae9b",
+    "black": "#302d35",
+    "seafoam": "#748497",
+    "sage": "#9da794",
     "burgandy": "#6a2430",
     "navy": "#1f2c4b",
-    "apricot": "#efb388",
+    "apricot": "#efb464",
     "byzantine": "#7c3e69",
-    "lavender": "#b6a8cd",
+    "lavender": "#dcbcdb",
     "redorange": "#d1532f",
     "skyblue": "#8db7da",
     "turquoise": "#3ea2a5",

@@ -10,6 +10,16 @@ new release.
 
 ## [Unreleased]
 
+### Changed
+
+- The matte colours the artwork card draws, and *Match the painting: a colour*
+  matches against, are now measured on a Frame and checked by eye next to the
+  real mattes, instead of estimated.
+- *Match the painting: a colour* picks the most colourful of the mattes close
+  to the painting's colours, instead of the closest, so a clear blue or red in
+  a painting gets its matte rather than the muted sage or sand that are close
+  to many paintings.
+
 ## [0.3.0b3] - 2026-12-29
 
 ### Fixed

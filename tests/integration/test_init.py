@@ -315,6 +315,8 @@ async def test_matched_matte_colour_from_palette():
         return Artwork({"id": "x", "image": {"file": "x.jpg"}, "colors": {"dominant": dominant, "warmth": 0.8}})
 
     assert matched_matte_colour_from_palette(work(("#202020", 0.6), ("#9fad91", 0.3))) == "sage"
+    # Of the close mattes the most colourful wins: sky blue over the sage that is closer.
+    assert matched_matte_colour_from_palette(work(("#9da794", 0.5), ("#8fb5d8", 0.2))) == "skyblue"
     assert matched_matte_colour_from_palette(work(("#3ea0a4", 0.05), ("#ffffff", 0.9))) == "warm"  # too small; a white
     assert matched_matte_colour_from_palette(work(("#ff00ff", 1.0))) == "warm"  # nothing close; a white
 

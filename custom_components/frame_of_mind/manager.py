@@ -965,9 +965,13 @@ _MAX_DISTANCE = 20  # and lie this close to a matte colour (CIE76 ΔE); otherwis
 
 
 def matched_matte_colour_from_palette(artwork: Artwork) -> str:
-    """The coloured matte closest to one of the painting's main colours, or a suitable white if none is close."""
+    """A coloured matte close to one of the painting's main colours, or a suitable white if none is close.
+
+    Of the mattes close enough, the most colourful wins, so a clear blue or red in a painting gets
+    its matte rather than the muted sage or sand that are close to many paintings' mid-tones.
+    """
     dominant = [c for c in (artwork.data.get("colors") or {}).get("dominant", []) if c.get("share", 0) >= _MIN_SHARE]
-    best, best_distance = None, _MAX_DISTANCE
+    close: dict[str, float] = {}  # matte -> its smallest distance to one of the colours
     for color in dominant:
         try:
             painted = _lab(color["hex"])
@@ -975,9 +979,17 @@ def matched_matte_colour_from_palette(artwork: Artwork) -> str:
             continue
         for matte in _COLOURED_MATTES:
             distance = math.dist(painted, _lab(MATTE_HEX[matte]))
-            if distance < best_distance:
-                best, best_distance = matte, distance
-    return best or matched_matte_color(artwork)
+            if distance < _MAX_DISTANCE:
+                close[matte] = min(distance, close.get(matte, distance))
+    if not close:
+        return matched_matte_color(artwork)
+    return max(close, key=lambda matte: (_chroma(MATTE_HEX[matte]), -close[matte]))
+
+
+def _chroma(hex_color: str) -> float:
+    """How colourful a colour is: its CIELAB chroma."""
+    _, a, b = _lab(hex_color)
+    return math.hypot(a, b)
 
 
 def _lab(hex_color: str) -> tuple[float, float, float]:
