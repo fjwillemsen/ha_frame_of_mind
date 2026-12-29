@@ -10,6 +10,8 @@ new release.
 
 ## [Unreleased]
 
+## [0.3.0b3] - 2026-12-29
+
 ### Fixed
 
 - A new matte now shows on the TV. The TV kept drawing the old frame until the
@@ -198,7 +200,8 @@ behaviour may still change between 0.x versions.
 - Catalogue of 145 works with sources, licences, colours and descriptions.
 - Icon and logo for Home Assistant and the Marketplace.
 
-[Unreleased]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.0b2...HEAD
+[Unreleased]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.0b3...HEAD
+[0.3.0b3]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.0b2...v0.3.0b3
 [0.3.0b2]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.0b1...v0.3.0b2
 [0.3.0b1]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.2.2...v0.3.0b1
 [0.2.2]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.2.1...v0.2.2
