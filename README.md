@@ -1,8 +1,7 @@
+<!-- One logo on its own light panel, legible on a light or a dark page. A <picture> with a dark version
+     depends on the system's mode, which viewers such as the Home Assistant Marketplace do not follow. -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="custom_components/frame_of_mind/brand/dark_logo@2x.png">
-    <img alt="Frame of Mind" src="custom_components/frame_of_mind/brand/logo@2x.png" width="460">
-  </picture>
+  <img alt="Frame of Mind" src="docs/brand/logo-panel@2x.png" width="460">
 </p>
 
 # Frame of Mind
