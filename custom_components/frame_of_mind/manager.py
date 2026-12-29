@@ -74,6 +74,7 @@ from .selection import (
     too_few_works,
 )
 
+MATTE_SETTLE = 1  # seconds between a new matte and showing the work again, as SamsungTV Smart waits
 _LOGGER = logging.getLogger(__name__)
 
 
@@ -667,8 +668,9 @@ class FrameManager:
         content_id = self.state.uploads.get(artwork.id)
         if content_id:
             try:
-                await self._tv("art_select_image", content_id=content_id, show=True, wake=False)
+                # The matte first: the TV redraws the frame only when the work is selected (again).
                 await self._apply_matte(artwork)
+                await self._tv("art_select_image", content_id=content_id, show=True, wake=False)
                 await self._thumbnail(artwork)
                 return
             except HomeAssistantError:
@@ -721,21 +723,41 @@ class FrameManager:
         artwork = self.current
         if artwork is not None and not self.state.pending:
             async with self._lock:
-                await self._apply_matte(artwork)
+                if await self._apply_matte(artwork):
+                    # The TV keeps drawing the old frame until the work is selected again.
+                    await asyncio.sleep(MATTE_SETTLE)
+                    try:
+                        await self._tv(
+                            "art_select_image", content_id=self.state.uploads[artwork.id], show=True, wake=False
+                        )
+                    except HomeAssistantError as err:
+                        _LOGGER.debug("Could not show %s again with its new matte: %s", artwork.id, err)
             await self._save()
 
-    async def _apply_matte(self, artwork: Artwork) -> None:
-        """Give the TV's copy of a work the matte the settings ask for, if it has another one."""
+    async def _apply_matte(self, artwork: Artwork) -> bool:
+        """Give the TV's copy of a work the matte the settings ask for, if it has another one.
+
+        True when the TV took a new matte. It does not redraw the frame of the work on screen by
+        itself: the caller selects the work (again) for that. When the TV skips the change, as it
+        does outside Art Mode, or fails, the matte is not recorded, so it is tried again next time.
+        """
         content_id = self.state.uploads.get(artwork.id)
         matte = self.matte_id(artwork)
         if not content_id or self.state.mattes.get(artwork.id, "none") == matte:
-            return
+            return False
         try:
-            await self._tv("art_change_matte", content_id=content_id, matte_id=matte, wake=False)
+            response = await self._tv("art_change_matte", content_id=content_id, matte_id=matte, wake=False)
         except HomeAssistantError as err:
             _LOGGER.warning("Could not change the matte of %s to %s: %s", artwork.id, matte, err)
-            return
+            return False
+        if _find(response, "skipped"):
+            _LOGGER.debug("The TV is not in Art Mode; the matte of %s changes when it is shown next", artwork.id)
+            return False
+        if error := _find(response, "error"):
+            _LOGGER.warning("Could not change the matte of %s to %s: %s", artwork.id, matte, error)
+            return False
         self.state.mattes[artwork.id] = matte
+        return True
 
     async def _thumbnail(self, artwork: Artwork) -> None:
         """Keep a small copy of a shown work for the dashboard cards: the catalogue's, or one made here."""

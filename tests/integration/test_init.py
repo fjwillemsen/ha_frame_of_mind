@@ -261,7 +261,8 @@ async def test_recent_works_are_newest_first_within_a_day(hass, catalog, tv, for
     assert recent[:3] == ["monet-harbour", "bierstadt-yosemite", "avercamp-skaters"]
 
 
-async def test_matte(hass, catalog, tv, forecast):
+async def test_matte(hass, catalog, tv, forecast, monkeypatch):
+    monkeypatch.setattr("custom_components.frame_of_mind.manager.MATTE_SETTLE", 0)
     entry = await setup(hass, catalog)
     manager = entry.runtime_data
     first = manager.state.current
@@ -274,14 +275,21 @@ async def test_matte(hass, catalog, tv, forecast):
     await hass.services.async_call(
         "select", "select_option", {"entity_id": style, "option": "modernthin"}, blocking=True
     )
-    change = tv[-1]
+    change, again = tv[-2:]
     assert change.service == "art_change_matte"  # the work on screen gets it at once
     assert change.data["content_id"] == manager.state.uploads[first]
     assert change.data["matte_id"] == f"modernthin_{matched_matte_color(manager.works[first])}"
     assert change.data["wake"] is False
+    assert again.service == "art_select_image"  # shown again, or the TV keeps the old frame
+    assert again.data == {
+        "content_id": manager.state.uploads[first],
+        "show": True,
+        "wake": False,
+        "entity_id": [TV],
+    } or (again.data["content_id"] == manager.state.uploads[first] and again.data["wake"] is False)
 
     await hass.services.async_call("select", "select_option", {"entity_id": color, "option": "navy"}, blocking=True)
-    assert tv[-1].data["matte_id"] == "modernthin_navy"
+    assert tv[-2].data["matte_id"] == "modernthin_navy"
     await hass.async_block_till_done()
     assert sensor(hass, entry).attributes["matte"] == "modernthin_navy"  # for the card
     other = next(work_id for work_id in manager.works if work_id not in (first, "cabanel-venus"))
@@ -734,3 +742,32 @@ async def test_device_trigger(hass, catalog, tv, forecast):
     await hass.async_block_till_done()
     assert len(calls) == 1
     assert calls[0].data["title"] == entry.runtime_data.current.title
+
+
+async def test_matte_skipped_outside_art_mode(hass, catalog, tv, forecast, monkeypatch):
+    monkeypatch.setattr("custom_components.frame_of_mind.manager.MATTE_SETTLE", 0)
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    first = manager.state.current
+
+    async def skip(call: ServiceCall):
+        tv.append(call)
+        return {TV: {"skipped": True, "reason": "art_mode_off"}}
+
+    hass.services.async_register(
+        "samsungtv_smart", "art_change_matte", skip, supports_response=SupportsResponse.OPTIONAL
+    )
+    await manager.async_set_matte(style="modern", color="navy")
+    assert tv[-1].service == "art_change_matte"  # skipped: not shown again
+    assert manager.state.mattes.get(first, "none") == "none"  # not recorded, so tried again
+
+    hass.services.async_register(
+        "samsungtv_smart",
+        "art_change_matte",
+        lambda call: tv.append(call) or {TV: {"success": True}},
+        supports_response=SupportsResponse.OPTIONAL,
+    )
+    await manager.async_show(first)  # shown again: the matte is tried again, before the work is selected
+    await hass.async_block_till_done()
+    assert [c.service for c in tv[-2:]] == ["art_change_matte", "art_select_image"]
+    assert manager.state.mattes[first] == "modern_navy"

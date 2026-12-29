@@ -10,6 +10,13 @@ new release.
 
 ## [Unreleased]
 
+### Fixed
+
+- A new matte now shows on the TV. The TV kept drawing the old frame until the
+  work was selected again, so Frame of Mind now selects it again after
+  changing its matte. A matte change the TV skips, outside Art Mode, is tried
+  again when the work is shown next instead of being taken as done.
+
 ## [0.3.0b2] - 2026-12-29
 
 ### Added
