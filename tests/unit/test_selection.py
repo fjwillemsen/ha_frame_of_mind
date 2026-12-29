@@ -250,6 +250,26 @@ def test_occasion_works_take_over_on_their_day():
     assert pool.reasons == ["christmas"]
 
 
+def test_season_narrows_occasion_works():
+    works = [
+        Work("snowy-xmas", frozenset({"winter"}), occasions=frozenset({"christmas"})),
+        Work("nativity", occasions=frozenset({"christmas"})),
+        Work("harbour"),
+    ]
+    s = Settings(occasions={"christmas": True})
+    day = dt.date(2026, 12, 25)
+    assert ids(candidates(works, s, today=day, season="winter")) == {"snowy-xmas", "nativity"}
+    assert ids(candidates(works, s, today=day, season="summer")) == {"nativity"}  # southern hemisphere
+    no_seasons = Settings(occasions={"christmas": True}, season_mode=False)
+    assert ids(candidates(works, no_seasons, today=day, season="summer")) == {"snowy-xmas", "nativity"}
+
+
+def test_occasion_works_out_of_season_when_none_fit():
+    works = [Work("snowy-xmas", frozenset({"winter"}), occasions=frozenset({"christmas"})), Work("harbour")]
+    s = Settings(occasions={"christmas": True})
+    assert ids(candidates(works, s, today=dt.date(2026, 12, 25), season="summer")) == {"snowy-xmas"}
+
+
 def test_occasion_works_stay_out_on_other_days():
     s = Settings(occasions={"christmas": True})
     assert ids(candidates(festive_works(), s, today=dt.date(2026, 12, 28), season="winter")) == {"harbour", "skaters"}

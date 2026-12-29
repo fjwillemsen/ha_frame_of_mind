@@ -10,6 +10,12 @@ new release.
 
 ## [Unreleased]
 
+### Changed
+
+- On an occasion, the season now narrows its works too, so a snowy Christmas
+  scene stays out of a southern-hemisphere summer. When none of the
+  occasion's works fits the season, all of them are used, as before.
+
 ## [0.3.0] - 2026-12-29
 
 The first stable release with mattes, whole paintings and actions for

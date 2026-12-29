@@ -54,7 +54,10 @@ hot and clear night.
    with nudity, violence, a religious subject or mythology unless it is allowed, a work with any subject whose
    switch is off, or a work whose tier is outside the *Selection* setting.
 2. **Occasions take over.** On an occasion that is switched on, the pool holds
-   only that occasion's works, and the season and weather rules are skipped.
+   only that occasion's works. With season mode on, the season narrows them:
+   works tagged with another season are left out, so a snowy Christmas scene
+   stays out of a southern-hemisphere summer, unless none of the occasion's
+   works fits the season. The weather rules are skipped.
    On those days, *Show nudity on occasions* and *Show violence on occasions*
    allow such content in occasion works, in addition to the general switches.
    On every other day, occasion works are left out. If an occasion has no

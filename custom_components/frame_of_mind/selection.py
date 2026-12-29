@@ -333,7 +333,8 @@ def candidates(
         if not base:
             return None
 
-    # 2. On an occasion, its works take over. Their day may relax the content rules.
+    # 2. On an occasion, its works take over. Their day may relax the content rules, and
+    #    the season narrows them when it can.
     today_occasions = {o for o in occasions_on(today, country) if settings.occasions.get(o)}
     if today_occasions:
         festive = [
@@ -345,6 +346,11 @@ def candidates(
             and (settings.allow_religious or settings.occasion_religious or not w.religious)
             and (settings.allow_mythology or not w.mythology)
         ]
+        # The season still counts: a snowy Christmas stays out of a southern summer,
+        # unless no work for the occasion fits the season.
+        if festive and settings.season_mode:
+            wanted = ({season} | {s for s, p in settings.seasons.items() if p is Preference.ALWAYS}) - never_seasons
+            festive = [w for w in festive if not w.seasons or w.seasons & wanted] or festive
         if festive:
             names = sorted({o for w in festive for o in w.occasions & today_occasions})
             weights = [weight(w) for w in festive]
