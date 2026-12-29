@@ -739,7 +739,7 @@ const GROUPS = {
   weather: { label: "Weather", match: (k) => k === "weather_mode" || k.startsWith("weather_") },
 };
 // General settings in the order they are shown; subjects follow, then content.
-const GENERAL = ["rotation", "selection", "palette", "repeat_days", "forget_recent"];
+const GENERAL = ["rotation", "selection", "palette", "matte_style", "matte_color", "repeat_days", "forget_recent"];
 const CONTENT = ["allow_nudity", "allow_violence", "allow_religious", "allow_mythology"];
 const OCCASION_CONTENT = ["occasion_nudity", "occasion_violence", "occasion_religious"];
 

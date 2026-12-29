@@ -10,6 +10,13 @@ new release.
 
 ## [Unreleased]
 
+### Added
+
+- *Matte* and *Matte colour* settings, also in the settings card: the TV can
+  draw a matte around the painting (modern thin, modern, modern wide,
+  flexible or shadowbox), in one of its 16 colours or in a colour that matches
+  each painting. Off by default.
+
 ### Changed
 
 - On the Frame of Mind page, *Pick an artwork* is now below the recently

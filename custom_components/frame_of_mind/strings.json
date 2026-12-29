@@ -298,6 +298,39 @@
           "light": "Light",
           "dark": "Dark"
         }
+      },
+      "matte_style": {
+        "name": "Matte",
+        "state": {
+          "none": "None",
+          "modernthin": "Modern thin",
+          "modern": "Modern",
+          "modernwide": "Modern wide",
+          "flexible": "Flexible",
+          "shadowbox": "Shadowbox"
+        }
+      },
+      "matte_color": {
+        "name": "Matte colour",
+        "state": {
+          "match": "Match the painting",
+          "polar": "Polar white",
+          "neutral": "Neutral",
+          "antique": "Antique",
+          "warm": "Warm",
+          "sand": "Sand",
+          "black": "Black",
+          "seafoam": "Seafoam",
+          "sage": "Sage",
+          "burgandy": "Burgundy",
+          "navy": "Navy",
+          "apricot": "Apricot",
+          "byzantine": "Byzantine",
+          "lavender": "Lavender",
+          "redorange": "Red-orange",
+          "skyblue": "Sky blue",
+          "turquoise": "Turquoise"
+        }
       }
     }
   },

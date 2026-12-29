@@ -131,6 +131,12 @@
       },
       "palette": {
         "default": "mdi:palette"
+      },
+      "matte_style": {
+        "default": "mdi:image-frame"
+      },
+      "matte_color": {
+        "default": "mdi:palette-swatch"
       }
     }
   },

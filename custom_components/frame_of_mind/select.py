@@ -8,6 +8,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import FrameOfMindConfigEntry
+from .const import MATTE_COLORS, MATTE_STYLES
 from .entity import FrameOfMindEntity
 from .selection import SEASONS, WEATHER_TYPES, Palette, Preference, Selection
 
@@ -20,6 +21,8 @@ async def async_setup_entry(
         ArtworkSelect(manager, "artwork_select"),
         SelectionSelect(manager, "selection"),
         PaletteSelect(manager, "palette"),
+        MatteSelect(manager, "matte_style"),
+        MatteSelect(manager, "matte_color"),
     ]
     entities += [PreferenceSelect(manager, "season", name) for name in SEASONS]
     entities += [PreferenceSelect(manager, "weather", name) for name in WEATHER_TYPES]
@@ -97,3 +100,24 @@ class PaletteSelect(FrameOfMindEntity, SelectEntity):
 
     async def async_select_option(self, option: str) -> None:
         await self.manager.async_update_settings(palette=option)
+
+
+class MatteSelect(FrameOfMindEntity, SelectEntity):
+    """The matte the TV draws around the painting: its style, or its colour ("match" follows the painting)."""
+
+    _attr_entity_category = EntityCategory.CONFIG
+
+    def __init__(self, manager, key: str) -> None:
+        super().__init__(manager, key)
+        self._style = key == "matte_style"
+        self._attr_options = list(MATTE_STYLES if self._style else MATTE_COLORS)
+
+    @property
+    def current_option(self) -> str:
+        return self.manager.state.matte_style if self._style else self.manager.state.matte_color
+
+    async def async_select_option(self, option: str) -> None:
+        if self._style:
+            await self.manager.async_set_matte(style=option)
+        else:
+            await self.manager.async_set_matte(color=option)

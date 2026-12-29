@@ -15,7 +15,9 @@ from homeassistant.helpers import entity_registry as er
 from PIL import Image
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
+from custom_components.frame_of_mind.catalog import Artwork
 from custom_components.frame_of_mind.const import CONF_CATALOG_URL, CONF_CHANGE_TIME, CONF_TV, CONF_WEATHER, DOMAIN
+from custom_components.frame_of_mind.manager import matched_matte_color
 
 TV = "media_player.frame"
 WEATHER = "weather.home"
@@ -80,7 +82,7 @@ def tv(hass: HomeAssistant) -> list[ServiceCall]:
             return {TV: {"content_id": f"MY_F{next(counter):04d}"}}
         return {TV: {}}
 
-    for service in ("art_upload", "art_select_image", "art_delete"):
+    for service in ("art_upload", "art_select_image", "art_delete", "art_change_matte"):
         hass.services.async_register("samsungtv_smart", service, handle, supports_response=SupportsResponse.OPTIONAL)
     hass.states.async_set(TV, "on")
     return calls
@@ -247,6 +249,44 @@ async def test_recent_works_are_newest_first_within_a_day(hass, catalog, tv, for
     await hass.async_block_till_done()
     recent = [item["id"] for item in sensor(hass, entry).attributes["recent"]]
     assert recent[:3] == ["monet-harbour", "bierstadt-yosemite", "avercamp-skaters"]
+
+
+async def test_matte(hass, catalog, tv, forecast):
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    first = manager.state.current
+    assert next(c for c in tv if c.service == "art_upload").data["matte_id"] == "none"  # no matte by default
+
+    registry = er.async_get(hass)
+    style = registry.async_get_entity_id("select", DOMAIN, f"{entry.entry_id}_matte_style")
+    color = registry.async_get_entity_id("select", DOMAIN, f"{entry.entry_id}_matte_color")
+    assert hass.states.get(color).state == "match"
+    await hass.services.async_call(
+        "select", "select_option", {"entity_id": style, "option": "modernthin"}, blocking=True
+    )
+    change = tv[-1]
+    assert change.service == "art_change_matte"  # the work on screen gets it at once
+    assert change.data["content_id"] == manager.state.uploads[first]
+    assert change.data["matte_id"] == f"modernthin_{matched_matte_color(manager.works[first])}"
+    assert change.data["wake"] is False
+
+    await hass.services.async_call("select", "select_option", {"entity_id": color, "option": "navy"}, blocking=True)
+    assert tv[-1].data["matte_id"] == "modernthin_navy"
+    other = next(work_id for work_id in manager.works if work_id not in (first, "cabanel-venus"))
+    await manager.async_show(other)
+    await hass.async_block_till_done()
+    assert next(c for c in reversed(tv) if c.service == "art_upload").data["matte_id"] == "modernthin_navy"
+    calls = len(tv)
+    await manager.async_show(other)  # already has this matte: nothing to change
+    await hass.async_block_till_done()
+    assert [c.service for c in tv[calls:]] == ["art_select_image"]
+
+
+async def test_matched_matte_colour():
+    def work(warmth):
+        return Artwork({"id": "x", "image": {"file": "x.jpg"}, "colors": {"warmth": warmth}})
+
+    assert [matched_matte_color(work(w)) for w in (-0.2, 0.45, 0.8)] == ["polar", "neutral", "warm"]
 
 
 async def test_hot_day_never_shows_skaters(hass, catalog, tv, forecast):

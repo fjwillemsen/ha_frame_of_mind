@@ -39,3 +39,26 @@ PANEL_URL: Final = "frame-of-mind"  # the Frame of Mind page in the sidebar
 
 # Devices that group the settings, linked to the main device.
 GROUPS = ("occasions", "seasons", "weather")
+
+# Mattes the TV draws around the painting. Only the styles that suit a 16:9 picture: panoramic,
+# triptych, mix and squares are made for other shapes. "match" picks a colour from the painting.
+MATTE_STYLES: Final = ("none", "modernthin", "modern", "modernwide", "flexible", "shadowbox")
+MATTE_COLORS: Final = (
+    "match",
+    "polar",
+    "neutral",
+    "antique",
+    "warm",
+    "sand",
+    "black",
+    "seafoam",
+    "sage",
+    "burgandy",
+    "navy",
+    "apricot",
+    "byzantine",
+    "lavender",
+    "redorange",
+    "skyblue",
+    "turquoise",
+)

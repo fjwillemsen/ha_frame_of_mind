@@ -43,6 +43,8 @@ from .const import (
     DEFAULT_REPEAT_DAYS,
     DOMAIN,
     FORECAST_INTERVAL,
+    MATTE_COLORS,
+    MATTE_STYLES,
     RECENT_COUNT,
     RETRY_INTERVAL,
     SAMSUNG_DOMAIN,
@@ -88,6 +90,9 @@ class State:
     hidden: list[str] = field(default_factory=list)
     forgotten: list[str] = field(default_factory=list)  # shown works the repeat window ignores, until shown again
     queued: str | None = None  # chosen by hand to be shown at the next change
+    matte_style: str = "none"  # one of MATTE_STYLES
+    matte_color: str = "match"  # one of MATTE_COLORS
+    mattes: dict[str, str] = field(default_factory=dict)  # id -> matte id the TV has for its upload
     favorites: list[str] = field(default_factory=list)  # starred by the user; treated as tier S
     unfavorites: list[str] = field(default_factory=list)  # tier S works the user unstarred; treated as tier A
     settings: dict[str, Any] = field(default_factory=dict)
@@ -516,12 +521,15 @@ class FrameManager:
         if content_id:
             try:
                 await self._tv("art_select_image", content_id=content_id, show=True, wake=False)
+                await self._apply_matte(artwork)
                 await self._thumbnail(artwork)
                 return
             except HomeAssistantError:
                 self.state.uploads.pop(artwork.id, None)  # gone from the TV; upload again
+                self.state.mattes.pop(artwork.id, None)
         path = await self._source.fetch_image(artwork, self._cache)
-        response = await self._tv("art_upload", file_path=str(path), matte_id="none", file_type="jpg", show=True)
+        matte = self.matte_id(artwork)
+        response = await self._tv("art_upload", file_path=str(path), matte_id=matte, file_type="jpg", show=True)
         content_id = _find(response, "content_id")
         if not content_id:
             raise HomeAssistantError(
@@ -529,8 +537,51 @@ class FrameManager:
                 "Frame of Mind will try again when the TV comes back, and every 15 minutes."
             )
         self.state.uploads[artwork.id] = content_id
+        self.state.mattes[artwork.id] = matte
         await self._thumbnail(artwork)
         await self._tidy()
+
+    # ----- matte ----------------------------------------------------------------
+
+    def matte_id(self, artwork: Artwork) -> str:
+        """The TV's matte id for a work, such as ``modernthin_polar``, or ``none``."""
+        style = self.state.matte_style if self.state.matte_style in MATTE_STYLES else "none"
+        if style == "none":
+            return "none"
+        color = self.state.matte_color if self.state.matte_color in MATTE_COLORS else "match"
+        if color == "match":
+            color = matched_matte_color(artwork)
+        return f"{style}_{color}"
+
+    async def async_set_matte(self, *, style: str | None = None, color: str | None = None) -> None:
+        """Change the matte, and put it around the work on screen."""
+        if style is not None:
+            if style not in MATTE_STYLES:
+                raise HomeAssistantError(f"Unknown matte style {style}")
+            self.state.matte_style = style
+        if color is not None:
+            if color not in MATTE_COLORS:
+                raise HomeAssistantError(f"Unknown matte colour {color}")
+            self.state.matte_color = color
+        await self._save()
+        artwork = self.current
+        if artwork is not None and not self.state.pending:
+            async with self._lock:
+                await self._apply_matte(artwork)
+            await self._save()
+
+    async def _apply_matte(self, artwork: Artwork) -> None:
+        """Give the TV's copy of a work the matte the settings ask for, if it has another one."""
+        content_id = self.state.uploads.get(artwork.id)
+        matte = self.matte_id(artwork)
+        if not content_id or self.state.mattes.get(artwork.id, "none") == matte:
+            return
+        try:
+            await self._tv("art_change_matte", content_id=content_id, matte_id=matte, wake=False)
+        except HomeAssistantError as err:
+            _LOGGER.warning("Could not change the matte of %s to %s: %s", artwork.id, matte, err)
+            return
+        self.state.mattes[artwork.id] = matte
 
     async def _thumbnail(self, artwork: Artwork) -> None:
         """Keep a small copy of a shown work for the dashboard cards: the catalogue's, or one made here."""
@@ -658,6 +709,7 @@ class FrameManager:
             if old_id == self.state.current:
                 break
             content_id = self.state.uploads.pop(old_id)
+            self.state.mattes.pop(old_id, None)
             try:
                 await self._tv("art_delete", content_id=content_id)
             except HomeAssistantError as err:
@@ -703,6 +755,18 @@ def _find(data: Any, key: str) -> Any:
             if found:
                 return found
     return None
+
+
+def matched_matte_color(artwork: Artwork) -> str:
+    """A matte colour that suits the painting: white for cool tones, warm for warm ones, neutral between."""
+    warmth = (artwork.data.get("colors") or {}).get("warmth")
+    if warmth is None:
+        return "neutral"
+    if warmth < 0.3:
+        return "polar"
+    if warmth > 0.6:
+        return "warm"
+    return "neutral"
 
 
 def artwork_summary(artwork: Artwork) -> dict[str, Any]:
