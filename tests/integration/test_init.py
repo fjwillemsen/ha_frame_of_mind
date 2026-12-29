@@ -833,3 +833,24 @@ async def test_whole_painting(hass, catalog, tv, forecast, monkeypatch):
     assert manager.current.full is not None and not manager.current.can_show_whole
     assert not manager.shows_whole(manager.current)
     assert manager.state.on_tv == "bierstadt-yosemite"
+
+
+async def test_whole_painting_not_published(hass, catalog, tv, forecast, monkeypatch, caplog):
+    monkeypatch.setattr("custom_components.frame_of_mind.manager.MATTE_SETTLE", 0)
+    body = (catalog / "images_full" / "monet-harbour.jpg").read_bytes()
+    (catalog / "images_full" / "monet-harbour.jpg").write_bytes(b"<html>Not found</html>")  # a redirect's page
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    await manager.async_set_matte(style="flexible")
+    await manager.async_set_whole_painting(True)
+    await manager.async_show("monet-harbour")
+    await hass.async_block_till_done()
+    assert not manager.shows_whole(manager.current)  # shown cropped instead
+    assert "is not an image" in caplog.text
+
+    (catalog / "images_full" / "monet-harbour.jpg").write_bytes(body)  # published after all
+    await manager.async_set_whole_painting(False)
+    await manager.async_set_whole_painting(True)  # turning it on again tries again
+    await hass.async_block_till_done()
+    assert manager.shows_whole(manager.current)
+    assert manager.state.on_tv == "monet-harbour@whole"

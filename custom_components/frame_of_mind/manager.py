@@ -681,6 +681,7 @@ class FrameManager:
     async def async_set_whole_painting(self, on: bool) -> None:
         """Show the whole painting when there is a matte, or always the crop."""
         self.state.whole_painting = on
+        self._whole_failed.clear()  # turning it on again tries the whole paintings again
         await self._save()
         await self._update_on_tv()
 

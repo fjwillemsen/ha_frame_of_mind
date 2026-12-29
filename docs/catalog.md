@@ -99,7 +99,10 @@ image by `fom analyze`; do not edit them by hand.
 painting, uncropped, which the integration can show inside a matte. `fom
 fetch-full` fetches it from `source.file_url` into `library/images_full/` and
 fills in `image_full`; `fom publish` uploads it to `images_full/`, with a small
-copy in `thumbs_full/`.
+copy in `thumbs_full/`. Wherever the catalogue is served from must serve those
+two folders too, like `images/` and `thumbs/`: a redirect that leaves them out
+answers with a page instead, and the integration then shows the crop and logs
+that the file "is not an image".
 
 The integration uses the whole painting only for works no wider than 16:9, and
 only when a matte is set. This follows tests on a 2022 Frame (QE55LS03B, with

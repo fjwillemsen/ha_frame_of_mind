@@ -131,7 +131,7 @@ class CatalogSource:
                 return path
         body = await self._read(f"images/{artwork.file}")
         if artwork.sha256 and hashlib.sha256(body).hexdigest() != artwork.sha256:
-            raise CatalogError(f"checksum mismatch for {artwork.file}")
+            raise CatalogError(_mismatch(f"images/{artwork.file}", body))
         await asyncio.to_thread(_write, path, body)
         return path
 
@@ -149,7 +149,7 @@ class CatalogSource:
             return path
         body = await self._read(f"images_full/{full['file']}")
         if full.get("sha256") and hashlib.sha256(body).hexdigest() != full["sha256"]:
-            raise CatalogError(f"checksum mismatch for images_full/{full['file']}")
+            raise CatalogError(_mismatch(f"images_full/{full['file']}", body))
         await asyncio.to_thread(_shrink, body, path, TV_WIDTH, TV_HEIGHT)
         return path
 
@@ -161,7 +161,7 @@ class CatalogSource:
         path = folder / f"{artwork.id}.jpg"
         body = await self._read(f"thumbs/{thumb['file']}")
         if thumb.get("sha256") and hashlib.sha256(body).hexdigest() != thumb["sha256"]:
-            raise CatalogError(f"checksum mismatch for thumbs/{thumb['file']}")
+            raise CatalogError(_mismatch(f"thumbs/{thumb['file']}", body))
         await asyncio.to_thread(_write, path, body)
         return True
 
@@ -179,6 +179,16 @@ def _write(path: Path, body: bytes) -> None:
     temporary = path.with_suffix(".part")
     temporary.write_bytes(body)
     temporary.replace(path)
+
+
+def _mismatch(name: str, body: bytes) -> str:
+    """Why a file failed its checksum: most often the host answered with a page instead of the image."""
+    if not body.startswith(b"\xff\xd8"):
+        return (
+            f"{name} is not an image; the catalogue host answered with something else, often because that "
+            "folder is not published there or a redirect sends it elsewhere"
+        )
+    return f"checksum mismatch for {name}"
 
 
 def whole_name(artwork: Artwork) -> str:

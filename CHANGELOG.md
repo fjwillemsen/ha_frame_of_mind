@@ -19,6 +19,13 @@ new release.
   two rows: *Show next* and *Show now* side by side, then *Never show*, now
   in red, and *Cancel*.
 
+### Fixed
+
+- When the whole painting cannot be fetched, the log says when the host
+  answered with something other than an image, such as a page from a
+  redirect, instead of only reporting a checksum mismatch. Turning *Whole
+  painting with a matte* off and on again tries the whole paintings again.
+
 ## [0.3.0b5] - 2026-12-29
 
 ### Added
