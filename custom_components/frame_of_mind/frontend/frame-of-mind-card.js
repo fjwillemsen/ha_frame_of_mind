@@ -472,15 +472,21 @@ const DIALOG_STYLE = `
            font-weight: 500; font-size: 1.25em; }
   .artist { margin-top: 2px; color: var(--secondary-text-color); }
   .note { margin-top: 8px; font-size: 0.9em; color: var(--secondary-text-color); }
-  .actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; padding: 12px 10px 12px; }
+  /* Two rows: the two ways to show the work side by side, then Never show (left) and Cancel (right). */
+  .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 12px 16px 14px; }
+  .actions .show { text-align: center; padding: 10px 12px; }
+  .actions .next { box-shadow: inset 0 0 0 1px var(--primary-color, #03a9f4); }
+  .actions .never { justify-self: start; }
+  .actions .cancel { justify-self: end; }
   button { all: unset; cursor: pointer; padding: 8px 12px; border-radius: 18px; font-weight: 500; font-size: 0.95em;
            color: var(--primary-color, #03a9f4); }
   button:hover { background: rgba(127, 127, 127, 0.12); }
   button:focus-visible { outline: 2px solid var(--primary-color, #03a9f4); }
   button.primary { background: var(--primary-color, #03a9f4); color: var(--text-primary-color, #fff); }
   button.primary:hover { filter: brightness(1.08); }
-  button.never { margin-right: auto; color: var(--secondary-text-color); }
-  button.never.confirm { color: var(--error-color, #db4437); }
+  button.never { color: var(--error-color, #db4437); }
+  button.never.allow { color: var(--primary-color, #03a9f4); }
+  button.never.confirm { background: var(--error-color, #db4437); color: #fff; }
   .note.warn { color: var(--primary-text-color); }
   button[disabled] { opacity: 0.45; cursor: default; }
 `;
@@ -523,19 +529,19 @@ class FrameOfMindDialog extends HTMLElement {
       hass.callService(DOMAIN, service, data);
       this.close();
     };
-    const cancel = el("button", "", "Cancel");
+    const cancel = el("button", "cancel", "Cancel");
     cancel.addEventListener("click", () => this.close());
-    const next = el("button", "", queued ? "Don't show next" : "Show next");
+    const next = el("button", "show next", queued ? "Don't show next" : "Show next");
     next.title = queued
       ? "Choose the next work by the rules again"
       : "Show this work at the next change instead of choosing one";
     next.addEventListener("click", () => (queued ? call("clear_next") : call("show_next", { artwork_id: work.id })));
     if (onScreen) next.disabled = true;
-    const now = el("button", "primary", "Show now");
+    const now = el("button", "show primary", "Show now");
     now.addEventListener("click", () => call("show", { artwork_id: work.id }));
     if (onScreen) now.disabled = true;
-    // Leave the work out from now on, or let it be chosen again; on its own at the start of the row.
-    const never = el("button", "never", work.hidden ? "Allow again" : "Never show");
+    // Leave the work out from now on, in red, or let it be chosen again; at the start of the second row.
+    const never = el("button", work.hidden ? "never allow" : "never", work.hidden ? "Allow again" : "Never show");
     never.title = work.hidden
       ? "Let this work be chosen again"
       : "Leave this work out from now on" + (onScreen ? ", and move on to another" : "");
@@ -552,7 +558,7 @@ class FrameOfMindDialog extends HTMLElement {
       never.focus();
     });
     for (const button of [never, cancel, next, now]) button.type = "button";
-    actions.append(never, cancel, next, now);
+    actions.append(next, now, never, cancel);
     dialog.append(actions);
     root.append(style, backdrop, dialog);
 

@@ -15,6 +15,9 @@ new release.
 - In the settings card, *Whole painting with a matte* has an info button that
   explains what it does, and *Daily change at* is dimmed while *Daily change*
   is off.
+- The dialog for a work in *up next* or *recently shown* has its buttons in
+  two rows: *Show next* and *Show now* side by side, then *Never show*, now
+  in red, and *Cancel*.
 
 ## [0.3.0b5] - 2026-12-29
 
