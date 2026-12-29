@@ -77,6 +77,19 @@ def catalog(tmp_path: Path) -> Path:
                 "colors": {"key": 0.1 if wid in ("monet-harbour", "bierstadt-yosemite") else 0.6},
             }
         )
+    # Whole paintings: the harbour narrower than the screen, and larger than 4K; the Yosemite much wider.
+    (tmp_path / "images_full").mkdir()
+    for work, size in ((works[1], (5200, 3900)), (works[4], (5000, 2000))):
+        buffer = io.BytesIO()
+        Image.new("RGB", size, (90, 60, 30)).save(buffer, "JPEG")
+        body = buffer.getvalue()
+        (tmp_path / "images_full" / work["image"]["file"]).write_bytes(body)
+        work["image_full"] = {
+            "file": work["image"]["file"],
+            "width": size[0],
+            "height": size[1],
+            "sha256": hashlib.sha256(body).hexdigest(),
+        }
     (tmp_path / "catalog.json").write_text(json.dumps({"schema_version": 1, "works": works}))
     return tmp_path
 
@@ -773,3 +786,50 @@ async def test_matte_skipped_outside_art_mode(hass, catalog, tv, forecast, monke
     await hass.async_block_till_done()
     assert [c.service for c in tv[-2:]] == ["art_change_matte", "art_select_image"]
     assert manager.state.mattes[first] == "modern_navy"
+
+
+async def test_whole_painting(hass, catalog, tv, forecast, monkeypatch):
+    monkeypatch.setattr("custom_components.frame_of_mind.manager.MATTE_SETTLE", 0)
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    await manager.async_show("monet-harbour")
+    await hass.async_block_till_done()
+    assert not manager.shows_whole(manager.current)  # off by default
+    crop_upload = next(c for c in reversed(tv) if c.service == "art_upload")
+    assert crop_upload.data["file_path"].endswith("/frame_of_mind/monet-harbour.jpg")
+
+    registry = er.async_get(hass)
+    switch = registry.async_get_entity_id("switch", DOMAIN, f"{entry.entry_id}_whole_painting")
+    await hass.services.async_call("switch", "turn_on", {"entity_id": switch}, blocking=True)
+    await hass.async_block_till_done()
+    assert not manager.shows_whole(manager.current)  # no matte: the TV would crop it anyway
+    assert manager.state.on_tv == "monet-harbour"
+
+    calls = len(tv)
+    await manager.async_set_matte(style="modern")
+    await hass.async_block_till_done()
+    assert manager.shows_whole(manager.current)
+    whole_upload = next(c for c in tv[calls:] if c.service == "art_upload")  # another image: uploaded
+    path = Path(whole_upload.data["file_path"])
+    assert path.parent.name == "whole"
+    with Image.open(path) as image:
+        assert image.size == (2880, 2160)  # shrunk to fit the TV's 4K, keeping its shape
+    assert manager.state.on_tv == "monet-harbour@whole"
+    attributes = sensor(hass, entry).attributes
+    assert attributes["whole"] is True
+    assert attributes["entity_picture"].startswith("/local/frame_of_mind/whole/monet-harbour-")
+
+    calls = len(tv)
+    await manager.async_set_matte(style="none")  # back to the crop, which the TV still has
+    await hass.async_block_till_done()
+    assert [c.service for c in tv[calls:]] == ["art_select_image"]
+    assert tv[-1].data["content_id"] == manager.state.uploads["monet-harbour"]
+    assert sensor(hass, entry).attributes["whole"] is False
+
+    # A painting much wider than the screen stays cropped: it made a TV fail.
+    await manager.async_set_matte(style="modern")
+    await manager.async_show("bierstadt-yosemite")
+    await hass.async_block_till_done()
+    assert manager.current.full is not None and not manager.current.can_show_whole
+    assert not manager.shows_whole(manager.current)
+    assert manager.state.on_tv == "bierstadt-yosemite"

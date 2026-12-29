@@ -9,7 +9,6 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import FrameOfMindConfigEntry
-from .const import DOMAIN
 from .entity import FrameOfMindEntity
 from .manager import artwork_details, artwork_summary
 
@@ -42,7 +41,7 @@ class ArtworkSensor(FrameOfMindEntity, SensorEntity):
     @property
     def entity_picture(self) -> str | None:
         artwork = self.manager.current
-        return f"/local/{DOMAIN}/{artwork.file}" if artwork else None
+        return self.manager.picture(artwork) if artwork else None
 
     @property
     def extra_state_attributes(self) -> dict[str, Any]:
@@ -65,6 +64,7 @@ class ArtworkSensor(FrameOfMindEntity, SensorEntity):
         attrs.update(
             {
                 "matte": self.manager.matte_id(artwork),  # the dashboard card draws the same matte
+                "whole": self.manager.shows_whole(artwork),  # the whole painting, fitted inside the matte
                 "artwork_id": details.pop("id"),
                 "favorite": self.manager.is_favorite(artwork.id),
                 "tier": self.manager.tier(artwork.id),

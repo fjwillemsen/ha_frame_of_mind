@@ -28,7 +28,7 @@ from homeassistant.helpers.event import (
 from homeassistant.helpers.storage import Store
 from homeassistant.util import dt as dt_util
 
-from .catalog import Artwork, CatalogError, CatalogSource
+from .catalog import Artwork, CatalogError, CatalogSource, whole_name
 from .const import (
     CACHE_KEEP,
     CATALOG_REFRESH_HOURS,
@@ -90,13 +90,16 @@ class State:
     rotation: bool = True
     pending: bool = False  # a change is waiting for the TV to come on
     history: dict[str, str] = field(default_factory=dict)  # id -> ISO date last shown
-    uploads: dict[str, str] = field(default_factory=dict)  # id -> TV content id, oldest first
+    uploads: dict[str, str] = field(default_factory=dict)  # key -> TV content id, oldest first
     hidden: list[str] = field(default_factory=list)
     forgotten: list[str] = field(default_factory=list)  # shown works the repeat window ignores, until shown again
     queued: str | None = None  # chosen by hand to be shown at the next change
     matte_style: str = "none"  # one of MATTE_STYLES
     matte_color: str = "match_white"  # one of MATTE_COLORS
-    mattes: dict[str, str] = field(default_factory=dict)  # id -> matte id the TV has for its upload
+    whole_painting: bool = False  # with a matte, show the whole painting instead of the 16:9 crop
+    on_tv: str | None = None  # the upload key (see FrameManager._key) of what the TV last showed
+    # Keyed by FrameManager._key: the id, or "<id>@whole" for the whole painting.
+    mattes: dict[str, str] = field(default_factory=dict)  # key -> matte id the TV has for that upload
     # A matte an automation chose for the work on screen: {"id", "style", "color"}, until another is shown.
     matte_override: dict[str, str] | None = None
     favorites: list[str] = field(default_factory=list)  # starred by the user; treated as tier S
@@ -128,6 +131,7 @@ class FrameManager:
         self.thumbs: set[str] = set()  # ids of works with a small copy for the dashboard cards
         self._thumb_task: asyncio.Task | None = None
         self._thumb_failed: set[str] = set()  # not fetched since the catalogue was loaded; the cards show colours
+        self._whole_failed: set[str] = set()  # whole paintings not fetched since; shown cropped until then
         self._thumb_warned = False
 
     # ----- set-up ---------------------------------------------------------
@@ -141,6 +145,8 @@ class FrameManager:
             self.state = State(**{k: v for k, v in stored.items() if k in State.__dataclass_fields__})
             if self.state.matte_color == "match":  # 0.3.0b1 had one way to match the painting
                 self.state.matte_color = "match_white"
+            if self.state.on_tv is None and self.state.current in self.state.uploads:  # from before 0.3.0b5
+                self.state.on_tv = self.state.current
         self._load_settings()
         self.thumbs = await asyncio.to_thread(_list_thumbs, self._cache / "thumbs")
         self._latest_forecast = await self._forecast()
@@ -314,6 +320,7 @@ class FrameManager:
         self.works = {w.id: w for w in works}
         self.last_error = None
         self._thumb_failed.clear()  # try the small copies again, for instance after the host was fixed
+        self._whole_failed.clear()
         self._thumb_warned = False
         self._notify()
 
@@ -481,7 +488,7 @@ class FrameManager:
             return None
         return {
             **artwork_details(artwork, self.hass.config.language),
-            "picture": f"/local/{DOMAIN}/{artwork.file}",
+            "picture": self.picture(artwork),
             "favorite": self.is_favorite(artwork.id),
             "tier": self.tier(artwork.id),
             "matte": self.matte_id(artwork),
@@ -633,14 +640,49 @@ class FrameManager:
         await self._save()
 
     async def _ensure_image(self, artwork: Artwork) -> None:
-        """Keep the full image in the cache, which the dashboard card shows, also when the TV already has it."""
+        """Keep the image in the cache, which the dashboard card shows, also when the TV already has it."""
         try:
-            path = await self._source.fetch_image(artwork, self._cache)
+            path = await self._image(artwork)
         except CatalogError as err:
             _LOGGER.warning("Could not fetch the image of %s: %s", artwork.id, err)
             return
         # The cache keeps the newest files: mark this one as used now.
         await asyncio.to_thread(os.utime, path)
+
+    # ----- the whole painting ----------------------------------------------------
+
+    def shows_whole(self, artwork: Artwork) -> bool:
+        """Whether the TV gets the whole painting: when asked for, with a matte, and when it fits."""
+        if not (self.state.whole_painting and artwork.can_show_whole) or self.matte_id(artwork) == "none":
+            return False
+        return artwork.id not in self._whole_failed
+
+    def _key(self, artwork: Artwork) -> str:
+        """The key of a work's upload: the whole painting and the crop are separate uploads on the TV."""
+        return f"{artwork.id}@whole" if self.shows_whole(artwork) else artwork.id
+
+    def picture(self, artwork: Artwork) -> str:
+        """The address of the image the dashboard shows for a work: the one the TV gets."""
+        if self.shows_whole(artwork):
+            return f"/local/{DOMAIN}/whole/{whole_name(artwork)}"
+        return f"/local/{DOMAIN}/{artwork.file}"
+
+    async def _image(self, artwork: Artwork) -> Path:
+        """The cached image for the TV: the whole painting, shrunk to 4K, or the crop."""
+        if self.shows_whole(artwork):
+            try:
+                return await self._source.fetch_whole(artwork, self._cache / "whole")
+            except CatalogError as err:
+                # Show the crop instead, until the catalogue is fetched again.
+                _LOGGER.warning("Could not fetch the whole painting of %s; showing it cropped: %s", artwork.id, err)
+                self._whole_failed.add(artwork.id)
+        return await self._source.fetch_image(artwork, self._cache)
+
+    async def async_set_whole_painting(self, on: bool) -> None:
+        """Show the whole painting when there is a matte, or always the crop."""
+        self.state.whole_painting = on
+        await self._save()
+        await self._update_on_tv()
 
     async def _push(self) -> None:
         """Put the current work on the TV, or wait until the TV is on."""
@@ -665,18 +707,21 @@ class FrameManager:
             await self._save()
 
     async def _display(self, artwork: Artwork) -> None:
-        content_id = self.state.uploads.get(artwork.id)
+        key = self._key(artwork)
+        content_id = self.state.uploads.get(key)
         if content_id:
             try:
                 # The matte first: the TV redraws the frame only when the work is selected (again).
                 await self._apply_matte(artwork)
                 await self._tv("art_select_image", content_id=content_id, show=True, wake=False)
+                self.state.on_tv = key
                 await self._thumbnail(artwork)
                 return
             except HomeAssistantError:
-                self.state.uploads.pop(artwork.id, None)  # gone from the TV; upload again
-                self.state.mattes.pop(artwork.id, None)
-        path = await self._source.fetch_image(artwork, self._cache)
+                self.state.uploads.pop(key, None)  # gone from the TV; upload again
+                self.state.mattes.pop(key, None)
+        path = await self._image(artwork)
+        key = self._key(artwork)  # the crop, if the whole painting could not be fetched
         matte = self.matte_id(artwork)
         response = await self._tv("art_upload", file_path=str(path), matte_id=matte, file_type="jpg", show=True)
         content_id = _find(response, "content_id")
@@ -685,8 +730,9 @@ class FrameManager:
                 f"The TV did not accept {artwork.id}; its Art Mode may not be answering. "
                 "Frame of Mind will try again when the TV comes back, and every 15 minutes."
             )
-        self.state.uploads[artwork.id] = content_id
-        self.state.mattes[artwork.id] = matte
+        self.state.uploads[key] = content_id
+        self.state.mattes[key] = matte
+        self.state.on_tv = key
         await self._thumbnail(artwork)
         await self._tidy()
 
@@ -720,19 +766,30 @@ class FrameManager:
             self.state.matte_color = color
         self.state.matte_override = None  # the settings apply again, also to the work on screen
         await self._save()
+        await self._update_on_tv()
+
+    async def _update_on_tv(self) -> None:
+        """Bring the work on screen in line with the matte settings: a new matte, or the other image."""
         artwork = self.current
-        if artwork is not None and not self.state.pending:
-            async with self._lock:
-                if await self._apply_matte(artwork):
-                    # The TV keeps drawing the old frame until the work is selected again.
-                    await asyncio.sleep(MATTE_SETTLE)
-                    try:
-                        await self._tv(
-                            "art_select_image", content_id=self.state.uploads[artwork.id], show=True, wake=False
-                        )
-                    except HomeAssistantError as err:
-                        _LOGGER.debug("Could not show %s again with its new matte: %s", artwork.id, err)
-            await self._save()
+        if artwork is None or self.state.pending:
+            return
+        if self._key(artwork) != self.state.on_tv:
+            # Now the whole painting, or the crop again: that is another image on the TV.
+            await self._ensure_image(artwork)
+            self._notify()
+            await self._push()
+            return
+        async with self._lock:
+            if await self._apply_matte(artwork):
+                # The TV keeps drawing the old frame until the work is selected again.
+                await asyncio.sleep(MATTE_SETTLE)
+                try:
+                    await self._tv(
+                        "art_select_image", content_id=self.state.uploads[self._key(artwork)], show=True, wake=False
+                    )
+                except HomeAssistantError as err:
+                    _LOGGER.debug("Could not show %s again with its new matte: %s", artwork.id, err)
+        await self._save()
 
     async def _apply_matte(self, artwork: Artwork) -> bool:
         """Give the TV's copy of a work the matte the settings ask for, if it has another one.
@@ -741,9 +798,10 @@ class FrameManager:
         itself: the caller selects the work (again) for that. When the TV skips the change, as it
         does outside Art Mode, or fails, the matte is not recorded, so it is tried again next time.
         """
-        content_id = self.state.uploads.get(artwork.id)
+        key = self._key(artwork)
+        content_id = self.state.uploads.get(key)
         matte = self.matte_id(artwork)
-        if not content_id or self.state.mattes.get(artwork.id, "none") == matte:
+        if not content_id or self.state.mattes.get(key, "none") == matte:
             return False
         try:
             response = await self._tv("art_change_matte", content_id=content_id, matte_id=matte, wake=False)
@@ -756,7 +814,7 @@ class FrameManager:
         if error := _find(response, "error"):
             _LOGGER.warning("Could not change the matte of %s to %s: %s", artwork.id, matte, error)
             return False
-        self.state.mattes[artwork.id] = matte
+        self.state.mattes[key] = matte
         return True
 
     async def _thumbnail(self, artwork: Artwork) -> None:
@@ -882,16 +940,20 @@ class FrameManager:
     async def _tidy(self) -> None:
         """Remove our older uploads from the TV and older images from the cache."""
         while len(self.state.uploads) > TV_KEEP:
-            old_id = next(iter(self.state.uploads))
-            if old_id == self.state.current:
+            old_key = next(iter(self.state.uploads))
+            if old_key == self.state.on_tv:
                 break
-            content_id = self.state.uploads.pop(old_id)
-            self.state.mattes.pop(old_id, None)
+            content_id = self.state.uploads.pop(old_key)
+            self.state.mattes.pop(old_key, None)
             try:
                 await self._tv("art_delete", content_id=content_id)
             except HomeAssistantError as err:
                 _LOGGER.debug("Could not delete %s from the TV: %s", content_id, err)
-        await asyncio.to_thread(_prune_cache, self._cache, CACHE_KEEP, self.current.file if self.current else None)
+        current = self.current
+        await asyncio.to_thread(_prune_cache, self._cache, CACHE_KEEP, current.file if current else None)
+        await asyncio.to_thread(
+            _prune_cache, self._cache / "whole", CACHE_KEEP, whole_name(current) if current and current.full else None
+        )
 
     # ----- events ---------------------------------------------------------------
 

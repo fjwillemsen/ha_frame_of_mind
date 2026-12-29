@@ -10,6 +10,14 @@ new release.
 
 ## [Unreleased]
 
+### Added
+
+- A *Whole painting with a matte* setting, off by default: with a matte, the
+  TV shows the whole painting inside it instead of the 16:9 crop, as the
+  artwork card does. Only paintings no wider than the screen; wider ones,
+  and every painting without a matte, stay cropped. The whole paintings come
+  with the catalogue and are sent to the TV at 4K.
+
 ## [0.3.0b4] - 2026-12-29
 
 ### Changed

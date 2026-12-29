@@ -161,6 +161,9 @@
       },
       "favorite": {
         "name": "Favourite"
+      },
+      "whole_painting": {
+        "name": "Whole painting with a matte"
       }
     },
     "time": {

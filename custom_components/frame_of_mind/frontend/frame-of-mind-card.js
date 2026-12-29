@@ -73,11 +73,17 @@ const STYLE = `
   .tvmatte img { box-shadow: 0 0 0 2px #efeee9, 0 0 0 3px rgba(0, 0, 0, 0.12); }
   .tvmatte.shadowbox { box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.3); }
   .tvmatte.shadowbox img { box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45); }
+  /* The whole painting: the TV fits it inside a thin border and fills the sides with the matte. */
+  .tvmatte.whole { display: flex; align-items: center; justify-content: center; }
+  .tvmatte.whole img, .side .tvmatte.whole img, .framed .tvmatte.whole img {
+    width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; }
 `;
 
 // Samsung's matte styles, as the width of the border in percent of the screen's width (the same on
 // every side), measured on a 2022 Frame, and its colours, as near as a screen shows them.
 const MATTE_WIDTH = { modernthin: 4.3, modern: 7.8, modernwide: 11.2, flexible: 2.5, shadowbox: 2.5 };
+// Around a whole painting narrower than the screen, every style has the same thin border above and below.
+const WHOLE_MATTE_WIDTH = 2.8;
 const MATTE_COLOR = {
   polar: "#f3f2ed", neutral: "#b0b1b9", antique: "#dfd5d5", warm: "#f0eadf", sand: "#d1ae9b", black: "#302d35",
   seafoam: "#748497", sage: "#9da794", burgandy: "#6a2430", navy: "#1f2c4b", apricot: "#efb464",
@@ -171,7 +177,7 @@ class FrameOfMindCard extends HTMLElement {
     const id = this._config?.entity || findArtworkSensor(hass);
     const state = id ? hass.states[id] : undefined;
     const key = state
-      ? `${state.last_changed}|${state.attributes.artwork_id}|${state.attributes.entity_picture}|${state.attributes.favorite}|${state.attributes.matte}`
+      ? `${state.last_changed}|${state.attributes.artwork_id}|${state.attributes.entity_picture}|${state.attributes.favorite}|${state.attributes.matte}|${state.attributes.whole}`
       : "none";
     if (key !== this._key) {
       this._key = key;
@@ -236,8 +242,8 @@ class FrameOfMindCard extends HTMLElement {
       const matte = followTv ? matteLook(a.matte) : null;
       let holder = img;
       if (matte) {
-        holder = el("div", `tvmatte ${matte.style}`);
-        holder.style.padding = matte.padding;
+        holder = el("div", `tvmatte ${matte.style}${a.whole ? " whole" : ""}`);
+        holder.style.padding = a.whole ? `${WHOLE_MATTE_WIDTH}%` : matte.padding;
         holder.style.background = matte.background;
         holder.append(img);
       }
@@ -809,7 +815,7 @@ const CONFIRM_HIDE =
 const CONFIRM_UNHIDE_ALL =
   "Allow hidden works again? This resets every Never show this artwork, so all the works you left out can be chosen again.";
 
-const GENERAL = ["rotation", "change_time", "selection", "palette", "matte_style", "matte_color", "repeat_days", "forget_recent", "unhide_all"];
+const GENERAL = ["rotation", "change_time", "selection", "palette", "matte_style", "matte_color", "whole_painting", "repeat_days", "forget_recent", "unhide_all"];
 const CONTENT = ["allow_nudity", "allow_violence", "allow_religious", "allow_mythology"];
 const OCCASION_CONTENT = ["occasion_nudity", "occasion_violence", "occasion_religious"];
 

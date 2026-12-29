@@ -1,4 +1,4 @@
-"""Switches: rotation, season mode, weather mode, occasions, and whether nudity or violence may be shown."""
+"""Switches: rotation, the whole painting, season and weather modes, occasions, and what may be shown."""
 
 from __future__ import annotations
 
@@ -22,6 +22,7 @@ async def async_setup_entry(
         [
             RotationSwitch(manager, "rotation"),
             FavoriteSwitch(manager, "favorite"),
+            WholePaintingSwitch(manager, "whole_painting"),
             ModeSwitch(manager, "season_mode", "seasons"),
             ModeSwitch(manager, "weather_mode", "weather"),
             ModeSwitch(manager, "allow_nudity"),
@@ -49,6 +50,22 @@ class RotationSwitch(FrameOfMindEntity, SwitchEntity):
 
     async def async_turn_off(self, **kwargs: Any) -> None:
         await self.manager.async_set_rotation(False)
+
+
+class WholePaintingSwitch(FrameOfMindEntity, SwitchEntity):
+    """With a matte, show the whole painting inside it instead of the 16:9 crop, where it fits."""
+
+    _attr_entity_category = EntityCategory.CONFIG
+
+    @property
+    def is_on(self) -> bool:
+        return self.manager.state.whole_painting
+
+    async def async_turn_on(self, **kwargs: Any) -> None:
+        await self.manager.async_set_whole_painting(True)
+
+    async def async_turn_off(self, **kwargs: Any) -> None:
+        await self.manager.async_set_whole_painting(False)
 
 
 class ModeSwitch(FrameOfMindEntity, SwitchEntity):

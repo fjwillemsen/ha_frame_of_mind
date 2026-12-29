@@ -118,6 +118,9 @@
         "state": {
           "on": "mdi:star"
         }
+      },
+      "whole_painting": {
+        "default": "mdi:image-size-select-large"
       }
     },
     "time": {

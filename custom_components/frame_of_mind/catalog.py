@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 import hashlib
+import io
 import json
 import logging
 from dataclasses import dataclass
@@ -15,6 +16,8 @@ import aiohttp
 _LOGGER = logging.getLogger(__name__)
 
 TIMEOUT = aiohttp.ClientTimeout(total=120)
+TV_WIDTH, TV_HEIGHT = 3840, 2160  # what the TV gets, whatever size the catalogue keeps
+WHOLE_MAX_RATIO = 16 / 9 * 1.005  # the widest whole painting sent to the TV: the screen's shape
 
 
 class CatalogError(Exception):
@@ -52,6 +55,25 @@ class Artwork:
         """The small copy published with the catalogue (``file`` and ``sha256``), if any."""
         thumb = self.data["image"].get("thumb")
         return thumb if isinstance(thumb, dict) and thumb.get("file") else None
+
+    @property
+    def full(self) -> dict[str, Any] | None:
+        """The whole, uncropped painting published with the catalogue (``image_full``), if any."""
+        full = self.data.get("image_full")
+        return (
+            full if isinstance(full, dict) and full.get("file") and full.get("width") and full.get("height") else None
+        )
+
+    @property
+    def can_show_whole(self) -> bool:
+        """Whether the whole painting may go to the TV: only paintings no wider than the screen.
+
+        A 2022 Frame showed a painting narrower than 16:9 whole inside a matte, but failed with error
+        40000, and asked to be restarted, on a 2.5:1 painting with a matte; see docs/catalog.md. Wider
+        works keep their whole painting in the catalogue for later, but are shown cropped.
+        """
+        full = self.full
+        return full is not None and full["width"] / full["height"] <= WHOLE_MAX_RATIO
 
     def description(self, language: str = "en") -> str | None:
         texts = self.data.get("description") or {}
@@ -113,6 +135,24 @@ class CatalogSource:
         await asyncio.to_thread(_write, path, body)
         return path
 
+    async def fetch_whole(self, artwork: Artwork, folder: Path) -> Path:
+        """Download a work's whole painting into ``folder``, shrunk to fit the TV's 3840 by 2160.
+
+        The catalogue keeps it at up to twice that, but the TV shows at most 4K, so it gets 4K. The file
+        name carries the start of the checksum, so a new version in the catalogue is fetched again.
+        """
+        full = artwork.full
+        if full is None:
+            raise CatalogError(f"{artwork.id} has no whole painting")
+        path = folder / whole_name(artwork)
+        if path.exists():
+            return path
+        body = await self._read(f"images_full/{full['file']}")
+        if full.get("sha256") and hashlib.sha256(body).hexdigest() != full["sha256"]:
+            raise CatalogError(f"checksum mismatch for images_full/{full['file']}")
+        await asyncio.to_thread(_shrink, body, path, TV_WIDTH, TV_HEIGHT)
+        return path
+
     async def fetch_thumb(self, artwork: Artwork, folder: Path) -> bool:
         """Download a work's small copy into ``folder`` as ``<id>.jpg``; False if it has none."""
         thumb = artwork.thumb
@@ -139,3 +179,23 @@ def _write(path: Path, body: bytes) -> None:
     temporary = path.with_suffix(".part")
     temporary.write_bytes(body)
     temporary.replace(path)
+
+
+def whole_name(artwork: Artwork) -> str:
+    """The cached file name of a work's whole painting; the start of its checksum tells versions apart."""
+    full = artwork.full or {}
+    return f"{artwork.id}-{(full.get('sha256') or '')[:10] or 'full'}.jpg"
+
+
+def _shrink(body: bytes, path: Path, width: int, height: int) -> None:
+    """Save a JPEG to ``path``, scaled down to fit ``width`` by ``height``; never enlarged."""
+    from PIL import Image  # noqa: PLC0415  (Pillow ships with Home Assistant; imported only when needed)
+
+    with Image.open(io.BytesIO(body)) as image:
+        image.draft("RGB", (width, height))
+        image = image.convert("RGB")
+        image.thumbnail((width, height), Image.Resampling.LANCZOS)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        partial = path.with_suffix(".part")
+        image.save(partial, "JPEG", quality=92, optimize=True)
+        partial.replace(path)
