@@ -56,6 +56,12 @@ image:
   sha256: ...
   crop: {x: 669, y: 81, width: 9380, height: 5276}   # in source pixels; null if not recorded
   upscaled: false              # true when the crop was smaller than 3840 wide
+image_full:                    # the whole painting, uncropped; filled in by `fom fetch-full`
+  file: avercamp-scene-on-the-ice.jpg
+  width: 7680                  # at most 7680 by 4320, keeping the painting's shape, never enlarged
+  height: 3897
+  bytes: 8123456
+  sha256: ...
 colors:                        # filled in by `fom analyze`
   dominant:
     - {hex: '#9aa3a1', share: 0.31}
@@ -86,6 +92,32 @@ review:
 
 `image.width`, `height`, `bytes`, `sha256` and `colors` are computed from the
 image by `fom analyze`; do not edit them by hand.
+
+## Whole paintings
+
+`image` is the painting cropped to the TV's 16:9. `image_full` is the whole
+painting, uncropped, which the integration can show inside a matte. `fom
+fetch-full` fetches it from `source.file_url` into `library/images_full/` and
+fills in `image_full`; `fom publish` uploads it to `images_full/`, with a small
+copy in `thumbs_full/`.
+
+The integration uses the whole painting only for works no wider than 16:9, and
+only when a matte is set. This follows tests on a 2022 Frame (QE55LS03B, with
+SamsungTV Smart):
+
+- With no matte, the TV crops any picture to fill the screen, so a whole
+  painting shows no more than our crop, and is cut less carefully.
+- With a matte, the TV fits a painting narrower than 16:9 inside the opening
+  and fills the sides with the matte, so the whole painting shows.
+- A painting much wider than 16:9 (*Green River Cliffs, Wyoming*, 2.5:1) with a
+  matte made the TV fail with error 40000 and ask for a restart, at 7680 and
+  at 3840 pixels wide, and again whenever it was selected. How much wider than
+  16:9 the TV can take was not tested further.
+
+So works wider than 16:9 still get an `image_full`, ready for when a TV or
+firmware handles them, but the integration does not use it for now. Of the
+works with a recorded crop, 143 are narrower than 16:9, with a median of 9% of
+the painting cropped away, and only 35 are wider, with a median of 4%.
 
 ## Tagging
 

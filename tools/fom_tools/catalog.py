@@ -35,6 +35,7 @@ KEY_ORDER = [
     "source",
     "rights",
     "image",
+    "image_full",
     "colors",
     "tier",
     "tags",

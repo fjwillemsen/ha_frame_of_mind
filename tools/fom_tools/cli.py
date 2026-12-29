@@ -1,4 +1,4 @@
-"""`fom` command line: validate and analyze the catalogue."""
+"""`fom` command line: validate, analyze, fetch and publish the catalogue."""
 
 from __future__ import annotations
 
@@ -76,6 +76,12 @@ def cmd_analyze(args: argparse.Namespace) -> int:
     return 1 if missing else 0
 
 
+def cmd_fetch_full(args: argparse.Namespace) -> int:
+    from . import fetch
+
+    return fetch.run(args.only, force=args.force, limit=args.limit)
+
+
 def cmd_publish(args: argparse.Namespace) -> int:
     from pathlib import Path
 
@@ -104,6 +110,12 @@ def main(argv: list[str] | None = None) -> int:
     analyze.add_argument("only", nargs="*", help="limit to these artwork ids")
     analyze.add_argument("--force", action="store_true", help="recompute even when unchanged")
     analyze.set_defaults(func=cmd_analyze)
+
+    full = sub.add_parser("fetch-full", help="fetch the whole, uncropped paintings into library/images_full")
+    full.add_argument("only", nargs="*", help="limit to these artwork ids")
+    full.add_argument("--force", action="store_true", help="fetch again even when the file is there")
+    full.add_argument("--limit", type=int, help="stop after fetching this many")
+    full.set_defaults(func=cmd_fetch_full)
 
     publish = sub.add_parser("publish", help="upload the catalogue and images to R2, or write them to a folder")
     publish.add_argument("--folder", help="write to this local folder instead of R2")
