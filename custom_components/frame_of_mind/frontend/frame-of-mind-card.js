@@ -466,6 +466,9 @@ const DIALOG_STYLE = `
   button:focus-visible { outline: 2px solid var(--primary-color, #03a9f4); }
   button.primary { background: var(--primary-color, #03a9f4); color: var(--text-primary-color, #fff); }
   button.primary:hover { filter: brightness(1.08); }
+  button.never { margin-right: auto; color: var(--secondary-text-color); }
+  button.never.confirm { color: var(--error-color, #db4437); }
+  .note.warn { color: var(--primary-text-color); }
   button[disabled] { opacity: 0.45; cursor: default; }
 `;
 
@@ -498,6 +501,7 @@ class FrameOfMindDialog extends HTMLElement {
     body.append(el("h2", "title", work.title), el("div", "artist", work.artist));
     if (onScreen) body.append(el("div", "note", "This work is on screen now."));
     else if (queued) body.append(el("div", "note", "This work will be shown at the next change."));
+    if (work.hidden) body.append(el("div", "note", "This work is never chosen: you left it out."));
     dialog.append(body);
 
     const actions = el("div", "actions");
@@ -517,8 +521,25 @@ class FrameOfMindDialog extends HTMLElement {
     const now = el("button", "primary", "Show now");
     now.addEventListener("click", () => call("show", { artwork_id: work.id }));
     if (onScreen) now.disabled = true;
-    for (const button of [cancel, next, now]) button.type = "button";
-    actions.append(cancel, next, now);
+    // Leave the work out from now on, or let it be chosen again; on its own at the start of the row.
+    const never = el("button", "never", work.hidden ? "Allow again" : "Never show");
+    never.title = work.hidden
+      ? "Let this work be chosen again"
+      : "Leave this work out from now on" + (onScreen ? ", and move on to another" : "");
+    // Never show asks first, in the dialog itself: the note explains, and a second press confirms.
+    let confirming = false;
+    never.addEventListener("click", () => {
+      if (work.hidden) return call("unhide", { artwork_id: work.id });
+      if (confirming) return call("hide", { artwork_id: work.id });
+      confirming = true;
+      body.append(el("div", "note warn", CONFIRM_HIDE));
+      never.textContent = "Yes, never show";
+      never.classList.add("confirm");
+      for (const button of [next, now]) button.disabled = true;
+      never.focus();
+    });
+    for (const button of [never, cancel, next, now]) button.type = "button";
+    actions.append(never, cancel, next, now);
     dialog.append(actions);
     root.append(style, backdrop, dialog);
 
@@ -775,7 +796,13 @@ const GROUPS = {
   weather: { label: "Weather", match: (k) => k === "weather_mode" || k.startsWith("weather_") },
 };
 // General settings in the order they are shown; subjects follow, then content.
-const GENERAL = ["rotation", "selection", "palette", "matte_style", "matte_color", "repeat_days", "forget_recent"];
+// What the confirmations say, so the two buttons point at each other.
+const CONFIRM_HIDE =
+  "Never show this artwork again? It is left out from now on. Allow hidden works again, in the settings, lets every work you left out be chosen again.";
+const CONFIRM_UNHIDE_ALL =
+  "Allow hidden works again? This resets every Never show this artwork, so all the works you left out can be chosen again.";
+
+const GENERAL = ["rotation", "selection", "palette", "matte_style", "matte_color", "repeat_days", "forget_recent", "unhide_all"];
 const CONTENT = ["allow_nudity", "allow_violence", "allow_religious", "allow_mythology"];
 const OCCASION_CONTENT = ["occasion_nudity", "occasion_violence", "occasion_religious"];
 
@@ -857,7 +884,7 @@ class FrameOfMindSettingsCard extends HTMLElement {
         .sort((a, b) => settingOrder(a.translation_key) - settingOrder(b.translation_key));
       if (!members.length) continue;
       rows.push({ type: "section", label: group.label });
-      rows.push(...members.map((e) => ({ entity: e.entity_id, name: this._name(e) })));
+      rows.push(...members.map((e) => this._row(e)));
     }
     const config = { type: "entities", state_color: true, entities: rows };
     if (this._config.title !== "") config.title = this._config.title ?? "Frame of Mind settings";
@@ -870,6 +897,23 @@ class FrameOfMindSettingsCard extends HTMLElement {
     this.shadowRoot.innerHTML = "";
     this.shadowRoot.append(card);
     this._card = card;
+  }
+
+  /** A row of the entities card; Allow hidden works again asks first, as it cannot be undone. */
+  _row(entity) {
+    const row = { entity: entity.entity_id, name: this._name(entity) };
+    if (entity.translation_key !== "unhide_all") return row;
+    return {
+      ...row,
+      type: "button",
+      action_name: "Allow",
+      tap_action: {
+        action: "perform-action",
+        perform_action: "button.press",
+        target: { entity_id: entity.entity_id },
+        confirmation: { text: CONFIRM_UNHIDE_ALL },
+      },
+    };
   }
 
   /** The setting's own name, without the device name in front of it. */
@@ -992,7 +1036,7 @@ class FrameOfMindPanel extends HTMLElement {
           action: "perform-action",
           perform_action: "button.press",
           target: { entity_id: hide },
-          confirmation: { text: "Never show this artwork again?" },
+          confirmation: { text: CONFIRM_HIDE },
         },
       });
     }

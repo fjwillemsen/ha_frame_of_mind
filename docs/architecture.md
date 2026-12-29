@@ -136,6 +136,7 @@ evening) is mapped as follows:
 | Button *Next artwork* | Choose another work now, by the same rules. |
 | Button *Never show this artwork* | Leave the work on screen out from now on, and move on. |
 | Button *Allow recently shown works again* | Let the works shown lately be chosen again without waiting for *Do not repeat within*. They stay in the recently shown list; the work on screen is not chosen again at once, and a work counts as recent again once it is shown again. |
+| Button *Allow hidden works again* | Let every work left out with *Never show this artwork* be chosen again. |
 | Select *Artwork* | Show a work of your choice until the next daily change. |
 | Switch *Daily change* | Pause or resume the daily change. |
 | Switches *Season mode*, *Weather mode* | Turn either mode on or off. |
@@ -160,13 +161,14 @@ The main device keeps the general settings: the daily change, selection,
 palette, subjects, content and repeat window.
 
 Actions do the same from scripts: `frame_of_mind.show`, `frame_of_mind.hide`,
-`frame_of_mind.favorite`, `frame_of_mind.unfavorite` and
-`frame_of_mind.show_next` each take an `artwork_id`;
+`frame_of_mind.unhide`, `frame_of_mind.favorite`, `frame_of_mind.unfavorite`
+and `frame_of_mind.show_next` each take an `artwork_id`;
 `frame_of_mind.clear_next` takes none. `show_next` sets the work the next
 change shows instead of choosing one by the rules: the daily change or
 *Next artwork*, whichever comes first. The Artwork sensor's `next` attribute
 holds that work, and the *up next* card shows it at the top. In the *up next*
-and *recently shown* cards, tapping a work offers to show it now or next.
+and *recently shown* cards, tapping a work offers to show it now or next, or never; a work left out
+offers to be allowed again instead.
 
 The blueprint in `blueprints/automation/frame_of_mind/` sends a notification
 with the title and description of each new work, with *Skip* and *Never show

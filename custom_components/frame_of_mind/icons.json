@@ -23,6 +23,9 @@
       },
       "forget_recent": {
         "default": "mdi:history"
+      },
+      "unhide_all": {
+        "default": "mdi:eye-refresh"
       }
     },
     "switch": {
@@ -146,6 +149,9 @@
     },
     "hide": {
       "service": "mdi:eye-off"
+    },
+    "unhide": {
+      "service": "mdi:eye"
     },
     "favorite": {
       "service": "mdi:star"

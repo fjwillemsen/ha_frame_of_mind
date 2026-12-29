@@ -20,6 +20,17 @@ hide:
       selector:
         config_entry:
           integration: frame_of_mind
+unhide:
+  fields:
+    artwork_id:
+      required: true
+      example: monet-ice-floes
+      selector:
+        text:
+    config_entry_id:
+      selector:
+        config_entry:
+          integration: frame_of_mind
 favorite:
   fields:
     artwork_id:

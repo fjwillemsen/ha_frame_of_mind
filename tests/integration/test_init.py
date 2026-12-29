@@ -318,6 +318,19 @@ async def test_hide(hass, catalog, tv, forecast):
     await hass.services.async_call(DOMAIN, "hide", {"artwork_id": "monet-harbour"}, blocking=True)
     assert manager.state.current != "monet-harbour"
     assert "monet-harbour" in manager.state.hidden
+    recent = sensor(hass, entry).attributes["recent"]
+    assert next(item for item in recent if item["id"] == "monet-harbour")["hidden"] is True  # for the dialog
+
+    await hass.services.async_call(DOMAIN, "unhide", {"artwork_id": "monet-harbour"}, blocking=True)
+    assert "monet-harbour" not in manager.state.hidden
+
+    others = [work_id for work_id in manager.works if work_id != manager.state.current][:2]
+    for work_id in others:
+        await manager.async_hide(work_id)
+    registry = er.async_get(hass)
+    button = registry.async_get_entity_id("button", DOMAIN, f"{entry.entry_id}_unhide_all")
+    await hass.services.async_call("button", "press", {"entity_id": button}, blocking=True)
+    assert manager.state.hidden == []
 
 
 async def test_tv_off_waits_then_retries(hass, catalog, tv, forecast):

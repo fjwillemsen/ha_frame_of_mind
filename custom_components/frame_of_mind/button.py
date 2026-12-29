@@ -1,4 +1,4 @@
-"""Buttons: next artwork, hide artwork, and let recently shown works be chosen again."""
+"""Buttons: next artwork, hide artwork, and let recently shown or hidden works be chosen again."""
 
 from __future__ import annotations
 
@@ -16,7 +16,12 @@ async def async_setup_entry(
 ) -> None:
     manager = entry.runtime_data
     async_add_entities(
-        [NextButton(manager, "next"), HideButton(manager, "hide"), ForgetRecentButton(manager, "forget_recent")]
+        [
+            NextButton(manager, "next"),
+            HideButton(manager, "hide"),
+            ForgetRecentButton(manager, "forget_recent"),
+            UnhideAllButton(manager, "unhide_all"),
+        ]
     )
 
 
@@ -42,3 +47,12 @@ class ForgetRecentButton(FrameOfMindEntity, ButtonEntity):
 
     async def async_press(self) -> None:
         await self.manager.async_forget_recent()
+
+
+class UnhideAllButton(FrameOfMindEntity, ButtonEntity):
+    """Let every work left out with Never show this artwork be chosen again."""
+
+    _attr_entity_category = EntityCategory.CONFIG
+
+    async def async_press(self) -> None:
+        await self.manager.async_unhide()

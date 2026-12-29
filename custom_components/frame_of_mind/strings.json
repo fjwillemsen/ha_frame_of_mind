@@ -87,6 +87,9 @@
       },
       "forget_recent": {
         "name": "Allow recently shown works again"
+      },
+      "unhide_all": {
+        "name": "Allow hidden works again"
       }
     },
     "switch": {
@@ -352,6 +355,20 @@
     "hide": {
       "name": "Never show artwork",
       "description": "Leave a work out of the rotation from now on.",
+      "fields": {
+        "artwork_id": {
+          "name": "Artwork ID",
+          "description": "The id of the work."
+        },
+        "config_entry_id": {
+          "name": "Frame of Mind entry",
+          "description": "Which TV, if you have more than one."
+        }
+      }
+    },
+    "unhide": {
+      "name": "Allow artwork again",
+      "description": "Let a work left out with Never show artwork be chosen again.",
       "fields": {
         "artwork_id": {
           "name": "Artwork ID",

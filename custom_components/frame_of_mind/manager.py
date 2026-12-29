@@ -446,6 +446,14 @@ class FrameManager:
         else:
             await self._save()
 
+    async def async_unhide(self, artwork_id: str | None = None) -> None:
+        """Let a work that was left out be chosen again, or with None every such work."""
+        if artwork_id is None:
+            self.state.hidden.clear()
+        elif artwork_id in self.state.hidden:
+            self.state.hidden.remove(artwork_id)
+        await self._save()
+
     async def async_set_next(self, artwork_id: str | None) -> None:
         """Show this work at the next change instead of choosing one, or with None choose by the rules again."""
         if artwork_id is not None and artwork_id not in self.works:
@@ -686,6 +694,7 @@ class FrameManager:
                     "shown_on": day,
                     "picture": self.thumbnail_url(work_id),
                     "favorite": self.is_favorite(work_id),
+                    "hidden": work_id in self.state.hidden,
                 }
             )
             if len(recent) == RECENT_COUNT:

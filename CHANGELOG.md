@@ -10,6 +10,18 @@ new release.
 
 ## [Unreleased]
 
+### Added
+
+- The dialog that opens when you tap a work in *up next* or *recently shown*
+  has *Never show*, to leave that work out from now on. For a work already
+  left out it offers *Allow again* instead, as does the new
+  `frame_of_mind.unhide` action.
+- An *Allow hidden works again* button, also in the settings card, that lets
+  every work left out with *Never show this artwork* be chosen again.
+- *Never show this artwork* and *Allow hidden works again* ask first, in the
+  dialog, the settings card and on the Frame of Mind page, and each says how
+  the other undoes or resets it.
+
 ## [0.3.0b1] - 2026-12-29
 
 ### Added
