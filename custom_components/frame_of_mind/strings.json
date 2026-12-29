@@ -352,6 +352,14 @@
           "name": "Artwork ID",
           "description": "The id of the work, as in the Artwork sensor's artwork_id attribute."
         },
+        "matte": {
+          "name": "Matte",
+          "description": "A matte for this work only, until the next one; leave out to use the Matte setting."
+        },
+        "matte_color": {
+          "name": "Matte colour",
+          "description": "A matte colour for this work only; leave out to use the Matte colour setting."
+        },
         "config_entry_id": {
           "name": "Frame of Mind entry",
           "description": "Which TV, if you have more than one."
@@ -437,12 +445,115 @@
           "description": "Which TV, if you have more than one."
         }
       }
+    },
+    "next": {
+      "name": "Next artwork",
+      "description": "Choose and show a new work by the rules, narrowed for this choice only; the settings stay as they are. Returns the work chosen.",
+      "fields": {
+        "palette": {
+          "name": "Palette",
+          "description": "Prefer this palette for this choice, instead of the Palette setting."
+        },
+        "palette_only": {
+          "name": "Only this palette",
+          "description": "Choose only works in the palette, instead of preferring them."
+        },
+        "subjects": {
+          "name": "Subjects",
+          "description": "Choose only works with one of these subjects, instead of following the subject switches."
+        },
+        "matte": {
+          "name": "Matte",
+          "description": "A matte for this work only, until the next one; leave out to use the Matte setting."
+        },
+        "matte_color": {
+          "name": "Matte colour",
+          "description": "A matte colour for this work only; leave out to use the Matte colour setting."
+        },
+        "config_entry_id": {
+          "name": "Frame of Mind entry",
+          "description": "Which TV, if you have more than one."
+        }
+      }
+    },
+    "candidates": {
+      "name": "List candidates",
+      "description": "Return the works the next choice would be drawn from, with each one's chance, for the same filters as Next artwork.",
+      "fields": {
+        "palette": {
+          "name": "Palette",
+          "description": "Prefer this palette for this choice, instead of the Palette setting."
+        },
+        "palette_only": {
+          "name": "Only this palette",
+          "description": "Choose only works in the palette, instead of preferring them."
+        },
+        "subjects": {
+          "name": "Subjects",
+          "description": "Choose only works with one of these subjects, instead of following the subject switches."
+        },
+        "config_entry_id": {
+          "name": "Frame of Mind entry",
+          "description": "Which TV, if you have more than one."
+        }
+      }
     }
   },
   "issues": {
     "few_works": {
       "title": "Few artworks left to choose from",
       "description": "Your Frame of Mind settings allow only {count} of the {total} works in the catalogue on ordinary days. With a repeat window of {days} days, the same works will come back sooner than that.\\n\\nTo widen the choice, set *Selection* to *Broad* or *Everything*, switch more subjects or content types back on, set fewer seasons or weather types to *Never*, or shorten the repeat window."
+    }
+  },
+  "selector": {
+    "palette": {
+      "options": {
+        "any": "Any",
+        "warm": "Warm",
+        "cool": "Cool",
+        "light": "Light",
+        "dark": "Dark"
+      }
+    },
+    "matte": {
+      "options": {
+        "none": "None",
+        "modernthin": "Modern thin",
+        "modern": "Modern",
+        "modernwide": "Modern wide",
+        "flexible": "Flexible",
+        "shadowbox": "Shadowbox"
+      }
+    },
+    "matte_color": {
+      "options": {
+        "match_white": "Match the painting: a white",
+        "match_color": "Match the painting: a colour",
+        "polar": "Polar white",
+        "neutral": "Neutral",
+        "antique": "Antique",
+        "warm": "Warm",
+        "sand": "Sand",
+        "black": "Black",
+        "seafoam": "Seafoam",
+        "sage": "Sage",
+        "burgandy": "Burgundy",
+        "navy": "Navy",
+        "apricot": "Apricot",
+        "byzantine": "Byzantine",
+        "lavender": "Lavender",
+        "redorange": "Red-orange",
+        "skyblue": "Sky blue",
+        "turquoise": "Turquoise"
+      }
+    },
+    "subject": {
+      "options": {
+        "nature": "Nature",
+        "cityscape": "Cityscapes",
+        "still_life": "Still lifes",
+        "people": "People in the foreground"
+      }
     }
   }
 }

@@ -95,6 +95,8 @@ class State:
     matte_style: str = "none"  # one of MATTE_STYLES
     matte_color: str = "match_white"  # one of MATTE_COLORS
     mattes: dict[str, str] = field(default_factory=dict)  # id -> matte id the TV has for its upload
+    # A matte an automation chose for the work on screen: {"id", "style", "color"}, until another is shown.
+    matte_override: dict[str, str] | None = None
     favorites: list[str] = field(default_factory=list)  # starred by the user; treated as tier S
     unfavorites: list[str] = field(default_factory=list)  # tier S works the user unstarred; treated as tier A
     settings: dict[str, Any] = field(default_factory=dict)
@@ -384,7 +386,7 @@ class FrameManager:
         tier = self.tier(artwork.id)
         return work if tier == work.tier else dataclasses.replace(work, tier=tier)
 
-    def _rules(self, forecast: frozenset[str]) -> dict[str, Any]:
+    def _rules(self, forecast: frozenset[str], settings: Settings | None = None) -> dict[str, Any]:
         """The arguments the selection rules need, as things stand now."""
         today = dt_util.now().date()
         exclude = set(self.state.hidden)
@@ -392,7 +394,7 @@ class FrameManager:
             exclude.add(self.state.current)
         return {
             "works": [self._work(w) for w in self.works.values()],
-            "settings": self.settings,
+            "settings": settings or self.settings,
             "today": today,
             "season": season_for(today, southern=self.hass.config.latitude < 0),
             "forecast": forecast,
@@ -434,22 +436,74 @@ class FrameManager:
         self._latest_forecast = await self._forecast()
         self._notify()
 
-    async def async_next(self) -> None:
-        """Choose a new work by the rules and show it."""
+    async def async_next(
+        self,
+        *,
+        palette: str | None = None,
+        palette_only: bool = False,
+        subjects: list[str] | None = None,
+        matte: str | None = None,
+        matte_color: str | None = None,
+    ) -> dict[str, Any]:
+        """Choose a new work by the rules and show it, and return it.
+
+        An automation can narrow this one choice, without changing the settings: a ``palette``
+        (preferred, or with ``palette_only`` the only one), only some ``subjects``, and a ``matte``
+        and ``matte_color`` for the work it shows.
+        """
         if not self.works:
             raise HomeAssistantError("The Frame of Mind catalogue is not loaded")
+        settings = self._narrowed(palette=palette, palette_only=palette_only, subjects=subjects)
         forecast = await self._forecast()
         self._latest_forecast = forecast
         queued = self.state.queued
         if queued in self.works and queued not in self.state.hidden:
             self.state.forecast = sorted(forecast)
-            await self.async_show(queued, manual=False, reason="chosen in advance")
-            return
-        choice = choose(**self._rules(forecast))
+            reason = "chosen in advance"
+            await self.async_show(queued, manual=False, reason=reason, matte=matte, matte_color=matte_color)
+            return {**artwork_summary(self.works[queued]), "reason": reason}
+        choice = choose(**self._rules(forecast, settings))
         if choice is None:
-            raise HomeAssistantError("No artwork is allowed by the current settings")
+            raise HomeAssistantError(
+                "No artwork is allowed by the current settings"
+                + (" and this choice" if settings is not self.settings else "")
+            )
         self.state.forecast = sorted(forecast)
-        await self.async_show(choice.id, manual=False, reason=choice.reason)
+        await self.async_show(choice.id, manual=False, reason=choice.reason, matte=matte, matte_color=matte_color)
+        return {**artwork_summary(self.works[choice.id]), "reason": choice.reason}
+
+    def candidate_works(
+        self, *, palette: str | None = None, palette_only: bool = False, subjects: list[str] | None = None
+    ) -> dict[str, Any]:
+        """The works a choice would be drawn from, with each one's chance, for the same filters as ``async_next``."""
+        settings = self._narrowed(palette=palette, palette_only=palette_only, subjects=subjects)
+        pool = candidates(**self._rules(self._latest_forecast, settings)) if self.works else None
+        if pool is None:
+            return {"count": 0, "rules": None, "works": []}
+        chances = sorted(pool.chances().items(), key=lambda item: (-item[1], item[0]))
+        return {
+            "count": len(pool.works),
+            "rules": "; ".join(pool.reasons) or "any",
+            "works": [{**artwork_summary(self.works[i]), "chance": round(c * 100, 1)} for i, c in chances],
+        }
+
+    def _narrowed(self, *, palette: str | None, palette_only: bool, subjects: list[str] | None) -> Settings:
+        """The settings, narrowed for one choice from an automation."""
+        if palette is None and not palette_only and not subjects:
+            return self.settings
+        unknown = set(subjects or ()) - set(SUBJECTS)
+        if unknown:
+            raise HomeAssistantError(f"Unknown subject {', '.join(sorted(unknown))}")
+        try:
+            chosen = Palette(palette) if palette is not None else self.settings.palette
+        except ValueError as err:
+            raise HomeAssistantError(f"Unknown palette {palette}") from err
+        return dataclasses.replace(
+            self.settings,
+            palette=chosen,
+            palette_only=palette_only,
+            only_subjects=frozenset(subjects) if subjects else None,
+        )
 
     async def async_set_favorite(self, artwork_id: str, favorite: bool) -> None:
         """Mark or unmark a work as a favourite; favourites are chosen like tier S works."""
@@ -501,10 +555,27 @@ class FrameManager:
 
     # ----- showing --------------------------------------------------------------
 
-    async def async_show(self, artwork_id: str, *, manual: bool = True, reason: str | None = None) -> None:
+    async def async_show(
+        self,
+        artwork_id: str,
+        *,
+        manual: bool = True,
+        reason: str | None = None,
+        matte: str | None = None,
+        matte_color: str | None = None,
+    ) -> None:
+        """Show a work; ``matte`` and ``matte_color`` give it a matte of its own until the next work."""
         artwork = self.works.get(artwork_id)
         if artwork is None:
             raise HomeAssistantError(f"Unknown artwork {artwork_id}")
+        if matte is not None and matte not in MATTE_STYLES:
+            raise HomeAssistantError(f"Unknown matte style {matte}")
+        if matte_color is not None and matte_color not in MATTE_COLORS:
+            raise HomeAssistantError(f"Unknown matte colour {matte_color}")
+        if matte or matte_color:
+            self.state.matte_override = {"id": artwork_id, "style": matte or "", "color": matte_color or ""}
+        else:
+            self.state.matte_override = None
         # Have the image here before the sensors point the dashboard at it.
         await self._ensure_image(artwork)
         today = dt_util.now().date().isoformat()
@@ -591,10 +662,14 @@ class FrameManager:
 
     def matte_id(self, artwork: Artwork) -> str:
         """The TV's matte id for a work, such as ``modernthin_polar``, or ``none``."""
-        style = self.state.matte_style if self.state.matte_style in MATTE_STYLES else "none"
+        style, color = self.state.matte_style, self.state.matte_color
+        override = self.state.matte_override
+        if override and override.get("id") == artwork.id:
+            style, color = override.get("style") or style, override.get("color") or color
+        style = style if style in MATTE_STYLES else "none"
         if style == "none":
             return "none"
-        color = self.state.matte_color if self.state.matte_color in MATTE_COLORS else "match_white"
+        color = color if color in MATTE_COLORS else "match_white"
         if color == "match_white":
             color = matched_matte_color(artwork)
         elif color == "match_color":
@@ -611,6 +686,7 @@ class FrameManager:
             if color not in MATTE_COLORS:
                 raise HomeAssistantError(f"Unknown matte colour {color}")
             self.state.matte_color = color
+        self.state.matte_override = None  # the settings apply again, also to the work on screen
         await self._save()
         artwork = self.current
         if artwork is not None and not self.state.pending:

@@ -23,6 +23,15 @@ new release.
   the other undoes or resets it.
 - A *Daily change at* setting, also in the settings card below *Daily change*,
   so the time of the daily change no longer needs the integration's options.
+- A `frame_of_mind.next` action for automations: it chooses and shows a new
+  work like *Next artwork*, narrowed for that choice only: a palette to
+  prefer, or with `palette_only` the only one, only some subjects, and a matte
+  for that work. The settings stay as they are. It returns the chosen work.
+- A `frame_of_mind.candidates` action that returns the works such a choice
+  would be drawn from, with their chances.
+- `frame_of_mind.show` takes `matte` and `matte_color` for that work.
+- An *Automations* section in the README, with an example that shows a work
+  with a matte in the morning and a dark one without in the evening.
 - *Matte colour* has two ways to match the painting: *a white*, as before,
   picks polar, neutral or warm white by the painting's warmth; *a colour*
   picks the TV colour closest to one of the painting's own colours, and a

@@ -7,15 +7,16 @@ from pathlib import Path
 import voluptuous as vol
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import Platform
-from homeassistant.core import HomeAssistant, ServiceCall, callback
+from homeassistant.core import HomeAssistant, ServiceCall, ServiceResponse, SupportsResponse, callback
 from homeassistant.exceptions import ConfigEntryNotReady, ServiceValidationError
 from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers import issue_registry as ir
 
 from .catalog import CatalogError
-from .const import CARD_URL, DOMAIN, PANEL_URL
+from .const import CARD_URL, DOMAIN, MATTE_COLORS, MATTE_STYLES, PANEL_URL
 from .entity import async_create_devices
 from .manager import FrameManager
+from .selection import SUBJECTS, Palette
 
 PLATFORMS = [Platform.BUTTON, Platform.NUMBER, Platform.SELECT, Platform.SENSOR, Platform.SWITCH, Platform.TIME]
 
@@ -25,6 +26,15 @@ CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
 
 SERVICE_SCHEMA = vol.Schema({vol.Optional("config_entry_id"): cv.string, vol.Required("artwork_id"): cv.string})
 ENTRY_SCHEMA = vol.Schema({vol.Optional("config_entry_id"): cv.string})
+MATTE_FIELDS = {vol.Optional("matte"): vol.In(MATTE_STYLES), vol.Optional("matte_color"): vol.In(MATTE_COLORS)}
+FILTER_FIELDS = {
+    vol.Optional("palette"): vol.In([p.value for p in Palette]),
+    vol.Optional("palette_only", default=False): cv.boolean,
+    vol.Optional("subjects"): vol.All(cv.ensure_list, [vol.In(SUBJECTS)]),
+}
+SHOW_SCHEMA = SERVICE_SCHEMA.extend(MATTE_FIELDS)
+NEXT_SCHEMA = ENTRY_SCHEMA.extend({**FILTER_FIELDS, **MATTE_FIELDS})
+CANDIDATES_SCHEMA = ENTRY_SCHEMA.extend(FILTER_FIELDS)
 
 
 async def async_setup(hass: HomeAssistant, config: dict) -> bool:
@@ -38,7 +48,25 @@ async def async_setup(hass: HomeAssistant, config: dict) -> bool:
         raise ServiceValidationError("No Frame of Mind entry is loaded")
 
     async def show(call: ServiceCall) -> None:
-        await manager_for(call).async_show(call.data["artwork_id"])
+        await manager_for(call).async_show(
+            call.data["artwork_id"], matte=call.data.get("matte"), matte_color=call.data.get("matte_color")
+        )
+
+    def filters(call: ServiceCall) -> dict:
+        return {
+            "palette": call.data.get("palette"),
+            "palette_only": call.data["palette_only"],
+            "subjects": call.data.get("subjects"),
+        }
+
+    async def next_artwork(call: ServiceCall) -> ServiceResponse:
+        chosen = await manager_for(call).async_next(
+            **filters(call), matte=call.data.get("matte"), matte_color=call.data.get("matte_color")
+        )
+        return chosen if call.return_response else None
+
+    async def list_candidates(call: ServiceCall) -> ServiceResponse:
+        return manager_for(call).candidate_works(**filters(call))
 
     async def hide(call: ServiceCall) -> None:
         await manager_for(call).async_hide(call.data["artwork_id"])
@@ -46,7 +74,13 @@ async def async_setup(hass: HomeAssistant, config: dict) -> bool:
     async def unhide(call: ServiceCall) -> None:
         await manager_for(call).async_unhide(call.data["artwork_id"])
 
-    hass.services.async_register(DOMAIN, "show", show, schema=SERVICE_SCHEMA)
+    hass.services.async_register(DOMAIN, "show", show, schema=SHOW_SCHEMA)
+    hass.services.async_register(
+        DOMAIN, "next", next_artwork, schema=NEXT_SCHEMA, supports_response=SupportsResponse.OPTIONAL
+    )
+    hass.services.async_register(
+        DOMAIN, "candidates", list_candidates, schema=CANDIDATES_SCHEMA, supports_response=SupportsResponse.ONLY
+    )
     hass.services.async_register(DOMAIN, "hide", hide, schema=SERVICE_SCHEMA)
     hass.services.async_register(DOMAIN, "unhide", unhide, schema=SERVICE_SCHEMA)
 

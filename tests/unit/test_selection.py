@@ -426,3 +426,29 @@ def test_palette_only_changes_the_odds():
     share = sum(p.id in palette_matches(works, Palette.WARM) for p in picks) / len(picks)
     assert 0.4 < share < 0.65  # a quarter of the works, three times as likely: about half the picks
     assert any("warm palette" in p.reason for p in picks)
+
+
+def test_palette_only_leaves_out_the_rest():
+    works = coloured_works()
+    dark = candidates(works, Settings(palette=Palette.DARK, palette_only=True), today=TODAY, season="winter")
+    assert ids(dark) == {"w0", "w1", "w2"}
+    everything_hidden = candidates(
+        works, Settings(palette=Palette.DARK, palette_only=True), today=TODAY, season="winter", exclude=ids(dark)
+    )
+    assert everything_hidden is None  # no dark work left: nothing to choose
+    # With no palette, palette_only changes nothing.
+    assert ids(candidates(works, Settings(palette_only=True), today=TODAY, season="winter")) == ids(
+        candidates(works, Settings(), today=TODAY, season="winter")
+    )
+
+
+def test_only_subjects_overrides_the_switches():
+    works = [
+        Work("forest", subjects=frozenset({"nature"})),
+        Work("square", subjects=frozenset({"cityscape", "people"})),
+        Work("apples", subjects=frozenset({"still_life"})),
+    ]
+    off = Settings(subjects={"nature": True, "cityscape": True, "still_life": True, "people": False})
+    assert ids(candidates(works, off, today=TODAY, season="winter")) == {"forest", "apples"}
+    only = Settings(subjects=off.subjects, only_subjects=frozenset({"cityscape"}))
+    assert ids(candidates(works, only, today=TODAY, season="winter")) == {"square"}

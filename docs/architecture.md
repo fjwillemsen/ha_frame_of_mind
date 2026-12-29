@@ -161,6 +161,22 @@ settings in one list, and with some 45 settings that list was hard to read.
 The main device keeps the general settings: the daily change, selection,
 palette, subjects, content and repeat window.
 
+`frame_of_mind.next` chooses and shows a work by the same rules as the daily
+change, narrowed for that one choice without touching the settings: `palette`
+replaces the *Palette* setting, `palette_only` leaves out the works outside it
+(`Settings.palette_only`), and `subjects` keeps only works with one of these
+subjects, whatever the subject switches say (`Settings.only_subjects`). A
+narrowed copy of the settings goes to `choose`; nothing of it is stored. When
+nothing is left, the action fails and the painting stays. A work chosen in
+advance still wins. It returns the chosen work's id, title, artist, colours
+and reason. `frame_of_mind.candidates` returns, without showing anything, what
+the *Candidates* sensor shows for such a narrowed choice.
+
+`matte` and `matte_color` on `next` and `show` give that work a matte of its
+own, kept as `matte_override` with the work's id; either one left out comes
+from the settings. It lasts until another work is shown or the *Matte* or
+*Matte colour* setting changes.
+
 Actions do the same from scripts: `frame_of_mind.show`, `frame_of_mind.hide`,
 `frame_of_mind.unhide`, `frame_of_mind.favorite`, `frame_of_mind.unfavorite`
 and `frame_of_mind.show_next` each take an `artwork_id`;

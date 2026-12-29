@@ -10,7 +10,7 @@
 A Home Assistant integration that puts a new public-domain painting on a
 Samsung The Frame TV every day, chosen to suit the season and the weather.
 
-> **Status:** early release (0.x). It works day to day, but it is not stable yet: entities, settings and behaviour may change between versions.
+> **Status:** early release (0.x). It works day to day, but entities, settings and behavior may change between versions.
 > Check the [changelog](CHANGELOG.md) before updating, and please [report problems](https://github.com/fjwillemsen/ha_frame_of_mind/issues).
 
 ## What it does
@@ -34,6 +34,10 @@ Samsung The Frame TV every day, chosen to suit the season and the weather.
   favourites so they come back more often, or pause the rotation.
   A *Candidates* sensor lists the works the next change would choose from, with
   each one's chance, so you can see what your settings do.
+- **Automate it your way.** Automations can choose a painting with a palette,
+  subjects and matte of their own, without touching your settings: a work with
+  a matte in the morning and a dark one without in the evening, for example.
+  See [Automations](#automations).
 - **Know what you're looking at.** Each work comes with its title, artist, date
   and a short description, exposed as sensor attributes and in an optional
   morning notification.
@@ -146,6 +150,61 @@ the work appears as its main colours.
 Tap a work in *up next* or *recently shown* to show it now, or at the next
 change instead of a work chosen by the rules. *Up next* can expand to list
 every work the next change could choose.
+
+## Automations
+
+Frame of Mind's actions let automations choose the painting their own way.
+`frame_of_mind.next` chooses and shows a new work by the usual rules, narrowed
+for that one choice: the settings stay as they are, so the next daily change
+or *Next artwork* follows them again.
+
+| Field | What it does |
+| --- | --- |
+| `palette` | Prefer `warm`, `cool`, `light` or `dark` works, instead of the *Palette* setting. |
+| `palette_only` | With `true`, choose only works in that palette. |
+| `subjects` | Choose only works with one of these subjects: `nature`, `cityscape`, `still_life`, `people`. |
+| `matte`, `matte_color` | A matte for this work only, such as `none`, or `modernthin` with `match_color`. |
+
+The action returns the work it chose, so the automation can use it:
+
+```yaml
+# A painting with a matte in the morning, a dark one without a matte in the evening.
+automation:
+  - alias: Frame of Mind morning
+    triggers:
+      - trigger: time
+        at: "07:00:00"
+    actions:
+      - action: frame_of_mind.next
+        data:
+          matte: modernthin
+          matte_color: match_color
+  - alias: Frame of Mind evening
+    triggers:
+      - trigger: sun
+        event: sunset
+    actions:
+      - action: frame_of_mind.next
+        data:
+          palette: dark
+          palette_only: true
+          matte: none
+        response_variable: chosen
+      - action: notify.notify
+        data:
+          message: "Tonight: {{ chosen.title }} by {{ chosen.artist }}"
+```
+
+When automations choose the works, turn *Daily change* off so it does not
+change the painting in between; the actions keep working. A work chosen with
+*Show next* or tapped in *up next* is still the one `next` shows.
+
+`frame_of_mind.candidates` takes the same `palette`, `palette_only` and
+`subjects` and returns the works such a choice would be drawn from, with each
+one's chance, without showing anything. `frame_of_mind.show` shows a work of
+your choice, also with `matte` and `matte_color`. The other actions are
+`show_next`, `clear_next`, `hide`, `unhide`, `favorite` and `unfavorite`;
+every setting is an entity, which automations can change too.
 
 ## The catalogue
 

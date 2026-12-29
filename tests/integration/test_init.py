@@ -10,6 +10,7 @@ from pathlib import Path
 
 import pytest
 from homeassistant.core import HomeAssistant, ServiceCall, SupportsResponse
+from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 from PIL import Image
@@ -65,6 +66,8 @@ def catalog(tmp_path: Path) -> Path:
                 "tier": "s" if wid.startswith("bierstadt") else "a",
                 "content": {"nudity": nudity, "violence": False},
                 "description": {"en": f"About {wid}."},
+                # Two dark works, so a dark one is left when the other is on screen.
+                "colors": {"key": 0.1 if wid in ("monet-harbour", "bierstadt-yosemite") else 0.6},
             }
         )
     (tmp_path / "catalog.json").write_text(json.dumps({"schema_version": 1, "works": works}))
@@ -626,3 +629,54 @@ async def test_change_time(hass, catalog, tv, forecast):
     assert hass.states.get(entity_id).state == "06:30:00"
 
     assert manager.change_time.isoformat() == "06:30:00"  # the daily change follows it
+
+
+async def test_next_action_narrows_one_choice(hass, catalog, tv, forecast):
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    await manager.async_set_matte(style="modern", color="navy")
+    settings_before = dict(manager.state.settings)
+
+    dark = await hass.services.async_call(
+        DOMAIN, "candidates", {"palette": "dark", "palette_only": True}, blocking=True, return_response=True
+    )
+    assert dark["count"] >= 1
+    dark_ids = {work["id"] for work in dark["works"]}
+
+    chosen = await hass.services.async_call(
+        DOMAIN, "next", {"palette": "dark", "palette_only": True, "matte": "none"}, blocking=True, return_response=True
+    )
+    await hass.async_block_till_done()
+    assert chosen["id"] == manager.state.current
+    assert chosen["id"] in dark_ids
+    assert chosen["reason"]
+    assert manager.state.settings == settings_before  # the settings stay as they were
+    assert sensor(hass, entry).attributes["matte"] == "none"  # this work only
+    assert next(c for c in reversed(tv) if c.service in ("art_upload", "art_change_matte")).data["matte_id"] == "none"
+
+    # The next work, without a matte of its own, gets the Matte setting again.
+    await manager.async_next()
+    await hass.async_block_till_done()
+    assert sensor(hass, entry).attributes["matte"] == "modern_navy"
+
+
+async def test_show_action_with_a_matte(hass, catalog, tv, forecast):
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    other = next(work_id for work_id in manager.works if work_id not in (manager.state.current, "cabanel-venus"))
+    await hass.services.async_call(
+        DOMAIN, "show", {"artwork_id": other, "matte": "shadowbox", "matte_color": "black"}, blocking=True
+    )
+    await hass.async_block_till_done()
+    assert manager.state.current == other
+    assert sensor(hass, entry).attributes["matte"] == "shadowbox_black"
+    await manager.async_set_matte(style="none")  # choosing a matte in the settings ends it
+    assert sensor(hass, entry).attributes["matte"] == "none"
+
+
+async def test_next_action_with_nothing_to_choose(hass, catalog, tv, forecast):
+    await setup(hass, catalog)
+    with pytest.raises(HomeAssistantError):
+        await hass.services.async_call(
+            DOMAIN, "next", {"subjects": ["people"], "palette": "dark", "palette_only": True}, blocking=True
+        )

@@ -169,6 +169,12 @@
     },
     "clear_next": {
       "service": "mdi:image-off-outline"
+    },
+    "next": {
+      "service": "mdi:skip-next"
+    },
+    "candidates": {
+      "service": "mdi:format-list-numbered"
     }
   }
 }

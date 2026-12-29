@@ -5,6 +5,40 @@ show:
       example: monet-ice-floes
       selector:
         text:
+    matte:
+      selector:
+        select:
+          options:
+          - none
+          - modernthin
+          - modern
+          - modernwide
+          - flexible
+          - shadowbox
+          translation_key: matte
+    matte_color:
+      selector:
+        select:
+          options:
+          - match_white
+          - match_color
+          - polar
+          - neutral
+          - antique
+          - warm
+          - sand
+          - black
+          - seafoam
+          - sage
+          - burgandy
+          - navy
+          - apricot
+          - byzantine
+          - lavender
+          - redorange
+          - skyblue
+          - turquoise
+          translation_key: matte_color
     config_entry_id:
       selector:
         config_entry:
@@ -66,6 +100,102 @@ show_next:
           integration: frame_of_mind
 clear_next:
   fields:
+    config_entry_id:
+      selector:
+        config_entry:
+          integration: frame_of_mind
+next:
+  fields:
+    palette:
+      example: dark
+      selector:
+        select:
+          options:
+          - any
+          - warm
+          - cool
+          - light
+          - dark
+          translation_key: palette
+    palette_only:
+      default: false
+      selector:
+        boolean: {}
+    subjects:
+      selector:
+        select:
+          options:
+          - nature
+          - cityscape
+          - still_life
+          - people
+          translation_key: subject
+          multiple: true
+    matte:
+      selector:
+        select:
+          options:
+          - none
+          - modernthin
+          - modern
+          - modernwide
+          - flexible
+          - shadowbox
+          translation_key: matte
+    matte_color:
+      selector:
+        select:
+          options:
+          - match_white
+          - match_color
+          - polar
+          - neutral
+          - antique
+          - warm
+          - sand
+          - black
+          - seafoam
+          - sage
+          - burgandy
+          - navy
+          - apricot
+          - byzantine
+          - lavender
+          - redorange
+          - skyblue
+          - turquoise
+          translation_key: matte_color
+    config_entry_id:
+      selector:
+        config_entry:
+          integration: frame_of_mind
+candidates:
+  fields:
+    palette:
+      example: dark
+      selector:
+        select:
+          options:
+          - any
+          - warm
+          - cool
+          - light
+          - dark
+          translation_key: palette
+    palette_only:
+      default: false
+      selector:
+        boolean: {}
+    subjects:
+      selector:
+        select:
+          options:
+          - nature
+          - cityscape
+          - still_life
+          - people
+          translation_key: subject
+          multiple: true
     config_entry_id:
       selector:
         config_entry:

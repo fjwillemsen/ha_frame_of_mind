@@ -164,6 +164,9 @@ class Settings:
     selection: Selection = Selection.BROAD
     palette: Palette = Palette.ANY
     subjects: dict[str, bool] = field(default_factory=lambda: dict.fromkeys(SUBJECTS, True))
+    # For one choice from an automation, not stored: only works in the palette, and only these subjects.
+    palette_only: bool = False
+    only_subjects: frozenset[str] | None = None
 
     @classmethod
     def occasion_defaults(cls, country: str | None) -> dict[str, bool]:
@@ -263,6 +266,7 @@ def _permitted(works: Iterable[Work], settings: Settings, excluded: set[str]) ->
     never_weather = {w for w, p in settings.weather.items() if p is Preference.NEVER}
     tiers = SELECTION_TIERS[Selection(settings.selection)]
     hidden_subjects = {s for s, on in settings.subjects.items() if not on}
+    only = settings.only_subjects
     return [
         w
         for w in works
@@ -270,7 +274,7 @@ def _permitted(works: Iterable[Work], settings: Settings, excluded: set[str]) ->
         and not (w.seasons & never_seasons)
         and not (w.weather & never_weather)
         and w.tier in tiers
-        and not (w.subjects & hidden_subjects)
+        and (w.subjects & only if only is not None else not (w.subjects & hidden_subjects))
     ]
 
 
@@ -324,6 +328,10 @@ def candidates(
 
     # 1. Never always wins, and so do the content rules.
     base = _permitted(works, settings, excluded)
+    if settings.palette_only and Palette(settings.palette) is not Palette.ANY:
+        base = [w for w in base if w.id in in_palette]
+        if not base:
+            return None
 
     # 2. On an occasion, its works take over. Their day may relax the content rules.
     today_occasions = {o for o in occasions_on(today, country) if settings.occasions.get(o)}
