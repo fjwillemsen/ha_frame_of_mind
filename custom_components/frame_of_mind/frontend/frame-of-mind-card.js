@@ -226,7 +226,9 @@ class FrameOfMindCard extends HTMLElement {
           img.src = `${src}${src.includes("?") ? "&" : "?"}retry=${tries}`;
         }, 2000 * tries);
       });
-      const matte = this._config.show_matte === false ? null : matteLook(a.matte);
+      // With the TV's matte shown, the card follows the TV, also when it has no matte.
+      const followTv = this._config.show_matte !== false && typeof a.matte === "string";
+      const matte = followTv ? matteLook(a.matte) : null;
       let holder = img;
       if (matte) {
         holder = el("div", `tvmatte ${matte.style}`);
@@ -236,8 +238,8 @@ class FrameOfMindCard extends HTMLElement {
       }
       if (frameStyle) {
         const mat = el("div", "mat");
-        if (matte) {
-          // The TV's matte takes the place of the card's own mat.
+        if (followTv) {
+          // The TV's matte, or its absence, takes the place of the card's own mat.
           mat.style.padding = "0";
           mat.style.background = "none";
         }

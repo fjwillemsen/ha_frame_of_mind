@@ -7,6 +7,7 @@ import contextlib
 import dataclasses
 import datetime as dt
 import logging
+import math
 import os
 from collections.abc import Callable
 from dataclasses import dataclass, field
@@ -44,6 +45,7 @@ from .const import (
     DOMAIN,
     FORECAST_INTERVAL,
     MATTE_COLORS,
+    MATTE_HEX,
     MATTE_STYLES,
     RECENT_COUNT,
     RETRY_INTERVAL,
@@ -91,7 +93,7 @@ class State:
     forgotten: list[str] = field(default_factory=list)  # shown works the repeat window ignores, until shown again
     queued: str | None = None  # chosen by hand to be shown at the next change
     matte_style: str = "none"  # one of MATTE_STYLES
-    matte_color: str = "match"  # one of MATTE_COLORS
+    matte_color: str = "match_white"  # one of MATTE_COLORS
     mattes: dict[str, str] = field(default_factory=dict)  # id -> matte id the TV has for its upload
     favorites: list[str] = field(default_factory=list)  # starred by the user; treated as tier S
     unfavorites: list[str] = field(default_factory=list)  # tier S works the user unstarred; treated as tier A
@@ -131,6 +133,8 @@ class FrameManager:
         stored = await self._store.async_load()
         if stored:
             self.state = State(**{k: v for k, v in stored.items() if k in State.__dataclass_fields__})
+            if self.state.matte_color == "match":  # 0.3.0b1 had one way to match the painting
+                self.state.matte_color = "match_white"
         self._load_settings()
         self.thumbs = await asyncio.to_thread(_list_thumbs, self._cache / "thumbs")
         self._latest_forecast = await self._forecast()
@@ -556,9 +560,11 @@ class FrameManager:
         style = self.state.matte_style if self.state.matte_style in MATTE_STYLES else "none"
         if style == "none":
             return "none"
-        color = self.state.matte_color if self.state.matte_color in MATTE_COLORS else "match"
-        if color == "match":
+        color = self.state.matte_color if self.state.matte_color in MATTE_COLORS else "match_white"
+        if color == "match_white":
             color = matched_matte_color(artwork)
+        elif color == "match_color":
+            color = matched_matte_colour_from_palette(artwork)
         return f"{style}_{color}"
 
     async def async_set_matte(self, *, style: str | None = None, color: str | None = None) -> None:
@@ -776,6 +782,59 @@ def matched_matte_color(artwork: Artwork) -> str:
     if warmth > 0.6:
         return "warm"
     return "neutral"
+
+
+# Colours that are not whites or black, for matching a painting's own colours.
+_COLOURED_MATTES = (
+    "sand",
+    "seafoam",
+    "sage",
+    "burgandy",
+    "navy",
+    "apricot",
+    "byzantine",
+    "lavender",
+    "redorange",
+    "skyblue",
+    "turquoise",
+)
+_MIN_SHARE = 0.08  # a colour must cover this much of the painting to be matched
+_MAX_DISTANCE = 20  # and lie this close to a matte colour (CIE76 ΔE); otherwise a white is chosen
+
+
+def matched_matte_colour_from_palette(artwork: Artwork) -> str:
+    """The coloured matte closest to one of the painting's main colours, or a suitable white if none is close."""
+    dominant = [c for c in (artwork.data.get("colors") or {}).get("dominant", []) if c.get("share", 0) >= _MIN_SHARE]
+    best, best_distance = None, _MAX_DISTANCE
+    for color in dominant:
+        try:
+            painted = _lab(color["hex"])
+        except (KeyError, ValueError):
+            continue
+        for matte in _COLOURED_MATTES:
+            distance = math.dist(painted, _lab(MATTE_HEX[matte]))
+            if distance < best_distance:
+                best, best_distance = matte, distance
+    return best or matched_matte_color(artwork)
+
+
+def _lab(hex_color: str) -> tuple[float, float, float]:
+    """An sRGB hex colour such as ``#a8c3b9`` in CIELAB, under D65."""
+    r, g, b = (int(hex_color[i : i + 2], 16) / 255 for i in (1, 3, 5))
+
+    def linear(c: float) -> float:
+        return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+
+    r, g, b = linear(r), linear(g), linear(b)
+    x = (0.4124 * r + 0.3576 * g + 0.1805 * b) / 0.95047
+    y = 0.2126 * r + 0.7152 * g + 0.0722 * b
+    z = (0.0193 * r + 0.1192 * g + 0.9505 * b) / 1.08883
+
+    def f(v: float) -> float:
+        return v ** (1 / 3) if v > 0.008856 else 7.787 * v + 16 / 116
+
+    fx, fy, fz = f(x), f(y), f(z)
+    return 116 * fy - 16, 500 * (fx - fy), 200 * (fy - fz)
 
 
 def artwork_summary(artwork: Artwork) -> dict[str, Any]:

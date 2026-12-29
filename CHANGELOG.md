@@ -21,6 +21,16 @@ new release.
 - *Never show this artwork* and *Allow hidden works again* ask first, in the
   dialog, the settings card and on the Frame of Mind page, and each says how
   the other undoes or resets it.
+- *Matte colour* has two ways to match the painting: *a white*, as before,
+  picks polar, neutral or warm white by the painting's warmth; *a colour*
+  picks the TV colour closest to one of the painting's own colours, and a
+  white when none is close. A setting saved as *Match the painting* becomes
+  *a white*.
+
+### Fixed
+
+- With the matte set to *None*, the artwork card's Modern and Classical frames
+  no longer show their own mat, so the card looks like the TV.
 
 ## [0.3.0b1] - 2026-12-29
 

@@ -41,10 +41,12 @@ PANEL_URL: Final = "frame-of-mind"  # the Frame of Mind page in the sidebar
 GROUPS = ("occasions", "seasons", "weather")
 
 # Mattes the TV draws around the painting. Only the styles that suit a 16:9 picture: panoramic,
-# triptych, mix and squares are made for other shapes. "match" picks a colour from the painting.
+# triptych, mix and squares are made for other shapes. "match_white" picks a white that suits the
+# painting's warmth, "match_color" the colour closest to one of the painting's own colours.
 MATTE_STYLES: Final = ("none", "modernthin", "modern", "modernwide", "flexible", "shadowbox")
 MATTE_COLORS: Final = (
-    "match",
+    "match_white",
+    "match_color",
     "polar",
     "neutral",
     "antique",
@@ -62,3 +64,23 @@ MATTE_COLORS: Final = (
     "skyblue",
     "turquoise",
 )
+
+# The TV's matte colours as a screen shows them, near enough to compare with a painting's colours.
+MATTE_HEX: Final = {
+    "polar": "#f3f2ed",
+    "neutral": "#d8d3c6",
+    "antique": "#e4d9bf",
+    "warm": "#e8d5b5",
+    "sand": "#ccb795",
+    "black": "#1d1d1d",
+    "seafoam": "#a8c3b9",
+    "sage": "#9dab90",
+    "burgandy": "#6a2430",
+    "navy": "#1f2c4b",
+    "apricot": "#efb388",
+    "byzantine": "#7c3e69",
+    "lavender": "#b6a8cd",
+    "redorange": "#d1532f",
+    "skyblue": "#8db7da",
+    "turquoise": "#3ea2a5",
+}

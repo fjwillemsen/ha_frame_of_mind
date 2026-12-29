@@ -17,7 +17,7 @@ from pytest_homeassistant_custom_component.common import MockConfigEntry
 
 from custom_components.frame_of_mind.catalog import Artwork
 from custom_components.frame_of_mind.const import CONF_CATALOG_URL, CONF_CHANGE_TIME, CONF_TV, CONF_WEATHER, DOMAIN
-from custom_components.frame_of_mind.manager import matched_matte_color
+from custom_components.frame_of_mind.manager import matched_matte_color, matched_matte_colour_from_palette
 
 TV = "media_player.frame"
 WEATHER = "weather.home"
@@ -260,7 +260,7 @@ async def test_matte(hass, catalog, tv, forecast):
     registry = er.async_get(hass)
     style = registry.async_get_entity_id("select", DOMAIN, f"{entry.entry_id}_matte_style")
     color = registry.async_get_entity_id("select", DOMAIN, f"{entry.entry_id}_matte_color")
-    assert hass.states.get(color).state == "match"
+    assert hass.states.get(color).state == "match_white"
     await hass.services.async_call(
         "select", "select_option", {"entity_id": style, "option": "modernthin"}, blocking=True
     )
@@ -289,6 +289,16 @@ async def test_matched_matte_colour():
         return Artwork({"id": "x", "image": {"file": "x.jpg"}, "colors": {"warmth": warmth}})
 
     assert [matched_matte_color(work(w)) for w in (-0.2, 0.45, 0.8)] == ["polar", "neutral", "warm"]
+
+
+async def test_matched_matte_colour_from_palette():
+    def work(*colors):
+        dominant = [{"hex": hex_color, "share": share} for hex_color, share in colors]
+        return Artwork({"id": "x", "image": {"file": "x.jpg"}, "colors": {"dominant": dominant, "warmth": 0.8}})
+
+    assert matched_matte_colour_from_palette(work(("#202020", 0.6), ("#9fad91", 0.3))) == "sage"
+    assert matched_matte_colour_from_palette(work(("#3ea0a4", 0.05), ("#ffffff", 0.9))) == "warm"  # too small; a white
+    assert matched_matte_colour_from_palette(work(("#ff00ff", 1.0))) == "warm"  # nothing close; a white
 
 
 async def test_hot_day_never_shows_skaters(hass, catalog, tv, forecast):

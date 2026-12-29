@@ -103,7 +103,7 @@ class PaletteSelect(FrameOfMindEntity, SelectEntity):
 
 
 class MatteSelect(FrameOfMindEntity, SelectEntity):
-    """The matte the TV draws around the painting: its style, or its colour ("match" follows the painting)."""
+    """The matte the TV draws around the painting: its style, or its colour, which can follow the painting."""
 
     _attr_entity_category = EntityCategory.CONFIG
 

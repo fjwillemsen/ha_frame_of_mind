@@ -316,7 +316,8 @@
       "matte_color": {
         "name": "Matte colour",
         "state": {
-          "match": "Match the painting",
+          "match_white": "Match the painting: a white",
+          "match_color": "Match the painting: a colour",
           "polar": "Polar white",
           "neutral": "Neutral",
           "antique": "Antique",
