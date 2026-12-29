@@ -172,6 +172,16 @@ advance still wins. It returns the chosen work's id, title, artist, colours
 and reason. `frame_of_mind.candidates` returns, without showing anything, what
 the *Candidates* sensor shows for such a narrowed choice.
 
+Each new work fires `frame_of_mind_artwork_changed` with the entry id, the
+work's id, title, artist and colours, the reason, `manual`, the matte and the
+previous work's id, after the state is saved and before the TV gets it. The
+main device offers it as the device trigger *New artwork shown*
+(`device_trigger.py`, an event trigger on that event for the device's entry).
+`frame_of_mind.current` returns `FrameManager.current_details()`: the
+catalogue's details of the work on screen (`artwork_details`, which the
+Artwork sensor's attributes use too), with its picture, favourite, tier,
+matte, date shown, reason and whether the TV is still to get it.
+
 `matte` and `matte_color` on `next` and `show` give that work a matte of its
 own, kept as `matte_override` with the work's id; either one left out comes
 from the settings. It lasts until another work is shown or the *Matte* or

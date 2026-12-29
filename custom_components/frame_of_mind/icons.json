@@ -175,6 +175,9 @@
     },
     "candidates": {
       "service": "mdi:format-list-numbered"
+    },
+    "current": {
+      "service": "mdi:information-outline"
     }
   }
 }

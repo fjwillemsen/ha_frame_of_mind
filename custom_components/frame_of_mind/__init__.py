@@ -68,6 +68,12 @@ async def async_setup(hass: HomeAssistant, config: dict) -> bool:
     async def list_candidates(call: ServiceCall) -> ServiceResponse:
         return manager_for(call).candidate_works(**filters(call))
 
+    async def current(call: ServiceCall) -> ServiceResponse:
+        details = manager_for(call).current_details()
+        if details is None:
+            raise ServiceValidationError("No artwork is on screen yet")
+        return details
+
     async def hide(call: ServiceCall) -> None:
         await manager_for(call).async_hide(call.data["artwork_id"])
 
@@ -77,6 +83,9 @@ async def async_setup(hass: HomeAssistant, config: dict) -> bool:
     hass.services.async_register(DOMAIN, "show", show, schema=SHOW_SCHEMA)
     hass.services.async_register(
         DOMAIN, "next", next_artwork, schema=NEXT_SCHEMA, supports_response=SupportsResponse.OPTIONAL
+    )
+    hass.services.async_register(
+        DOMAIN, "current", current, schema=ENTRY_SCHEMA, supports_response=SupportsResponse.ONLY
     )
     hass.services.async_register(
         DOMAIN, "candidates", list_candidates, schema=CANDIDATES_SCHEMA, supports_response=SupportsResponse.ONLY

@@ -11,7 +11,7 @@ from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from . import FrameOfMindConfigEntry
 from .const import DOMAIN
 from .entity import FrameOfMindEntity
-from .manager import artwork_summary
+from .manager import artwork_details, artwork_summary
 
 MAX_STATE = 255
 
@@ -61,27 +61,14 @@ class ArtworkSensor(FrameOfMindEntity, SensorEntity):
         artwork = self.manager.current
         if artwork is None:
             return attrs
-        attrs["matte"] = self.manager.matte_id(artwork)  # the dashboard card draws the same matte
-        data = artwork.data
-        collection = data.get("collection") or {}
-        rights = data.get("rights") or {}
+        details = artwork_details(artwork, self.hass.config.language)
         attrs.update(
             {
-                "artwork_id": artwork.id,
+                "matte": self.manager.matte_id(artwork),  # the dashboard card draws the same matte
+                "artwork_id": details.pop("id"),
                 "favorite": self.manager.is_favorite(artwork.id),
                 "tier": self.manager.tier(artwork.id),
-                "title": artwork.title,
-                "artist": artwork.artist,
-                "artist_life": _life(data["artist"]),
-                "date": data.get("date", {}).get("display"),
-                "medium": data.get("medium"),
-                "collection": collection.get("institution"),
-                "collection_url": collection.get("url"),
-                "credit": rights.get("credit"),
-                "description": artwork.description(self.hass.config.language),
-                "colors": [c["hex"] for c in (data.get("colors") or {}).get("dominant", [])],
-                "seasons": data.get("tags", {}).get("seasons", []),
-                "weather": data.get("tags", {}).get("weather", []),
+                **details,
             }
         )
         return attrs

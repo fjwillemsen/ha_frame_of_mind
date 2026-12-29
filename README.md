@@ -199,6 +199,28 @@ When automations choose the works, turn *Daily change* off so it does not
 change the painting in between; the actions keep working. A work chosen with
 *Show next* or tapped in *up next* is still the one `next` shows.
 
+To act when a new work appears, use the *New artwork shown* trigger of the
+Frame of Mind device in the automation editor, or the
+`frame_of_mind_artwork_changed` event, which carries the work's `id`,
+`title`, `artist`, `colors`, `matte`, `reason` and `previous_id`, and whether
+it was chosen by hand (`manual`). Both fire for every new work: the daily
+change, *Next artwork*, a work picked by hand and the actions.
+
+```yaml
+triggers:
+  - trigger: event
+    event_type: frame_of_mind_artwork_changed
+actions:
+  - action: notify.notify
+    data:
+      message: "Now showing {{ trigger.event.data.title }} by {{ trigger.event.data.artist }}"
+```
+
+`frame_of_mind.current` returns everything about the work on screen: title,
+artist, date, medium, collection, description, colours with their warmth and
+lightness, seasons, weather, subjects, matte, and why and when it was shown.
+The same is in the Artwork sensor's attributes.
+
 `frame_of_mind.candidates` takes the same `palette`, `palette_only` and
 `subjects` and returns the works such a choice would be drawn from, with each
 one's chance, without showing anything. `frame_of_mind.show` shows a work of

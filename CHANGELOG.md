@@ -30,6 +30,13 @@ new release.
 - A `frame_of_mind.candidates` action that returns the works such a choice
   would be drawn from, with their chances.
 - `frame_of_mind.show` takes `matte` and `matte_color` for that work.
+- A *New artwork shown* device trigger, and a `frame_of_mind_artwork_changed`
+  event, for every new work, with its title, artist, colours, matte and why it
+  was chosen.
+- A `frame_of_mind.current` action that returns everything about the work on
+  screen.
+- The Artwork sensor's attributes also hold the work's warmth, brightness,
+  key and subjects.
 - An *Automations* section in the README, with an example that shows a work
   with a matte in the morning and a dark one without in the evening.
 - *Matte colour* has two ways to match the painting: *a white*, as before,

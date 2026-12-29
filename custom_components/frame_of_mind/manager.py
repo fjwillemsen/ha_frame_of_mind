@@ -43,6 +43,7 @@ from .const import (
     DEFAULT_HOT,
     DEFAULT_REPEAT_DAYS,
     DOMAIN,
+    EVENT_ARTWORK_CHANGED,
     FORECAST_INTERVAL,
     MATTE_COLORS,
     MATTE_HEX,
@@ -472,6 +473,23 @@ class FrameManager:
         await self.async_show(choice.id, manual=False, reason=choice.reason, matte=matte, matte_color=matte_color)
         return {**artwork_summary(self.works[choice.id]), "reason": choice.reason}
 
+    def current_details(self) -> dict[str, Any] | None:
+        """The work on screen, with everything the catalogue says about it and how it came to be shown."""
+        artwork = self.current
+        if artwork is None:
+            return None
+        return {
+            **artwork_details(artwork, self.hass.config.language),
+            "picture": f"/local/{DOMAIN}/{artwork.file}",
+            "favorite": self.is_favorite(artwork.id),
+            "tier": self.tier(artwork.id),
+            "matte": self.matte_id(artwork),
+            "shown_on": self.state.shown_on,
+            "reason": self.state.reason,
+            "manual": self.state.manual,
+            "waiting_for_tv": self.state.pending,
+        }
+
     def candidate_works(
         self, *, palette: str | None = None, palette_only: bool = False, subjects: list[str] | None = None
     ) -> dict[str, Any]:
@@ -579,6 +597,7 @@ class FrameManager:
         # Have the image here before the sensors point the dashboard at it.
         await self._ensure_image(artwork)
         today = dt_util.now().date().isoformat()
+        previous = self.state.current
         self.state.current = artwork_id
         self.state.shown_on = today
         self.state.manual = manual
@@ -591,6 +610,17 @@ class FrameManager:
         if self.state.queued == artwork_id:
             self.state.queued = None
         await self._save()
+        self.hass.bus.async_fire(
+            EVENT_ARTWORK_CHANGED,
+            {
+                "config_entry_id": self.entry.entry_id,
+                **artwork_summary(artwork),
+                "reason": self.state.reason,
+                "manual": manual,
+                "matte": self.matte_id(artwork),
+                "previous_id": previous,
+            },
+        )
         await self._push()
 
     async def async_forget_recent(self) -> None:
@@ -945,6 +975,35 @@ def _lab(hex_color: str) -> tuple[float, float, float]:
 
     fx, fy, fz = f(x), f(y), f(z)
     return 116 * fy - 16, 500 * (fx - fy), 200 * (fy - fz)
+
+
+def artwork_details(artwork: Artwork, language: str) -> dict[str, Any]:
+    """Everything the catalogue says about a work that automations and the Artwork sensor share."""
+    data = artwork.data
+    collection = data.get("collection") or {}
+    rights = data.get("rights") or {}
+    colors = data.get("colors") or {}
+    artist = data.get("artist") or {}
+    born, died = artist.get("born"), artist.get("died")
+    return {
+        "id": artwork.id,
+        "title": artwork.title,
+        "artist": artwork.artist,
+        "artist_life": f"{born}–{died}" if born and died else None,
+        "date": (data.get("date") or {}).get("display"),
+        "medium": data.get("medium"),
+        "collection": collection.get("institution"),
+        "collection_url": collection.get("url"),
+        "credit": rights.get("credit"),
+        "description": artwork.description(language),
+        "colors": [c["hex"] for c in colors.get("dominant", [])],
+        "warmth": colors.get("warmth"),  # -1 cool to 1 warm
+        "brightness": colors.get("brightness"),  # 0 dark to 1 light
+        "key": colors.get("key"),  # perceived lightness, 0 dark to 1 light
+        "seasons": (data.get("tags") or {}).get("seasons", []),
+        "weather": (data.get("tags") or {}).get("weather", []),
+        "subjects": (data.get("tags") or {}).get("subjects", []),
+    }
 
 
 def artwork_summary(artwork: Artwork) -> dict[str, Any]:

@@ -9,12 +9,19 @@ import shutil
 from pathlib import Path
 
 import pytest
+from homeassistant.components.device_automation import DeviceAutomationType
 from homeassistant.core import HomeAssistant, ServiceCall, SupportsResponse
 from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
+from homeassistant.setup import async_setup_component
 from PIL import Image
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant_custom_component.common import (
+    MockConfigEntry,
+    async_capture_events,
+    async_get_device_automations,
+    async_mock_service,
+)
 
 from custom_components.frame_of_mind.catalog import Artwork
 from custom_components.frame_of_mind.const import CONF_CATALOG_URL, CONF_CHANGE_TIME, CONF_TV, CONF_WEATHER, DOMAIN
@@ -680,3 +687,50 @@ async def test_next_action_with_nothing_to_choose(hass, catalog, tv, forecast):
         await hass.services.async_call(
             DOMAIN, "next", {"subjects": ["people"], "palette": "dark", "palette_only": True}, blocking=True
         )
+
+
+async def test_current_action_and_event(hass, catalog, tv, forecast):
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    details = await hass.services.async_call(DOMAIN, "current", {}, blocking=True, return_response=True)
+    assert details["id"] == manager.state.current
+    assert details["title"] and details["artist"] and details["matte"] == "none"
+    assert details["picture"].startswith("/local/frame_of_mind/")
+
+    events = async_capture_events(hass, "frame_of_mind_artwork_changed")
+    previous = manager.state.current
+    await hass.services.async_call(DOMAIN, "next", {"matte": "modern"}, blocking=True)
+    await hass.async_block_till_done()
+    assert len(events) == 1
+    data = events[0].data
+    assert data["config_entry_id"] == entry.entry_id
+    assert data["id"] == manager.state.current
+    assert data["previous_id"] == previous
+    assert data["manual"] is False
+    assert data["matte"].startswith("modern_")
+
+
+async def test_device_trigger(hass, catalog, tv, forecast):
+    entry = await setup(hass, catalog)
+    device = dr.async_get(hass).async_get_device(identifiers={(DOMAIN, entry.entry_id)})
+    triggers = await async_get_device_automations(hass, DeviceAutomationType.TRIGGER, device.id)
+    assert [t["type"] for t in triggers if t["domain"] == DOMAIN] == ["artwork_changed"]
+    group = dr.async_get(hass).async_get_device(identifiers={(DOMAIN, f"{entry.entry_id}_weather")})
+    group_triggers = await async_get_device_automations(hass, DeviceAutomationType.TRIGGER, group.id)
+    assert not [t for t in group_triggers if t["domain"] == DOMAIN]  # only the main device
+
+    calls = async_mock_service(hass, "test", "automation")
+    assert await async_setup_component(
+        hass,
+        "automation",
+        {
+            "automation": {
+                "triggers": {"trigger": "device", "domain": DOMAIN, "device_id": device.id, "type": "artwork_changed"},
+                "actions": {"action": "test.automation", "data": {"title": "{{ trigger.event.data.title }}"}},
+            }
+        },
+    )
+    await entry.runtime_data.async_next()
+    await hass.async_block_till_done()
+    assert len(calls) == 1
+    assert calls[0].data["title"] == entry.runtime_data.current.title

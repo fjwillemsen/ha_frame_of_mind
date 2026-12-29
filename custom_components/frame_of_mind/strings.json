@@ -497,6 +497,16 @@
           "description": "Which TV, if you have more than one."
         }
       }
+    },
+    "current": {
+      "name": "Current artwork",
+      "description": "Return the work on screen: its title, artist, date, description, colours, matte and why it was shown.",
+      "fields": {
+        "config_entry_id": {
+          "name": "Frame of Mind entry",
+          "description": "Which TV, if you have more than one."
+        }
+      }
     }
   },
   "issues": {
@@ -554,6 +564,11 @@
         "still_life": "Still lifes",
         "people": "People in the foreground"
       }
+    }
+  },
+  "device_automation": {
+    "trigger_type": {
+      "artwork_changed": "New artwork shown"
     }
   }
 }

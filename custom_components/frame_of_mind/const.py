@@ -84,3 +84,6 @@ MATTE_HEX: Final = {
     "skyblue": "#8db7da",
     "turquoise": "#3ea2a5",
 }
+
+# Fired each time a new work is shown, for automations; device triggers listen to it too.
+EVENT_ARTWORK_CHANGED: Final = "frame_of_mind_artwork_changed"
