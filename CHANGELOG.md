@@ -10,6 +10,28 @@ new release.
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-29
+
+The first stable release with mattes, whole paintings and actions for
+automations. It holds everything from 0.3.0b1 to 0.3.0b6, listed below in
+full; in short:
+
+- *Matte* and *Matte colour* settings: the TV draws one of its mattes around
+  the painting, in one of its 16 colours or a white or colour matched to the
+  painting, and the artwork card shows the same matte.
+- *Whole painting (Flexible or Shadowbox matte)*: with those mattes, the TV
+  shows the whole painting instead of the 16:9 crop, for paintings no wider
+  than the screen.
+- Actions for automations: `frame_of_mind.next`, `candidates`, `current` and
+  `unhide`, `matte` and `matte_color` on `show`, and a *New artwork shown*
+  device trigger and `frame_of_mind_artwork_changed` event.
+- *Never show* in the dialog for *up next* and *recently shown*, an *Allow
+  hidden works again* button, and a *Daily change at* setting.
+
+### Changed
+
+- New README screenshots.
+
 ## [0.3.0b6] - 2026-12-29
 
 ### Changed
@@ -249,7 +271,8 @@ behaviour may still change between 0.x versions.
 - Catalogue of 145 works with sources, licences, colours and descriptions.
 - Icon and logo for Home Assistant and the Marketplace.
 
-[Unreleased]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.0b6...HEAD
+[Unreleased]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.2.2...v0.3.0
 [0.3.0b6]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.0b5...v0.3.0b6
 [0.3.0b5]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.0b4...v0.3.0b5
 [0.3.0b4]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.0b3...v0.3.0b4
