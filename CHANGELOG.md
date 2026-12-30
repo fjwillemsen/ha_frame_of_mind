@@ -10,6 +10,8 @@ new release.
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-31
+
 ### Added
 
 - Frame of Mind works without a Frame TV: leave the TV empty during setup, and
@@ -313,7 +315,8 @@ behaviour may still change between 0.x versions.
 - Catalogue of 145 works with sources, licences, colours and descriptions.
 - Icon and logo for Home Assistant and the Marketplace.
 
-[Unreleased]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.1...HEAD
+[Unreleased]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.1...v0.4.0
 [0.3.1]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.2.2...v0.3.0
 [0.3.0b6]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.0b5...v0.3.0b6
