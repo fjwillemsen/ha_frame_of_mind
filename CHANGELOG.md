@@ -18,6 +18,14 @@ new release.
   outside `/config/www/frame_of_mind/`. Images and small copies must also be
   JPEGs before they are saved. Reported by a user.
 
+### Fixed
+
+- *Up next* now shows what the next daily change will choose from, with that
+  day's occasion, season and forecast. After the day's change it looks ahead
+  to tomorrow, so the evening before New Year's Eve it shows the New Year's
+  Eve works, says *Tomorrow*, and names the occasion as the settings do. The
+  Candidates sensor has a `day` attribute with that date.
+
 ### Changed
 
 - On an occasion, the season now narrows its works too, so a snowy Christmas

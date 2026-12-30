@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import datetime as dt
 import hashlib
 import io
 import json
@@ -859,3 +860,36 @@ async def test_whole_painting_not_published(hass, catalog, tv, forecast, monkeyp
     await hass.async_block_till_done()
     assert manager.shows_whole(manager.current)
     assert manager.state.on_tv == "monet-harbour@whole"
+
+
+async def test_up_next_is_for_the_day_of_the_next_change(hass, catalog, tv, forecast, freezer):
+    """After today's change, up next is tomorrow's choice: on New Year's Eve, its works."""
+    data = json.loads((catalog / "catalog.json").read_text())
+    fireworks = {
+        **data["works"][1],
+        "id": "fireworks",
+        "tags": {"seasons": [], "weather": [], "occasions": ["new_years_eve"]},
+    }
+    data["works"].append(fireworks)
+    (catalog / "catalog.json").write_text(json.dumps(data))
+    await hass.config.async_set_time_zone("Europe/Amsterdam")
+    freezer.move_to("2026-12-30 12:00:00+01:00")  # after the 07:00 change
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    manager.settings.occasions["new_years_eve"] = True
+    manager._notify()
+    registry = er.async_get(hass)
+    candidates = hass.states.get(registry.async_get_entity_id("sensor", DOMAIN, f"{entry.entry_id}_candidates"))
+    assert candidates.attributes["day"] == "2026-12-31"
+    assert candidates.attributes["rules"] == "new_years_eve"
+    assert [w["id"] for w in candidates.attributes["works"]] == ["fireworks"]
+
+    # Before the change, up next is today's choice, and New Year's Eve is still to come.
+    freezer.move_to("2026-12-31 06:00:00+01:00")
+    manager._notify()
+    assert manager.pool_day == dt.date(2026, 12, 31)
+    freezer.move_to("2026-12-30 06:00:00+01:00")
+    manager.state.shown_on = "2026-12-29"
+    manager._notify()
+    assert manager.pool_day == dt.date(2026, 12, 30)
+    assert "fireworks" not in {w.id for w in manager.pool.works}

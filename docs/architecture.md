@@ -135,7 +135,7 @@ evening) is mapped as follows:
 | Dashboard card *Frame of Mind* | `custom:frame-of-mind-card`, served from `frontend/` and loaded in every dashboard by the integration. Shows the Artwork sensor's picture and attributes as a museum-style label. |
 | Sidebar page *Frame of Mind* | `frame-of-mind-panel`, in the same file as the cards and registered with `panel_custom` as the integration's own page, so Settings → Devices & services links to it. It shows the four cards for each Frame of Mind entry, with Home Assistant's tile cards for *Next artwork* and *Never show this* below the painting, and the *Artwork* select below the recently shown works. The settings card needs Home Assistant's card helpers, which the page loads itself when no dashboard has been opened yet. |
 | Dashboard cards *recently shown*, *up next*, *settings* | `custom:frame-of-mind-recent-card` reads the Artwork sensor's `recent` attribute (the last 12 works shown, newest first, with the day each was last shown and whether it is a favourite); its stars call `frame_of_mind.favorite` and `unfavorite` with the sensor's `config_entry_id`. `custom:frame-of-mind-up-next-card` reads the Candidates sensor of the same entry. `custom:frame-of-mind-settings-card` finds the entry's settings on its main device and the devices linked to it, and shows them in a standard entities card under General, Occasions, Seasons and Weather. The integration fetches the catalogue's small copies of the recent works and of every work the next change could choose into `/config/www/frame_of_mind/thumbs/`, keeping up to 400. For a work the catalogue has no small copy of, it makes one from the full image once that work is shown. |
-| Sensor *Candidates* | How many works the next change would be drawn from. The `works` attribute lists each with its title, artist and chance in percent (most likely first); `rules` says which rules shaped the pool; `everyday_works` is how many works the settings allow on ordinary days, whatever the season, weather or history. It uses the same rules as the change itself, and is updated when settings or the catalogue change, after each change, and hourly with the forecast. The list is not stored in the recorder. |
+| Sensor *Candidates* | How many works the next change would be drawn from. That is the next daily change: today's until it has happened, then tomorrow's, with that day's occasion, season and forecast (today's forecast when the weather entity has none for that day); with *Daily change* off, a choice now. The `day` attribute is that day. The `works` attribute lists each with its title, artist and chance in percent (most likely first); `rules` says which rules shaped the pool; `everyday_works` is how many works the settings allow on ordinary days, whatever the season, weather or history. It uses the same rules as the change itself, and is updated when settings or the catalogue change, after each change, and hourly with the forecast. The list is not stored in the recorder. |
 | Button *Next artwork* | Choose another work now, by the same rules. |
 | Button *Never show this artwork* | Leave the work on screen out from now on, and move on. |
 | Button *Allow recently shown works again* | Let the works shown lately be chosen again without waiting for *Do not repeat within*. They stay in the recently shown list; the work on screen is not chosen again at once, and a work counts as recent again once it is shown again. |
@@ -173,8 +173,10 @@ subjects, whatever the subject switches say (`Settings.only_subjects`). A
 narrowed copy of the settings goes to `choose`; nothing of it is stored. When
 nothing is left, the action fails and the painting stays. A work chosen in
 advance still wins. It returns the chosen work's id, title, artist, colours
-and reason. `frame_of_mind.candidates` returns, without showing anything, what
-the *Candidates* sensor shows for such a narrowed choice.
+and reason. `frame_of_mind.candidates` returns, without showing anything, the
+works `frame_of_mind.next` would choose from now, with the same narrowing. It
+can differ from the *Candidates* sensor, which looks ahead to the next daily
+change.
 
 Each new work fires `frame_of_mind_artwork_changed` with the entry id, the
 work's id, title, artist and colours, the reason, `manual`, the matte and the

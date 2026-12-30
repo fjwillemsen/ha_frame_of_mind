@@ -142,8 +142,10 @@ class CandidatesSensor(FrameOfMindEntity, SensorEntity):
                     "picture": self.manager.thumbnail_url(work_id),
                 }
             )
+        day = self.manager.pool_day
         return {
             "rules": "; ".join(pool.reasons) or "any",
+            "day": day.isoformat() if day else None,
             "everyday_works": self.manager.everyday_count,
             "works": works,
         }

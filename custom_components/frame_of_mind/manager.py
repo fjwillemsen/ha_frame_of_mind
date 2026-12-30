@@ -127,8 +127,10 @@ class FrameManager:
         self.works: dict[str, Artwork] = {}
         self.last_error: str | None = None
         self.pool: Pool | None = None  # what the next choice would be drawn from
+        self.pool_day: dt.date | None = None  # the day of that choice: the next daily change
         self.everyday_count: int | None = None  # works the settings allow on ordinary days
         self._latest_forecast: frozenset[str] = frozenset()
+        self._forecast_by_day: dict[dt.date, frozenset[str]] = {}  # the weather types of each forecast day
         self.thumbs: set[str] = set()  # ids of works with a small copy for the dashboard cards
         self._thumb_task: asyncio.Task | None = None
         self._thumb_failed: set[str] = set()  # not fetched since the catalogue was loaded; the cards show colours
@@ -212,6 +214,18 @@ class FrameManager:
         change_today = now.replace(hour=at.hour, minute=at.minute, second=at.second, microsecond=0)
         last = dt.date.fromisoformat(self.state.shown_on) if self.state.shown_on else None
         return self.state.current is None or (now >= change_today and last != now.date())
+
+    def next_change_day(self) -> dt.date:
+        """The day of the next daily change: today until it has happened, then tomorrow.
+
+        With *Daily change* off, the next work is the one *Next artwork* shows, today.
+        """
+        now = dt_util.now()
+        if not self.state.rotation or self._change_due():
+            return now.date()
+        at = self.change_time
+        change_today = now.replace(hour=at.hour, minute=at.minute, second=at.second, microsecond=0)
+        return now.date() if now < change_today else now.date() + dt.timedelta(days=1)
 
     # ----- listeners --------------------------------------------------------
 
@@ -336,6 +350,8 @@ class FrameManager:
     # ----- choosing -----------------------------------------------------------
 
     async def _forecast(self) -> frozenset[str]:
+        """Today's weather types; the other forecast days are kept in ``_forecast_by_day``."""
+        self._forecast_by_day = {}
         entity_id = self._option(CONF_WEATHER)
         if not entity_id or not self.settings.weather_mode:
             return frozenset()
@@ -354,25 +370,23 @@ class FrameManager:
         days = (response or {}).get(entity_id, {}).get("forecast") or []
         if not days:
             return frozenset()
-        today = dt_util.now().date()
-        day = next(
-            (
-                d
-                for d in days
-                if dt_util.parse_datetime(d.get("datetime", ""))
-                and dt_util.as_local(dt_util.parse_datetime(d["datetime"])).date() == today
-            ),
-            days[0],
-        )
         state = self.hass.states.get(entity_id)
         attrs = state.attributes if state else {}
-        return weather_types(
-            day,
-            temperature_unit=attrs.get("temperature_unit"),
-            wind_speed_unit=attrs.get("wind_speed_unit"),
-            freezing_c=float(self._option(CONF_FREEZING, DEFAULT_FREEZING)),
-            hot_c=float(self._option(CONF_HOT, DEFAULT_HOT)),
-        )
+
+        def types(day: dict[str, Any]) -> frozenset[str]:
+            return weather_types(
+                day,
+                temperature_unit=attrs.get("temperature_unit"),
+                wind_speed_unit=attrs.get("wind_speed_unit"),
+                freezing_c=float(self._option(CONF_FREEZING, DEFAULT_FREEZING)),
+                hot_c=float(self._option(CONF_HOT, DEFAULT_HOT)),
+            )
+
+        for day in days:
+            when = dt_util.parse_datetime(day.get("datetime", ""))
+            if when:
+                self._forecast_by_day.setdefault(dt_util.as_local(when).date(), types(day))
+        return self._forecast_by_day.get(dt_util.now().date()) or types(days[0])
 
     def is_favorite(self, artwork_id: str | None) -> bool:
         """A work is a favourite when the user starred it, or when it is tier S and not unstarred."""
@@ -396,9 +410,11 @@ class FrameManager:
         tier = self.tier(artwork.id)
         return work if tier == work.tier else dataclasses.replace(work, tier=tier)
 
-    def _rules(self, forecast: frozenset[str], settings: Settings | None = None) -> dict[str, Any]:
-        """The arguments the selection rules need, as things stand now."""
-        today = dt_util.now().date()
+    def _rules(
+        self, forecast: frozenset[str], settings: Settings | None = None, day: dt.date | None = None
+    ) -> dict[str, Any]:
+        """The arguments the selection rules need, as things stand now, or for a choice on ``day``."""
+        today = day or dt_util.now().date()
         exclude = set(self.state.hidden)
         if self.state.current:
             exclude.add(self.state.current)
@@ -420,7 +436,11 @@ class FrameManager:
         if not self.works:
             self.pool = None
             return
-        rules = self._rules(self._latest_forecast)
+        # Up next is what the next daily change would choose from: its day's occasion, season and forecast.
+        day = self.next_change_day()
+        self.pool_day = day
+        forecast = self._forecast_by_day.get(day, self._latest_forecast)  # without that day's forecast, today's
+        rules = self._rules(forecast, day=day)
         self.pool = candidates(**rules)
         self.everyday_count = everyday_count(rules["works"], self.settings, self.state.hidden)
         issue_id = f"few_works_{self.entry.entry_id}"

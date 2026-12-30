@@ -756,7 +756,9 @@ class FrameOfMindUpNextCard extends ListCard {
     const state = this._hass.states[this._candidates()];
     const works = state?.attributes.works ?? [];
     const total = Number(state?.state);
-    const note = Number.isFinite(total) && total ? `from ${total} ${total === 1 ? "work" : "works"}` : undefined;
+    const from = Number.isFinite(total) && total ? `from ${total} ${total === 1 ? "work" : "works"}` : undefined;
+    const when = dayLabel(state?.attributes.day);
+    const note = from && when ? `${when}, ${from}` : from;
     card.append(header(this._config.title ?? "Up next", note));
     if (!works.length) {
       card.append(el("div", "empty", state ? "No works fit the settings for the next change." : "Choose the Frame of Mind artwork sensor."));
@@ -803,9 +805,31 @@ class FrameOfMindUpNextCard extends ListCard {
       card.append(toggle);
     }
     if (this._config.show_rules && state.attributes.rules && state.attributes.rules !== "any") {
-      card.append(el("div", "rules", `Shaped by: ${state.attributes.rules}`));
+      const rules = state.attributes.rules.split("; ").map((rule) => RULE_LABEL[rule] ?? rule);
+      card.append(el("div", "rules", `Shaped by: ${rules.join(", ")}`));
     }
   }
+}
+
+/* The rules that shaped up next, as the settings name them. */
+const RULE_LABEL = {
+  christmas: "Christmas",
+  new_years_eve: "New Year's Eve",
+  easter: "Easter",
+  kings_day: "King's Day",
+  independence_day: "Fourth of July",
+  bastille_day: "Bastille Day",
+  armistice_day: "Armistice Day",
+  ww2_remembrance: "WWII remembrance",
+};
+
+/* "Tomorrow" when up next is for tomorrow's change; nothing for today's. */
+function dayLabel(iso) {
+  if (!iso) return undefined;
+  const local = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const tomorrow = new Date();
+  tomorrow.setDate(tomorrow.getDate() + 1);
+  return iso === local(tomorrow) ? "Tomorrow" : undefined;
 }
 
 /* ----- settings --------------------------------------------------------------------------- */
