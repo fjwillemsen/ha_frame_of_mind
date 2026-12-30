@@ -16,7 +16,10 @@ new release.
 
 - Frame of Mind works without a Frame TV: leave the TV empty during setup, and
   it chooses, caches and publishes each work for other screens, such as a wall
-  tablet's screensaver, without uploading anything.
+  tablet's screensaver, without uploading anything. Setup asks to be sure, and
+  explains that a Frame only appears once SamsungTV Smart is set up.
+- The TV can be added, changed or removed in the integration's options. A new
+  TV gets the work on screen; the uploads on the old one are left alone.
 - `/local/frame_of_mind/current/painting.jpg` always holds the painting on
   screen, at a fixed address for kiosks and other screens.
 - A *Beyond the Frame* section in the README, on using the daily choice

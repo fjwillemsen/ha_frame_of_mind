@@ -10,6 +10,7 @@ import logging
 import math
 import os
 import shutil
+import tempfile
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -94,6 +95,7 @@ class State:
     rotation: bool = True
     pending: bool = False  # a change is waiting for the TV to come on
     history: dict[str, str] = field(default_factory=dict)  # id -> ISO date last shown
+    tv: str | None = None  # the TV the uploads below are on
     uploads: dict[str, str] = field(default_factory=dict)  # key -> TV content id, oldest first
     delete_tries: dict[str, int] = field(default_factory=dict)  # key -> failed deletes of an old upload
     hidden: list[str] = field(default_factory=list)
@@ -155,6 +157,7 @@ class FrameManager:
             if self.state.on_tv is None and self.state.current in self.state.uploads:  # from before 0.3.0b5
                 self.state.on_tv = self.state.current
         self._load_settings()
+        self._follow_tv()
         self.thumbs = await asyncio.to_thread(_list_thumbs, self._cache / "thumbs")
         self._latest_forecast = await self._forecast()
         await self.async_refresh_catalog()
@@ -176,6 +179,8 @@ class FrameManager:
         # Catch up on a change missed while Home Assistant was down.
         if self.state.rotation and self._change_due():
             self.entry.async_create_task(self.hass, self.async_next(), f"{DOMAIN} catch-up")
+        elif self.state.pending:  # waiting for the TV, or a new TV in the options
+            self.entry.async_create_task(self.hass, self._push(), f"{DOMAIN} pending")
 
     async def async_unload(self) -> None:
         for unsubscribe in self._unsubscribe:
@@ -184,6 +189,24 @@ class FrameManager:
         if self._unsubscribe_change is not None:
             self._unsubscribe_change()
             self._unsubscribe_change = None
+
+    def _follow_tv(self) -> None:
+        """After the TV was changed in the options, forget the uploads on the old one and show the work on the new one.
+
+        The content ids belong to the old TV: on another TV the same id can be someone's own art.
+        """
+        tv = self._option(CONF_TV) or None
+        if self.state.tv is None and self.state.uploads and tv:  # from before 0.4.0: the uploads are on this TV
+            self.state.tv = tv
+        if tv == self.state.tv:
+            return
+        self.state.tv = tv
+        self.state.uploads.clear()
+        self.state.mattes.clear()
+        self.state.delete_tries.clear()
+        self.state.on_tv = None
+        if self.state.current:
+            self.state.pending = True  # shown on the new TV as soon as it answers
 
     @property
     def has_tv(self) -> bool:
@@ -1221,9 +1244,15 @@ def _prune_thumbs(folder: Path, keep: int) -> set[str]:
 def _copy(source: Path, target: Path) -> None:
     """Copy a file, replacing ``target`` at once, so a reader never sees half of it."""
     target.parent.mkdir(parents=True, exist_ok=True)
-    partial = target.with_suffix(".part")
-    shutil.copyfile(source, partial)
-    partial.replace(target)
+    # A name of its own, as two copies can run at once (the image fetched at start-up and a change).
+    handle, name = tempfile.mkstemp(dir=target.parent, prefix=f".{target.stem}-", suffix=".part")
+    os.close(handle)
+    partial = Path(name)
+    try:
+        shutil.copyfile(source, partial)
+        partial.replace(target)
+    finally:
+        partial.unlink(missing_ok=True)
 
 
 def _prune_cache(folder: Path, keep: int, current: str | None) -> None:

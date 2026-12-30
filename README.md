@@ -83,7 +83,8 @@ Samsung The Frame TV every day, chosen to suit the season and the weather.
    **Settings → Devices & services → Add integration → Frame of Mind**.
 3. Choose your Frame TV, a weather entity with a daily forecast and the time
    of the daily change. The catalogue address is filled in for you. Leave the
-   TV empty to use Frame of Mind without one.
+   TV empty to use Frame of Mind without one; setup asks to be sure. You can
+   add, change or remove the TV later in the integration's options.
 
 To get a notification with each new work, import the blueprint:
 

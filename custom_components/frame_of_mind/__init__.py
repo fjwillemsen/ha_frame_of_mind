@@ -13,7 +13,7 @@ from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers import issue_registry as ir
 
 from .catalog import CatalogError
-from .const import CARD_URL, DOMAIN, MATTE_COLORS, MATTE_STYLES, PANEL_URL
+from .const import CARD_URL, CONF_TV, DOMAIN, MATTE_COLORS, MATTE_STYLES, PANEL_URL
 from .entity import async_create_devices
 from .manager import FrameManager
 from .selection import SUBJECTS, Palette
@@ -144,6 +144,11 @@ async def _register_card(hass: HomeAssistant) -> None:
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: FrameOfMindConfigEntry) -> bool:
+    # One entry per TV: the entry is known by its TV, also after a change in the options, or by nothing
+    # without one. Before the update listener is added, so this needs no reload.
+    tv = entry.options.get(CONF_TV, entry.data.get(CONF_TV)) or None
+    if entry.unique_id != tv:
+        hass.config_entries.async_update_entry(entry, unique_id=tv)
     manager = FrameManager(hass, entry)
     try:
         await manager.async_setup()

@@ -965,9 +965,56 @@ async def test_with_a_tv_the_work_on_screen_is_published_too(hass, catalog, tv, 
 
 
 async def test_setup_without_a_tv(hass, catalog):
+    """An empty TV asks first: back to the form with the answers kept, or on without a TV."""
+    answers = {CONF_CATALOG_URL: str(catalog), CONF_CHANGE_TIME: "07:00:00"}
     result = await hass.config_entries.flow.async_init(DOMAIN, context={"source": "user"})
-    result = await hass.config_entries.flow.async_configure(
-        result["flow_id"], {CONF_CATALOG_URL: str(catalog), CONF_CHANGE_TIME: "07:00:00"}
-    )
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], answers)
+    assert result["type"] == "menu"
+    assert result["menu_options"] == ["user", "without_tv"]
+
+    back = await hass.config_entries.flow.async_configure(result["flow_id"], {"next_step_id": "user"})
+    assert back["type"] == "form"
+    assert back["step_id"] == "user"
+    result = await hass.config_entries.flow.async_configure(back["flow_id"], answers)
+    result = await hass.config_entries.flow.async_configure(result["flow_id"], {"next_step_id": "without_tv"})
     assert result["type"] == "create_entry"
     assert CONF_TV not in result["data"]
+
+
+async def test_the_tv_can_be_changed_in_the_options(hass, catalog, tv, forecast):
+    """A new TV gets the work on screen; the uploads on the old one are forgotten, never deleted on the new one."""
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    await manager.async_show("monet-harbour")
+    old_uploads = set(manager.state.uploads.values())
+    assert old_uploads
+
+    other = "media_player.other_frame"
+    hass.states.async_set(other, "on")
+    options = {
+        CONF_TV: other,
+        CONF_CATALOG_URL: str(catalog),
+        CONF_CHANGE_TIME: "07:00:00",
+        "freezing_threshold": 0,
+        "hot_threshold": 25,
+    }
+    result = await hass.config_entries.options.async_init(entry.entry_id)
+    result = await hass.config_entries.options.async_configure(result["flow_id"], options)
+    assert result["type"] == "create_entry"
+    await hass.async_block_till_done()
+    assert entry.unique_id == other
+    manager = entry.runtime_data
+    assert manager.state.tv == other
+    assert not set(manager.state.uploads.values()) & old_uploads
+    assert manager.state.current == "monet-harbour"
+    assert not manager.state.pending  # shown on the new TV
+    assert tv[-1].service == "art_upload" and tv[-1].data["entity_id"] == other
+    assert not [c for c in tv if c.service == "art_delete" and c.data.get("content_id") in old_uploads]
+
+    # Emptying the field removes the TV, instead of falling back to the one chosen at setup.
+    del options[CONF_TV]
+    result = await hass.config_entries.options.async_init(entry.entry_id)
+    result = await hass.config_entries.options.async_configure(result["flow_id"], options)
+    await hass.async_block_till_done()
+    assert not entry.runtime_data.has_tv
+    assert entry.unique_id is None

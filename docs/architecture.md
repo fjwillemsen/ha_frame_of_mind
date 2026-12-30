@@ -228,7 +228,15 @@ After each work is shown, its image is also copied to
 `/local/frame_of_mind/current/painting.jpg` for other screens. Without a TV
 (the TV is optional during setup), that is all that happens: the work counts
 as shown once its image is cached and copied, and nothing is uploaded. The
-matte settings then only change how the dashboard card draws it.
+matte settings then only change how the dashboard card draws it. Setup asks
+before going on without a TV, since an empty TV is more often a slip than a
+choice.
+
+The TV can be added, changed or removed in the options; an entry's unique id
+follows it, so each TV still has one entry. After a change, the uploads
+Frame of Mind remembers are forgotten, never deleted, since their content ids
+belong to the old TV and may name someone's own art on the new one, and the
+work on screen is put on the new TV.
 
 When the TV does not delete one of our old uploads, it stays on the list and
 the next tidy tries again; after 3 failed tries it is left alone, as it may
