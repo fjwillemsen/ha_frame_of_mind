@@ -10,6 +10,16 @@ new release.
 
 ## [Unreleased]
 
+### Added
+
+- Frame of Mind works without a Frame TV: leave the TV empty during setup, and
+  it chooses, caches and publishes each work for other screens, such as a wall
+  tablet's screensaver, without uploading anything.
+- `/local/frame_of_mind/current/painting.jpg` always holds the painting on
+  screen, at a fixed address for kiosks and other screens.
+- A *Beyond the Frame* section in the README, on using the daily choice
+  elsewhere.
+
 ### Fixed
 
 - An old upload the TV would not delete is tried again at the next tidy,

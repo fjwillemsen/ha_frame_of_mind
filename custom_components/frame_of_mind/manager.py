@@ -9,6 +9,7 @@ import datetime as dt
 import logging
 import math
 import os
+import shutil
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -38,6 +39,7 @@ from .const import (
     CONF_HOT,
     CONF_TV,
     CONF_WEATHER,
+    CURRENT_FILE,
     DEFAULT_CHANGE_TIME,
     DEFAULT_FREEZING,
     DEFAULT_HOT,
@@ -158,9 +160,12 @@ class FrameManager:
         await self.async_refresh_catalog()
 
         self._schedule_change()
+        if self.has_tv:
+            self._unsubscribe.append(
+                async_track_state_change_event(self.hass, [self._option(CONF_TV)], self._tv_changed)
+            )
         self._unsubscribe += [
             async_track_time_interval(self.hass, self._scheduled_refresh, dt.timedelta(hours=CATALOG_REFRESH_HOURS)),
-            async_track_state_change_event(self.hass, [self._option(CONF_TV)], self._tv_changed),
             async_track_time_interval(self.hass, self._retry, RETRY_INTERVAL),
             async_track_time_interval(self.hass, self._scheduled_forecast, FORECAST_INTERVAL),
         ]
@@ -179,6 +184,11 @@ class FrameManager:
         if self._unsubscribe_change is not None:
             self._unsubscribe_change()
             self._unsubscribe_change = None
+
+    @property
+    def has_tv(self) -> bool:
+        """Whether there is a Frame TV. Without one, Frame of Mind only chooses, caches and publishes the work."""
+        return bool(self._option(CONF_TV))
 
     @property
     def change_time(self) -> dt.time:
@@ -671,6 +681,12 @@ class FrameManager:
             return
         # The cache keeps the newest files: mark this one as used now.
         await asyncio.to_thread(os.utime, path)
+        if artwork.id == self.state.current:
+            await self._publish_current(path)
+
+    async def _publish_current(self, path: Path) -> None:
+        """Copy the image of the work on screen to the fixed address ``CURRENT_URL``, for other screens."""
+        await asyncio.to_thread(_copy, path, self._cache / CURRENT_FILE)
 
     # ----- the whole painting ----------------------------------------------------
 
@@ -719,6 +735,9 @@ class FrameManager:
         artwork = self.current
         if artwork is None:
             return
+        if not self.has_tv:
+            await self._keep_without_tv(artwork)
+            return
         tv = self.hass.states.get(self._option(CONF_TV))
         if tv is None or tv.state in (STATE_UNAVAILABLE, STATE_UNKNOWN):
             self.state.pending = True
@@ -732,6 +751,24 @@ class FrameManager:
                 self.state.pending = True
                 _LOGGER.warning("Could not show %s on the TV: %s", artwork.id, err)
             else:
+                self.last_error = None
+                self.state.pending = False
+                await self._publish_current(await self._image(artwork))
+            await self._save()
+
+    async def _keep_without_tv(self, artwork: Artwork) -> None:
+        """Without a TV, the work is shown once its image is cached and published."""
+        async with self._lock:
+            try:
+                path = await self._image(artwork)
+            except CatalogError as err:
+                self.last_error = str(err)
+                self.state.pending = True  # tried again every 15 minutes
+                _LOGGER.warning("Could not fetch the image of %s: %s", artwork.id, err)
+            else:
+                await self._publish_current(path)
+                self.state.on_tv = self._key(artwork)
+                await self._thumbnail(artwork)
                 self.last_error = None
                 self.state.pending = False
             await self._save()
@@ -1179,6 +1216,14 @@ def _prune_thumbs(folder: Path, keep: int) -> set[str]:
     for path in files[keep:]:
         path.unlink(missing_ok=True)
     return {path.stem for path in files[:keep]}
+
+
+def _copy(source: Path, target: Path) -> None:
+    """Copy a file, replacing ``target`` at once, so a reader never sees half of it."""
+    target.parent.mkdir(parents=True, exist_ok=True)
+    partial = target.with_suffix(".part")
+    shutil.copyfile(source, partial)
+    partial.replace(target)
 
 
 def _prune_cache(folder: Path, keep: int, current: str | None) -> None:

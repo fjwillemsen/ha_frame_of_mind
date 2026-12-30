@@ -30,7 +30,7 @@ from .const import (
 def _schema(defaults: dict[str, Any], *, options: bool) -> vol.Schema:
     fields: dict[Any, Any] = {}
     if not options:
-        fields[vol.Required(CONF_TV, default=defaults.get(CONF_TV, vol.UNDEFINED))] = selector.EntitySelector(
+        fields[vol.Optional(CONF_TV, description={"suggested_value": defaults.get(CONF_TV)})] = selector.EntitySelector(
             selector.EntitySelectorConfig(domain="media_player", integration=SAMSUNG_DOMAIN)
         )
     fields.update(
@@ -71,15 +71,16 @@ async def _check_catalog(flow: ConfigFlow | OptionsFlow, location: str) -> str |
 
 
 class FrameOfMindConfigFlow(ConfigFlow, domain=DOMAIN):
-    """Set up Frame of Mind for one TV."""
+    """Set up Frame of Mind for one Frame TV, or without one for other screens."""
 
     VERSION = 1
 
     async def async_step_user(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         errors: dict[str, str] = {}
         if user_input is not None:
-            await self.async_set_unique_id(user_input[CONF_TV])
-            self._abort_if_unique_id_configured()
+            if user_input.get(CONF_TV):  # one entry per TV; any number without one
+                await self.async_set_unique_id(user_input[CONF_TV])
+                self._abort_if_unique_id_configured()
             error = await _check_catalog(self, user_input[CONF_CATALOG_URL])
             if error:
                 errors["base"] = error

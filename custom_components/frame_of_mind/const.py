@@ -22,6 +22,11 @@ DEFAULT_REPEAT_DAYS: Final = 60
 
 SAMSUNG_DOMAIN: Final = "samsungtv_smart"
 
+# The image of the work on screen, at a fixed address for other screens (a kiosk, a wall tablet),
+# relative to the cache folder /config/www/frame_of_mind and as Home Assistant serves it.
+CURRENT_FILE: Final = "current/painting.jpg"
+CURRENT_URL: Final = f"/local/{DOMAIN}/{CURRENT_FILE}"
+
 # How many of our own uploads to keep on the TV, and images to keep cached.
 TV_KEEP: Final = 8
 DELETE_TRIES: Final = 3  # tidies that try to delete an old upload before Frame of Mind gives up on it

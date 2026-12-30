@@ -11,7 +11,7 @@
           "change_time": "Daily change at"
         },
         "data_description": {
-          "tv": "Your Samsung The Frame TV, from the SamsungTV Smart integration.",
+          "tv": "Your Samsung The Frame TV, from the SamsungTV Smart integration. Leave empty to show the paintings only on other screens, such as a wall tablet, through the Artwork sensor and the fixed image address in the README.",
           "weather": "A weather entity with a daily forecast. Leave empty to ignore the weather.",
           "catalog_url": "Where the artworks come from. Leave as is to use the Frame of Mind catalogue; change it only if you host your own.",
           "change_time": "When the new artwork appears each day."

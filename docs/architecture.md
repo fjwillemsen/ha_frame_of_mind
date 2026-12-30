@@ -223,6 +223,13 @@ uploads of its own. It never deletes anything it did not upload.
 If the TV is unreachable at the daily change, the work is chosen anyway and
 shown as soon as the TV comes back.
 
+After each work is shown, its image is also copied to
+`/config/www/frame_of_mind/current/painting.jpg`, served at the fixed address
+`/local/frame_of_mind/current/painting.jpg` for other screens. Without a TV
+(the TV is optional during setup), that is all that happens: the work counts
+as shown once its image is cached and copied, and nothing is uploaded. The
+matte settings then only change how the dashboard card draws it.
+
 When the TV does not delete one of our old uploads, it stays on the list and
 the next tidy tries again; after 3 failed tries it is left alone, as it may
 have been deleted on the TV already. A work shown again becomes the newest

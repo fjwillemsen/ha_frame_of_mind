@@ -931,3 +931,43 @@ async def test_a_work_shown_again_becomes_the_newest_upload(hass, catalog, tv, f
     for work in ("monet-harbour", "bierstadt-yosemite", "monet-harbour"):
         await manager.async_show(work)
     assert list(manager.state.uploads)[-1] == manager._key(manager.works["monet-harbour"])
+
+
+async def test_without_a_tv(hass, catalog, forecast):
+    """Without a Frame, each work is cached and published at the fixed address, and nothing is uploaded."""
+    calls = async_mock_service(hass, "samsungtv_smart", "art_upload")
+    entry = MockConfigEntry(
+        domain=DOMAIN,
+        title="Frame of Mind",
+        data={CONF_WEATHER: WEATHER, CONF_CATALOG_URL: str(catalog), CONF_CHANGE_TIME: "07:00:00"},
+    )
+    entry.add_to_hass(hass)
+    assert await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    manager = entry.runtime_data
+    assert not manager.has_tv
+    await manager.async_show("monet-harbour")
+    assert not calls
+    assert not manager.state.pending
+    current = Path(hass.config.path("www", DOMAIN, "current", "painting.jpg"))
+    assert current.read_bytes() == (catalog / "images" / "monet-harbour.jpg").read_bytes()
+    assert sensor(hass, entry).attributes["entity_picture"] == "/local/frame_of_mind/monet-harbour.jpg"
+
+    await manager.async_show("bierstadt-yosemite")
+    assert current.read_bytes() == (catalog / "images" / "bierstadt-yosemite.jpg").read_bytes()
+
+
+async def test_with_a_tv_the_work_on_screen_is_published_too(hass, catalog, tv, forecast):
+    entry = await setup(hass, catalog)
+    await entry.runtime_data.async_show("van-gogh-wheat")
+    current = Path(hass.config.path("www", DOMAIN, "current", "painting.jpg"))
+    assert current.read_bytes() == (catalog / "images" / "van-gogh-wheat.jpg").read_bytes()
+
+
+async def test_setup_without_a_tv(hass, catalog):
+    result = await hass.config_entries.flow.async_init(DOMAIN, context={"source": "user"})
+    result = await hass.config_entries.flow.async_configure(
+        result["flow_id"], {CONF_CATALOG_URL: str(catalog), CONF_CHANGE_TIME: "07:00:00"}
+    )
+    assert result["type"] == "create_entry"
+    assert CONF_TV not in result["data"]

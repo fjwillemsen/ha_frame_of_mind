@@ -65,7 +65,9 @@ Samsung The Frame TV every day, chosen to suit the season and the weather.
   [SamsungTV Smart and Art Mode](https://github.com/TheFab21/ha-samsungtv-smart)
   integration (`samsungtv_smart`, installed through the Marketplace), which provides the
   Art Mode services. Frame of Mind is tested with version 9.20.4 of that
-  integration and a 2022 The Frame (QE55LS03B).
+  integration and a 2022 The Frame (QE55LS03B). Without a Frame, it can show
+  the paintings on other screens instead: see
+  [Beyond the Frame](#beyond-the-frame).
 - A weather entity with a daily forecast, for weather mode
 
 ## Installation
@@ -80,7 +82,8 @@ Samsung The Frame TV every day, chosen to suit the season and the weather.
 2. Set it up when asked, or click the second button, or go to
    **Settings → Devices & services → Add integration → Frame of Mind**.
 3. Choose your Frame TV, a weather entity with a daily forecast and the time
-   of the daily change. The catalogue address is filled in for you.
+   of the daily change. The catalogue address is filled in for you. Leave the
+   TV empty to use Frame of Mind without one.
 
 To get a notification with each new work, import the blueprint:
 
@@ -228,6 +231,28 @@ one's chance, without showing anything. `frame_of_mind.show` shows a work of
 your choice, also with `matte` and `matte_color`. The other actions are
 `show_next`, `clear_next`, `hide`, `unhide`, `favorite` and `unfavorite`;
 every setting is an entity, which automations can change too.
+
+## Beyond the Frame
+
+The daily choice works for any screen, with or without a Frame TV. Without a
+TV, leave it empty during setup: Frame of Mind then chooses, caches and
+publishes each work, and uploads nothing.
+
+- `/local/frame_of_mind/current/painting.jpg` always holds the painting on
+  screen, at up to 3840 by 2160, as the TV gets it. Its address never changes,
+  so a kiosk screensaver (such as Fully Kiosk Browser's) or a wall panel can
+  point to it once. Like everything under `/local/`, it is served without
+  signing in. With more than one Frame of Mind entry, it holds the latest
+  change.
+- The Artwork sensor's picture is the same image at an address of its own for
+  each work, and its attributes hold everything about the work, as
+  `frame_of_mind.current` returns it.
+- The *New artwork shown* trigger and the `frame_of_mind_artwork_changed`
+  event fire with each new work, for anything that should follow it.
+
+Built something on Frame of Mind, such as an overlay or another screen?
+Share it in the [discussions](https://github.com/fjwillemsen/ha_frame_of_mind/discussions),
+so others can use it too.
 
 ## The catalogue
 
