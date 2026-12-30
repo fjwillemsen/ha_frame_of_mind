@@ -224,6 +224,14 @@ shown as soon as the TV comes back.
 The catalogue index is refreshed once a day, so new works appear without
 updating the integration.
 
+The integration does not trust the catalogue host to keep to the schema. Before
+any value from `catalog.json` names a file, each entry is checked against the
+schema's patterns: its id, the file names of its image, small copy and whole
+painting, and their checksums. An entry that does not match is left out with a
+warning, so no name in the catalogue can point outside
+`/config/www/frame_of_mind/`. Every file is also checked to be a JPEG before it
+is saved, and a path that would end up outside its folder is refused.
+
 ## Publishing
 
 `fom publish` builds `catalog.json` from `catalog/artworks` (never from

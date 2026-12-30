@@ -10,6 +10,14 @@ new release.
 
 ## [Unreleased]
 
+### Security
+
+- Catalogue entries are checked before any of their values names a file: an
+  id, file name or checksum that does not match the catalogue's schema leaves
+  the entry out, so a changed or compromised catalogue cannot write files
+  outside `/config/www/frame_of_mind/`. Images and small copies must also be
+  JPEGs before they are saved. Reported by a user.
+
 ### Changed
 
 - On an occasion, the season now narrows its works too, so a snowy Christmas

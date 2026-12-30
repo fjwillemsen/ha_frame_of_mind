@@ -7,6 +7,7 @@ import hashlib
 import io
 import json
 import logging
+import re
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -18,6 +19,13 @@ _LOGGER = logging.getLogger(__name__)
 TIMEOUT = aiohttp.ClientTimeout(total=120)
 TV_WIDTH, TV_HEIGHT = 3840, 2160  # what the TV gets, whatever size the catalogue keeps
 WHOLE_MAX_RATIO = 16 / 9 * 1.005  # the widest whole painting sent to the TV: the screen's shape
+
+# What catalogue entries must look like before any of their values names a file on disk, as in
+# catalog/schema/artwork.schema.json. The catalogue host is not trusted to keep to that schema.
+ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
+FILE = re.compile(r"[a-z0-9-]+\.jpg")
+SHA256 = re.compile(r"[0-9a-f]{64}")
+JPEG = b"\xff\xd8"
 
 
 class CatalogError(Exception):
@@ -120,17 +128,26 @@ class CatalogSource:
             raise CatalogError(f"catalog.json is not valid JSON: {err}") from err
         if data.get("schema_version") != 1:
             raise CatalogError(f"unsupported catalogue version {data.get('schema_version')!r}")
-        return [Artwork(entry) for entry in data["works"]]
+        works = []
+        for entry in data.get("works") or []:
+            problem = unsafe(entry)
+            if problem:
+                _LOGGER.warning("Leaving out a catalogue entry: %s", problem)
+                continue
+            works.append(Artwork(entry))
+        return works
 
     async def fetch_image(self, artwork: Artwork, target: Path) -> Path:
         """Download a work's image into ``target`` (a folder) and check it."""
-        path = target / artwork.file
+        path = _inside(target, artwork.file)
         if path.exists() and artwork.sha256:
             current = await asyncio.to_thread(_sha256, path)
             if current == artwork.sha256:
                 return path
         body = await self._read(f"images/{artwork.file}")
         if artwork.sha256 and hashlib.sha256(body).hexdigest() != artwork.sha256:
+            raise CatalogError(_mismatch(f"images/{artwork.file}", body))
+        if not body.startswith(JPEG):
             raise CatalogError(_mismatch(f"images/{artwork.file}", body))
         await asyncio.to_thread(_write, path, body)
         return path
@@ -144,7 +161,7 @@ class CatalogSource:
         full = artwork.full
         if full is None:
             raise CatalogError(f"{artwork.id} has no whole painting")
-        path = folder / whole_name(artwork)
+        path = _inside(folder, whole_name(artwork))
         if path.exists():
             return path
         body = await self._read(f"images_full/{full['file']}")
@@ -158,12 +175,59 @@ class CatalogSource:
         thumb = artwork.thumb
         if thumb is None:
             return False
-        path = folder / f"{artwork.id}.jpg"
+        path = _inside(folder, f"{artwork.id}.jpg")
         body = await self._read(f"thumbs/{thumb['file']}")
         if thumb.get("sha256") and hashlib.sha256(body).hexdigest() != thumb["sha256"]:
             raise CatalogError(_mismatch(f"thumbs/{thumb['file']}", body))
+        if not body.startswith(JPEG):
+            raise CatalogError(_mismatch(f"thumbs/{thumb['file']}", body))
         await asyncio.to_thread(_write, path, body)
         return True
+
+
+def unsafe(entry: Any) -> str | None:
+    """Why a catalogue entry cannot be used safely, or None when it can.
+
+    Its id and file names become paths in the cache and its checksums part of a file name, so they
+    must match the schema's patterns: nothing in them can point outside the cache folder.
+    """
+    if not isinstance(entry, dict):
+        return "not an object"
+    work_id = entry.get("id")
+    if not isinstance(work_id, str) or not ID.fullmatch(work_id):
+        return f"id {work_id!r} is not a valid id"
+    image = entry.get("image")
+    if not isinstance(image, dict):
+        return f"{work_id} has no image"
+    named = [("image", image)]
+    if image.get("thumb") is not None:
+        named.append(("thumb", image["thumb"]))
+    if entry.get("image_full") is not None:
+        named.append(("image_full", entry["image_full"]))
+    for part, value in named:
+        if not isinstance(value, dict):
+            return f"{work_id} has an invalid {part}"
+        file = value.get("file")
+        if not isinstance(file, str) or not FILE.fullmatch(file):
+            return f"{work_id} has an invalid {part} file name {file!r}"
+        digest = value.get("sha256")
+        if digest is not None and not (isinstance(digest, str) and SHA256.fullmatch(digest)):
+            return f"{work_id} has an invalid {part} checksum"
+    full = entry.get("image_full")
+    if full is not None and not all(
+        isinstance(full.get(side), int) and not isinstance(full.get(side), bool) and full[side] > 0
+        for side in ("width", "height")
+    ):
+        return f"{work_id} has an invalid image_full size"
+    return None
+
+
+def _inside(folder: Path, name: str) -> Path:
+    """``folder / name``, refused unless it stays inside ``folder``."""
+    path = folder / name
+    if path.resolve().parent != folder.resolve():
+        raise CatalogError(f"refusing to write {name!r} outside {folder}")
+    return path
 
 
 def _sha256(path: Path) -> str:
@@ -183,7 +247,7 @@ def _write(path: Path, body: bytes) -> None:
 
 def _mismatch(name: str, body: bytes) -> str:
     """Why a file failed its checksum: most often the host answered with a page instead of the image."""
-    if not body.startswith(b"\xff\xd8"):
+    if not body.startswith(JPEG):
         return (
             f"{name} is not an image; the catalogue host answered with something else, often because that "
             "folder is not published there or a redirect sends it elsewhere"
