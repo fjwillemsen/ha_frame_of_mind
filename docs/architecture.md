@@ -223,6 +223,11 @@ uploads of its own. It never deletes anything it did not upload.
 If the TV is unreachable at the daily change, the work is chosen anyway and
 shown as soon as the TV comes back.
 
+When the TV does not delete one of our old uploads, it stays on the list and
+the next tidy tries again; after 3 failed tries it is left alone, as it may
+have been deleted on the TV already. A work shown again becomes the newest
+upload, so it is the last to be tidied away.
+
 The catalogue index is refreshed once a day, so new works appear without
 updating the integration.
 

@@ -893,3 +893,41 @@ async def test_up_next_is_for_the_day_of_the_next_change(hass, catalog, tv, fore
     manager._notify()
     assert manager.pool_day == dt.date(2026, 12, 30)
     assert "fireworks" not in {w.id for w in manager.pool.works}
+
+
+async def test_failed_deletes_are_tried_again(hass, catalog, tv, forecast, monkeypatch):
+    """An old upload the TV would not delete stays on the list, and is tried again at the next tidy."""
+    monkeypatch.setattr("custom_components.frame_of_mind.manager.TV_KEEP", 2)
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    refuse = {"on": True}
+
+    async def handle(call: ServiceCall):
+        tv.append(call)
+        if call.service == "art_delete" and refuse["on"]:
+            raise HomeAssistantError("the TV did not answer")
+        if call.service == "art_upload":
+            return {TV: {"content_id": f"MY_F{len(tv):04d}"}}
+        return {TV: {}}
+
+    hass.services.async_register("samsungtv_smart", "art_upload", handle, supports_response=SupportsResponse.OPTIONAL)
+    hass.services.async_register("samsungtv_smart", "art_delete", handle, supports_response=SupportsResponse.OPTIONAL)
+    for work in ("monet-harbour", "bierstadt-yosemite", "van-gogh-wheat"):
+        await manager.async_show(work)
+    first = next(iter(manager.state.uploads))
+    assert len(manager.state.uploads) == 3  # the delete failed: kept, to try again
+    assert manager.state.delete_tries[first] == 1
+
+    refuse["on"] = False
+    await manager.async_show("avercamp-skaters")
+    assert first not in manager.state.uploads
+    assert len(manager.state.uploads) == 2
+    assert not manager.state.delete_tries
+
+
+async def test_a_work_shown_again_becomes_the_newest_upload(hass, catalog, tv, forecast):
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    for work in ("monet-harbour", "bierstadt-yosemite", "monet-harbour"):
+        await manager.async_show(work)
+    assert list(manager.state.uploads)[-1] == manager._key(manager.works["monet-harbour"])

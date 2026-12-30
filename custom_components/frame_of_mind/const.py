@@ -24,6 +24,7 @@ SAMSUNG_DOMAIN: Final = "samsungtv_smart"
 
 # How many of our own uploads to keep on the TV, and images to keep cached.
 TV_KEEP: Final = 8
+DELETE_TRIES: Final = 3  # tidies that try to delete an old upload before Frame of Mind gives up on it
 CACHE_KEEP: Final = 24
 # Small copies of shown works for the dashboard cards: how many, and how wide.
 THUMB_KEEP: Final = 400  # about 40 kB each, so the whole catalogue fits

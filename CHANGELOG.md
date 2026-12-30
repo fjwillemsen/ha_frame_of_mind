@@ -10,6 +10,14 @@ new release.
 
 ## [Unreleased]
 
+### Fixed
+
+- An old upload the TV would not delete is tried again at the next tidy,
+  instead of being forgotten and left on the TV. After 3 failed tries it is
+  left alone.
+- A work shown again becomes the newest upload on the TV, so it is not the
+  first to be tidied away, and it no longer holds up tidying while on screen.
+
 ## [0.3.1] - 2026-12-30
 
 ### Security

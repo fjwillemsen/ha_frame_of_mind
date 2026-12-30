@@ -42,6 +42,7 @@ from .const import (
     DEFAULT_FREEZING,
     DEFAULT_HOT,
     DEFAULT_REPEAT_DAYS,
+    DELETE_TRIES,
     DOMAIN,
     EVENT_ARTWORK_CHANGED,
     FORECAST_INTERVAL,
@@ -92,6 +93,7 @@ class State:
     pending: bool = False  # a change is waiting for the TV to come on
     history: dict[str, str] = field(default_factory=dict)  # id -> ISO date last shown
     uploads: dict[str, str] = field(default_factory=dict)  # key -> TV content id, oldest first
+    delete_tries: dict[str, int] = field(default_factory=dict)  # key -> failed deletes of an old upload
     hidden: list[str] = field(default_factory=list)
     forgotten: list[str] = field(default_factory=list)  # shown works the repeat window ignores, until shown again
     queued: str | None = None  # chosen by hand to be shown at the next change
@@ -743,11 +745,15 @@ class FrameManager:
                 await self._apply_matte(artwork)
                 await self._tv("art_select_image", content_id=content_id, show=True, wake=False)
                 self.state.on_tv = key
+                # Shown again: now the newest upload, so it is the last to be tidied away.
+                self.state.uploads[key] = self.state.uploads.pop(key)
+                self.state.delete_tries.pop(key, None)
                 await self._thumbnail(artwork)
                 return
             except HomeAssistantError:
                 self.state.uploads.pop(key, None)  # gone from the TV; upload again
                 self.state.mattes.pop(key, None)
+                self.state.delete_tries.pop(key, None)
         path = await self._image(artwork)
         key = self._key(artwork)  # the crop, if the whole painting could not be fetched
         matte = self.matte_id(artwork)
@@ -971,12 +977,21 @@ class FrameManager:
             old_key = next(iter(self.state.uploads))
             if old_key == self.state.on_tv:
                 break
-            content_id = self.state.uploads.pop(old_key)
-            self.state.mattes.pop(old_key, None)
+            content_id = self.state.uploads[old_key]
             try:
                 await self._tv("art_delete", content_id=content_id)
             except HomeAssistantError as err:
-                _LOGGER.debug("Could not delete %s from the TV: %s", content_id, err)
+                # Keep it, so a later tidy tries again, unless the TV keeps refusing: then it may
+                # have been deleted on the TV already, and it is left alone.
+                tries = self.state.delete_tries.get(old_key, 0) + 1
+                if tries < DELETE_TRIES:
+                    self.state.delete_tries[old_key] = tries
+                    _LOGGER.debug("Could not delete %s from the TV, will try again: %s", content_id, err)
+                    break
+                _LOGGER.warning("Could not delete %s from the TV after %d tries: %s", content_id, tries, err)
+            del self.state.uploads[old_key]
+            self.state.mattes.pop(old_key, None)
+            self.state.delete_tries.pop(old_key, None)
         current = self.current
         await asyncio.to_thread(_prune_cache, self._cache, CACHE_KEEP, current.file if current else None)
         await asyncio.to_thread(
