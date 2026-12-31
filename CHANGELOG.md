@@ -10,6 +10,19 @@ new release.
 
 ## [Unreleased]
 
+### Added
+
+- A `frame_of_mind_artwork_displayed` event and a *New artwork on screen*
+  device trigger, which fire once the TV has the new work and
+  `current/painting.jpg` holds its image, so an automation no longer has to
+  guess how long the upload takes. Without a TV they fire once the image is
+  ready.
+
+### Changed
+
+- The device trigger for a chosen work is now called *New artwork chosen*,
+  to tell it apart. It works as before.
+
 ## [0.4.0] - 2026-12-31
 
 ### Added

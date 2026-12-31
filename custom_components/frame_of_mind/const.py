@@ -93,4 +93,5 @@ MATTE_HEX: Final = {
 }
 
 # Fired each time a new work is shown, for automations; device triggers listen to it too.
-EVENT_ARTWORK_CHANGED: Final = "frame_of_mind_artwork_changed"
+EVENT_ARTWORK_CHANGED: Final = "frame_of_mind_artwork_changed"  # a work is chosen, before the TV has it
+EVENT_ARTWORK_DISPLAYED: Final = "frame_of_mind_artwork_displayed"  # it is on the TV and in CURRENT_FILE

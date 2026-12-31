@@ -204,12 +204,21 @@ When automations choose the works, turn *Daily change* off so it does not
 change the painting in between; the actions keep working. A work chosen with
 *Show next* or tapped in *up next* is still the one `next` shows.
 
-To act when a new work appears, use the *New artwork shown* trigger of the
+To act when a new work appears, use the *New artwork chosen* trigger of the
 Frame of Mind device in the automation editor, or the
 `frame_of_mind_artwork_changed` event, which carries the work's `id`,
 `title`, `artist`, `colors`, `matte`, `reason` and `previous_id`, and whether
 it was chosen by hand (`manual`). Both fire for every new work: the daily
 change, *Next artwork*, a work picked by hand and the actions.
+
+They fire as soon as the work is chosen, before the TV has it. To act once
+it is on the TV, use *New artwork on screen* or the
+`frame_of_mind_artwork_displayed` event instead. It fires after the upload,
+or when a TV that was off comes back and gets the work, and by then
+`/local/frame_of_mind/current/painting.jpg` holds the new image. It carries
+the work's `id`, `title`, `artist`, `colors`, `matte`, whether the whole
+painting is shown (`whole`) and the image's address (`image`). Without a TV
+it fires once the image is ready.
 
 ```yaml
 triggers:
@@ -248,8 +257,11 @@ publishes each work, and uploads nothing.
 - The Artwork sensor's picture is the same image at an address of its own for
   each work, and its attributes hold everything about the work, as
   `frame_of_mind.current` returns it.
-- The *New artwork shown* trigger and the `frame_of_mind_artwork_changed`
-  event fire with each new work, for anything that should follow it.
+- The *New artwork on screen* trigger and the
+  `frame_of_mind_artwork_displayed` event fire once
+  `current/painting.jpg` holds a new image, for anything that should follow
+  it. *New artwork chosen* and `frame_of_mind_artwork_changed` fire earlier,
+  when the work is chosen.
 
 Built something on Frame of Mind, such as an overlay or another screen?
 Share it in the [discussions](https://github.com/fjwillemsen/ha_frame_of_mind/discussions),

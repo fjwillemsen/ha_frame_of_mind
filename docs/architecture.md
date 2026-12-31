@@ -180,9 +180,16 @@ change.
 
 Each new work fires `frame_of_mind_artwork_changed` with the entry id, the
 work's id, title, artist and colours, the reason, `manual`, the matte and the
-previous work's id, after the state is saved and before the TV gets it. The
-main device offers it as the device trigger *New artwork shown*
-(`device_trigger.py`, an event trigger on that event for the device's entry).
+previous work's id, after the state is saved and before the TV gets it. Once
+the TV has it, after the upload or the select, or when a TV that was off
+comes back, and `current/painting.jpg` holds its image, the work fires
+`frame_of_mind_artwork_displayed` with the entry id, its id, title, artist,
+colours, matte, `whole` and `image`, the fixed address. Without a TV it fires
+once the image is cached and copied. It also fires when the TV gets a
+different picture of the same work, such as the whole painting after a
+change of matte. The main device offers both as device triggers, *New artwork
+chosen* and *New artwork on screen* (`device_trigger.py`, an event trigger on
+each event for the device's entry).
 `frame_of_mind.current` returns `FrameManager.current_details()`: the
 catalogue's details of the work on screen (`artwork_details`, which the
 Artwork sensor's attributes use too), with its picture, favourite, tier,

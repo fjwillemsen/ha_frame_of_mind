@@ -41,6 +41,7 @@ from .const import (
     CONF_TV,
     CONF_WEATHER,
     CURRENT_FILE,
+    CURRENT_URL,
     DEFAULT_CHANGE_TIME,
     DEFAULT_FREEZING,
     DEFAULT_HOT,
@@ -48,6 +49,7 @@ from .const import (
     DELETE_TRIES,
     DOMAIN,
     EVENT_ARTWORK_CHANGED,
+    EVENT_ARTWORK_DISPLAYED,
     FORECAST_INTERVAL,
     MATTE_COLORS,
     MATTE_HEX,
@@ -766,6 +768,7 @@ class FrameManager:
             self.state.pending = True
             await self._save()
             return
+        displayed = False
         async with self._lock:
             try:
                 await self._display(artwork)
@@ -777,10 +780,14 @@ class FrameManager:
                 self.last_error = None
                 self.state.pending = False
                 await self._publish_current(await self._image(artwork))
+                displayed = True
             await self._save()
+        if displayed:
+            self._fire_displayed(artwork)
 
     async def _keep_without_tv(self, artwork: Artwork) -> None:
         """Without a TV, the work is shown once its image is cached and published."""
+        displayed = False
         async with self._lock:
             try:
                 path = await self._image(artwork)
@@ -794,7 +801,24 @@ class FrameManager:
                 await self._thumbnail(artwork)
                 self.last_error = None
                 self.state.pending = False
+                displayed = True
             await self._save()
+        if displayed:
+            self._fire_displayed(artwork)
+
+    @callback
+    def _fire_displayed(self, artwork: Artwork) -> None:
+        """The work is on the TV, or without one ready, and ``CURRENT_FILE`` holds its image."""
+        self.hass.bus.async_fire(
+            EVENT_ARTWORK_DISPLAYED,
+            {
+                "config_entry_id": self.entry.entry_id,
+                **artwork_summary(artwork),
+                "matte": self.matte_id(artwork),
+                "whole": self.shows_whole(artwork),
+                "image": CURRENT_URL,
+            },
+        )
 
     async def _display(self, artwork: Artwork) -> None:
         key = self._key(artwork)

@@ -582,7 +582,8 @@
   },
   "device_automation": {
     "trigger_type": {
-      "artwork_changed": "New artwork shown"
+      "artwork_changed": "New artwork chosen",
+      "artwork_displayed": "New artwork on screen"
     }
   }
 }

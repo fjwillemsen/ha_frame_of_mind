@@ -1,4 +1,4 @@
-"""Device trigger: a new artwork is shown, for the automation editor."""
+"""Device triggers: a new artwork is chosen, and it is on the TV, for the automation editor."""
 
 from __future__ import annotations
 
@@ -12,9 +12,11 @@ from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers.trigger import TriggerActionType, TriggerInfo
 from homeassistant.helpers.typing import ConfigType
 
-from .const import DOMAIN, EVENT_ARTWORK_CHANGED
+from .const import DOMAIN, EVENT_ARTWORK_CHANGED, EVENT_ARTWORK_DISPLAYED
 
-TRIGGER_TYPES = {"artwork_changed"}
+# A new work is chosen; it is on the TV (and in current/painting.jpg).
+TRIGGER_EVENTS = {"artwork_changed": EVENT_ARTWORK_CHANGED, "artwork_displayed": EVENT_ARTWORK_DISPLAYED}
+TRIGGER_TYPES = set(TRIGGER_EVENTS)
 TRIGGER_SCHEMA = DEVICE_TRIGGER_BASE_SCHEMA.extend({vol.Required(CONF_TYPE): vol.In(TRIGGER_TYPES)})
 
 
@@ -47,7 +49,7 @@ async def async_attach_trigger(
     event_config = event_trigger.TRIGGER_SCHEMA(
         {
             event_trigger.CONF_PLATFORM: "event",
-            event_trigger.CONF_EVENT_TYPE: EVENT_ARTWORK_CHANGED,
+            event_trigger.CONF_EVENT_TYPE: TRIGGER_EVENTS[config[CONF_TYPE]],
             event_trigger.CONF_EVENT_DATA: {"config_entry_id": entry_id},
         }
     )

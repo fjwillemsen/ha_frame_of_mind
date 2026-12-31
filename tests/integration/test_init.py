@@ -11,7 +11,7 @@ from pathlib import Path
 
 import pytest
 from homeassistant.components.device_automation import DeviceAutomationType
-from homeassistant.core import HomeAssistant, ServiceCall, SupportsResponse
+from homeassistant.core import HomeAssistant, ServiceCall, SupportsResponse, callback
 from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
@@ -738,7 +738,7 @@ async def test_device_trigger(hass, catalog, tv, forecast):
     entry = await setup(hass, catalog)
     device = dr.async_get(hass).async_get_device(identifiers={(DOMAIN, entry.entry_id)})
     triggers = await async_get_device_automations(hass, DeviceAutomationType.TRIGGER, device.id)
-    assert [t["type"] for t in triggers if t["domain"] == DOMAIN] == ["artwork_changed"]
+    assert sorted(t["type"] for t in triggers if t["domain"] == DOMAIN) == ["artwork_changed", "artwork_displayed"]
     group = dr.async_get(hass).async_get_device(identifiers={(DOMAIN, f"{entry.entry_id}_weather")})
     group_triggers = await async_get_device_automations(hass, DeviceAutomationType.TRIGGER, group.id)
     assert not [t for t in group_triggers if t["domain"] == DOMAIN]  # only the main device
@@ -1018,3 +1018,32 @@ async def test_the_tv_can_be_changed_in_the_options(hass, catalog, tv, forecast)
     await hass.async_block_till_done()
     assert not entry.runtime_data.has_tv
     assert entry.unique_id is None
+
+
+async def test_displayed_fires_once_the_tv_has_the_work(hass, catalog, tv, forecast):
+    """``frame_of_mind_artwork_displayed`` waits for the TV, and current/painting.jpg is written by then."""
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    current = Path(hass.config.path("www", DOMAIN, "current", "painting.jpg"))
+    seen: list[tuple[str, bool, bytes]] = []
+
+    @callback
+    def displayed(event):
+        uploaded = any(
+            c.service == "art_upload" and c.data["file_path"].endswith(f"/{event.data['id']}.jpg") for c in tv
+        )
+        seen.append((event.data["id"], uploaded, current.read_bytes()))
+
+    hass.bus.async_listen("frame_of_mind_artwork_displayed", displayed)
+    changed = async_capture_events(hass, "frame_of_mind_artwork_changed")
+
+    hass.states.async_set(TV, "unavailable")
+    await manager.async_show("bierstadt-yosemite")
+    await hass.async_block_till_done()
+    assert len(changed) == 1 and not seen  # chosen, but not on the TV yet
+
+    hass.states.async_set(TV, "on")
+    await hass.async_block_till_done()
+    [(work, uploaded, image)] = seen
+    assert work == "bierstadt-yosemite" and uploaded
+    assert image == (catalog / "images" / "bierstadt-yosemite.jpg").read_bytes()
