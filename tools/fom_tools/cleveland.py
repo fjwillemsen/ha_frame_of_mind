@@ -27,9 +27,15 @@ import datetime
 import hashlib
 import html
 import io
+import json
 import re
+import shutil
+import tempfile
 import time
 import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -40,6 +46,7 @@ from PIL import Image, ImageCms
 from . import catalog, fetch
 
 DATA_URL = "https://media.githubusercontent.com/media/ClevelandMuseumArt/openaccess/master/data.csv"
+API_URL = "https://openaccess-api.clevelandart.org/api/artworks/"
 WORK_DIR = Path("library/cleveland")
 DATA_PATH = WORK_DIR / "data.csv"
 CANDIDATES_PATH = WORK_DIR / "candidates.yaml"
@@ -188,6 +195,38 @@ def load_rows(refresh: bool = False) -> list[dict[str, str]]:
         return list(csv.DictReader(handle))
 
 
+def image_sizes() -> dict[str, tuple[int, int, int]]:
+    """Width, height and file size of each full-size image, from the museum's API; empty if it cannot be reached.
+
+    The open data has no image sizes, and some TIFFs are over a gigabyte.
+    """
+    sizes: dict[str, tuple[int, int, int]] = {}
+    queries = [("Painting", d) for d in PAINTING_DEPARTMENTS] + [("Print", d) for d in PRINT_DEPARTMENTS]
+    try:
+        for kind, department in queries:
+            skip = 0
+            while True:
+                query = {"cc0": 1, "has_image": 1, "type": kind, "department": department, "limit": 1000, "skip": skip}
+                data = json.loads(fetch._get(f"{API_URL}?{urllib.parse.urlencode(query)}"))
+                for work in data["data"]:
+                    full = (work.get("images") or {}).get("full") or {}
+                    try:
+                        sizes[work["accession_number"]] = (
+                            int(full["width"]),
+                            int(full["height"]),
+                            int(full["filesize"]),
+                        )
+                    except (KeyError, TypeError, ValueError):
+                        continue
+                skip += len(data["data"])
+                if not data["data"] or skip >= data["info"]["total"]:
+                    break
+    except (OSError, ValueError, KeyError) as err:
+        print(f"image sizes not available from the museum's API: {err}")
+        return {}
+    return sizes
+
+
 def _year(text: str) -> int | None:
     try:
         return int(text)
@@ -195,7 +234,12 @@ def _year(text: str) -> int | None:
         return None
 
 
-def select(rows: list[dict[str, str]], today: datetime.date, prints: bool = True) -> list[dict[str, Any]]:
+def select(
+    rows: list[dict[str, str]],
+    today: datetime.date,
+    prints: bool = True,
+    sizes: dict[str, tuple[int, int, int]] | None = None,
+) -> list[dict[str, Any]]:
     """The works that could join the catalogue, as candidate entries."""
     ids, accessions, titles = _known()
     numbers = {row["accession_number"] for row in rows}
@@ -203,6 +247,7 @@ def select(rows: list[dict[str, str]], today: datetime.date, prints: bool = True
     parents = {number.rsplit(".", 1)[0] for number in numbers if number.count(".") >= 2}
     chosen = []
     for row in rows:
+        row["title"] = " ".join(row["title"].split())  # some titles end in a line break
         number = row["accession_number"]
         if row["share_license_status"] != "CC0" or not row["image_full"] or number in parents:
             continue
@@ -225,6 +270,11 @@ def select(rows: list[dict[str, str]], today: datetime.date, prints: bool = True
         if work_id in ids or any((slug(row["title"]), key) in titles for key in _maker_keys(creator)):
             continue
         ratio = size[1] / size[0]
+        pixels = (sizes or {}).get(number)
+        if pixels:
+            ratio = pixels[0] / pixels[1]  # the image's own shape: the measurements can be of the mount
+            if not low <= ratio <= high:
+                continue
         chosen.append(
             {
                 "accession": number,
@@ -237,6 +287,10 @@ def select(rows: list[dict[str, str]], today: datetime.date, prints: bool = True
                 "department": department,
                 "shape": round(ratio, 2),
                 "kept": round(min(ratio, 16 / 9) / max(ratio, 16 / 9), 2),  # share of the painting the crop keeps
+                # The TIFF's size; sharp: the 16:9 crop is at least 3840 wide, so the 4K image is not enlarged.
+                "pixels": [pixels[0], pixels[1]] if pixels else None,
+                "megabytes": round(pixels[2] / 1e6) if pixels else None,
+                "sharp": crop_box(pixels[0], pixels[1])[2] >= TV[0] if pixels else None,
                 "url": row["url"],
                 "preview": row["image_web"],
                 "decision": None,
@@ -312,12 +366,13 @@ def write_preview(entries: list[dict[str, Any]]) -> None:
         box = f"left:{(1 - w) * ax * 100:.1f}%;top:{(1 - h) * ay * 100:.1f}%;width:{w * 100:.1f}%;height:{h * 100:.1f}%"
         e = html.escape
         decided = f" · {e(str(c['decision']))}" if c.get("decision") else ""
+        soft = " · <b>not sharp enough for 4K</b>" if c.get("sharp") is False else ""
         cards.append(
             f'<figure id="{e(c["accession"])}"><div class="img" style="aspect-ratio:{ratio}">'
             f'<img loading="lazy" src="{e(c["preview"])}" alt=""><div class="crop" style="{box}"></div></div>'
             f"<figcaption><b>{e(c['title'])}</b><br>{e(c['artist'] or 'Unknown')}, {e(c['date'])}<br>"
             f'<a href="{e(c["url"])}">{e(c["accession"])}</a> · {e(c["style"])} {e(c["type"].lower())} · '
-            f"{int(c['kept'] * 100)}% kept{decided}</figcaption></figure>"
+            f"{int(c['kept'] * 100)}% kept{soft}{decided}</figcaption></figure>"
         )
     PREVIEW_PATH.write_text(
         "<!DOCTYPE html><meta charset=utf-8><title>Cleveland candidates</title><style>"
@@ -335,7 +390,7 @@ def write_preview(entries: list[dict[str, Any]]) -> None:
 
 def run_candidates(refresh: bool, prints: bool) -> int:
     today = datetime.date.today()
-    found = select(load_rows(refresh), today, prints=prints)
+    found = select(load_rows(refresh), today, prints=prints, sizes=image_sizes())
     entries = merge(found, load_candidates())
     save_candidates(entries)
     write_preview(entries)
@@ -475,6 +530,13 @@ def make_images(original: Image.Image, work_id: str, anchor: tuple[float, float]
     return {"x": x, "y": y, "width": w, "height": h}, full
 
 
+def download(url: str, target: Path) -> None:
+    """Save a URL to a file in pieces: the largest TIFFs are over a gigabyte."""
+    request = urllib.request.Request(url, headers={"User-Agent": fetch.USER_AGENT})
+    with urllib.request.urlopen(request, timeout=600) as response, target.open("wb") as handle:
+        shutil.copyfileobj(response, handle, 1 << 22)
+
+
 def add_rejected(entries: list[dict[str, Any]], today: datetime.date) -> int:
     """Record the rejected candidates in ``catalog/rejected.yaml``, once each."""
     path = catalog.REJECTED_PATH
@@ -511,7 +573,7 @@ def run_add(only: list[str], limit: int | None, force: bool) -> int:
         print(f"no candidates: run fom cleveland candidates first, and fill in the decisions in {CANDIDATES_PATH}")
         return 1
     rejected = add_rejected(entries, today)
-    rows = {row["accession_number"]: row for row in load_rows()}
+    rows = {row["accession_number"]: {**row, "title": " ".join(row["title"].split())} for row in load_rows()}
     present = {a.id for a in catalog.iter_artworks()}
     added = failed = 0
     for c in entries:
@@ -530,15 +592,20 @@ def run_add(only: list[str], limit: int | None, force: bool) -> int:
             continue
         print(f"add {c['id']} ({c['accession']})")
         data = entry_for(row, c, today)
-        try:
-            body = fetch._get(row["image_full"])
-            with Image.open(io.BytesIO(body)) as original:
-                data["source"]["width"], data["source"]["height"] = original.size
-                crop, full = make_images(original, c["id"], tuple(c.get("anchor") or (0.5, 0.5)))
-        except (OSError, ValueError) as err:
-            print(f"  failed: {err}")
-            failed += 1
-            continue
+        if c.get("megabytes"):
+            print(f"  downloading {c['megabytes']} MB")
+        WORK_DIR.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=WORK_DIR) as folder:
+            path = Path(folder) / "full.tif"
+            try:
+                download(row["image_full"], path)
+                with Image.open(path) as original:
+                    data["source"]["width"], data["source"]["height"] = original.size
+                    crop, full = make_images(original, c["id"], tuple(c.get("anchor") or (0.5, 0.5)))
+            except (OSError, ValueError, urllib.error.URLError) as err:
+                print(f"  failed: {err}")
+                failed += 1
+                continue
         data["image"]["crop"] = crop
         data["image"]["upscaled"] = crop["width"] < TV[0]
         data["image_full"] = full

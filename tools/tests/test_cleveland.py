@@ -122,9 +122,13 @@ def test_candidates_leave_out_what_does_not_fit_or_is_already_there(repo):
     (repo / "catalog/artworks/church-twilight.yaml").write_text(yaml.safe_dump(existing))
     elsewhere = {"id": "church-cotopaxi", "title": "Cotopaxi", "artist": {"name": "Frederic Edwin Church"}}
     (repo / "catalog/artworks/church-cotopaxi.yaml").write_text(yaml.safe_dump(elsewhere))  # from another museum
-    found = cleveland.select(rows, TODAY)
+    sizes = {"1958.206.1": (33832, 15256, 1548455164), "8": (900, 1400, 1)}
+    rows.append(row(accession_number="8", title="Measured with its mount"))  # the image itself is portrait
+    found = cleveland.select(rows, TODAY, sizes=sizes)
     assert [c["accession"] for c in found] == ["1958.206.1", "1958.206.2"]
-    assert found[0]["kept"] == round((16 / 9) / (375.3 / 165.1), 2)
+    assert found[0]["pixels"] == [33832, 15256] and found[0]["megabytes"] == 1548 and found[0]["sharp"] is True
+    assert found[0]["kept"] == round((16 / 9) / (33832 / 15256), 2)
+    assert found[1]["pixels"] is None and found[1]["sharp"] is None
 
 
 def test_merge_keeps_decisions():
@@ -142,7 +146,7 @@ def test_merge_keeps_decisions():
 def test_add_makes_the_images_and_a_valid_entry(repo, monkeypatch):
     tiff = io.BytesIO()
     Image.new("RGB", (4400, 1936), (200, 150, 40)).save(tiff, "TIFF")  # 2.27:1, like the screen
-    monkeypatch.setattr(fetch, "_get", lambda url, **kw: tiff.getvalue())
+    monkeypatch.setattr(cleveland, "download", lambda url, target: target.write_bytes(tiff.getvalue()))
     monkeypatch.setattr(fetch, "PAUSE", 0)
     rows = [row(), row(accession_number="1958.206.2", title="Other screen")]
     monkeypatch.setattr(cleveland, "load_rows", lambda refresh=False: rows)
