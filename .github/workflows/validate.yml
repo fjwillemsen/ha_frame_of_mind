@@ -54,3 +54,5 @@ jobs:
       - uses: astral-sh/setup-uv@v7
       - name: Validate the catalogue files
         run: uv run --project tools fom validate
+      - name: Test the catalogue tools
+        run: uv run --project tools --extra test pytest tools/tests -p no:cacheprovider

@@ -11,6 +11,9 @@ uv run --project tools fom fetch-full --limit 5   # only the next five, to try i
 uv run --project tools --extra publish fom publish            # upload new images and catalog.json to R2
 uv run --project tools --extra publish fom publish --dry-run  # show what would be uploaded
 uv run --project tools fom publish --folder /path/to/folder   # write a local copy instead
+uv run --project tools fom cleveland candidates   # list Cleveland Museum of Art works that could join
+uv run --project tools fom cleveland add          # add the ones given a tier in the list
+uv run --project tools --extra test pytest tools/tests   # test the tools
 ```
 
 `fom publish` reads the bucket and credentials from the environment:
@@ -26,6 +29,29 @@ those take longer. It skips works whose file is already there, so it can be
 stopped and run again. A work with no `file_url` can be put in
 `library/images_full/<id>.jpg` by hand; the next run records it. See
 `docs/catalog.md` for when the integration uses the whole painting.
+
+`fom cleveland candidates` downloads the Cleveland Museum of Art's open data
+once (about 130 MB, into `library/cleveland/`) and lists the works that could
+join the catalogue: CC0, with a full-size image, public domain in the EU (the
+artist died at least 70 full years ago), and in a shape that a 16:9 crop suits:
+paintings, and Japanese woodblock prints. It leaves out works already in the
+catalogue or in `catalog/rejected.yaml`, also ones that came from another
+source, and keeps a pair of screens as its two screens. The list goes to
+`library/cleveland/candidates.yaml`, with `candidates.html` to look through
+them: each card shows the work with the part the crop would keep. Give each
+work a `decision`: a tier (`s`, `a`, `b` or `c`), or `reject` with a `reason`.
+Move the crop with `anchor`, from 0 to 1 across and down. Running it again keeps
+what you filled in; `--refresh` downloads the museum's data again.
+
+`fom cleveland add` then adds the works with a tier: it downloads the museum's
+full-size TIFF, converts it to sRGB, crops it to 16:9 at the `anchor`, and
+saves the 4K JPEG in `library/images/` and the whole painting in
+`library/images_full/`. The catalogue file goes to `catalog/pending/`, with its
+subjects, seasons and content flags guessed from the title. Rejected works are
+added to `catalog/rejected.yaml`, so they are not listed again. Then run `fom
+analyze`, check the tags, write a description, and move the file to
+`catalog/artworks/` to publish it. The TIFFs are large (often 100 MB or more)
+and are not kept.
 
 `art_channel_test.py` checks whether a Frame's Art Mode app answers on its art
 channel, the one SamsungTV Smart uses for uploads and mattes. It helps when

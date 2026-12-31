@@ -199,6 +199,17 @@ occasions*); mythology is shown unless *Show mythology* is off. A biblical
 subject in a landscape, like a Flight into Egypt, is `religious` with the
 subject `nature`.
 
+## Adding works from the Cleveland Museum of Art
+
+The Cleveland Museum of Art releases its public-domain works as CC0, with
+full-size TIFFs. `fom cleveland candidates` lists the ones that suit the
+catalogue and `fom cleveland add` adds the chosen ones; see `tools/README.md`.
+The museum marks works CC0 by US law, which frees works published before 1931,
+so some of its CC0 works are still protected in the EU (Sheeler's *Church
+Street El*, 1920, until 2036, since he died in 1965). The tools keep only works
+whose artist died at least 70 full years ago, or, for an unknown maker, made at
+least 70 years ago; `fom validate` checks the first again.
+
 ## Rejected works
 
 `catalog/rejected.yaml` lists works that were considered and not added, with

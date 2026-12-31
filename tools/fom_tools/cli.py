@@ -98,6 +98,14 @@ def cmd_publish(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_cleveland(args: argparse.Namespace) -> int:
+    from . import cleveland
+
+    if args.action == "candidates":
+        return cleveland.run_candidates(refresh=args.refresh, prints=not args.no_prints)
+    return cleveland.run_add(args.only, limit=args.limit, force=args.force)
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="fom", description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -122,6 +130,17 @@ def main(argv: list[str] | None = None) -> int:
     publish.add_argument("--include-pending", action="store_true", help="also include pending works (folder only)")
     publish.add_argument("--dry-run", action="store_true", help="show what would be uploaded")
     publish.set_defaults(func=cmd_publish)
+
+    cma = sub.add_parser("cleveland", help="add works from the Cleveland Museum of Art's open access collection")
+    cma_sub = cma.add_subparsers(dest="action", required=True)
+    candidates = cma_sub.add_parser("candidates", help="list the works that could join the catalogue, for review")
+    candidates.add_argument("--refresh", action="store_true", help="download the museum's data again")
+    candidates.add_argument("--no-prints", action="store_true", help="paintings only, without Japanese prints")
+    add = cma_sub.add_parser("add", help="add the works given a tier in the candidates file")
+    add.add_argument("only", nargs="*", help="limit to these ids or accession numbers")
+    add.add_argument("--limit", type=int, help="stop after adding this many")
+    add.add_argument("--force", action="store_true", help="add again, also works already in the catalogue")
+    cma.set_defaults(func=cmd_cleveland)
 
     args = parser.parse_args(argv)
     return args.func(args)
