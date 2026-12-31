@@ -146,7 +146,7 @@ def test_merge_keeps_decisions():
 def test_add_makes_the_images_and_a_valid_entry(repo, monkeypatch):
     tiff = io.BytesIO()
     Image.new("RGB", (4400, 1936), (200, 150, 40)).save(tiff, "TIFF")  # 2.27:1, like the screen
-    monkeypatch.setattr(cleveland, "download", lambda url, target: target.write_bytes(tiff.getvalue()))
+    monkeypatch.setattr(cleveland, "download", lambda url, target, progress=None: target.write_bytes(tiff.getvalue()))
     monkeypatch.setattr(fetch, "PAUSE", 0)
     rows = [row(), row(accession_number="1958.206.2", title="Other screen")]
     monkeypatch.setattr(cleveland, "load_rows", lambda refresh=False: rows)
@@ -166,7 +166,7 @@ def test_add_makes_the_images_and_a_valid_entry(repo, monkeypatch):
         "height": 1936,
         "retrieved": datetime.date.today().isoformat(),
     }
-    assert work["image"]["crop"] == {"x": 0, "y": 0, "width": 3442, "height": 1936}
+    assert work["image"]["crop"] == {"x": 0, "y": 0, "width": 3442, "height": 1936}  # in the TIFF's pixels
     assert work["image"]["upscaled"] is True
     assert work["rights"]["reproduction"] == "cc0" and "1716" in work["rights"]["artwork_basis"]
     assert work["tags"]["subjects"] == ["still_life"]  # chrysanthemums
@@ -193,3 +193,45 @@ def test_add_makes_the_images_and_a_valid_entry(repo, monkeypatch):
 def test_cmyk_and_16_bit_images_become_rgb():
     assert cleveland.to_rgb(Image.new("CMYK", (10, 10))).mode == "RGB"
     assert cleveland.to_rgb(Image.new("I;16", (10, 10))).mode == "RGB"
+
+
+def test_download_keeps_a_master_to_crop_from_later(repo, monkeypatch, capsys):
+    tiff = io.BytesIO()
+    Image.new("RGB", (16000, 6000), (10, 90, 160)).save(tiff, "TIFF")
+    calls = []
+
+    def fake(url, target, progress=None):
+        calls.append(url)
+        target.write_bytes(tiff.getvalue())
+        if progress:
+            progress.advance(len(tiff.getvalue()))
+
+    monkeypatch.setattr(cleveland, "download", fake)
+    monkeypatch.setattr(fetch, "PAUSE", 0)
+    rows = [row()]
+    monkeypatch.setattr(cleveland, "load_rows", lambda refresh=False: rows)
+    candidates = cleveland.select(rows, TODAY)
+    cleveland.save_candidates(candidates)
+
+    assert cleveland.run_download(skip_rejected=False, limit=None) == 0
+    master = Path("library/cleveland/whole/1958-206-1.jpg")
+    with Image.open(master) as image:
+        assert image.size == (7680, 2880)  # within 7680 by 4320
+    assert "1/1 works" in capsys.readouterr().out
+    assert cleveland.load_candidates()[0]["pixels"] == [16000, 6000]
+    assert "whole/1958-206-1.jpg" in Path("library/cleveland/candidates.html").read_text()
+
+    assert cleveland.run_download(skip_rejected=False, limit=None) == 0  # nothing left to download
+    assert len(calls) == 1
+
+    entries = cleveland.load_candidates()
+    entries[0].update(decision="b", anchor=[1, 0.5])
+    cleveland.save_candidates(entries)
+    assert cleveland.run_add([], limit=None, force=False) == 0
+    assert len(calls) == 1  # cropped from the master, without downloading again
+    work = catalog.load(Path("catalog/pending/korin-chrysanthemums-by-a-stream-1.yaml")).data
+    assert work["source"]["width"] == 16000
+    assert work["image"]["crop"] == {"x": 5333, "y": 0, "width": 10667, "height": 6000}
+    assert work["image"]["upscaled"] is False
+    with Image.open("library/images/korin-chrysanthemums-by-a-stream-1.jpg") as image:
+        assert image.size == (3840, 2160)

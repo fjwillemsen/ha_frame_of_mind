@@ -51,6 +51,7 @@ WORK_DIR = Path("library/cleveland")
 DATA_PATH = WORK_DIR / "data.csv"
 CANDIDATES_PATH = WORK_DIR / "candidates.yaml"
 PREVIEW_PATH = WORK_DIR / "candidates.html"
+MASTER_DIR = WORK_DIR / "whole"  # each candidate's image, at most 7680 by 4320, kept to crop from
 INSTITUTION = "Cleveland Museum of Art"
 LICENSE_URL = "https://creativecommons.org/publicdomain/zero/1.0/"
 TV = (3840, 2160)
@@ -367,9 +368,11 @@ def write_preview(entries: list[dict[str, Any]]) -> None:
         e = html.escape
         decided = f" · {e(str(c['decision']))}" if c.get("decision") else ""
         soft = " · <b>not sharp enough for 4K</b>" if c.get("sharp") is False else ""
+        local = master_path(c)  # downloaded: shown from the disk, without the museum's server
+        picture = f"{MASTER_DIR.name}/{local.name}" if local.exists() else c["preview"]
         cards.append(
             f'<figure id="{e(c["accession"])}"><div class="img" style="aspect-ratio:{ratio}">'
-            f'<img loading="lazy" src="{e(c["preview"])}" alt=""><div class="crop" style="{box}"></div></div>'
+            f'<img loading="lazy" src="{e(picture)}" alt=""><div class="crop" style="{box}"></div></div>'
             f"<figcaption><b>{e(c['title'])}</b><br>{e(c['artist'] or 'Unknown')}, {e(c['date'])}<br>"
             f'<a href="{e(c["url"])}">{e(c["accession"])}</a> · {e(c["style"])} {e(c["type"].lower())} · '
             f"{int(c['kept'] * 100)}% kept{soft}{decided}</figcaption></figure>"
@@ -378,7 +381,7 @@ def write_preview(entries: list[dict[str, Any]]) -> None:
         "<!DOCTYPE html><meta charset=utf-8><title>Cleveland candidates</title><style>"
         "body{font:14px system-ui;margin:16px;background:#222;color:#ddd}a{color:#9cf}"
         "main{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}"
-        "figure{margin:0}.img{position:relative;width:100%;background:#111}"
+        "figure{margin:0}.img{position:relative;width:100%;background:#111;overflow:hidden}"
         ".img img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}"
         ".crop{position:absolute;outline:2px solid #fc3;box-shadow:0 0 0 9999px rgba(0,0,0,.45)}"
         "figcaption{padding:6px 0}</style>"
@@ -507,34 +510,118 @@ def to_rgb(image: Image.Image) -> Image.Image:
     return image.convert("RGB")
 
 
-def make_images(original: Image.Image, work_id: str, anchor: tuple[float, float]) -> tuple[dict, dict]:
-    """Save the 4K crop and the whole painting; return the ``image`` crop record and ``image_full``."""
-    image = to_rgb(original)
+def master_path(candidate: dict[str, Any]) -> Path:
+    return MASTER_DIR / f"{slug(candidate['accession'])}.jpg"
+
+
+def make_master(tiff: Path, target: Path) -> tuple[int, int]:
+    """Keep a TIFF as a JPEG of at most 7680 by 4320, in sRGB; return the TIFF's size.
+
+    That is the whole painting the catalogue keeps, and still large enough to crop 4K from,
+    so the crop can be moved later without downloading the TIFF again.
+    """
+    with Image.open(tiff) as original:
+        size = original.size
+        image = to_rgb(original)
+    whole_size = fetch.target_size(*image.size)
+    if whole_size != image.size:
+        image = image.resize(whole_size, Image.Resampling.LANCZOS)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    partial = target.with_suffix(".part")
+    image.save(partial, "JPEG", quality=fetch.QUALITY, optimize=True, progressive=True)
+    partial.replace(target)
+    return size
+
+
+def make_images(master: Path, work_id: str, anchor: tuple[float, float], source: tuple[int, int]) -> tuple[dict, dict]:
+    """Save the 4K crop and the whole painting; return the crop, in the TIFF's pixels, and ``image_full``."""
+    with Image.open(master) as opened:
+        image = opened.convert("RGB")
     x, y, w, h = crop_box(*image.size, anchor)
     crop = image.crop((x, y, x + w, y + h)).resize(TV, Image.Resampling.LANCZOS)
     catalog.IMAGES_DIR.mkdir(parents=True, exist_ok=True)
     crop.save(catalog.IMAGES_DIR / f"{work_id}.jpg", "JPEG", quality=QUALITY, optimize=True, progressive=True)
-    whole_size = fetch.target_size(*image.size)
-    whole = image if whole_size == image.size else image.resize(whole_size, Image.Resampling.LANCZOS)
     fetch.FULL_DIR.mkdir(parents=True, exist_ok=True)
     path = fetch.FULL_DIR / f"{work_id}.jpg"
-    whole.save(path, "JPEG", quality=fetch.QUALITY, optimize=True, progressive=True)
+    shutil.copyfile(master, path)
     body = path.read_bytes()
     full = {
         "file": path.name,
-        "width": whole.width,
-        "height": whole.height,
+        "width": image.width,
+        "height": image.height,
         "bytes": len(body),
         "sha256": hashlib.sha256(body).hexdigest(),
     }
-    return {"x": x, "y": y, "width": w, "height": h}, full
+    scale = source[0] / image.width  # the crop as the catalogue records it: in the TIFF's pixels
+    record = {"x": round(x * scale), "y": round(y * scale), "width": round(w * scale), "height": round(h * scale)}
+    return record, full
 
 
-def download(url: str, target: Path) -> None:
-    """Save a URL to a file in pieces: the largest TIFFs are over a gigabyte."""
+class Progress:
+    """One line that shows how far a long download run is: works, gigabytes, speed and time left."""
+
+    def __init__(self, works: int, total_bytes: int) -> None:
+        self.works, self.total = works, max(total_bytes, 1)
+        self.done_works = 0
+        self.done_bytes = 0
+        self.current = 0
+        self.started = time.monotonic()
+        self.label = ""
+
+    def start(self, label: str) -> None:
+        self.label, self.current = label, 0
+        self.show()
+
+    def advance(self, chunk: int) -> None:
+        self.current += chunk
+        self.show()
+
+    def finish(self, expected: int) -> None:
+        self.done_works += 1
+        self.done_bytes += max(self.current, expected)
+        self.current = 0
+        self.show()
+
+    def show(self) -> None:
+        got = self.done_bytes + self.current
+        share = min(1.0, got / self.total)
+        speed = got / max(time.monotonic() - self.started, 1e-6)
+        left = (self.total - got) / speed if speed > 0 and got else 0
+        bar = "█" * round(share * 30) + "░" * (30 - round(share * 30))
+        eta = f"{int(left // 3600)}:{int(left % 3600 // 60):02d}" if got else "–"
+        line = (
+            f"\r{bar} {share:5.1%}  {self.done_works}/{self.works} works  {got / 1e9:.1f}/{self.total / 1e9:.1f} GB  "
+            f"{speed / 1e6:.1f} MB/s  {eta} left  {self.label[:40]:<40}"
+        )
+        print(line, end="", flush=True)
+
+
+def download(url: str, target: Path, progress: Progress | None = None) -> None:
+    """Save a URL to a file in pieces, and try again a few times: the largest TIFFs are over a gigabyte."""
     request = urllib.request.Request(url, headers={"User-Agent": fetch.USER_AGENT})
-    with urllib.request.urlopen(request, timeout=600) as response, target.open("wb") as handle:
-        shutil.copyfileobj(response, handle, 1 << 22)
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(request, timeout=600) as response, target.open("wb") as handle:
+                while chunk := response.read(1 << 22):
+                    handle.write(chunk)
+                    if progress:
+                        progress.advance(len(chunk))
+            return
+        except (OSError, urllib.error.URLError):
+            if attempt == 3:
+                raise
+            if progress:
+                progress.current = 0
+            time.sleep(30 * (attempt + 1))
+
+
+def fetch_master(candidate: dict[str, Any], url: str, progress: Progress | None = None) -> tuple[int, int]:
+    """Download a work's TIFF into a master JPEG, then delete the TIFF; return the TIFF's size."""
+    WORK_DIR.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=WORK_DIR) as folder:
+        tiff = Path(folder) / "full.tif"
+        download(url, tiff, progress)
+        return make_master(tiff, master_path(candidate))
 
 
 def add_rejected(entries: list[dict[str, Any]], today: datetime.date) -> int:
@@ -566,6 +653,43 @@ def add_rejected(entries: list[dict[str, Any]], today: datetime.date) -> int:
     return len(lines)
 
 
+def run_download(skip_rejected: bool, limit: int | None) -> int:
+    """Download every candidate's image into ``library/cleveland/whole``, before they are rated."""
+    entries = load_candidates()
+    if not entries:
+        print("no candidates: run fom cleveland candidates first")
+        return 1
+    rows = {row["accession_number"]: row for row in load_rows()}
+    todo = [
+        c
+        for c in entries
+        if not master_path(c).exists()
+        and c["accession"] in rows
+        and not (skip_rejected and c.get("decision") == "reject")
+    ][:limit]
+    if not todo:
+        print("every candidate's image is already downloaded")
+        return 0
+    progress = Progress(len(todo), sum((c.get("megabytes") or 100) * 1_000_000 for c in todo))
+    failed: list[str] = []
+    for c in todo:
+        progress.start(c["id"])
+        try:
+            size = fetch_master(c, rows[c["accession"]]["image_full"], progress)
+            c["pixels"] = list(size)
+        except (OSError, ValueError, urllib.error.URLError) as err:
+            failed.append(f"{c['id']}: {err}")
+        progress.finish((c.get("megabytes") or 0) * 1_000_000)
+        save_candidates(entries)  # the real sizes, kept as it goes
+        time.sleep(fetch.PAUSE)
+    print()
+    write_preview(entries)
+    for line in failed:
+        print(f"failed {line}")
+    print(f"{len(todo) - len(failed)} downloaded into {MASTER_DIR}, {len(failed)} failed; running it again tries those")
+    return 1 if failed else 0
+
+
 def run_add(only: list[str], limit: int | None, force: bool) -> int:
     today = datetime.date.today()
     entries = load_candidates()
@@ -592,28 +716,26 @@ def run_add(only: list[str], limit: int | None, force: bool) -> int:
             continue
         print(f"add {c['id']} ({c['accession']})")
         data = entry_for(row, c, today)
-        if c.get("megabytes"):
-            print(f"  downloading {c['megabytes']} MB")
-        WORK_DIR.mkdir(parents=True, exist_ok=True)
-        with tempfile.TemporaryDirectory(dir=WORK_DIR) as folder:
-            path = Path(folder) / "full.tif"
-            try:
-                download(row["image_full"], path)
-                with Image.open(path) as original:
-                    data["source"]["width"], data["source"]["height"] = original.size
-                    crop, full = make_images(original, c["id"], tuple(c.get("anchor") or (0.5, 0.5)))
-            except (OSError, ValueError, urllib.error.URLError) as err:
-                print(f"  failed: {err}")
-                failed += 1
-                continue
+        try:
+            if not master_path(c).exists():
+                if c.get("megabytes"):
+                    print(f"  downloading {c['megabytes']} MB")
+                c["pixels"] = list(fetch_master(c, row["image_full"]))
+            with Image.open(master_path(c)) as master:
+                source = tuple(c.get("pixels") or master.size)
+            crop, full = make_images(master_path(c), c["id"], tuple(c.get("anchor") or (0.5, 0.5)), source)
+        except (OSError, ValueError, urllib.error.URLError) as err:
+            print(f"  failed: {err}")
+            failed += 1
+            continue
+        data["source"]["width"], data["source"]["height"] = source
         data["image"]["crop"] = crop
-        data["image"]["upscaled"] = crop["width"] < TV[0]
+        data["image"]["upscaled"] = full["width"] * crop["width"] / source[0] < TV[0]
         data["image_full"] = full
         catalog.PENDING_DIR.mkdir(parents=True, exist_ok=True)
         catalog.save(catalog.Artwork(path=catalog.PENDING_DIR / f"{c['id']}.yaml", data=data))
         added += 1
-        print(f"  {data['source']['width']}x{data['source']['height']}, crop {crop['width']}x{crop['height']}")
-        time.sleep(fetch.PAUSE)
+        print(f"  {source[0]}x{source[1]}, crop {crop['width']}x{crop['height']}")
     print(f"{added} added to {catalog.PENDING_DIR}, {rejected} added to {catalog.REJECTED_PATH}, {failed} failed")
     if added:
         print("next: fom analyze, then check the tags and write a description before moving them to catalog/artworks")
