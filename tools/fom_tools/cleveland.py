@@ -32,7 +32,6 @@ from __future__ import annotations
 import csv
 import datetime
 import hashlib
-import html
 import io
 import json
 import re
@@ -308,6 +307,7 @@ def select(
                 "anchor": [0.5, 0.5],
                 "trim": None,
                 "notes": None,
+                "reviewed": False,
             }
         )
     # Two works with the same maker and title: tell them apart by accession number.
@@ -328,7 +328,7 @@ def merge(found: list[dict[str, Any]], previous: list[dict[str, Any]]) -> list[d
     for entry in found:
         before = old.pop(entry["accession"], None)
         if before:
-            for key in ("decision", "reason", "anchor", "trim", "notes"):
+            for key in ("decision", "reason", "anchor", "trim", "notes", "reviewed"):
                 entry[key] = before.get(key, entry.get(key))
             if before.get("trim"):  # measured on the painting inside its mount
                 for key in ("shape", "kept", "sharp"):
@@ -348,7 +348,8 @@ def save_candidates(entries: list[dict[str, Any]]) -> None:
     WORK_DIR.mkdir(parents=True, exist_ok=True)
     header = (
         "# Works from the Cleveland Museum of Art that could join the catalogue.\n"
-        "# Set decision to s, a, b or c to add a work with that tier, or to reject with a reason\n"
+        "# Rate them in the browser with: fom cleveland rate. Or by hand: set decision to s, a, b or c to\n"
+        "# add a work with that tier, or to reject with a reason, and reviewed to true\n"
         f"# ({', '.join(REJECT_REASONS)}). anchor is where the 16:9 crop sits, from 0 to 1\n"
         "# across and down. trim is the mount or margin around the painting, cut off first: the share\n"
         "# at the left, top, right and bottom, found once the image is downloaded; correct it by hand\n"
@@ -376,51 +377,11 @@ def crop_box(width: int, height: int, anchor: tuple[float, float] = (0.5, 0.5)) 
     return x, y, crop_w, crop_h
 
 
-def _percent(left: float, top: float, width: float, height: float) -> str:
-    return f"left:{left * 100:.1f}%;top:{top * 100:.1f}%;width:{width * 100:.1f}%;height:{height * 100:.1f}%"
-
-
 def write_preview(entries: list[dict[str, Any]]) -> None:
-    """A page with every candidate, its mount, and the part the 16:9 crop would keep."""
-    cards = []
-    for c in entries:
-        left, top, right, bottom = c.get("trim") or (0.0, 0.0, 0.0, 0.0)
-        pw, ph = 1 - left - right, 1 - top - bottom  # the painting, as a share of the image
-        ratio = c["shape"]  # the painting's
-        image_ratio = ratio * ph / pw
-        if ratio > 16 / 9:
-            w, h = 16 / 9 / ratio, 1.0
-        else:
-            w, h = 1.0, ratio / (16 / 9)
-        ax, ay = c.get("anchor") or [0.5, 0.5]
-        box = _percent(left + (1 - w) * ax * pw, top + (1 - h) * ay * ph, w * pw, h * ph)
-        mount = f'<div class="trim" style="{_percent(left, top, pw, ph)}"></div>' if c.get("trim") else ""
-        e = html.escape
-        decided = f" · {e(str(c['decision']))}" if c.get("decision") else ""
-        soft = " · <b>not sharp enough for 4K</b>" if c.get("sharp") is False else ""
-        local = master_path(c)  # downloaded: shown from the disk, without the museum's server
-        picture = f"{MASTER_DIR.name}/{local.name}" if local.exists() else c["preview"]
-        cards.append(
-            f'<figure id="{e(c["accession"])}"><div class="img" style="aspect-ratio:{image_ratio:.4f}">'
-            f'<img loading="lazy" src="{e(picture)}" alt="">{mount}<div class="crop" style="{box}"></div></div>'
-            f"<figcaption><b>{e(c['title'])}</b><br>{e(c['artist'] or 'Unknown')}, {e(c['date'])}<br>"
-            f'<a href="{e(c["url"])}">{e(c["accession"])}</a> · {e(c["style"])} {e(c["type"].lower())} · '
-            f"{int(c['kept'] * 100)}% kept{soft}{decided}</figcaption></figure>"
-        )
-    PREVIEW_PATH.write_text(
-        "<!DOCTYPE html><meta charset=utf-8><title>Cleveland candidates</title><style>"
-        "body{font:14px system-ui;margin:16px;background:#222;color:#ddd}a{color:#9cf}"
-        "main{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}"
-        "figure{margin:0}.img{position:relative;width:100%;background:#111;overflow:hidden}"
-        ".img img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}"
-        ".crop{position:absolute;outline:2px solid #fc3;box-shadow:0 0 0 9999px rgba(0,0,0,.45)}"
-        ".trim{position:absolute;outline:2px dashed #3cf}"
-        "figcaption{padding:6px 0}</style>"
-        f"<h1>{len(entries)} candidates from the Cleveland Museum of Art</h1>"
-        "<p>The yellow box is the 16:9 crop at the entry's anchor; the dashed blue box is the painting "
-        "inside its mount, from trim.</p><main>" + "".join(cards) + "</main>",
-        encoding="utf-8",
-    )
+    """``candidates.html``: every candidate with its mount and crop, to look through without the server."""
+    from . import rating
+
+    PREVIEW_PATH.write_text(rating.page(entries, live=False), encoding="utf-8")
 
 
 def run_candidates(refresh: bool, prints: bool) -> int:
@@ -780,7 +741,7 @@ def add_rejected(entries: list[dict[str, Any]], today: datetime.date) -> int:
     known = {e["id"] for e in existing or []}
     lines = []
     for c in entries:
-        if c.get("decision") != "reject" or c["id"] in known:
+        if c.get("decision") != "reject" or not c.get("reviewed") or c["id"] in known:
             continue
         reason = c.get("reason") if c.get("reason") in REJECT_REASONS else "choice"
         note = f"Cleveland Museum of Art {c['accession']}." + (f" {c['notes']}" if c.get("notes") else "")
@@ -851,8 +812,8 @@ def run_add(only: list[str], limit: int | None, force: bool) -> int:
     present = {a.id for a in catalog.iter_artworks()}
     added = failed = 0
     for c in entries:
-        if c.get("decision") not in ("s", "a", "b", "c"):
-            continue
+        if c.get("decision") not in ("s", "a", "b", "c") or not c.get("reviewed"):
+            continue  # a suggestion nobody has looked at yet
         if only and c["id"] not in only and c["accession"] not in only:
             continue
         if c["id"] in present and not force:
@@ -891,6 +852,9 @@ def run_add(only: list[str], limit: int | None, force: bool) -> int:
         added += 1
         print(f"  {source[0]}x{source[1]}, crop {crop['width']}x{crop['height']}")
     print(f"{added} added to {catalog.PENDING_DIR}, {rejected} added to {catalog.REJECTED_PATH}, {failed} failed")
+    waiting = sum(1 for c in entries if c.get("decision") and not c.get("reviewed"))
+    if waiting:
+        print(f"{waiting} suggestions not reviewed yet, left out: fom cleveland rate")
     if added:
         print("next: fom analyze, then check the tags and write a description before moving them to catalog/artworks")
     return 1 if failed else 0

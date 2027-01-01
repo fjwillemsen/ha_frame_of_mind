@@ -14,6 +14,7 @@ uv run --project tools fom publish --folder /path/to/folder   # write a local co
 uv run --project tools fom cleveland candidates   # list Cleveland Museum of Art works that could join
 uv run --project tools fom cleveland download     # download their images first, to rate them from the disk
 uv run --project tools fom cleveland trim         # find the mount around images downloaded before
+uv run --project tools fom cleveland rate         # rate them in the browser
 uv run --project tools fom cleveland add          # add the ones given a tier in the list
 uv run --project tools --extra test pytest tools/tests   # test the tools
 ```
@@ -40,10 +41,22 @@ paintings, and Japanese woodblock prints. It leaves out works already in the
 catalogue or in `catalog/rejected.yaml`, also ones that came from another
 source, and keeps a pair of screens as its two screens. The list goes to
 `library/cleveland/candidates.yaml`, with `candidates.html` to look through
-them: each card shows the work with the part the crop would keep. Give each
-work a `decision`: a tier (`s`, `a`, `b` or `c`), or `reject` with a `reason`.
-Move the crop with `anchor`, from 0 to 1 across and down. Running it again keeps
-what you filled in; `--refresh` downloads the museum's data again.
+them: each card shows the work with the part the crop would keep. Running it
+again keeps what you filled in; `--refresh` downloads the museum's data again.
+Some works come with a suggested `decision`, with a note that starts with
+"Suggested".
+
+`fom cleveland rate` opens the list in the browser, from a small server on this
+computer, and saves each choice to `candidates.yaml` as it is made: a tier (`S`,
+`A`, `B` or `C`) or `Reject` with a reason, notes, the crop moved by dragging
+the yellow box (`anchor`), and the mount by dragging the blue edges (`trim`).
+The keyboard is quicker: `j` and `k` go to the next and previous work, `s`, `a`,
+`b` and `c` give a tier, `x` rejects, Enter keeps the suggestion, `n` goes to
+the notes and `m` removes the mount. A suggestion shows as an outlined button
+until you choose; a choice marks the work `reviewed`, and the page shows the
+works still to review first. Stop the server with Ctrl+C; it then writes
+`candidates.html` again. The list can also be edited by hand: set `decision`,
+and `reviewed: true`.
 
 `fom cleveland download` downloads every candidate's full-size TIFF and keeps
 it as a JPEG of at most 7680 by 4320 in sRGB, in `library/cleveland/whole/`;
@@ -66,7 +79,9 @@ plain sky or a blank screen panel is not taken for a mount. Where it is wrong, c
 again for all with `--redo`. Run it after a `download` that is still running
 has finished, as that run writes the list as it goes.
 
-`fom cleveland add` then adds the works with a tier: it cuts off `trim` and
+`fom cleveland add` then adds the reviewed works with a tier, and records the
+reviewed rejections; suggestions nobody has looked at are left out. For each
+it cuts off `trim` and
 crops the painting to 16:9 at the `anchor` (downloading the TIFF first if `download` has not), and
 saves the 4K JPEG in `library/images/` and the whole painting in
 `library/images_full/`. Since the kept image is large enough to crop from, a

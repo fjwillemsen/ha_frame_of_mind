@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><title>Cleveland candidates</title><link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:dark;--bg:#1d1d1f;--card:#2a2a2d;--line:#3a3a3e;--text:#e6e6e6;--dim:#9a9aa0;
+--s:#e0b100;--a:#4caf50;--b:#4a90d9;--c:#9b6bd1;--reject:#d9534f}
+*{box-sizing:border-box}
+body{font:14px/1.4 system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text)}
+a{color:#8cc4ff}
+header{position:sticky;top:0;z-index:5;background:#111214ee;backdrop-filter:blur(6px);
+ padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;border-bottom:1px solid var(--line)}
+header h1{font-size:16px;margin:0}
+header select{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:4px 6px}
+.progress{color:var(--dim)}.progress b{color:var(--text)}
+.banner{background:#5a4300;padding:8px 16px}
+.help{color:var(--dim);font-size:12px}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px;padding:16px}
+figure{margin:0;background:var(--card);border-radius:10px;overflow:hidden;border:2px solid transparent;
+ outline:none;display:flex;flex-direction:column}
+figure:focus,figure.current{border-color:#fff8}
+figure[data-decision=s]{box-shadow:inset 0 4px var(--s)}figure[data-decision=a]{box-shadow:inset 0 4px var(--a)}
+figure[data-decision=b]{box-shadow:inset 0 4px var(--b)}figure[data-decision=c]{box-shadow:inset 0 4px var(--c)}
+figure[data-decision=reject]{box-shadow:inset 0 4px var(--reject)}
+figure[data-decision=reject] .img{opacity:.55}
+.img{position:relative;width:100%;background:#111;overflow:hidden;touch-action:none;user-select:none}
+.img img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.crop{position:absolute;outline:2px solid #fc3;box-shadow:0 0 0 9999px rgba(0,0,0,.45);cursor:move}
+.trim{position:absolute;outline:2px dashed #3cf;pointer-events:none}
+.edge{position:absolute;background:#3cf0;z-index:2}
+.edge:hover,.edge.active{background:#3cf8}
+.edge.l,.edge.r{width:12px;margin-left:-6px;cursor:ew-resize}.edge.t,.edge.b{height:12px;margin-top:-6px;cursor:ns-resize}
+.info{padding:8px 10px 0}
+.info .meta{color:var(--dim);font-size:12px}
+.warn{color:#ffb74d}
+.controls{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px}
+.controls button{font:600 13px system-ui;border:1px solid var(--line);background:#333;color:var(--text);
+ border-radius:6px;padding:5px 10px;cursor:pointer;min-width:34px}
+.controls button.on{color:#111}
+.controls button.on[data-v=s]{background:var(--s)}.controls button.on[data-v=a]{background:var(--a)}
+.controls button.on[data-v=b]{background:var(--b)}.controls button.on[data-v=c]{background:var(--c)}
+.controls button.on[data-v=reject]{background:var(--reject);color:#fff}
+figure:not(.reviewed) .controls button.on{background:none;color:var(--text);box-shadow:inset 0 0 0 2px currentColor}
+figure:not(.reviewed) .controls button.on[data-v=s]{color:var(--s)}figure:not(.reviewed) .controls button.on[data-v=a]{color:var(--a)}
+figure:not(.reviewed) .controls button.on[data-v=b]{color:var(--b)}figure:not(.reviewed) .controls button.on[data-v=c]{color:var(--c)}
+figure:not(.reviewed) .controls button.on[data-v=reject]{color:var(--reject)}
+.controls select{background:#333;color:var(--text);border:1px solid var(--line);border-radius:6px;padding:4px}
+.controls .small{font-weight:400;min-width:0;padding:5px 8px;color:var(--dim)}
+.state{margin-left:auto;font-size:12px;color:var(--dim)}
+.state.suggested{color:#ffb74d}.state.saved{color:#81c784}.state.error{color:#ef5350}
+textarea{margin:0 10px 10px;width:calc(100% - 20px);min-height:34px;resize:vertical;background:#222;
+ color:var(--text);border:1px solid var(--line);border-radius:6px;padding:6px;font:13px system-ui}
+body:not(.live) .controls button,body:not(.live) .controls select,body:not(.live) textarea{pointer-events:none;opacity:.6}
+.empty{padding:40px;color:var(--dim)}
+</style>
+<body>
+<header>
+ <h1>Cleveland candidates</h1>
+ <span class="progress" id="progress"></span>
+ <label>Show <select id="filter">
+  <option value="todo">to review</option><option value="all">all</option>
+  <option value="s">tier S</option><option value="a">tier A</option><option value="b">tier B</option>
+  <option value="c">tier C</option><option value="reject">rejected</option><option value="none">no decision</option>
+  <option value="soft">not sharp enough</option>
+ </select></label>
+ <label>Kind <select id="kind"><option value="">all</option></select></label>
+ <span class="help">Keys: <b>j</b>/<b>k</b> next/previous · <b>s a b c</b> tier · <b>x</b> reject ·
+ <b>Enter</b> keep the suggestion (outlined) · <b>n</b> notes · <b>m</b> no mount. Drag the yellow crop to move it,
+ the blue edges to change the mount.</span>
+</header>
+<div class="banner" id="banner" hidden>This page cannot save. To rate, run
+ <code>uv run --project tools fom cleveland rate</code> and use the page it opens.</div>
+<main id="cards"></main>
+<script>
+const DATA = /*DATA*/[];
+const SETTINGS = /*SETTINGS*/{};
+const TIERS = ["s", "a", "b", "c"];
+const byId = new Map(DATA.map((c) => [c.accession, c]));
+const main = document.getElementById("cards");
+const filter = document.getElementById("filter");
+const kind = document.getElementById("kind");
+if (SETTINGS.live) document.body.classList.add("live");
+else document.getElementById("banner").hidden = false;
+
+for (const k of [...new Set(DATA.map((c) => `${c.style} ${c.type.toLowerCase()}`))].sort()) {
+  kind.append(new Option(k + "s", k));
+}
+try { filter.value = localStorage.getItem("fom-filter") || "todo"; kind.value = localStorage.getItem("fom-kind") || ""; } catch (e) {}
+
+function el(tag, attrs = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") node.className = v; else if (k.startsWith("on")) node.addEventListener(k.slice(2), v);
+    else if (v !== null && v !== undefined) node.setAttribute(k, v);
+  }
+  for (const child of children) if (child !== null && child !== undefined) node.append(child);
+  return node;
+}
+
+function imageRatio(c) {
+  if (c.pixels) return c.pixels[0] / c.pixels[1];
+  const [l, t, r, b] = c.trim || [0, 0, 0, 0];
+  return c.shape * (1 - t - b) / (1 - l - r);
+}
+
+function geometry(c) {
+  const [l, t, r, b] = c.trim || [0, 0, 0, 0];
+  const pw = 1 - l - r, ph = 1 - t - b;
+  const ratio = imageRatio(c) * pw / ph;
+  const [cw, ch] = ratio > 16 / 9 ? [16 / 9 / ratio, 1] : [1, ratio / (16 / 9)];
+  const [ax, ay] = c.anchor || [0.5, 0.5];
+  return { l, t, r, b, pw, ph, cw, ch, x: l + (1 - cw) * ax * pw, y: t + (1 - ch) * ay * ph };
+}
+
+const pct = (v) => `${(v * 100).toFixed(2)}%`;
+
+function place(card) {
+  const c = byId.get(card.dataset.accession);
+  const g = geometry(c);
+  const s = card.querySelector(".crop").style;
+  s.left = pct(g.x); s.top = pct(g.y); s.width = pct(g.cw * g.pw); s.height = pct(g.ch * g.ph);
+  const m = card.querySelector(".trim").style;
+  m.left = pct(g.l); m.top = pct(g.t); m.width = pct(g.pw); m.height = pct(g.ph);
+  const e = (side) => card.querySelector(`.edge.${side}`).style;
+  Object.assign(e("l"), { left: pct(g.l), top: pct(g.t), height: pct(g.ph) });
+  Object.assign(e("r"), { left: pct(1 - g.r), top: pct(g.t), height: pct(g.ph) });
+  Object.assign(e("t"), { top: pct(g.t), left: pct(g.l), width: pct(g.pw) });
+  Object.assign(e("b"), { top: pct(1 - g.b), left: pct(g.l), width: pct(g.pw) });
+}
+
+function describe(c) {
+  const bits = [`${Math.round(c.kept * 100)}% kept`];
+  if (c.trim && c.trim.some((v) => v > 0)) bits.push("mount trimmed");
+  return bits.join(" · ");
+}
+
+function refresh(card) {
+  const c = byId.get(card.dataset.accession);
+  card.dataset.decision = c.decision || "";
+  card.classList.toggle("reviewed", !!c.reviewed);
+  for (const button of card.querySelectorAll("button[data-v]")) button.classList.toggle("on", button.dataset.v === c.decision);
+  const reason = card.querySelector("select.reason");
+  reason.hidden = c.decision !== "reject";
+  reason.value = c.reason || "choice";
+  card.querySelector(".kept").textContent = describe(c);
+  card.querySelector(".soft").hidden = c.sharp !== false;
+  const state = card.querySelector(".state");
+  if (!state.classList.contains("error") && !state.classList.contains("saving")) {
+    state.className = "state " + (c.reviewed ? "saved" : c.decision ? "suggested" : "");
+    state.textContent = c.reviewed ? "reviewed" : c.decision ? "suggestion" : "";
+  }
+  card.querySelector(".aspect").style.aspectRatio = imageRatio(c);
+  place(card);
+}
+
+async function save(card, change) {
+  const c = byId.get(card.dataset.accession);
+  const state = card.querySelector(".state");
+  if (!SETTINGS.live) return;
+  state.className = "state saving"; state.textContent = "saving…";
+  try {
+    const response = await fetch("api/update", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ accession: c.accession, ...change }),
+    });
+    const body = await response.json();
+    if (!response.ok) throw new Error(body.error || response.statusText);
+    Object.assign(c, body);
+    state.className = "state";
+  } catch (err) {
+    state.className = "state error"; state.textContent = "not saved: " + err.message;
+  }
+  refresh(card);
+  progress();
+}
+
+function decide(card, decision) {
+  const c = byId.get(card.dataset.accession);
+  const change = { decision, reviewed: true };
+  if (decision === "reject") change.reason = c.reason || "choice";
+  Object.assign(c, change);
+  refresh(card);
+  save(card, change);
+}
+
+function drag(card, start, move, end) {
+  const box = card.querySelector(".img");
+  start.addEventListener("pointerdown", (event) => {
+    if (!SETTINGS.live) return;
+    event.preventDefault();
+    start.setPointerCapture(event.pointerId);
+    const rect = box.getBoundingClientRect();
+    const origin = [event.clientX, event.clientY];
+    const onMove = (e) => move((e.clientX - origin[0]) / rect.width, (e.clientY - origin[1]) / rect.height);
+    const onUp = () => {
+      start.removeEventListener("pointermove", onMove);
+      start.removeEventListener("pointerup", onUp);
+      start.classList.remove("active");
+      end();
+    };
+    start.classList.add("active");
+    start.addEventListener("pointermove", onMove);
+    start.addEventListener("pointerup", onUp);
+  });
+}
+
+function build(c) {
+  const card = el("figure", { tabindex: 0, id: c.accession });
+  card.dataset.accession = c.accession;
+  const box = el("div", { class: "img aspect" },
+    el("img", { loading: "lazy", src: c.picture, alt: "" }),
+    el("div", { class: "trim" }), el("div", { class: "crop" }),
+    ...["l", "t", "r", "b"].map((side) => el("div", { class: `edge ${side}`, title: "drag to change the mount" })));
+  const reason = el("select", { class: "reason", title: "why it is rejected" },
+    ...SETTINGS.reasons.map((r) => new Option(r.replace("_", " "), r)));
+  reason.addEventListener("change", () => { c.reason = reason.value; c.reviewed = true; save(card, { reason: reason.value, reviewed: true }); });
+  const notes = el("textarea", { placeholder: "Notes", rows: 1 });
+  notes.value = c.notes || "";
+  notes.addEventListener("change", () => { c.notes = notes.value; save(card, { notes: notes.value, reviewed: !!c.reviewed }); });
+  const keep = el("button", { class: "small", title: "keep the suggestion (Enter)", onclick: () => keepSuggestion(card) }, "✓ keep");
+  card.append(box,
+    el("div", { class: "info" },
+      el("div", {}, el("b", {}, c.title)),
+      el("div", { class: "meta" }, `${c.artist || "Unknown"}, ${c.date || ""} · `,
+        el("a", { href: c.url, target: "_blank", rel: "noopener" }, c.accession),
+        ` · ${c.style} ${c.type.toLowerCase()} · `, el("span", { class: "kept" }),
+        el("span", { class: "soft warn" }, " · not sharp enough for 4K"))),
+    el("div", { class: "controls" },
+      ...TIERS.map((t) => el("button", { "data-v": t, title: `tier ${t.toUpperCase()} (${t})`, onclick: () => decide(card, t) }, t.toUpperCase())),
+      el("button", { "data-v": "reject", title: "reject (x)", onclick: () => decide(card, "reject") }, "Reject"),
+      reason, keep,
+      el("button", { class: "small", title: "no mount (m)", onclick: () => setTrim(card, [0, 0, 0, 0]) }, "no mount"),
+      el("span", { class: "state" })),
+    notes);
+  card.addEventListener("focus", () => setCurrent(card));
+
+  const crop = card.querySelector(".crop");
+  let startAnchor;
+  crop.addEventListener("pointerdown", () => { startAnchor = [...(c.anchor || [0.5, 0.5])]; });
+  drag(card, crop, (dx, dy) => {
+    const g = geometry(c);
+    const spanX = (1 - g.cw) * g.pw, spanY = (1 - g.ch) * g.ph;
+    c.anchor = [
+      spanX > 0.001 ? Math.min(1, Math.max(0, startAnchor[0] + dx / spanX)) : startAnchor[0],
+      spanY > 0.001 ? Math.min(1, Math.max(0, startAnchor[1] + dy / spanY)) : startAnchor[1],
+    ];
+    place(card);
+  }, () => save(card, { anchor: c.anchor.map((v) => +v.toFixed(3)), reviewed: !!c.reviewed }));
+
+  ["l", "t", "r", "b"].forEach((side, i) => {
+    const edge = card.querySelector(`.edge.${side}`);
+    let startTrim;
+    edge.addEventListener("pointerdown", () => { startTrim = [...(c.trim || [0, 0, 0, 0])]; });
+    drag(card, edge, (dx, dy) => {
+      const t = [...startTrim];
+      const delta = [dx, dy, -dx, -dy][i];
+      const opposite = t[(i + 2) % 4];
+      t[i] = Math.min(0.8 - opposite, Math.max(0, startTrim[i] + delta));
+      c.trim = t;
+      place(card);
+    }, () => save(card, { trim: c.trim.map((v) => +v.toFixed(3)), reviewed: !!c.reviewed }));
+  });
+  refresh(card);
+  return card;
+}
+
+function setTrim(card, trim) {
+  const c = byId.get(card.dataset.accession);
+  c.trim = trim;
+  refresh(card);
+  save(card, { trim, reviewed: !!c.reviewed });
+}
+
+function keepSuggestion(card) {
+  const c = byId.get(card.dataset.accession);
+  c.reviewed = true;
+  refresh(card);
+  save(card, { reviewed: true });
+}
+
+function shown(c) {
+  const f = filter.value;
+  if (kind.value && `${c.style} ${c.type.toLowerCase()}` !== kind.value) return false;
+  if (f === "todo") return !c.reviewed;
+  if (f === "all") return true;
+  if (f === "none") return !c.decision;
+  if (f === "soft") return c.sharp === false;
+  return c.decision === f;
+}
+
+const cards = new Map();
+let current = null;
+function render() {
+  try { localStorage.setItem("fom-filter", filter.value); localStorage.setItem("fom-kind", kind.value); } catch (e) {}
+  main.replaceChildren();
+  for (const c of DATA) {
+    if (!shown(c)) continue;
+    if (!cards.has(c.accession)) cards.set(c.accession, build(c));
+    main.append(cards.get(c.accession));
+  }
+  if (!main.children.length) main.append(el("p", { class: "empty" }, "Nothing here. Choose another view above."));
+  progress();
+}
+
+function progress() {
+  const reviewed = DATA.filter((c) => c.reviewed).length;
+  const counts = ["s", "a", "b", "c", "reject"].map((d) => `${d === "reject" ? "rejected" : d.toUpperCase()} ${DATA.filter((c) => c.reviewed && c.decision === d).length}`);
+  document.getElementById("progress").innerHTML = `<b>${reviewed}</b> of ${DATA.length} reviewed · ${counts.join(" · ")}`;
+}
+
+function setCurrent(card) {
+  if (current) current.classList.remove("current");
+  current = card;
+  if (card) card.classList.add("current");
+}
+
+function step(by) {
+  const list = [...main.querySelectorAll("figure")];
+  if (!list.length) return;
+  const i = current ? list.indexOf(current) : -1;
+  const next = list[Math.min(list.length - 1, Math.max(0, i + by))];
+  next.focus({ preventScroll: true });
+  next.scrollIntoView({ block: "center", behavior: "smooth" });
+}
+
+document.addEventListener("keydown", (event) => {
+  if (event.target.matches("textarea, select, input") || event.metaKey || event.ctrlKey || event.altKey) {
+    if (event.key === "Escape") event.target.blur();
+    return;
+  }
+  const key = event.key.toLowerCase();
+  if (key === "j" || key === "arrowdown") { event.preventDefault(); return step(1); }
+  if (key === "k" || key === "arrowup") { event.preventDefault(); return step(-1); }
+  if (!current || !SETTINGS.live) return;
+  const advance = () => { if (filter.value === "todo") step(1); };
+  if (TIERS.includes(key)) { decide(current, key); advance(); }
+  else if (key === "x") { decide(current, "reject"); advance(); }
+  else if (key === "enter") { if (byId.get(current.dataset.accession).decision) { keepSuggestion(current); advance(); } }
+  else if (key === "n") { event.preventDefault(); current.querySelector("textarea").focus(); }
+  else if (key === "m") setTrim(current, [0, 0, 0, 0]);
+  else return;
+  event.preventDefault();
+});
+
+filter.addEventListener("change", render);
+kind.addEventListener("change", render);
+render();
+</script>
+</body></html>

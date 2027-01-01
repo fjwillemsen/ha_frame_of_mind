@@ -153,8 +153,8 @@ def test_add_makes_the_images_and_a_valid_entry(repo, monkeypatch):
     rows = [row(), row(accession_number="1958.206.2", title="Other screen")]
     monkeypatch.setattr(cleveland, "load_rows", lambda refresh=False: rows)
     candidates = cleveland.select(rows, TODAY)
-    candidates[0].update(decision="a", anchor=[0, 0.5])
-    candidates[1].update(decision="reject", reason="quality", notes="Too dark.")
+    candidates[0].update(decision="a", reviewed=True, anchor=[0, 0.5])
+    candidates[1].update(decision="reject", reviewed=True, reason="quality", notes="Too dark.")
     cleveland.save_candidates(candidates)
 
     assert cleveland.run_add([], limit=None, force=False) == 0
@@ -228,7 +228,7 @@ def test_download_keeps_a_master_to_crop_from_later(repo, monkeypatch, capsys):
     assert len(calls) == 1
 
     entries = cleveland.load_candidates()
-    entries[0].update(decision="b", anchor=[1, 0.5])
+    entries[0].update(decision="b", reviewed=True, anchor=[1, 0.5])
     cleveland.save_candidates(entries)
     assert cleveland.run_add([], limit=None, force=False) == 0
     assert len(calls) == 1  # cropped from the master, without downloading again
@@ -306,9 +306,9 @@ def test_add_cuts_off_the_mount(repo, monkeypatch):
     entry = cleveland.load_candidates()[0]
     assert entry["trim"][1] == pytest.approx(0.15, abs=0.01)
     assert entry["shape"] == pytest.approx(2.0, abs=0.02)  # the painting's, inside the mount
-    assert 'class="trim"' in Path("library/cleveland/candidates.html").read_text()
+    assert '"trim": [0.1' in Path("library/cleveland/candidates.html").read_text()
 
-    entry.update(decision="a", trim=[0.125, 0.15, 0.125, 0.25])  # corrected by hand: kept as it is
+    entry.update(decision="a", reviewed=True, trim=[0.125, 0.15, 0.125, 0.25])  # corrected by hand: kept as it is
     cleveland.save_candidates([entry])
     assert cleveland.run_trim(redo=False) == 0
     assert cleveland.load_candidates()[0]["trim"] == [0.125, 0.15, 0.125, 0.25]
