@@ -206,6 +206,30 @@
           "minItems": 1,
           "items": { "enum": ["nature", "cityscape", "still_life", "people"] }
         },
+        "styles": {
+          "description": "Art styles of the work, one or two. Optional. Each style can be switched off; once one is, a work needs a style that is still on, so a work without styles is left out. See docs/catalog.md.",
+          "type": "array",
+          "uniqueItems": true,
+          "minItems": 1,
+          "maxItems": 2,
+          "items": {
+            "enum": [
+              "renaissance",
+              "baroque",
+              "rococo",
+              "romanticism",
+              "realism",
+              "impressionism",
+              "post_impressionism",
+              "art_nouveau",
+              "modern",
+              "abstract",
+              "japanese_prints",
+              "american",
+              "folk"
+            ]
+          }
+        },
         "topical": {
           "description": "The work is about its weather: show it only when one of its weather types is forecast (or set to Always).",
           "type": "boolean"

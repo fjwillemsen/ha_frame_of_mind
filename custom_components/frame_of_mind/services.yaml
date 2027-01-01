@@ -131,6 +131,26 @@ next:
           - people
           translation_key: subject
           multiple: true
+    styles:
+      example: art_nouveau
+      selector:
+        select:
+          options:
+          - renaissance
+          - baroque
+          - rococo
+          - romanticism
+          - realism
+          - impressionism
+          - post_impressionism
+          - art_nouveau
+          - modern
+          - abstract
+          - japanese_prints
+          - american
+          - folk
+          translation_key: style
+          multiple: true
     matte:
       selector:
         select:
@@ -195,6 +215,52 @@ candidates:
           - still_life
           - people
           translation_key: subject
+          multiple: true
+    styles:
+      example: art_nouveau
+      selector:
+        select:
+          options:
+          - renaissance
+          - baroque
+          - rococo
+          - romanticism
+          - realism
+          - impressionism
+          - post_impressionism
+          - art_nouveau
+          - modern
+          - abstract
+          - japanese_prints
+          - american
+          - folk
+          translation_key: style
+          multiple: true
+    config_entry_id:
+      selector:
+        config_entry:
+          integration: frame_of_mind
+set_styles:
+  fields:
+    styles:
+      example: art_nouveau
+      selector:
+        select:
+          options:
+          - renaissance
+          - baroque
+          - rococo
+          - romanticism
+          - realism
+          - impressionism
+          - post_impressionism
+          - art_nouveau
+          - modern
+          - abstract
+          - japanese_prints
+          - american
+          - folk
+          translation_key: style
           multiple: true
     config_entry_id:
       selector:

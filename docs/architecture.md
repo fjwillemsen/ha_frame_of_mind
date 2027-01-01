@@ -52,7 +52,9 @@ hot and clear night.
 1. **Never always wins.** A work tagged with a season or weather type set to
    *Never* is not chosen, whatever else applies. Nor is a hidden work, a work
    with nudity, violence, a religious subject or mythology unless it is allowed, a work with any subject whose
-   switch is off, or a work whose tier is outside the *Selection* setting.
+   switch is off, or a work whose tier is outside the *Selection* setting. Once
+   any style switch is off, a work also needs at least one style that is still on
+   (see *Styles* below).
 2. **Occasions take over.** On an occasion that is switched on, the pool holds
    only that occasion's works. With season mode on, the season narrows them:
    works tagged with another season are left out, so a snowy Christmas scene
@@ -151,6 +153,7 @@ evening) is mapped as follows:
 | Select *Selection* | *Curated* (tiers S and A), *Broad* (S, A and B; the default) or *Everything* (every tier). S works are chosen twice as often as A, B and C works less often. |
 | Switch *Favourite* | Whether the work on screen is one of your favourites. The catalogue's tier S works start as favourites. Turn it on to add a work: a favourite is chosen as a tier S work. Turn it off for a tier S work and it is chosen as tier A. Your choices are kept by the integration, so a new catalogue or release does not undo them. Hiding a work removes it from the favourites. |
 | Switches *Show nature*, *Show cityscapes*, *Show still lifes*, *Show people in the foreground* | On by default. A work with any subject switched off is left out, on occasions too. |
+| Switches *Show Renaissance*, *Show Baroque*, and so on, one per art style the catalogue has works in | On by default, and with every style on there is no style filter at all. Once any is off, a work needs at least one of its `tags.styles` that is still on, so a work with no styles is left out, on occasions too. A style with no work in the loaded catalogue has no switch; it appears after a reload once works are added. |
 | Switches *Show religious works*, *Show mythology* | Religious works are off by default, mythology on. Like the nudity and violence switches, they hold back works marked with that content. |
 | Switch *Show religious works on occasions* | On by default. On an occasion, allow religious works for that occasion, such as a nativity at Christmas. |
 | Switches *Christmas*, *Easter*, *New Year's Eve*, *King's Day (Netherlands)*, *Fourth of July (United States)*, *Bastille Day (France)*, *Armistice Day*, *WWII remembrance* | Show the occasion's works on its day. Christmas and New Year's Eve are on by default everywhere, Easter nowhere; the others only when Home Assistant's country is one that marks the day: King's Day in NL, the Fourth of July in the US, Bastille Day in FR, Armistice Day in AU, BE, CA, FR, GB and NZ, WWII remembrance in BE, FR, GB and NL. |
@@ -163,13 +166,14 @@ own, *Frame of Mind occasions*, *Frame of Mind seasons* and *Frame of Mind
 weather*, linked to the main device. Home Assistant lists all of a device's
 settings in one list, and with some 45 settings that list was hard to read.
 The main device keeps the general settings: the daily change, selection,
-palette, subjects, content and repeat window.
+palette, subjects, styles, content and repeat window.
 
 `frame_of_mind.next` chooses and shows a work by the same rules as the daily
 change, narrowed for that one choice without touching the settings: `palette`
 replaces the *Palette* setting, `palette_only` leaves out the works outside it
 (`Settings.palette_only`), and `subjects` keeps only works with one of these
-subjects, whatever the subject switches say (`Settings.only_subjects`). A
+subjects, whatever the subject switches say (`Settings.only_subjects`), and
+`styles` likewise for art styles (`Settings.only_styles`). A
 narrowed copy of the settings goes to `choose`; nothing of it is stored. When
 nothing is left, the action fails and the painting stays. A work chosen in
 advance still wins. It returns the chosen work's id, title, artist, colours

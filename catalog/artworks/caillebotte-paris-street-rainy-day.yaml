@@ -75,6 +75,8 @@ tags:
   subjects:
     - cityscape
     - people
+  styles:
+    - impressionism
   topical: true
 content:
   nudity: false

@@ -76,6 +76,9 @@ tags:
   occasions: []
   subjects:
     - people
+  styles:
+    - romanticism
+    - realism
 content:
   nudity: true
   violence: false

@@ -65,6 +65,7 @@ from .const import (
 from .forecast import weather_types
 from .selection import (
     SEASONS,
+    STYLES,
     SUBJECTS,
     WEATHER_TYPES,
     Palette,
@@ -303,13 +304,14 @@ class FrameManager:
             selection=Selection(raw.get("selection", Selection.BROAD.value)),
             palette=Palette(raw.get("palette", Palette.ANY.value)),
             subjects={name: raw.get("subjects", {}).get(name, True) for name in SUBJECTS},
+            styles={name: raw.get("styles", {}).get(name, True) for name in STYLES},
         )
 
     async def async_update_settings(self, **changes: Any) -> None:
         """Change settings: season_mode, weather_mode, repeat_days, allow_nudity, allow_violence,
         allow_religious, allow_mythology, occasion_nudity, occasion_violence, occasion_religious, selection, palette,
         season=(name, pref), weather=(name, pref),
-        occasion=(name, on), subject=(name, on)."""
+        occasion=(name, on), subject=(name, on), style=(name, on)."""
         if "season" in changes:
             name, pref = changes.pop("season")
             self.settings.seasons[name] = Preference(pref)
@@ -322,6 +324,9 @@ class FrameManager:
         if "subject" in changes:
             name, on = changes.pop("subject")
             self.settings.subjects[name] = on
+        if "style" in changes:
+            name, on = changes.pop("style")
+            self.settings.styles[name] = on
         if "selection" in changes:
             changes["selection"] = Selection(changes["selection"])
         if "palette" in changes:
@@ -345,10 +350,30 @@ class FrameManager:
             "selection": self.settings.selection.value,
             "palette": self.settings.palette.value,
             "subjects": dict(self.settings.subjects),
+            "styles": dict(self.settings.styles),
             "seasons": {k: v.value for k, v in self.settings.seasons.items()},
             "weather": {k: v.value for k, v in self.settings.weather.items()},
         }
         await self._save()
+
+    async def async_set_styles(self, styles: list[str] | None) -> None:
+        """Allow only these styles and switch the others off; an empty or missing list switches every style back on."""
+        chosen = set(styles or ())
+        unknown = chosen - set(STYLES)
+        if unknown:
+            raise HomeAssistantError(f"Unknown style {', '.join(sorted(unknown))}")
+        for name in STYLES:
+            self.settings.styles[name] = not chosen or name in chosen
+        await self.async_update_settings()
+
+    def styles_in_catalogue(self) -> list[str]:
+        """The styles at least one work of the loaded catalogue has, in catalogue order."""
+        found = {s for artwork in self.works.values() for s in (artwork.data.get("tags") or {}).get("styles", ())}
+        return [name for name in STYLES if name in found]
+
+    def allowed_styles(self) -> list[str]:
+        """The styles that are switched on, in catalogue order; every style when none is switched off."""
+        return [name for name in STYLES if self.settings.styles.get(name, True)]
 
     async def async_set_rotation(self, on: bool) -> None:
         self.state.rotation = on
@@ -509,18 +534,19 @@ class FrameManager:
         palette: str | None = None,
         palette_only: bool = False,
         subjects: list[str] | None = None,
+        styles: list[str] | None = None,
         matte: str | None = None,
         matte_color: str | None = None,
     ) -> dict[str, Any]:
         """Choose a new work by the rules and show it, and return it.
 
         An automation can narrow this one choice, without changing the settings: a ``palette``
-        (preferred, or with ``palette_only`` the only one), only some ``subjects``, and a ``matte``
-        and ``matte_color`` for the work it shows.
+        (preferred, or with ``palette_only`` the only one), only some ``subjects`` or ``styles``, and a
+        ``matte`` and ``matte_color`` for the work it shows.
         """
         if not self.works:
             raise HomeAssistantError("The Frame of Mind catalogue is not loaded")
-        settings = self._narrowed(palette=palette, palette_only=palette_only, subjects=subjects)
+        settings = self._narrowed(palette=palette, palette_only=palette_only, subjects=subjects, styles=styles)
         forecast = await self._forecast()
         self._latest_forecast = forecast
         queued = self.state.queued
@@ -557,10 +583,15 @@ class FrameManager:
         }
 
     def candidate_works(
-        self, *, palette: str | None = None, palette_only: bool = False, subjects: list[str] | None = None
+        self,
+        *,
+        palette: str | None = None,
+        palette_only: bool = False,
+        subjects: list[str] | None = None,
+        styles: list[str] | None = None,
     ) -> dict[str, Any]:
         """The works a choice would be drawn from, with each one's chance, for the same filters as ``async_next``."""
-        settings = self._narrowed(palette=palette, palette_only=palette_only, subjects=subjects)
+        settings = self._narrowed(palette=palette, palette_only=palette_only, subjects=subjects, styles=styles)
         pool = candidates(**self._rules(self._latest_forecast, settings)) if self.works else None
         if pool is None:
             return {"count": 0, "rules": None, "works": []}
@@ -571,13 +602,18 @@ class FrameManager:
             "works": [{**artwork_summary(self.works[i]), "chance": round(c * 100, 1)} for i, c in chances],
         }
 
-    def _narrowed(self, *, palette: str | None, palette_only: bool, subjects: list[str] | None) -> Settings:
+    def _narrowed(
+        self, *, palette: str | None, palette_only: bool, subjects: list[str] | None, styles: list[str] | None = None
+    ) -> Settings:
         """The settings, narrowed for one choice from an automation."""
-        if palette is None and not palette_only and not subjects:
+        if palette is None and not palette_only and not subjects and not styles:
             return self.settings
         unknown = set(subjects or ()) - set(SUBJECTS)
         if unknown:
             raise HomeAssistantError(f"Unknown subject {', '.join(sorted(unknown))}")
+        unknown = set(styles or ()) - set(STYLES)
+        if unknown:
+            raise HomeAssistantError(f"Unknown style {', '.join(sorted(unknown))}")
         try:
             chosen = Palette(palette) if palette is not None else self.settings.palette
         except ValueError as err:
@@ -587,6 +623,7 @@ class FrameManager:
             palette=chosen,
             palette_only=palette_only,
             only_subjects=frozenset(subjects) if subjects else None,
+            only_styles=frozenset(styles) if styles else None,
         )
 
     async def async_set_favorite(self, artwork_id: str, favorite: bool) -> None:
@@ -1228,6 +1265,7 @@ def artwork_details(artwork: Artwork, language: str) -> dict[str, Any]:
         "seasons": (data.get("tags") or {}).get("seasons", []),
         "weather": (data.get("tags") or {}).get("weather", []),
         "subjects": (data.get("tags") or {}).get("subjects", []),
+        "styles": (data.get("tags") or {}).get("styles", []),
     }
 
 

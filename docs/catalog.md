@@ -76,6 +76,7 @@ tags:
   topical: false               # optional; true: only when this weather is forecast
   occasions: []                # e.g. [christmas]: only on that day; empty: none
   subjects: [nature]           # at least one; see below
+  styles: [baroque]            # one or two; optional, see below
 content:
   nudity: false
   violence: false
@@ -176,6 +177,34 @@ each off; a work with any subject switched off is not shown.
 | `people` | People in the foreground: portraits, genre scenes, figures that carry the picture |
 
 Small figures in a landscape do not make it `people`.
+
+**Styles.** Tag a work with one or two art styles. The user can switch each
+style off; with every style on nothing is filtered, and once one is off a work
+needs at least one style that is still on, so keep the whole catalogue tagged (a
+test checks it). A style gets a switch only when at least one work has it.
+
+| Style | Use for |
+|---|---|
+| `renaissance` | Early Renaissance and earlier (there is no medieval style yet) |
+| `baroque` | 17th century: Dutch Golden Age, Caravaggesque, Baroque landscape |
+| `rococo` | 18th century: Boucher, Guardi, Canaletto's Venice |
+| `romanticism` | Romantic landscape and the Hudson River School's drama, Barbizon |
+| `realism` | Courbet, Millet, American realism |
+| `impressionism` | Monet, Renoir, Pissarro and their circle |
+| `post_impressionism` | Van Gogh, Seurat, Cezanne, Segantini |
+| `art_nouveau` | Mucha, Steinlen, Klimt, the decorative arts of about 1890 to 1910 |
+| `modern` | Early 20th century movements not listed separately |
+| `abstract` | Works without a depicted subject |
+| `japanese_prints` | Ukiyo-e |
+| `american` | A school, not a period: Hudson River School, Luminism, American realism |
+| `folk` | Folk and naive art |
+
+Museums rarely record a movement (the Art Institute of Chicago has `style_title`
+for some works; the Met and the Cleveland Museum have nothing comparable), so
+the tag is a judgement. `fom tag-styles` fills `tags.styles` from the artist
+table in `tools/fom_tools/styles.py`; add a new artist there, or set the tag by
+hand for a work that breaks the artist's pattern. `fom tag-styles --check`
+fails when a work would change.
 
 **Occasions.** Tag a work with an occasion (`christmas`, `new_years_eve`,
 `easter`, `kings_day`, `independence_day`, `bastille_day`, `armistice_day`,

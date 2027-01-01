@@ -22,6 +22,11 @@ Samsung The Frame TV every day, chosen to suit the season and the weather.
 - **Occasions.** A fitting work on Christmas, Easter, New Year's Eve, King's
   Day, the Fourth of July, Bastille Day, Armistice Day and WWII remembrance,
   each with its own switch.
+- **Art styles.** Switch art styles on or off (Renaissance, Baroque, Impressionism,
+  Post-Impressionism, Romanticism, Realism, Japanese prints, American, folk and
+  more; a style appears once the catalogue has works in it). With every style on nothing is filtered, as
+  before. Turn some off and only works in the others are chosen, for the daily
+  change and for *Next artwork*. Pausing the daily change still pauses it.
 - **Your taste.** Switch subjects on or off (nature, cityscapes, still lifes,
   people), choose whether to see religious works and mythology, prefer a warm,
   cool, light or dark palette, and choose between the curated core of the
@@ -168,6 +173,7 @@ or *Next artwork* follows them again.
 | `palette` | Prefer `warm`, `cool`, `light` or `dark` works, instead of the *Palette* setting. |
 | `palette_only` | With `true`, choose only works in that palette. |
 | `subjects` | Choose only works with one of these subjects: `nature`, `cityscape`, `still_life`, `people`. |
+| `styles` | Choose only works in one of these art styles, instead of following the style switches: `renaissance`, `baroque`, `rococo`, `romanticism`, `realism`, `impressionism`, `post_impressionism`, `art_nouveau`, `modern`, `abstract`, `japanese_prints`, `american`, `folk`. |
 | `matte`, `matte_color` | A matte for this work only, such as `none`, or `modernthin` with `match_color`. |
 
 The action returns the work it chose, so the automation can use it:
@@ -232,11 +238,16 @@ actions:
 
 `frame_of_mind.current` returns everything about the work on screen: title,
 artist, date, medium, collection, description, colours with their warmth and
-lightness, seasons, weather, subjects, matte, and why and when it was shown.
+lightness, seasons, weather, subjects, styles, matte, and why and when it was shown.
 The same is in the Artwork sensor's attributes.
 
-`frame_of_mind.candidates` takes the same `palette`, `palette_only` and
-`subjects` and returns the works such a choice would be drawn from, with each
+`frame_of_mind.set_styles` allows only the styles you list and switches the
+others off, for an automation or an assistant to set; an empty list switches
+every style back on. It returns the styles that are on. The choice is stored
+like the switches, so it survives a restart.
+
+`frame_of_mind.candidates` takes the same `palette`, `palette_only`,
+`subjects` and `styles` and returns the works such a choice would be drawn from, with each
 one's chance, without showing anything. `frame_of_mind.show` shows a work of
 your choice, also with `matte` and `matte_color`. The other actions are
 `show_next`, `clear_next`, `hide`, `unhide`, `favorite` and `unfavorite`;

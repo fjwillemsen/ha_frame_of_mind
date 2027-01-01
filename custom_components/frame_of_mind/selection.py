@@ -38,6 +38,24 @@ CONFLICTS: dict[str, frozenset[str]] = {
 # Subjects a work can have; each can be switched off.
 SUBJECTS = ("nature", "cityscape", "still_life", "people")
 
+# Art styles a work can have, oldest first; each can be switched off. A work has one or two.
+# "american" is a school rather than a period: the Hudson River School, Luminism and American realism.
+STYLES = (
+    "renaissance",
+    "baroque",
+    "rococo",
+    "romanticism",
+    "realism",
+    "impressionism",
+    "post_impressionism",
+    "art_nouveau",
+    "modern",
+    "abstract",
+    "japanese_prints",
+    "american",
+    "folk",
+)
+
 # Tiers of the catalogue: S holds the top picks and favourites, A the core selection; B and C are
 # chosen less often.
 TIER_WEIGHT: dict[str, float] = {"s": 2.0, "a": 1.0, "b": 0.5, "c": 0.25}
@@ -117,6 +135,7 @@ class Work:
     topical: bool = False  # only shown when its weather is forecast
     occasions: frozenset[str] = frozenset()  # only shown on these occasions
     subjects: frozenset[str] = frozenset()
+    styles: frozenset[str] = frozenset()  # empty: not tagged, so left out once any style is switched off
     tier: str = "a"
     warmth: float | None = None  # -1 cool to 1 warm
     key: float | None = None  # perceived lightness, 0 dark to 1 light
@@ -137,6 +156,7 @@ class Work:
             topical=bool(tags.get("topical")),
             occasions=frozenset(tags.get("occasions", ())),
             subjects=frozenset(tags.get("subjects", ())),
+            styles=frozenset(tags.get("styles", ())),
             tier=entry.get("tier", "a"),
             warmth=(entry.get("colors") or {}).get("warmth"),
             key=(entry.get("colors") or {}).get("key"),
@@ -164,9 +184,12 @@ class Settings:
     selection: Selection = Selection.BROAD
     palette: Palette = Palette.ANY
     subjects: dict[str, bool] = field(default_factory=lambda: dict.fromkeys(SUBJECTS, True))
-    # For one choice from an automation, not stored: only works in the palette, and only these subjects.
+    # All on means no filter. Once one is off, a work needs at least one style that is on.
+    styles: dict[str, bool] = field(default_factory=lambda: dict.fromkeys(STYLES, True))
+    # For one choice from an automation, not stored: only works in the palette, and only these subjects and styles.
     palette_only: bool = False
     only_subjects: frozenset[str] | None = None
+    only_styles: frozenset[str] | None = None
 
     @classmethod
     def occasion_defaults(cls, country: str | None) -> dict[str, bool]:
@@ -261,12 +284,13 @@ def palette_matches(works: Iterable[Work], palette: Palette) -> frozenset[str]:
 
 
 def _permitted(works: Iterable[Work], settings: Settings, excluded: set[str]) -> list[Work]:
-    """Works the settings allow on some day: not hidden, Never, outside the selection or a hidden subject."""
+    """Works the settings allow on some day: not hidden, Never, outside the selection, a hidden subject or style."""
     never_seasons = {s for s, p in settings.seasons.items() if p is Preference.NEVER}
     never_weather = {w for w, p in settings.weather.items() if p is Preference.NEVER}
     tiers = SELECTION_TIERS[Selection(settings.selection)]
     hidden_subjects = {s for s, on in settings.subjects.items() if not on}
     only = settings.only_subjects
+    wanted_styles = style_filter(settings)
     return [
         w
         for w in works
@@ -275,7 +299,21 @@ def _permitted(works: Iterable[Work], settings: Settings, excluded: set[str]) ->
         and not (w.weather & never_weather)
         and w.tier in tiers
         and (w.subjects & only if only is not None else not (w.subjects & hidden_subjects))
+        and (wanted_styles is None or w.styles & wanted_styles)
     ]
+
+
+def style_filter(settings: Settings) -> frozenset[str] | None:
+    """The styles a work needs one of, or None when every style is allowed (works without a style tag included).
+
+    A choice from an automation (``only_styles``) replaces the switches; otherwise the filter is the styles
+    that are on, and only applies once at least one is off.
+    """
+    if settings.only_styles is not None:
+        return settings.only_styles
+    if all(settings.styles.get(s, True) for s in STYLES):
+        return None
+    return frozenset(s for s in STYLES if settings.styles.get(s, True))
 
 
 def _content_ok(work: Work, settings: Settings) -> bool:

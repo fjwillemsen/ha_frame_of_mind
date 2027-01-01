@@ -158,6 +158,45 @@
       "subject_people": {
         "name": "Show people in the foreground"
       },
+      "style_renaissance": {
+        "name": "Show Renaissance"
+      },
+      "style_baroque": {
+        "name": "Show Baroque"
+      },
+      "style_rococo": {
+        "name": "Show Rococo"
+      },
+      "style_romanticism": {
+        "name": "Show Romanticism"
+      },
+      "style_realism": {
+        "name": "Show Realism"
+      },
+      "style_impressionism": {
+        "name": "Show Impressionism"
+      },
+      "style_post_impressionism": {
+        "name": "Show Post-Impressionism"
+      },
+      "style_art_nouveau": {
+        "name": "Show Art Nouveau"
+      },
+      "style_modern": {
+        "name": "Show Modern art"
+      },
+      "style_abstract": {
+        "name": "Show abstract art"
+      },
+      "style_japanese_prints": {
+        "name": "Show Japanese prints"
+      },
+      "style_american": {
+        "name": "Show American art"
+      },
+      "style_folk": {
+        "name": "Show folk art"
+      },
       "occasion_easter": {
         "name": "Easter"
       },
@@ -476,6 +515,10 @@
           "name": "Subjects",
           "description": "Choose only works with one of these subjects, instead of following the subject switches."
         },
+        "styles": {
+          "name": "Styles",
+          "description": "Choose only works in one of these art styles, instead of following the style switches."
+        },
         "matte": {
           "name": "Matte",
           "description": "A matte for this work only, until the next one; leave out to use the Matte setting."
@@ -506,6 +549,24 @@
           "name": "Subjects",
           "description": "Choose only works with one of these subjects, instead of following the subject switches."
         },
+        "styles": {
+          "name": "Styles",
+          "description": "Choose only works in one of these art styles, instead of following the style switches."
+        },
+        "config_entry_id": {
+          "name": "Frame of Mind entry",
+          "description": "Which TV, if you have more than one."
+        }
+      }
+    },
+    "set_styles": {
+      "name": "Set styles",
+      "description": "Allow only these art styles from now on and switch the others off. Leave the list empty to switch every style back on. Returns the styles that are on.",
+      "fields": {
+        "styles": {
+          "name": "Styles",
+          "description": "The styles to allow. Works with none of them are not shown."
+        },
         "config_entry_id": {
           "name": "Frame of Mind entry",
           "description": "Which TV, if you have more than one."
@@ -526,7 +587,7 @@
   "issues": {
     "few_works": {
       "title": "Few artworks left to choose from",
-      "description": "Your Frame of Mind settings allow only {count} of the {total} works in the catalogue on ordinary days. With a repeat window of {days} days, the same works will come back sooner than that.\\n\\nTo widen the choice, set *Selection* to *Broad* or *Everything*, switch more subjects or content types back on, set fewer seasons or weather types to *Never*, or shorten the repeat window."
+      "description": "Your Frame of Mind settings allow only {count} of the {total} works in the catalogue on ordinary days. With a repeat window of {days} days, the same works will come back sooner than that.\\n\\nTo widen the choice, set *Selection* to *Broad* or *Everything*, switch more subjects, styles or content types back on, set fewer seasons or weather types to *Never*, or shorten the repeat window."
     }
   },
   "selector": {
@@ -577,6 +638,23 @@
         "cityscape": "Cityscapes",
         "still_life": "Still lifes",
         "people": "People in the foreground"
+      }
+    },
+    "style": {
+      "options": {
+        "renaissance": "Renaissance",
+        "baroque": "Baroque",
+        "rococo": "Rococo",
+        "romanticism": "Romanticism",
+        "realism": "Realism",
+        "impressionism": "Impressionism",
+        "post_impressionism": "Post-Impressionism",
+        "art_nouveau": "Art Nouveau",
+        "modern": "Modern",
+        "abstract": "Abstract",
+        "japanese_prints": "Japanese prints",
+        "american": "American",
+        "folk": "Folk"
       }
     }
   },

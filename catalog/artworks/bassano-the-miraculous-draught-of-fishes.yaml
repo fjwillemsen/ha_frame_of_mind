@@ -74,6 +74,8 @@ tags:
   occasions: []
   subjects:
     - people
+  styles:
+    - renaissance
 content:
   nudity: false
   violence: false

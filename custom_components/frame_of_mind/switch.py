@@ -34,6 +34,8 @@ async def async_setup_entry(
             ModeSwitch(manager, "occasion_religious", "occasions"),
             *(OccasionSwitch(manager, name) for name in OCCASIONS),
             *(SubjectSwitch(manager, name) for name in SUBJECTS),
+            # Only styles the catalogue has works in: a switch for a style with none would do nothing.
+            *(StyleSwitch(manager, name) for name in manager.styles_in_catalogue()),
         ]
     )
 
@@ -126,6 +128,26 @@ class SubjectSwitch(FrameOfMindEntity, SwitchEntity):
 
     async def async_turn_off(self, **kwargs: Any) -> None:
         await self.manager.async_update_settings(subject=(self._name, False))
+
+
+class StyleSwitch(FrameOfMindEntity, SwitchEntity):
+    """Allow works in this art style. Once a style is off, a work needs a style that is still on."""
+
+    _attr_entity_category = EntityCategory.CONFIG
+
+    def __init__(self, manager, name: str) -> None:
+        super().__init__(manager, f"style_{name}")
+        self._name = name
+
+    @property
+    def is_on(self) -> bool:
+        return self.manager.settings.styles.get(self._name, True)
+
+    async def async_turn_on(self, **kwargs: Any) -> None:
+        await self.manager.async_update_settings(style=(self._name, True))
+
+    async def async_turn_off(self, **kwargs: Any) -> None:
+        await self.manager.async_update_settings(style=(self._name, False))
 
 
 class FavoriteSwitch(FrameOfMindEntity, SwitchEntity):

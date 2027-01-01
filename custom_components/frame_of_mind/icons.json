@@ -95,6 +95,45 @@
       "subject_people": {
         "default": "mdi:account-group"
       },
+      "style_renaissance": {
+        "default": "mdi:palette-swatch-variant"
+      },
+      "style_baroque": {
+        "default": "mdi:crown"
+      },
+      "style_rococo": {
+        "default": "mdi:flower-tulip"
+      },
+      "style_romanticism": {
+        "default": "mdi:weather-lightning-rainy"
+      },
+      "style_realism": {
+        "default": "mdi:image-filter-hdr"
+      },
+      "style_impressionism": {
+        "default": "mdi:blur"
+      },
+      "style_post_impressionism": {
+        "default": "mdi:star-four-points"
+      },
+      "style_art_nouveau": {
+        "default": "mdi:flower-poppy"
+      },
+      "style_modern": {
+        "default": "mdi:shape"
+      },
+      "style_abstract": {
+        "default": "mdi:vector-polyline"
+      },
+      "style_japanese_prints": {
+        "default": "mdi:wave"
+      },
+      "style_american": {
+        "default": "mdi:flag"
+      },
+      "style_folk": {
+        "default": "mdi:home-heart"
+      },
       "occasion_easter": {
         "default": "mdi:egg-easter"
       },
@@ -178,6 +217,9 @@
     },
     "candidates": {
       "service": "mdi:format-list-numbered"
+    },
+    "set_styles": {
+      "service": "mdi:palette"
     },
     "current": {
       "service": "mdi:information-outline"

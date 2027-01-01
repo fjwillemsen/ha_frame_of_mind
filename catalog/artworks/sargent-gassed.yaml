@@ -72,6 +72,9 @@ tags:
     - armistice_day
   subjects:
     - people
+  styles:
+    - american
+    - impressionism
 content:
   nudity: false
   violence: true

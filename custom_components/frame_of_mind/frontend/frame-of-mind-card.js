@@ -836,6 +836,7 @@ function dayLabel(iso) {
 
 const GROUPS = {
   general: { label: "General", match: (k) => GENERAL.includes(k) || CONTENT.includes(k) || k.startsWith("subject_") },
+  styles: { label: "Styles", match: (k) => k.startsWith("style_") },
   occasions: { label: "Occasions", match: (k) => k.startsWith("occasion_") },
   seasons: { label: "Seasons", match: (k) => k === "season_mode" || k.startsWith("season_") },
   weather: { label: "Weather", match: (k) => k === "weather_mode" || k.startsWith("weather_") },

@@ -74,6 +74,8 @@ tags:
   occasions: []
   subjects:
     - cityscape
+  styles:
+    - rococo
 content:
   nudity: false
   violence: false

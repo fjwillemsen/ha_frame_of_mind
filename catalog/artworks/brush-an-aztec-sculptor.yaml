@@ -75,6 +75,9 @@ tags:
   occasions: []
   subjects:
     - people
+  styles:
+    - american
+    - realism
 content:
   nudity: false
   violence: false

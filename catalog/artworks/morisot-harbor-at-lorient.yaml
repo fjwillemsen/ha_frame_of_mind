@@ -72,6 +72,8 @@ tags:
   occasions: []
   subjects:
     - cityscape
+  styles:
+    - impressionism
 content:
   nudity: false
   violence: false

@@ -74,6 +74,8 @@ tags:
   occasions: []
   subjects:
     - people
+  styles:
+    - rococo
 content:
   nudity: true
   violence: false

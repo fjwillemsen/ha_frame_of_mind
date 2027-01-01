@@ -10,6 +10,14 @@ new release.
 
 ## [Unreleased]
 
+### Added
+
+- Art styles: a switch per art style the catalogue has works in, a `styles`
+  field on `next` and `candidates`, and a `set_styles` service. With every
+  style on nothing is filtered, so nothing changes until a style is switched
+  off. Catalogue works carry an optional `tags.styles`, set with the new
+  `fom tag-styles`.
+
 ## [0.4.1] - 2026-12-31
 
 ### Added

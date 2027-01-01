@@ -73,6 +73,8 @@ tags:
   occasions: []
   subjects:
     - cityscape
+  styles:
+    - impressionism
   topical: true
 content:
   nudity: false

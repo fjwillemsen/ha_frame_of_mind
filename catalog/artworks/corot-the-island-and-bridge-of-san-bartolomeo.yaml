@@ -74,6 +74,9 @@ tags:
   occasions: []
   subjects:
     - cityscape
+  styles:
+    - romanticism
+    - realism
 content:
   nudity: false
   violence: false
