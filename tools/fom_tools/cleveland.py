@@ -587,22 +587,35 @@ def _mount(a: np.ndarray, max_share: float = 0.35, strong: float = 8.0) -> int:
     return inner
 
 
-def find_trim(image: Image.Image, size: int = 600) -> list[float]:
-    """The share of the image that is mount or margin at the left, top, right and bottom."""
+def find_trim(image: Image.Image, size: int = 600, max_share: float = 0.35) -> list[float]:
+    """The share of the image that is mount or margin at the left, top, right and bottom.
+
+    A mount is about as wide at the left as at the right, so where one side would lose far more, the
+    edge found there is in the picture: a blank panel of a screen, or a plain sky. Both sides then keep
+    the smaller trim. (Top and bottom can differ: a scroll's mount is wider above.)"""
     small = image.convert("RGB")
     small.thumbnail((size, size))
     rows = np.asarray(small.filter(ImageFilter.GaussianBlur(1)), dtype=np.float32)
     cols = rows.transpose(1, 0, 2)
     w, h = cols.shape[0], rows.shape[0]
-    sides = (_mount(cols) / w, _mount(rows) / h, _mount(cols[::-1]) / w, _mount(rows[::-1]) / h)
-    return [round(s, 3) if s >= 0.005 else 0.0 for s in sides]
+    left, top, right, bottom = (
+        _mount(cols, max_share) / w,
+        _mount(rows, max_share) / h,
+        _mount(cols[::-1], max_share) / w,
+        _mount(rows[::-1], max_share) / h,
+    )
+    if abs(left - right) > 0.05:
+        left = right = min(left, right)
+    return [round(s, 3) if s >= 0.005 else 0.0 for s in (left, top, right, bottom)]
 
 
 def measure(candidate: dict[str, Any], redo: bool = False) -> None:
     """Find a downloaded candidate's mount, if not done yet, and its painting's shape and crop."""
     with Image.open(master_path(candidate)) as master:
         if candidate.get("trim") is None or redo:
-            candidate["trim"] = find_trim(master)
+            # A Western painting is photographed without its frame: at most a strip of canvas or scan is left.
+            western = PAINTING_DEPARTMENTS.get(candidate.get("department")) == "Western"
+            candidate["trim"] = find_trim(master, max_share=0.06 if western else 0.35)
         width, height = master.size
     _, _, w, h = painting_box(width, height, candidate["trim"])
     ratio = w / h

@@ -59,7 +59,9 @@ downloaded image the tools look for the mount's edges, straight lines running
 right across with only plain silk, paper or brocade outside them, and record
 in `trim` the share cut off at the left, top, right and bottom; the preview
 draws it as a dashed blue box, with the crop inside it. `shape` and `kept` are
-then the painting's own. Where it is wrong, correct `trim` by hand: it is kept.
+then the painting's own. Left and right are kept alike, since a mount is, and a
+Western painting, photographed without its frame, loses at most 6% a side, so a
+plain sky or a blank screen panel is not taken for a mount. Where it is wrong, correct `trim` by hand: it is kept.
 `fom cleveland trim` does this for images downloaded before it existed, or
 again for all with `--redo`. Run it after a `download` that is still running
 has finished, as that run writes the list as it goes.

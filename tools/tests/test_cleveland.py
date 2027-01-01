@@ -275,6 +275,16 @@ def test_find_trim_finds_the_mount(brocade):
     assert top == pytest.approx(0.15, abs=0.01) and bottom == pytest.approx(0.25, abs=0.01)
 
 
+def test_find_trim_keeps_left_and_right_alike():
+    image = mounted()
+    blank = Image.new("RGB", (500, 1000), (236, 230, 214))  # a blank panel at the right, like a screen's
+    wide = Image.new("RGB", (2100, 1000))
+    wide.paste(image, (0, 0))
+    wide.paste(blank, (1600, 0))
+    left, _, right, _ = cleveland.find_trim(wide)
+    assert left == right
+
+
 def test_find_trim_leaves_a_painting_without_mount_alone():
     import numpy as np
 
