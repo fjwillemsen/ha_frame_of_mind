@@ -158,6 +158,27 @@
       "subject_people": {
         "name": "Show people in the foreground"
       },
+      "subject_animals": {
+        "name": "Show animals"
+      },
+      "region_europe": {
+        "name": "Show European works"
+      },
+      "region_americas": {
+        "name": "Show works from the Americas"
+      },
+      "region_east_asia": {
+        "name": "Show East Asian works"
+      },
+      "region_other": {
+        "name": "Show works from elsewhere"
+      },
+      "allow_prints": {
+        "name": "Show prints"
+      },
+      "allow_abstract": {
+        "name": "Show abstract art"
+      },
       "occasion_easter": {
         "name": "Easter"
       },
@@ -576,7 +597,8 @@
         "nature": "Nature",
         "cityscape": "Cityscapes",
         "still_life": "Still lifes",
-        "people": "People in the foreground"
+        "people": "People in the foreground",
+        "animals": "Animals"
       }
     }
   },

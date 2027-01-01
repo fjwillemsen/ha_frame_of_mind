@@ -21,6 +21,73 @@ REJECTED_PATH = Path("catalog/rejected.yaml")
 REJECTED_SCHEMA_PATH = Path("catalog/schema/rejected.schema.json")
 IMAGES_DIR = Path("library/images")
 
+# The region of each nationality the catalogue uses; see region_for.
+REGIONS = {
+    "europe": {
+        "Austrian",
+        "Belgian",
+        "British",
+        "Czech",
+        "Danish",
+        "Dutch",
+        "English",
+        "Finnish",
+        "Flemish",
+        "French",
+        "German",
+        "Greek",
+        "Hungarian",
+        "Irish",
+        "Italian",
+        "Netherlandish",
+        "Norwegian",
+        "Polish",
+        "Portuguese",
+        "Romanian",
+        "Russian",
+        "Scottish",
+        "Spanish",
+        "Swedish",
+        "Swiss",
+        "Swiss French",
+        "Welsh",
+    },
+    "americas": {"American", "Argentine", "Brazilian", "Canadian", "Mexican"},
+    "east_asia": {"Chinese", "Japanese", "Korean"},
+}
+# The country or culture a museum gives for a work by an unknown maker.
+CULTURE_REGIONS = {
+    "Japan": "east_asia",
+    "China": "east_asia",
+    "Korea": "east_asia",
+    "America": "americas",
+    "United States": "americas",
+    "Mexico": "americas",
+    "France": "europe",
+    "Italy": "europe",
+    "Netherlands": "europe",
+    "Flanders": "europe",
+    "Spain": "europe",
+    "Germany": "europe",
+    "England": "europe",
+    "Britain": "europe",
+    "Belgium": "europe",
+    "Austria": "europe",
+}
+
+
+def region_for(nationality: str | None, culture: str | None = None) -> str | None:
+    """The region of an artist's nationality ("American, born Germany": its first part), or else of a culture."""
+    first = (nationality or "").split(",")[0].strip()
+    for region, names in REGIONS.items():
+        if first in names:
+            return region
+    for name, region in CULTURE_REGIONS.items():
+        if culture and name in culture:
+            return region
+    return None
+
+
 # Key order used when writing files, so diffs stay small and readable.
 KEY_ORDER = [
     "schema_version",

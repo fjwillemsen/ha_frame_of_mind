@@ -56,6 +56,8 @@ def test_creators():
     assert died_only.died == 1857 and died_only.nationality == "Japanese"
     active = cleveland.parse_creator("Xia Kui (Chinese, active c. 1405–1445), artist")
     assert active.nationality == "Chinese"
+    nested = cleveland.parse_creator("Hishikawa Sōri III (Sōji) (Japanese), artist")
+    assert (nested.name, nested.nationality) == ("Hishikawa Sōri III", "Japanese")
     assert cleveland.parse_creator("[]") is None
     assert cleveland.parse_creator("") is None
 
@@ -170,6 +172,7 @@ def test_add_makes_the_images_and_a_valid_entry(repo, monkeypatch):
     assert work["image"]["upscaled"] is True
     assert work["rights"]["reproduction"] == "cc0" and "1716" in work["rights"]["artwork_basis"]
     assert work["tags"]["subjects"] == ["still_life"]  # chrysanthemums
+    assert work["tags"]["region"] == "east_asia" and work["tags"]["medium"] == "painting"
     with Image.open("library/images/korin-chrysanthemums-by-a-stream-1.jpg") as image:
         assert image.size == (3840, 2160)
     assert work["image_full"]["width"] == 4400  # within 7680 by 4320: not scaled
@@ -235,3 +238,71 @@ def test_download_keeps_a_master_to_crop_from_later(repo, monkeypatch, capsys):
     assert work["image"]["upscaled"] is False
     with Image.open("library/images/korin-chrysanthemums-by-a-stream-1.jpg") as image:
         assert image.size == (3840, 2160)
+
+
+def test_regions():
+    assert catalog.region_for("American, born Germany") == "americas"
+    assert catalog.region_for("Swiss French") == "europe"
+    assert catalog.region_for("Japanese") == "east_asia"
+    assert catalog.region_for(None, "Japan, Edo period (1615–1868)") == "east_asia"
+    assert catalog.region_for(None, "possibly France") == "europe"
+    assert catalog.region_for("Unknown") is None
+    assert cleveland.guess_tags("Dragon and Tiger")[0] == ["animals"]
+    assert cleveland.guess_tags("Lions and Tigers in Peony and Bamboo")[0] == ["animals"]
+
+
+def mounted(mount=(236, 230, 214), border=(50, 55, 60), brocade=False):
+    """A painting full of brushwork on a mount, inside a dark scanner border."""
+    import numpy as np
+
+    rng = np.random.default_rng(1)
+    a = np.empty((1000, 1600, 3), np.float32)
+    a[:] = mount
+    if brocade:  # an even pattern, like damask
+        yy, xx = np.mgrid[0:1000, 0:1600]
+        a += (np.sin(xx / 6) * np.sin(yy / 6) * 4)[..., None]
+    painting = rng.integers(60, 200, (600, 1200, 1)).repeat(3, axis=2).astype(np.float32)
+    painting = np.asarray(Image.fromarray(painting.astype(np.uint8)).resize((1200, 600)), np.float32)
+    a[150:750, 200:1400] = painting  # top 15%, left 12.5%, bottom 25%, right 12.5%
+    a[:10], a[-10:], a[:, :10], a[:, -10:] = border, border, border, border
+    return Image.fromarray(a.clip(0, 255).astype(np.uint8))
+
+
+@pytest.mark.parametrize("brocade", [False, True])
+def test_find_trim_finds_the_mount(brocade):
+    left, top, right, bottom = cleveland.find_trim(mounted(brocade=brocade))
+    assert left == pytest.approx(0.125, abs=0.01) and right == pytest.approx(0.125, abs=0.01)
+    assert top == pytest.approx(0.15, abs=0.01) and bottom == pytest.approx(0.25, abs=0.01)
+
+
+def test_find_trim_leaves_a_painting_without_mount_alone():
+    import numpy as np
+
+    rng = np.random.default_rng(2)
+    brushwork = Image.fromarray(rng.integers(0, 255, (450, 800, 3), dtype=np.uint8)).resize((1600, 900))
+    assert cleveland.find_trim(brushwork) == [0.0, 0.0, 0.0, 0.0]
+    assert cleveland.find_trim(Image.new("RGB", (1600, 900), (200, 150, 40))) == [0.0, 0.0, 0.0, 0.0]
+
+
+def test_add_cuts_off_the_mount(repo, monkeypatch):
+    tiff = io.BytesIO()
+    mounted().resize((3200, 2000)).save(tiff, "TIFF")
+    monkeypatch.setattr(cleveland, "download", lambda url, target, progress=None: target.write_bytes(tiff.getvalue()))
+    monkeypatch.setattr(fetch, "PAUSE", 0)
+    rows = [row()]
+    monkeypatch.setattr(cleveland, "load_rows", lambda refresh=False: rows)
+    cleveland.save_candidates(cleveland.select(rows, TODAY))
+    assert cleveland.run_download(skip_rejected=False, limit=None) == 0
+    entry = cleveland.load_candidates()[0]
+    assert entry["trim"][1] == pytest.approx(0.15, abs=0.01)
+    assert entry["shape"] == pytest.approx(2.0, abs=0.02)  # the painting's, inside the mount
+    assert 'class="trim"' in Path("library/cleveland/candidates.html").read_text()
+
+    entry.update(decision="a", trim=[0.125, 0.15, 0.125, 0.25])  # corrected by hand: kept as it is
+    cleveland.save_candidates([entry])
+    assert cleveland.run_trim(redo=False) == 0
+    assert cleveland.load_candidates()[0]["trim"] == [0.125, 0.15, 0.125, 0.25]
+    assert cleveland.run_add([], limit=None, force=False) == 0
+    work = catalog.load(Path("catalog/pending/korin-chrysanthemums-by-a-stream-1.yaml")).data
+    assert work["image"]["crop"] == {"x": 534, "y": 300, "width": 2133, "height": 1200}
+    assert (work["image_full"]["width"], work["image_full"]["height"]) == (2400, 1200)

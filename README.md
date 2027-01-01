@@ -23,7 +23,8 @@ Samsung The Frame TV every day, chosen to suit the season and the weather.
   Day, the Fourth of July, Bastille Day, Armistice Day and WWII remembrance,
   each with its own switch.
 - **Your taste.** Switch subjects on or off (nature, cityscapes, still lifes,
-  people), choose whether to see religious works and mythology, prefer a warm,
+  people, animals), and regions (Europe, the Americas, East Asia, elsewhere),
+  prints and abstract art too, choose whether to see religious works and mythology, prefer a warm,
   cool, light or dark palette, and choose between the curated core of the
   catalogue or a broader selection.
 - **A matte, if you like.** By default the painting fills the screen. Choose a
@@ -167,7 +168,7 @@ or *Next artwork* follows them again.
 | --- | --- |
 | `palette` | Prefer `warm`, `cool`, `light` or `dark` works, instead of the *Palette* setting. |
 | `palette_only` | With `true`, choose only works in that palette. |
-| `subjects` | Choose only works with one of these subjects: `nature`, `cityscape`, `still_life`, `people`. |
+| `subjects` | Choose only works with one of these subjects: `nature`, `cityscape`, `still_life`, `people`, `animals`. |
 | `matte`, `matte_color` | A matte for this work only, such as `none`, or `modernthin` with `match_color`. |
 
 The action returns the work it chose, so the automation can use it:

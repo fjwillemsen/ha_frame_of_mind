@@ -64,6 +64,7 @@ from .const import (
 )
 from .forecast import weather_types
 from .selection import (
+    REGIONS,
     SEASONS,
     SUBJECTS,
     WEATHER_TYPES,
@@ -303,13 +304,16 @@ class FrameManager:
             selection=Selection(raw.get("selection", Selection.BROAD.value)),
             palette=Palette(raw.get("palette", Palette.ANY.value)),
             subjects={name: raw.get("subjects", {}).get(name, True) for name in SUBJECTS},
+            regions={name: raw.get("regions", {}).get(name, True) for name in REGIONS},
+            allow_prints=raw.get("allow_prints", True),
+            allow_abstract=raw.get("allow_abstract", True),
         )
 
     async def async_update_settings(self, **changes: Any) -> None:
         """Change settings: season_mode, weather_mode, repeat_days, allow_nudity, allow_violence,
         allow_religious, allow_mythology, occasion_nudity, occasion_violence, occasion_religious, selection, palette,
         season=(name, pref), weather=(name, pref),
-        occasion=(name, on), subject=(name, on)."""
+        allow_prints, allow_abstract, occasion=(name, on), subject=(name, on), region=(name, on)."""
         if "season" in changes:
             name, pref = changes.pop("season")
             self.settings.seasons[name] = Preference(pref)
@@ -322,6 +326,9 @@ class FrameManager:
         if "subject" in changes:
             name, on = changes.pop("subject")
             self.settings.subjects[name] = on
+        if "region" in changes:
+            name, on = changes.pop("region")
+            self.settings.regions[name] = on
         if "selection" in changes:
             changes["selection"] = Selection(changes["selection"])
         if "palette" in changes:
@@ -345,6 +352,9 @@ class FrameManager:
             "selection": self.settings.selection.value,
             "palette": self.settings.palette.value,
             "subjects": dict(self.settings.subjects),
+            "regions": dict(self.settings.regions),
+            "allow_prints": self.settings.allow_prints,
+            "allow_abstract": self.settings.allow_abstract,
             "seasons": {k: v.value for k, v in self.settings.seasons.items()},
             "weather": {k: v.value for k, v in self.settings.weather.items()},
         }
@@ -1228,6 +1238,8 @@ def artwork_details(artwork: Artwork, language: str) -> dict[str, Any]:
         "seasons": (data.get("tags") or {}).get("seasons", []),
         "weather": (data.get("tags") or {}).get("weather", []),
         "subjects": (data.get("tags") or {}).get("subjects", []),
+        "region": (data.get("tags") or {}).get("region"),
+        "styles": (data.get("tags") or {}).get("styles", []),
     }
 
 

@@ -71,7 +71,10 @@ tags:
   occasions: []
   subjects:
     - nature
+    - animals
   topical: true
+  region: europe
+  medium: painting
 content:
   nudity: false
   violence: false

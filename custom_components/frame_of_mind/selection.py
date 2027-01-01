@@ -36,7 +36,10 @@ CONFLICTS: dict[str, frozenset[str]] = {
 }
 
 # Subjects a work can have; each can be switched off.
-SUBJECTS = ("nature", "cityscape", "still_life", "people")
+SUBJECTS = ("nature", "cityscape", "still_life", "people", "animals")
+
+# Where a work's tradition comes from, from the artist's nationality; each region can be switched off.
+REGIONS = ("europe", "americas", "east_asia", "other")
 
 # Tiers of the catalogue: S holds the top picks and favourites, A the core selection; B and C are
 # chosen less often.
@@ -117,6 +120,9 @@ class Work:
     topical: bool = False  # only shown when its weather is forecast
     occasions: frozenset[str] = frozenset()  # only shown on these occasions
     subjects: frozenset[str] = frozenset()
+    region: str | None = None
+    medium: str = "painting"  # painting, print or drawing
+    abstract: bool = False
     tier: str = "a"
     warmth: float | None = None  # -1 cool to 1 warm
     key: float | None = None  # perceived lightness, 0 dark to 1 light
@@ -137,6 +143,9 @@ class Work:
             topical=bool(tags.get("topical")),
             occasions=frozenset(tags.get("occasions", ())),
             subjects=frozenset(tags.get("subjects", ())),
+            region=tags.get("region"),
+            medium=tags.get("medium") or "painting",
+            abstract="abstract" in tags.get("styles", ()),
             tier=entry.get("tier", "a"),
             warmth=(entry.get("colors") or {}).get("warmth"),
             key=(entry.get("colors") or {}).get("key"),
@@ -164,6 +173,9 @@ class Settings:
     selection: Selection = Selection.BROAD
     palette: Palette = Palette.ANY
     subjects: dict[str, bool] = field(default_factory=lambda: dict.fromkeys(SUBJECTS, True))
+    regions: dict[str, bool] = field(default_factory=lambda: dict.fromkeys(REGIONS, True))
+    allow_prints: bool = True
+    allow_abstract: bool = True
     # For one choice from an automation, not stored: only works in the palette, and only these subjects.
     palette_only: bool = False
     only_subjects: frozenset[str] | None = None
@@ -261,12 +273,14 @@ def palette_matches(works: Iterable[Work], palette: Palette) -> frozenset[str]:
 
 
 def _permitted(works: Iterable[Work], settings: Settings, excluded: set[str]) -> list[Work]:
-    """Works the settings allow on some day: not hidden, Never, outside the selection or a hidden subject."""
+    """Works the settings allow on some day: not hidden, Never, outside the selection, a hidden subject or region,
+    or a print or abstract work with those switched off."""
     never_seasons = {s for s, p in settings.seasons.items() if p is Preference.NEVER}
     never_weather = {w for w, p in settings.weather.items() if p is Preference.NEVER}
     tiers = SELECTION_TIERS[Selection(settings.selection)]
     hidden_subjects = {s for s, on in settings.subjects.items() if not on}
     only = settings.only_subjects
+    hidden_regions = {r for r, on in settings.regions.items() if not on}
     return [
         w
         for w in works
@@ -275,6 +289,9 @@ def _permitted(works: Iterable[Work], settings: Settings, excluded: set[str]) ->
         and not (w.weather & never_weather)
         and w.tier in tiers
         and (w.subjects & only if only is not None else not (w.subjects & hidden_subjects))
+        and w.region not in hidden_regions
+        and (settings.allow_prints or w.medium != "print")
+        and (settings.allow_abstract or not w.abstract)
     ]
 
 

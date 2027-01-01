@@ -12,8 +12,15 @@ left out, also when they came from another source. The list goes to
 ``candidates.html``. Fill in each ``decision``: a tier (``s``, ``a``, ``b`` or
 ``c``), or ``reject`` with a ``reason``. Running it again keeps the decisions.
 
+Many of the museum's images show more than the painting: the mount of an
+album leaf, the brocade around a scroll, the paper margin of a print. Once a
+candidate's image is downloaded (``fom cleveland download``, or ``trim`` for
+images downloaded before), the edges of the mount are found and recorded in
+``trim``: the share cut off at the left, top, right and bottom. Correct it by
+hand where it is wrong; it is kept.
+
 ``fom cleveland add`` adds the works with a tier: it downloads the museum's
-full-size TIFF, crops it to 16:9 around ``anchor`` and saves the 4K JPEG in
+full-size TIFF if needed, cuts off ``trim``, crops it to 16:9 around ``anchor`` and saves the 4K JPEG in
 ``library/images/``, saves the whole painting in ``library/images_full/``, and
 writes the catalogue file to ``catalog/pending/``, with tags guessed from the
 title for review. Rejected works go to ``catalog/rejected.yaml``. Run ``fom
@@ -40,8 +47,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+import numpy as np
 import yaml
-from PIL import Image, ImageCms
+from PIL import Image, ImageCms, ImageFilter
 
 from . import catalog, fetch
 
@@ -90,10 +98,11 @@ def parse_creator(text: str) -> Creator | None:
     first = text.split(";")[0].strip()
     if not first or first == "[]":
         return None
-    match = re.match(r"(?P<name>[^(]+?)\s*\((?P<info>.*)\)", first)
-    if not match:
+    groups = re.findall(r"\(([^()]*)\)", first)
+    if not groups:
         return Creator(re.sub(r",\s*\w+$", "", first).strip(), None, None, None)
-    info = match["info"]
+    name = first.split("(")[0].strip()
+    info = groups[-1]  # "Hishikawa Sōri III (Sōji) (Japanese)": the last group holds nationality and dates
     years = re.findall(r"(?<!\d)(\d{3,4})(?!\d)", info)
     born = died = None
     span = re.search(r"(\d{3,4})\??\s*[–-]\s*(?:c\.\s*)?(\d{3,4})", info)
@@ -104,7 +113,7 @@ def parse_creator(text: str) -> Creator | None:
     nationality = info.split(",")[0].strip()
     if re.search(r"\d", nationality) or nationality.startswith(("active", "c.", "d.")):
         nationality = None
-    return Creator(match["name"].strip(), nationality, born, died)
+    return Creator(name, nationality, born, died)
 
 
 def parse_size(measurements: str) -> tuple[float, float] | None:
@@ -297,6 +306,7 @@ def select(
                 "decision": None,
                 "reason": None,
                 "anchor": [0.5, 0.5],
+                "trim": None,
                 "notes": None,
             }
         )
@@ -318,8 +328,11 @@ def merge(found: list[dict[str, Any]], previous: list[dict[str, Any]]) -> list[d
     for entry in found:
         before = old.pop(entry["accession"], None)
         if before:
-            for key in ("decision", "reason", "anchor", "notes"):
-                entry[key] = before.get(key, entry[key])
+            for key in ("decision", "reason", "anchor", "trim", "notes"):
+                entry[key] = before.get(key, entry.get(key))
+            if before.get("trim"):  # measured on the painting inside its mount
+                for key in ("shape", "kept", "sharp"):
+                    entry[key] = before.get(key, entry.get(key))
         merged.append(entry)
     merged.extend(c for c in old.values() if c.get("decision"))  # added or rejected since
     return merged
@@ -337,10 +350,19 @@ def save_candidates(entries: list[dict[str, Any]]) -> None:
         "# Works from the Cleveland Museum of Art that could join the catalogue.\n"
         "# Set decision to s, a, b or c to add a work with that tier, or to reject with a reason\n"
         f"# ({', '.join(REJECT_REASONS)}). anchor is where the 16:9 crop sits, from 0 to 1\n"
-        "# across and down. Then run: fom cleveland add\n"
+        "# across and down. trim is the mount or margin around the painting, cut off first: the share\n"
+        "# at the left, top, right and bottom, found once the image is downloaded; correct it by hand\n"
+        "# where it is wrong. Then run: fom cleveland add\n"
     )
     body = yaml.safe_dump(entries, sort_keys=False, allow_unicode=True, width=100)
     CANDIDATES_PATH.write_text(header + body, encoding="utf-8")
+
+
+def painting_box(width: int, height: int, trim: list[float] | None) -> tuple[int, int, int, int]:
+    """The painting inside its mount: ``trim`` cut off the left, top, right and bottom."""
+    left, top, right, bottom = trim or (0.0, 0.0, 0.0, 0.0)
+    x, y = round(width * left), round(height * top)
+    return x, y, max(1, round(width * (1 - right)) - x), max(1, round(height * (1 - bottom)) - y)
 
 
 def crop_box(width: int, height: int, anchor: tuple[float, float] = (0.5, 0.5)) -> tuple[int, int, int, int]:
@@ -354,25 +376,33 @@ def crop_box(width: int, height: int, anchor: tuple[float, float] = (0.5, 0.5)) 
     return x, y, crop_w, crop_h
 
 
+def _percent(left: float, top: float, width: float, height: float) -> str:
+    return f"left:{left * 100:.1f}%;top:{top * 100:.1f}%;width:{width * 100:.1f}%;height:{height * 100:.1f}%"
+
+
 def write_preview(entries: list[dict[str, Any]]) -> None:
-    """A page with every candidate and the part the 16:9 crop would keep."""
+    """A page with every candidate, its mount, and the part the 16:9 crop would keep."""
     cards = []
     for c in entries:
-        ratio = c["shape"]
+        left, top, right, bottom = c.get("trim") or (0.0, 0.0, 0.0, 0.0)
+        pw, ph = 1 - left - right, 1 - top - bottom  # the painting, as a share of the image
+        ratio = c["shape"]  # the painting's
+        image_ratio = ratio * ph / pw
         if ratio > 16 / 9:
             w, h = 16 / 9 / ratio, 1.0
         else:
             w, h = 1.0, ratio / (16 / 9)
         ax, ay = c.get("anchor") or [0.5, 0.5]
-        box = f"left:{(1 - w) * ax * 100:.1f}%;top:{(1 - h) * ay * 100:.1f}%;width:{w * 100:.1f}%;height:{h * 100:.1f}%"
+        box = _percent(left + (1 - w) * ax * pw, top + (1 - h) * ay * ph, w * pw, h * ph)
+        mount = f'<div class="trim" style="{_percent(left, top, pw, ph)}"></div>' if c.get("trim") else ""
         e = html.escape
         decided = f" · {e(str(c['decision']))}" if c.get("decision") else ""
         soft = " · <b>not sharp enough for 4K</b>" if c.get("sharp") is False else ""
         local = master_path(c)  # downloaded: shown from the disk, without the museum's server
         picture = f"{MASTER_DIR.name}/{local.name}" if local.exists() else c["preview"]
         cards.append(
-            f'<figure id="{e(c["accession"])}"><div class="img" style="aspect-ratio:{ratio}">'
-            f'<img loading="lazy" src="{e(picture)}" alt=""><div class="crop" style="{box}"></div></div>'
+            f'<figure id="{e(c["accession"])}"><div class="img" style="aspect-ratio:{image_ratio:.4f}">'
+            f'<img loading="lazy" src="{e(picture)}" alt="">{mount}<div class="crop" style="{box}"></div></div>'
             f"<figcaption><b>{e(c['title'])}</b><br>{e(c['artist'] or 'Unknown')}, {e(c['date'])}<br>"
             f'<a href="{e(c["url"])}">{e(c["accession"])}</a> · {e(c["style"])} {e(c["type"].lower())} · '
             f"{int(c['kept'] * 100)}% kept{soft}{decided}</figcaption></figure>"
@@ -384,9 +414,11 @@ def write_preview(entries: list[dict[str, Any]]) -> None:
         "figure{margin:0}.img{position:relative;width:100%;background:#111;overflow:hidden}"
         ".img img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}"
         ".crop{position:absolute;outline:2px solid #fc3;box-shadow:0 0 0 9999px rgba(0,0,0,.45)}"
+        ".trim{position:absolute;outline:2px dashed #3cf}"
         "figcaption{padding:6px 0}</style>"
         f"<h1>{len(entries)} candidates from the Cleveland Museum of Art</h1>"
-        "<p>The yellow box is the 16:9 crop at the entry's anchor.</p><main>" + "".join(cards) + "</main>",
+        "<p>The yellow box is the 16:9 crop at the entry's anchor; the dashed blue box is the painting "
+        "inside its mount, from trim.</p><main>" + "".join(cards) + "</main>",
         encoding="utf-8",
     )
 
@@ -408,6 +440,9 @@ def run_candidates(refresh: bool, prints: bool) -> int:
 # ----- adding ---------------------------------------------------------------------------------
 
 KEYWORDS = {
+    "animals": r"\b(horses?|cattle|cows?|oxen|sheep|goats?|deer|tigers?|lions?|leopards?|boars?|monkeys?|dragon|geese|"
+    r"ducks?|herons?|cranes?|falcons?|hawks?|pheasants?|peacocks?|phoenix(?:es)?|roosters?|hens?|fish|carp|turtles?|"
+    r"water buffalo|birds?|cormorants?|insects|butterflies|crows?)\b",
     "still_life": r"\b(flowers?|fruits?|still life|vase|roses|peonies|chrysanthemums?|irises|bouquet)\b",
     "cityscape": r"\b(city|street|bridge|harbou?r|port|town|village|square|canal|venice|paris|pavilions?|station)\b",
     "people": r"\b(portrait|woman|women|man|men|girl|boy|children|lady|bathers?|dancers?|sages|scholars?|family)\b",
@@ -443,6 +478,8 @@ def entry_for(row: dict[str, str], candidate: dict[str, Any], today: datetime.da
     creator = parse_creator(row["creators"])
     size = parse_size(row["measurements"])
     subjects, seasons, content = guess_tags(row["title"])
+    nationality = creator.nationality if creator else None
+    region = catalog.region_for(nationality, row.get("culture")) or "other"
     if creator and creator.died:
         basis = (
             f"The artist died in {creator.died}; the work is out of copyright in the EU (life plus 70 years) "
@@ -485,7 +522,14 @@ def entry_for(row: dict[str, str], candidate: dict[str, Any], today: datetime.da
         },
         "image": {"file": f"{candidate['id']}.jpg", "crop": None, "upscaled": False},
         "tier": candidate["decision"],
-        "tags": {"seasons": seasons, "weather": [], "occasions": [], "subjects": subjects},
+        "tags": {
+            "seasons": seasons,
+            "weather": [],
+            "occasions": [],
+            "subjects": subjects,
+            "region": region,
+            "medium": "print" if row["type"] == "Print" else "painting",
+        },
         "content": {**content, "notes": None},
         "review": {
             "identity": "verified",
@@ -508,6 +552,81 @@ def to_rgb(image: Image.Image) -> Image.Image:
         except (ImageCms.PyCMSError, OSError, ValueError):
             pass
     return image.convert("RGB")
+
+
+# ----- mounts and margins ------------------------------------------------------------------------
+
+
+def _plain(band: np.ndarray) -> bool:
+    """Whether a strip between two edges is mount or margin: one colour, or an even pattern like brocade,
+    the same all along, and without the sharp marks of writing or brushwork."""
+    if band.shape[0] < 2:
+        return True
+    across = band.mean(axis=1).std(axis=0).max()  # from the outside in
+    m = band.shape[1] // 10 * 10
+    along = band[:, :m].reshape(band.shape[0], 10, -1, 3).mean(axis=(0, 2)).std(axis=0).max()
+    marks = np.percentile(np.abs(np.diff(band, axis=1)).max(axis=2), 99)
+    return bool(across < 8 and along < 6 and marks < 20)
+
+
+def _mount(a: np.ndarray, max_share: float = 0.35, strong: float = 8.0) -> int:
+    """How many rows from the top of ``a`` are mount: up to the innermost edge, running right across,
+    that only plain strips lie outside of. Edges further in are part of the picture."""
+    n, m = a.shape[:2]
+    span = slice(int(m * 0.15), int(m * 0.85))
+    change = np.abs(a[2:, span] - a[:-2, span]).max(axis=2)  # change[i]: the change across row i + 1
+    line = np.percentile(change, 25, axis=1)  # high only where an edge runs right across
+    edges = [
+        i + 1 for i in range(int(n * max_share)) if line[i] >= strong and line[i] == line[max(0, i - 3) : i + 4].max()
+    ]
+    inner = 0
+    for edge in edges:
+        if not _plain(a[inner + 3 : edge - 2, span]):
+            break
+        inner = edge + 2
+    return inner
+
+
+def find_trim(image: Image.Image, size: int = 600) -> list[float]:
+    """The share of the image that is mount or margin at the left, top, right and bottom."""
+    small = image.convert("RGB")
+    small.thumbnail((size, size))
+    rows = np.asarray(small.filter(ImageFilter.GaussianBlur(1)), dtype=np.float32)
+    cols = rows.transpose(1, 0, 2)
+    w, h = cols.shape[0], rows.shape[0]
+    sides = (_mount(cols) / w, _mount(rows) / h, _mount(cols[::-1]) / w, _mount(rows[::-1]) / h)
+    return [round(s, 3) if s >= 0.005 else 0.0 for s in sides]
+
+
+def measure(candidate: dict[str, Any], redo: bool = False) -> None:
+    """Find a downloaded candidate's mount, if not done yet, and its painting's shape and crop."""
+    with Image.open(master_path(candidate)) as master:
+        if candidate.get("trim") is None or redo:
+            candidate["trim"] = find_trim(master)
+        width, height = master.size
+    _, _, w, h = painting_box(width, height, candidate["trim"])
+    ratio = w / h
+    candidate["shape"] = round(ratio, 2)
+    candidate["kept"] = round(min(ratio, 16 / 9) / max(ratio, 16 / 9), 2)
+    if candidate.get("pixels"):
+        scale = candidate["pixels"][0] / width
+        candidate["sharp"] = crop_box(round(w * scale), round(h * scale))[2] >= TV[0]
+
+
+def run_trim(redo: bool) -> int:
+    """Find the mount of every downloaded candidate that has none yet, or of all with ``redo``."""
+    entries = load_candidates()
+    done = 0
+    for c in entries:
+        if master_path(c).exists() and (redo or c.get("trim") is None):
+            measure(c, redo=redo)
+            done += 1
+            if any(c["trim"]):
+                print(f"{c['id']}: trim {c['trim']}")
+    save_candidates(entries)
+    write_preview(entries)
+    print(f"looked for the mount of {done} paintings; wrote {CANDIDATES_PATH} and {PREVIEW_PATH}")
+    return 0
 
 
 def master_path(candidate: dict[str, Any]) -> Path:
@@ -533,27 +652,44 @@ def make_master(tiff: Path, target: Path) -> tuple[int, int]:
     return size
 
 
-def make_images(master: Path, work_id: str, anchor: tuple[float, float], source: tuple[int, int]) -> tuple[dict, dict]:
-    """Save the 4K crop and the whole painting; return the crop, in the TIFF's pixels, and ``image_full``."""
+def make_images(
+    master: Path,
+    work_id: str,
+    anchor: tuple[float, float],
+    source: tuple[int, int],
+    trim: list[float] | None = None,
+) -> tuple[dict, dict]:
+    """Save the 4K crop and the whole painting, without its mount; return the crop, in the TIFF's pixels,
+    and ``image_full``."""
     with Image.open(master) as opened:
         image = opened.convert("RGB")
-    x, y, w, h = crop_box(*image.size, anchor)
-    crop = image.crop((x, y, x + w, y + h)).resize(TV, Image.Resampling.LANCZOS)
+    scale = source[0] / image.width  # the crop as the catalogue records it: in the TIFF's pixels
+    px, py, pw, ph = painting_box(*image.size, trim)
+    painting = image.crop((px, py, px + pw, py + ph))
+    x, y, w, h = crop_box(pw, ph, anchor)
+    crop = painting.crop((x, y, x + w, y + h)).resize(TV, Image.Resampling.LANCZOS)
     catalog.IMAGES_DIR.mkdir(parents=True, exist_ok=True)
     crop.save(catalog.IMAGES_DIR / f"{work_id}.jpg", "JPEG", quality=QUALITY, optimize=True, progressive=True)
     fetch.FULL_DIR.mkdir(parents=True, exist_ok=True)
     path = fetch.FULL_DIR / f"{work_id}.jpg"
-    shutil.copyfile(master, path)
+    if painting.size == image.size:
+        shutil.copyfile(master, path)
+    else:
+        painting.save(path, "JPEG", quality=fetch.QUALITY, optimize=True, progressive=True)
     body = path.read_bytes()
     full = {
         "file": path.name,
-        "width": image.width,
-        "height": image.height,
+        "width": painting.width,
+        "height": painting.height,
         "bytes": len(body),
         "sha256": hashlib.sha256(body).hexdigest(),
     }
-    scale = source[0] / image.width  # the crop as the catalogue records it: in the TIFF's pixels
-    record = {"x": round(x * scale), "y": round(y * scale), "width": round(w * scale), "height": round(h * scale)}
+    record = {
+        "x": round((px + x) * scale),
+        "y": round((py + y) * scale),
+        "width": round(w * scale),
+        "height": round(h * scale),
+    }
     return record, full
 
 
@@ -677,6 +813,7 @@ def run_download(skip_rejected: bool, limit: int | None) -> int:
         try:
             size = fetch_master(c, rows[c["accession"]]["image_full"], progress)
             c["pixels"] = list(size)
+            measure(c)
         except (OSError, ValueError, urllib.error.URLError) as err:
             failed.append(f"{c['id']}: {err}")
         progress.finish((c.get("megabytes") or 0) * 1_000_000)
@@ -721,16 +858,20 @@ def run_add(only: list[str], limit: int | None, force: bool) -> int:
                 if c.get("megabytes"):
                     print(f"  downloading {c['megabytes']} MB")
                 c["pixels"] = list(fetch_master(c, row["image_full"]))
+            if c.get("trim") is None:
+                measure(c)
             with Image.open(master_path(c)) as master:
                 source = tuple(c.get("pixels") or master.size)
-            crop, full = make_images(master_path(c), c["id"], tuple(c.get("anchor") or (0.5, 0.5)), source)
+                master_width = master.width
+            anchor = tuple(c.get("anchor") or (0.5, 0.5))
+            crop, full = make_images(master_path(c), c["id"], anchor, source, c.get("trim"))
         except (OSError, ValueError, urllib.error.URLError) as err:
             print(f"  failed: {err}")
             failed += 1
             continue
         data["source"]["width"], data["source"]["height"] = source
         data["image"]["crop"] = crop
-        data["image"]["upscaled"] = full["width"] * crop["width"] / source[0] < TV[0]
+        data["image"]["upscaled"] = crop["width"] * master_width / source[0] < TV[0]
         data["image_full"] = full
         catalog.PENDING_DIR.mkdir(parents=True, exist_ok=True)
         catalog.save(catalog.Artwork(path=catalog.PENDING_DIR / f"{c['id']}.yaml", data=data))

@@ -13,6 +13,7 @@ uv run --project tools --extra publish fom publish --dry-run  # show what would 
 uv run --project tools fom publish --folder /path/to/folder   # write a local copy instead
 uv run --project tools fom cleveland candidates   # list Cleveland Museum of Art works that could join
 uv run --project tools fom cleveland download     # download their images first, to rate them from the disk
+uv run --project tools fom cleveland trim         # find the mount around images downloaded before
 uv run --project tools fom cleveland add          # add the ones given a tier in the list
 uv run --project tools --extra test pytest tools/tests   # test the tools
 ```
@@ -52,8 +53,19 @@ stopped and started again: it skips what is already there, and tries a failed
 download again. `--skip-rejected` leaves out the candidates marked `reject`.
 Afterwards `candidates.html` shows the images from the disk.
 
-`fom cleveland add` then adds the works with a tier: it crops the kept image to
-16:9 at the `anchor` (downloading the TIFF first if `download` has not), and
+Many of the museum's images show more than the painting: the mount of an album
+leaf, the brocade around a scroll, the paper margin of a print. For each
+downloaded image the tools look for the mount's edges, straight lines running
+right across with only plain silk, paper or brocade outside them, and record
+in `trim` the share cut off at the left, top, right and bottom; the preview
+draws it as a dashed blue box, with the crop inside it. `shape` and `kept` are
+then the painting's own. Where it is wrong, correct `trim` by hand: it is kept.
+`fom cleveland trim` does this for images downloaded before it existed, or
+again for all with `--redo`. Run it after a `download` that is still running
+has finished, as that run writes the list as it goes.
+
+`fom cleveland add` then adds the works with a tier: it cuts off `trim` and
+crops the painting to 16:9 at the `anchor` (downloading the TIFF first if `download` has not), and
 saves the 4K JPEG in `library/images/` and the whole painting in
 `library/images_full/`. Since the kept image is large enough to crop from, a
 crop can be moved later, without downloading again. The catalogue file goes to `catalog/pending/`, with its

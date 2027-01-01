@@ -168,7 +168,7 @@
     "tags": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["seasons", "weather", "occasions", "subjects"],
+      "required": ["seasons", "weather", "occasions", "subjects", "region", "medium"],
       "properties": {
         "seasons": {
           "description": "Seasons the work suits. Empty = any season.",
@@ -204,7 +204,21 @@
           "type": "array",
           "uniqueItems": true,
           "minItems": 1,
-          "items": { "enum": ["nature", "cityscape", "still_life", "people"] }
+          "items": { "enum": ["nature", "cityscape", "still_life", "people", "animals"] }
+        },
+        "region": {
+          "description": "Where the work's tradition comes from, from the artist's nationality. Each region can be switched off.",
+          "enum": ["europe", "americas", "east_asia", "other"]
+        },
+        "medium": {
+          "description": "painting (oil, tempera, watercolour, ink on silk or paper), print (woodblock, etching) or drawing. Prints can be switched off.",
+          "enum": ["painting", "print", "drawing"]
+        },
+        "styles": {
+          "description": "Styles a user may want to leave out, each with its own switch. Empty = none.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "enum": ["abstract"] }
         },
         "topical": {
           "description": "The work is about its weather: show it only when one of its weather types is forecast (or set to Always).",

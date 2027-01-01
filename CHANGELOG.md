@@ -10,6 +10,17 @@ new release.
 
 ## [Unreleased]
 
+### Added
+
+- Switches for regions: *Show European works*, *Show works from the
+  Americas*, *Show East Asian works* and *Show works from elsewhere*, all on by
+  default, so you can leave out works by where their artist came from.
+- A *Show prints* switch, for woodblock prints and etchings, and a *Show
+  abstract art* switch, both on by default.
+- An *Animals* subject with its own switch, for works where animals carry the
+  picture, such as horses, cattle and birds.
+- The artwork details now include the region and styles.
+
 ## [0.4.1] - 2026-12-31
 
 ### Added

@@ -544,6 +544,19 @@ async def test_selection_and_subject_settings(hass, catalog, tv, forecast):
     assert manager.settings.subjects["people"] is False
     assert manager.state.settings["subjects"]["people"] is False
 
+    region = registry.async_get_entity_id("switch", DOMAIN, f"{entry.entry_id}_region_east_asia")
+    assert hass.states.get(region).state == "on"
+    await hass.services.async_call("switch", "turn_off", {"entity_id": region}, blocking=True)
+    assert manager.state.settings["regions"]["east_asia"] is False
+    prints = registry.async_get_entity_id("switch", DOMAIN, f"{entry.entry_id}_allow_prints")
+    await hass.services.async_call("switch", "turn_off", {"entity_id": prints}, blocking=True)
+    assert manager.settings.allow_prints is False and manager.state.settings["allow_prints"] is False
+    assert (
+        hass.states.get(registry.async_get_entity_id("switch", DOMAIN, f"{entry.entry_id}_allow_abstract")).state
+        == "on"
+    )
+    assert registry.async_get_entity_id("switch", DOMAIN, f"{entry.entry_id}_subject_animals")
+
     religious = registry.async_get_entity_id("switch", DOMAIN, f"{entry.entry_id}_allow_religious")
     assert hass.states.get(religious).state == "off"
     easter = registry.async_get_entity_id("switch", DOMAIN, f"{entry.entry_id}_occasion_easter")

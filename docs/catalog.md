@@ -76,6 +76,9 @@ tags:
   topical: false               # optional; true: only when this weather is forecast
   occasions: []                # e.g. [christmas]: only on that day; empty: none
   subjects: [nature]           # at least one; see below
+  region: europe               # europe, americas, east_asia or other; see below
+  medium: painting             # painting, print or drawing
+  styles: []                   # optional; [abstract] for abstract art
 content:
   nudity: false
   violence: false
@@ -174,8 +177,25 @@ each off; a work with any subject switched off is not shown.
 | `cityscape` | Towns, streets, squares, buildings and harbours seen as places |
 | `still_life` | Flowers, fruit, objects on a table |
 | `people` | People in the foreground: portraits, genre scenes, figures that carry the picture |
+| `animals` | Animals that carry the picture: horses, cattle, birds, a hunting dog |
 
-Small figures in a landscape do not make it `people`.
+Small figures in a landscape do not make it `people`, and a few cows in the
+distance do not make it `animals`.
+
+**Region.** Where the work's tradition comes from, by the artist's
+nationality: `europe`, `americas` (American, Canadian, Mexican and other
+nationalities of the Americas), `east_asia` (Chinese, Japanese, Korean) or
+`other`. For an artist born in one place who worked in another, like
+"American, born Germany", the first nationality counts. A work by an unknown
+maker, a follower or a circle takes the region of the tradition it belongs
+to. `fom validate` checks that every work has one; `region_for` in
+`tools/fom_tools/catalog.py` holds the mapping the tools use. Users can switch
+each region off.
+
+**Medium and styles.** `medium` is `print` for woodblock prints, etchings and
+engravings, `drawing` for drawings, and `painting` for everything else,
+watercolour and ink on silk or paper included. Users can switch prints off.
+`styles` lists styles a user may want to leave out; for now only `abstract`.
 
 **Occasions.** Tag a work with an occasion (`christmas`, `new_years_eve`,
 `easter`, `kings_day`, `independence_day`, `bastille_day`, `armistice_day`,

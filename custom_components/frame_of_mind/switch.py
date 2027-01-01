@@ -1,4 +1,5 @@
-"""Switches: rotation, the whole painting, season and weather modes, occasions, and what may be shown."""
+"""Switches: rotation, the whole painting, season and weather modes, occasions, and what may be shown:
+content, subjects, regions, prints and abstract works."""
 
 from __future__ import annotations
 
@@ -11,7 +12,7 @@ from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import FrameOfMindConfigEntry
 from .entity import FrameOfMindEntity
-from .selection import OCCASIONS, SUBJECTS
+from .selection import OCCASIONS, REGIONS, SUBJECTS
 
 
 async def async_setup_entry(
@@ -29,11 +30,14 @@ async def async_setup_entry(
             ModeSwitch(manager, "allow_violence"),
             ModeSwitch(manager, "allow_religious"),
             ModeSwitch(manager, "allow_mythology"),
+            ModeSwitch(manager, "allow_prints"),
+            ModeSwitch(manager, "allow_abstract"),
             ModeSwitch(manager, "occasion_nudity", "occasions"),
             ModeSwitch(manager, "occasion_violence", "occasions"),
             ModeSwitch(manager, "occasion_religious", "occasions"),
             *(OccasionSwitch(manager, name) for name in OCCASIONS),
             *(SubjectSwitch(manager, name) for name in SUBJECTS),
+            *(RegionSwitch(manager, name) for name in REGIONS),
         ]
     )
 
@@ -126,6 +130,26 @@ class SubjectSwitch(FrameOfMindEntity, SwitchEntity):
 
     async def async_turn_off(self, **kwargs: Any) -> None:
         await self.manager.async_update_settings(subject=(self._name, False))
+
+
+class RegionSwitch(FrameOfMindEntity, SwitchEntity):
+    """Allow works from this region, by the artist's nationality."""
+
+    _attr_entity_category = EntityCategory.CONFIG
+
+    def __init__(self, manager, name: str) -> None:
+        super().__init__(manager, f"region_{name}")
+        self._name = name
+
+    @property
+    def is_on(self) -> bool:
+        return self.manager.settings.regions.get(self._name, True)
+
+    async def async_turn_on(self, **kwargs: Any) -> None:
+        await self.manager.async_update_settings(region=(self._name, True))
+
+    async def async_turn_off(self, **kwargs: Any) -> None:
+        await self.manager.async_update_settings(region=(self._name, False))
 
 
 class FavoriteSwitch(FrameOfMindEntity, SwitchEntity):

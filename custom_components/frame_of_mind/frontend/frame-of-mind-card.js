@@ -835,12 +835,12 @@ function dayLabel(iso) {
 /* ----- settings --------------------------------------------------------------------------- */
 
 const GROUPS = {
-  general: { label: "General", match: (k) => GENERAL.includes(k) || CONTENT.includes(k) || k.startsWith("subject_") },
+  general: { label: "General", match: (k) => GENERAL.includes(k) || CONTENT.includes(k) || k.startsWith("subject_") || k.startsWith("region_") || KINDS.includes(k) },
   occasions: { label: "Occasions", match: (k) => k.startsWith("occasion_") },
   seasons: { label: "Seasons", match: (k) => k === "season_mode" || k.startsWith("season_") },
   weather: { label: "Weather", match: (k) => k === "weather_mode" || k.startsWith("weather_") },
 };
-// General settings in the order they are shown; subjects follow, then content.
+// General settings in the order they are shown; subjects, regions and kinds follow, then content.
 // What the confirmations say, so the two buttons point at each other.
 const CONFIRM_HIDE =
   "Never show this artwork again? It is left out from now on. Allow hidden works again, in the settings, lets every work you left out be chosen again.";
@@ -864,11 +864,15 @@ const CONFIRM_UNHIDE_ALL =
 
 const GENERAL = ["rotation", "change_time", "selection", "palette", "matte_style", "matte_color", "whole_painting", "repeat_days", "forget_recent", "unhide_all"];
 const CONTENT = ["allow_nudity", "allow_violence", "allow_religious", "allow_mythology"];
+const KINDS = ["allow_prints", "allow_abstract"];
+const REGIONS = ["region_europe", "region_americas", "region_east_asia", "region_other"];
 const OCCASION_CONTENT = ["occasion_nudity", "occasion_violence", "occasion_religious"];
 
 function settingOrder(key) {
   if (GENERAL.includes(key)) return GENERAL.indexOf(key);
   if (key.startsWith("subject_")) return 10;
+  if (REGIONS.includes(key)) return 11 + REGIONS.indexOf(key) / 10;
+  if (KINDS.includes(key)) return 12 + KINDS.indexOf(key) / 10;
   if (CONTENT.includes(key)) return 20 + CONTENT.indexOf(key);
   if (OCCASION_CONTENT.includes(key)) return 40 + OCCASION_CONTENT.indexOf(key);
   if (key.endsWith("_mode")) return 0;

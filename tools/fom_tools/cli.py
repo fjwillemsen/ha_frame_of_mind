@@ -105,6 +105,8 @@ def cmd_cleveland(args: argparse.Namespace) -> int:
         return cleveland.run_candidates(refresh=args.refresh, prints=not args.no_prints)
     if args.action == "download":
         return cleveland.run_download(skip_rejected=args.skip_rejected, limit=args.limit)
+    if args.action == "trim":
+        return cleveland.run_trim(redo=args.redo)
     return cleveland.run_add(args.only, limit=args.limit, force=args.force)
 
 
@@ -141,6 +143,8 @@ def main(argv: list[str] | None = None) -> int:
     download = cma_sub.add_parser("download", help="download every candidate's image, to rate them from the disk")
     download.add_argument("--skip-rejected", action="store_true", help="leave out the candidates marked reject")
     download.add_argument("--limit", type=int, help="stop after this many")
+    trim = cma_sub.add_parser("trim", help="find the mount or margin around each downloaded painting")
+    trim.add_argument("--redo", action="store_true", help="find it again, also where trim is already filled in")
     add = cma_sub.add_parser("add", help="add the works given a tier in the candidates file")
     add.add_argument("only", nargs="*", help="limit to these ids or accession numbers")
     add.add_argument("--limit", type=int, help="stop after adding this many")

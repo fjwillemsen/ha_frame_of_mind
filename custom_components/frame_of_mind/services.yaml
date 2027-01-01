@@ -129,6 +129,7 @@ next:
           - cityscape
           - still_life
           - people
+          - animals
           translation_key: subject
           multiple: true
     matte:
@@ -194,6 +195,7 @@ candidates:
           - cityscape
           - still_life
           - people
+          - animals
           translation_key: subject
           multiple: true
     config_entry_id:

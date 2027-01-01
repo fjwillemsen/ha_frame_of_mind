@@ -95,6 +95,27 @@
       "subject_people": {
         "default": "mdi:account-group"
       },
+      "subject_animals": {
+        "default": "mdi:paw"
+      },
+      "region_europe": {
+        "default": "mdi:earth"
+      },
+      "region_americas": {
+        "default": "mdi:earth"
+      },
+      "region_east_asia": {
+        "default": "mdi:earth"
+      },
+      "region_other": {
+        "default": "mdi:earth"
+      },
+      "allow_prints": {
+        "default": "mdi:printer-outline"
+      },
+      "allow_abstract": {
+        "default": "mdi:shape-outline"
+      },
       "occasion_easter": {
         "default": "mdi:egg-easter"
       },
