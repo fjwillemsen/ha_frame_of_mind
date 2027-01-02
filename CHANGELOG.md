@@ -12,6 +12,16 @@ new release.
 
 ## [0.5.0b1] - 2027-01-02
 
+### New in the catalogue
+
+- 436 works from the Cleveland Museum of Art, as suggested in
+  [#1](https://github.com/fjwillemsen/ha_frame_of_mind/issues/1), bringing the
+  catalogue to 697 works. Besides European paintings, they add many East Asian
+  works, among them Japanese and Chinese hanging scrolls, screens and woodblock
+  prints, and more American painting. Each one was checked by eye for its crop,
+  tags and content, and has a short description. Like every catalogue update,
+  they reach existing installations without a new release.
+
 ### Added
 
 - Switches for regions: *Show European works*, *Show works from the
