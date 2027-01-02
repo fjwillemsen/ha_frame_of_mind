@@ -75,6 +75,8 @@ tags:
     - people
   region: europe
   medium: painting
+  styles:
+    - neoclassicism
 content:
   nudity: false
   violence: false

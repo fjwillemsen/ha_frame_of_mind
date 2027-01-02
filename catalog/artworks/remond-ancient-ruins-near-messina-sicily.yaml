@@ -74,6 +74,8 @@ tags:
     - nature
   region: europe
   medium: painting
+  styles:
+    - neoclassicism
 content:
   nudity: false
   violence: false

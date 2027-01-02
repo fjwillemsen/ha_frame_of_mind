@@ -16,7 +16,7 @@ from .catalog import CatalogError
 from .const import CARD_URL, CONF_TV, DOMAIN, MATTE_COLORS, MATTE_STYLES, PANEL_URL
 from .entity import async_create_devices
 from .manager import FrameManager
-from .selection import SUBJECTS, Palette
+from .selection import STYLES, SUBJECTS, Palette
 
 PLATFORMS = [Platform.BUTTON, Platform.NUMBER, Platform.SELECT, Platform.SENSOR, Platform.SWITCH, Platform.TIME]
 
@@ -31,7 +31,9 @@ FILTER_FIELDS = {
     vol.Optional("palette"): vol.In([p.value for p in Palette]),
     vol.Optional("palette_only", default=False): cv.boolean,
     vol.Optional("subjects"): vol.All(cv.ensure_list, [vol.In(SUBJECTS)]),
+    vol.Optional("styles"): vol.All(cv.ensure_list, [vol.In(STYLES)]),
 }
+SET_STYLES_SCHEMA = ENTRY_SCHEMA.extend({vol.Optional("styles"): vol.All(cv.ensure_list, [vol.In(STYLES)])})
 SHOW_SCHEMA = SERVICE_SCHEMA.extend(MATTE_FIELDS)
 NEXT_SCHEMA = ENTRY_SCHEMA.extend({**FILTER_FIELDS, **MATTE_FIELDS})
 CANDIDATES_SCHEMA = ENTRY_SCHEMA.extend(FILTER_FIELDS)
@@ -57,6 +59,7 @@ async def async_setup(hass: HomeAssistant, config: dict) -> bool:
             "palette": call.data.get("palette"),
             "palette_only": call.data["palette_only"],
             "subjects": call.data.get("subjects"),
+            "styles": call.data.get("styles"),
         }
 
     async def next_artwork(call: ServiceCall) -> ServiceResponse:
@@ -89,6 +92,15 @@ async def async_setup(hass: HomeAssistant, config: dict) -> bool:
     )
     hass.services.async_register(
         DOMAIN, "candidates", list_candidates, schema=CANDIDATES_SCHEMA, supports_response=SupportsResponse.ONLY
+    )
+
+    async def set_styles(call: ServiceCall) -> ServiceResponse:
+        manager = manager_for(call)
+        await manager.async_set_styles(call.data.get("styles"))
+        return {"styles": manager.allowed_styles()}
+
+    hass.services.async_register(
+        DOMAIN, "set_styles", set_styles, schema=SET_STYLES_SCHEMA, supports_response=SupportsResponse.OPTIONAL
     )
     hass.services.async_register(DOMAIN, "hide", hide, schema=SERVICE_SCHEMA)
     hass.services.async_register(DOMAIN, "unhide", unhide, schema=SERVICE_SCHEMA)

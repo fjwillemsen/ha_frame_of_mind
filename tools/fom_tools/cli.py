@@ -76,6 +76,21 @@ def cmd_analyze(args: argparse.Namespace) -> int:
     return 1 if missing else 0
 
 
+def cmd_tag_styles(args: argparse.Namespace) -> int:
+    from . import styles
+
+    artworks = [a for a in catalog.iter_artworks() if not args.only or a.id in args.only]
+    changed, unknown = styles.tag(artworks, force=args.force)
+    if not args.check:
+        for artwork in changed:
+            catalog.save(artwork)
+    verb = "would change" if args.check else "updated"
+    print(f"{len(changed)} {verb}, {len(unknown)} without a known artist")
+    for work_id in unknown:
+        print(f"  add the artist of {work_id} to fom_tools/styles.py, or set tags.styles by hand")
+    return 1 if unknown or (args.check and changed) else 0
+
+
 def cmd_fetch_full(args: argparse.Namespace) -> int:
     from . import fetch
 
@@ -126,6 +141,12 @@ def main(argv: list[str] | None = None) -> int:
     analyze.add_argument("only", nargs="*", help="limit to these artwork ids")
     analyze.add_argument("--force", action="store_true", help="recompute even when unchanged")
     analyze.set_defaults(func=cmd_analyze)
+
+    tag_styles = sub.add_parser("tag-styles", help="set tags.styles from the artist table in fom_tools/styles.py")
+    tag_styles.add_argument("only", nargs="*", help="limit to these artwork ids")
+    tag_styles.add_argument("--force", action="store_true", help="also replace styles that are already set")
+    tag_styles.add_argument("--check", action="store_true", help="change nothing; fail if a work would change")
+    tag_styles.set_defaults(func=cmd_tag_styles)
 
     full = sub.add_parser("fetch-full", help="fetch the whole, uncropped paintings into library/images_full")
     full.add_argument("only", nargs="*", help="limit to these artwork ids")

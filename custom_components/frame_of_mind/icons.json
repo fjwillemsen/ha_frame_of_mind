@@ -116,8 +116,35 @@
       "allow_prints": {
         "default": "mdi:stamper"
       },
-      "allow_abstract": {
+      "style_renaissance": {
+        "default": "mdi:church-outline"
+      },
+      "style_baroque": {
+        "default": "mdi:candle"
+      },
+      "style_rococo": {
+        "default": "mdi:flower-tulip-outline"
+      },
+      "style_neoclassicism": {
+        "default": "mdi:pillar"
+      },
+      "style_romanticism": {
+        "default": "mdi:weather-lightning-rainy"
+      },
+      "style_realism": {
+        "default": "mdi:barn"
+      },
+      "style_impressionism": {
+        "default": "mdi:blur"
+      },
+      "style_post_impressionism": {
+        "default": "mdi:creation"
+      },
+      "style_modern": {
         "default": "mdi:shape-outline"
+      },
+      "style_abstract": {
+        "default": "mdi:vector-polyline"
       },
       "occasion_easter": {
         "default": "mdi:egg-easter"
@@ -205,6 +232,9 @@
     },
     "current": {
       "service": "mdi:information-outline"
+    },
+    "set_styles": {
+      "service": "mdi:palette-outline"
     }
   }
 }

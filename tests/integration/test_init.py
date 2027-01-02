@@ -10,6 +10,7 @@ import shutil
 from pathlib import Path
 
 import pytest
+import voluptuous as vol
 from homeassistant.components.device_automation import DeviceAutomationType
 from homeassistant.core import HomeAssistant, ServiceCall, SupportsResponse, callback
 from homeassistant.exceptions import HomeAssistantError
@@ -54,6 +55,13 @@ def _jpeg(shade: int) -> bytes:
 def catalog(tmp_path: Path) -> Path:
     (tmp_path / "images").mkdir()
     works = []
+    styles_of = {
+        "avercamp-skaters": ["baroque"],
+        "monet-harbour": ["impressionism"],
+        "van-gogh-wheat": ["post_impressionism"],
+        "cabanel-venus": ["realism"],
+        "bierstadt-yosemite": [],  # no style: always allowed
+    }
     for wid, seasons, weather, nudity in [
         ("avercamp-skaters", ["winter"], ["freezing"], False),
         ("monet-harbour", [], [], False),
@@ -70,7 +78,7 @@ def catalog(tmp_path: Path) -> Path:
                 "artist": {"name": wid.split("-")[0].title(), "born": 1800, "died": 1880},
                 "date": {"display": "1870"},
                 "image": {"file": f"{wid}.jpg", "sha256": hashlib.sha256(body).hexdigest()},
-                "tags": {"seasons": seasons, "weather": weather},
+                "tags": {"seasons": seasons, "weather": weather, "styles": styles_of[wid]},
                 "tier": "s" if wid.startswith("bierstadt") else "a",
                 "content": {"nudity": nudity, "violence": False},
                 "description": {"en": f"About {wid}."},
@@ -574,10 +582,7 @@ async def test_selection_and_subject_settings(hass, catalog, tv, forecast):
     prints = registry.async_get_entity_id("switch", DOMAIN, f"{entry.entry_id}_allow_prints")
     await hass.services.async_call("switch", "turn_off", {"entity_id": prints}, blocking=True)
     assert manager.settings.allow_prints is False and manager.state.settings["allow_prints"] is False
-    assert (
-        hass.states.get(registry.async_get_entity_id("switch", DOMAIN, f"{entry.entry_id}_allow_abstract")).state
-        == "on"
-    )
+    assert registry.async_get_entity_id("switch", DOMAIN, f"{entry.entry_id}_allow_abstract") is None
     assert registry.async_get_entity_id("switch", DOMAIN, f"{entry.entry_id}_subject_animals")
 
     religious = registry.async_get_entity_id("switch", DOMAIN, f"{entry.entry_id}_allow_religious")
@@ -1083,3 +1088,67 @@ async def test_displayed_fires_once_the_tv_has_the_work(hass, catalog, tv, forec
     [(work, uploaded, image)] = seen
     assert work == "bierstadt-yosemite" and uploaded
     assert image == (catalog / "images" / "bierstadt-yosemite.jpg").read_bytes()
+
+
+async def test_style_switches_filter_and_persist(hass, catalog, tv, forecast):
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    registry = er.async_get(hass)
+
+    def style_switch(name):
+        return registry.async_get_entity_id("switch", DOMAIN, f"{entry.entry_id}_style_{name}")
+
+    # A switch only for the styles the catalogue has works in.
+    assert manager.styles_in_catalogue() == ["baroque", "realism", "impressionism", "post_impressionism"]
+    assert style_switch("abstract") is None
+    assert hass.states.get(style_switch("impressionism")).state == "on"
+    await hass.services.async_call(DOMAIN, "show", {"artwork_id": "van-gogh-wheat"}, blocking=True)
+    for name in ("baroque", "realism", "post_impressionism"):
+        await hass.services.async_call("switch", "turn_off", {"entity_id": style_switch(name)}, blocking=True)
+    assert manager.state.settings["styles"]["baroque"] is False  # stored, so it survives a restart
+    result = await hass.services.async_call(DOMAIN, "candidates", {}, blocking=True, return_response=True)
+    # Only Impressionism is on, and the Yosemite has no style, so it stays (a recent work may be left out).
+    found = {work["id"] for work in result["works"]}
+    assert found and found <= {"monet-harbour", "bierstadt-yosemite"}
+
+    assert await hass.config_entries.async_reload(entry.entry_id)
+    await hass.async_block_till_done()
+    assert hass.states.get(style_switch("baroque")).state == "off"
+
+
+async def test_abstract_switch_of_the_first_beta_becomes_a_style(hass, catalog, tv, forecast):
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    manager.state.settings = {"allow_abstract": False}  # as 0.5.0b1 stored it
+    manager._load_settings()
+    assert manager.settings.styles["abstract"] is False
+    assert manager.settings.styles["baroque"] is True
+
+
+async def test_set_styles_service(hass, catalog, tv, forecast):
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    result = await hass.services.async_call(
+        DOMAIN, "set_styles", {"styles": ["baroque"]}, blocking=True, return_response=True
+    )
+    assert result == {"styles": ["baroque"]}
+    chosen = await hass.services.async_call(DOMAIN, "candidates", {}, blocking=True, return_response=True)
+    assert {work["id"] for work in chosen["works"]} <= {"avercamp-skaters", "bierstadt-yosemite"}
+
+    with pytest.raises(vol.Invalid):
+        await hass.services.async_call(DOMAIN, "set_styles", {"styles": ["cubism"]}, blocking=True)
+
+    # An empty list switches every style on again.
+    result = await hass.services.async_call(DOMAIN, "set_styles", {"styles": []}, blocking=True, return_response=True)
+    assert len(result["styles"]) == len(manager.settings.styles)
+
+
+async def test_styles_narrow_one_choice_only(hass, catalog, tv, forecast):
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    chosen = await hass.services.async_call(
+        DOMAIN, "next", {"styles": ["baroque"]}, blocking=True, return_response=True
+    )
+    await hass.async_block_till_done()
+    assert chosen["id"] == "avercamp-skaters"
+    assert manager.allowed_styles() == list(manager.settings.styles)  # the switches are untouched

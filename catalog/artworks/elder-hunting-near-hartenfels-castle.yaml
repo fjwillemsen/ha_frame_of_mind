@@ -77,6 +77,8 @@ tags:
     - people
   region: europe
   medium: painting
+  styles:
+    - renaissance
 content:
   nudity: false
   violence: true

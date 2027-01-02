@@ -74,6 +74,8 @@ tags:
     - people
   region: americas
   medium: painting
+  styles:
+    - realism
 content:
   nudity: false
   violence: true

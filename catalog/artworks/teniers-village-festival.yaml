@@ -76,6 +76,8 @@ tags:
     - cityscape
   region: europe
   medium: painting
+  styles:
+    - baroque
 content:
   nudity: false
   violence: false

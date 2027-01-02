@@ -78,6 +78,9 @@ tags:
     - people
   region: europe
   medium: painting
+  styles:
+    - romanticism
+    - realism
 content:
   nudity: true
   violence: false

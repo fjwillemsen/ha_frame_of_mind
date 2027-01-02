@@ -24,8 +24,9 @@ Samsung The Frame TV every day, chosen to suit the season and the weather.
   Day, the Fourth of July, Bastille Day, Armistice Day and WWII remembrance,
   each with its own switch.
 - **Your taste.** Switch subjects on or off (nature, cityscapes, still lifes,
-  people, animals), and regions (Europe, the Americas, East Asia, elsewhere),
-  prints and abstract art too, choose whether to see religious works and mythology, prefer a warm,
+  people, animals), regions (Europe, the Americas, East Asia, elsewhere),
+  prints, and art styles (from the Renaissance and Baroque to Impressionism and
+  modern art) too, choose whether to see religious works and mythology, prefer a warm,
   cool, light or dark palette, and choose between the curated core of the
   catalogue or a broader selection.
 - **A matte, if you like.** By default the painting fills the screen. Choose a
@@ -147,7 +148,7 @@ show_rules: false       # the rules that shape the choice, such as the season
 # Every setting in one card, under General, Occasions, Seasons and Weather.
 type: custom:frame-of-mind-settings-card
 entity: sensor.frame_of_mind_artwork
-groups: [general, occasions, seasons, weather]  # leave out the groups you don't need
+groups: [general, styles, occasions, seasons, weather]  # leave out the groups you don't need
 
 # How many works your settings leave: on an ordinary day, in each season, with
 # each forecast and on each occasion, with a warning when works would come back
@@ -178,6 +179,7 @@ or *Next artwork* follows them again.
 | `palette` | Prefer `warm`, `cool`, `light` or `dark` works, instead of the *Palette* setting. |
 | `palette_only` | With `true`, choose only works in that palette. |
 | `subjects` | Choose only works with one of these subjects: `nature`, `cityscape`, `still_life`, `people`, `animals`. |
+| `styles` | Choose only works in one of these art styles, instead of following the style switches: `renaissance`, `baroque`, `rococo`, `neoclassicism`, `romanticism`, `realism`, `impressionism`, `post_impressionism`, `modern`, `abstract`. |
 | `matte`, `matte_color` | A matte for this work only, such as `none`, or `modernthin` with `match_color`. |
 
 The action returns the work it chose, so the automation can use it:
@@ -242,11 +244,15 @@ actions:
 
 `frame_of_mind.current` returns everything about the work on screen: title,
 artist, date, medium, collection, description, colours with their warmth and
-lightness, seasons, weather, subjects, matte, and why and when it was shown.
+lightness, seasons, weather, subjects, styles, matte, and why and when it was shown.
 The same is in the Artwork sensor's attributes.
 
-`frame_of_mind.candidates` takes the same `palette`, `palette_only` and
-`subjects` and returns the works such a choice would be drawn from, with each
+`frame_of_mind.set_styles` switches on only the styles you list and the
+others off, as the style switches do; an empty list switches every style back
+on. It returns the styles that are on.
+
+`frame_of_mind.candidates` takes the same `palette`, `palette_only`,
+`subjects` and `styles` and returns the works such a choice would be drawn from, with each
 one's chance, without showing anything. `frame_of_mind.show` shows a work of
 your choice, also with `matte` and `matte_color`. The other actions are
 `show_next`, `clear_next`, `hide`, `unhide`, `favorite` and `unfavorite`;

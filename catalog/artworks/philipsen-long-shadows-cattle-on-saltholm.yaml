@@ -77,6 +77,8 @@ tags:
     - animals
   region: europe
   medium: painting
+  styles:
+    - impressionism
 content:
   nudity: false
   violence: false

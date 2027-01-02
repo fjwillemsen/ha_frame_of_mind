@@ -80,6 +80,8 @@ tags:
     - people
   region: americas
   medium: painting
+  styles:
+    - impressionism
 content:
   nudity: false
   violence: false

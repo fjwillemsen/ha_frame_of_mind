@@ -215,10 +215,24 @@
           "enum": ["painting", "print", "drawing"]
         },
         "styles": {
-          "description": "Styles a user may want to leave out, each with its own switch. Empty = none.",
+          "description": "Art movements of the work, at most two; each can be switched off. Empty for works outside them, such as East Asian works and folk art, which are always allowed. See docs/catalog.md.",
           "type": "array",
           "uniqueItems": true,
-          "items": { "enum": ["abstract"] }
+          "maxItems": 2,
+          "items": {
+            "enum": [
+              "renaissance",
+              "baroque",
+              "rococo",
+              "neoclassicism",
+              "romanticism",
+              "realism",
+              "impressionism",
+              "post_impressionism",
+              "modern",
+              "abstract"
+            ]
+          }
         },
         "topical": {
           "description": "The work is about its weather: show it only when one of its weather types is forecast (or set to Always).",

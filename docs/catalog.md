@@ -78,7 +78,7 @@ tags:
   subjects: [nature]           # at least one; see below
   region: europe               # europe, americas, east_asia or other; see below
   medium: painting             # painting, print or drawing
-  styles: []                   # optional; [abstract] for abstract art
+  styles: [impressionism]      # one or two art movements; [] for none, see below
 content:
   nudity: false
   violence: false
@@ -195,7 +195,27 @@ each region off.
 **Medium and styles.** `medium` is `print` for woodblock prints, etchings and
 engravings, `drawing` for drawings, and `painting` for everything else,
 watercolour and ink on silk or paper included. Users can switch prints off.
-`styles` lists styles a user may want to leave out; for now only `abstract`.
+
+**Styles.** `styles` holds the work's art movement, or two where a work sits
+between them, such as Corot between Romanticism and Realism. Users can switch
+each style off; a work is left out only when all of its styles are off. East
+Asian works and folk art have no style, and are always allowed. The museums
+rarely record a movement, so the styles are kept per artist in
+`tools/fom_tools/styles.py`, with exceptions per work; `fom tag-styles` sets
+them on new works, and a test checks that every work matches the table.
+
+| Style | Use for |
+|---|---|
+| `renaissance` | The Renaissance and earlier: Gothic and Early Renaissance altarpieces, Titian, Bruegel |
+| `baroque` | The 17th century: the Dutch Golden Age, Caravaggio's followers, Claude and Poussin |
+| `rococo` | The 18th century before Neoclassicism: Boucher, Guardi, Canaletto's Venice |
+| `neoclassicism` | Classical landscape and subjects: David, Valenciennes, and later academic classicism such as Alma-Tadema |
+| `romanticism` | Romantic landscape and history: Turner, Constable, Delacroix, the Hudson River School and Luminism |
+| `realism` | Courbet and the Barbizon School, the Hague School, Tonalism and American realism such as Homer and Eakins |
+| `impressionism` | French Impressionism and its followers abroad, American Impressionism included |
+| `post_impressionism` | Van Gogh, Cézanne, Gauguin, Seurat, the Nabis and Symbolism |
+| `modern` | The 20th century after 1905: Expressionism, the Cleveland School, Ravilious and Nash |
+| `abstract` | Abstract art |
 
 **Occasions.** Tag a work with an occasion (`christmas`, `new_years_eve`,
 `easter`, `kings_day`, `independence_day`, `bastille_day`, `armistice_day`,

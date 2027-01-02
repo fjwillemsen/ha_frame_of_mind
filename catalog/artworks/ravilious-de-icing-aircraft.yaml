@@ -78,6 +78,8 @@ tags:
     - nature
   region: europe
   medium: painting
+  styles:
+    - modern
 content:
   nudity: false
   violence: false

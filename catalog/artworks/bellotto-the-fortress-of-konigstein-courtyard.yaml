@@ -78,6 +78,8 @@ tags:
     - cityscape
   region: europe
   medium: painting
+  styles:
+    - rococo
 content:
   nudity: false
   violence: false

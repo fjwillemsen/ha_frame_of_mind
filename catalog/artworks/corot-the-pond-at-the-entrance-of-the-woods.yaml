@@ -75,6 +75,9 @@ tags:
     - nature
   region: europe
   medium: painting
+  styles:
+    - romanticism
+    - realism
 content:
   nudity: false
   violence: false

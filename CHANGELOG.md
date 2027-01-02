@@ -10,7 +10,20 @@ new release.
 
 ## [Unreleased]
 
+### Added
+
+- Art styles: a switch for each art movement the catalogue has works in, from
+  *Show Renaissance and earlier* to *Show modern art*, under a new Styles group
+  in the settings. A work is left out only when all of its styles are off, so
+  works without one, such as the East Asian works, always stay. `next` and
+  `candidates` take a `styles` field, and a `set_styles` action sets them all
+  at once. Every Western work in the catalogue has its styles, and the
+  collection card counts them. Based on the idea and code of Dan Baird in #5.
+
 ### Changed
+
+- *Show abstract art* is now one of the style switches, and keeps its setting.
+  Like every style switch, it only appears once the catalogue has works in it.
 
 - When the TV does not accept a work, the error now includes the reason
   SamsungTV Smart gives, such as a matte the TV does not have, so the cause

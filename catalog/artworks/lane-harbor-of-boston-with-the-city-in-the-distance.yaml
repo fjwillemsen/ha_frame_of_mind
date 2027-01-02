@@ -79,6 +79,8 @@ tags:
     - cityscape
   region: americas
   medium: painting
+  styles:
+    - romanticism
 content:
   nudity: false
   violence: false

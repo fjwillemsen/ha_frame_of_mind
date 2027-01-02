@@ -76,6 +76,8 @@ tags:
     - nature
   region: europe
   medium: painting
+  styles:
+    - post_impressionism
 content:
   nudity: false
   violence: false

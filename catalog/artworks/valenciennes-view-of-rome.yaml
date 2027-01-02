@@ -76,6 +76,8 @@ tags:
     - cityscape
   region: europe
   medium: painting
+  styles:
+    - neoclassicism
 content:
   nudity: false
   violence: false

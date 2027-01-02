@@ -42,6 +42,21 @@ SUBJECTS = ("nature", "cityscape", "still_life", "people", "animals")
 # Where a work's tradition comes from, from the artist's nationality; each region can be switched off.
 REGIONS = ("europe", "americas", "east_asia", "other")
 
+# Art movements of Western painting, oldest first; a work has one or two, or none (East Asian works, folk art).
+# Each can be switched off: a work is left out when all of its styles are off, so a work without one always stays.
+STYLES = (
+    "renaissance",
+    "baroque",
+    "rococo",
+    "neoclassicism",
+    "romanticism",
+    "realism",
+    "impressionism",
+    "post_impressionism",
+    "modern",
+    "abstract",
+)
+
 # Tiers of the catalogue: S holds the top picks and favourites, A the core selection; B and C are
 # chosen less often.
 TIER_WEIGHT: dict[str, float] = {"s": 2.0, "a": 1.0, "b": 0.5, "c": 0.25}
@@ -123,7 +138,7 @@ class Work:
     subjects: frozenset[str] = frozenset()
     region: str | None = None
     medium: str = "painting"  # painting, print or drawing
-    abstract: bool = False
+    styles: frozenset[str] = frozenset()  # art movements; empty for works outside them
     tier: str = "a"
     warmth: float | None = None  # -1 cool to 1 warm
     key: float | None = None  # perceived lightness, 0 dark to 1 light
@@ -146,7 +161,7 @@ class Work:
             subjects=frozenset(tags.get("subjects", ())),
             region=tags.get("region"),
             medium=tags.get("medium") or "painting",
-            abstract="abstract" in tags.get("styles", ()),
+            styles=frozenset(tags.get("styles", ())),
             tier=entry.get("tier", "a"),
             warmth=(entry.get("colors") or {}).get("warmth"),
             key=(entry.get("colors") or {}).get("key"),
@@ -176,10 +191,11 @@ class Settings:
     subjects: dict[str, bool] = field(default_factory=lambda: dict.fromkeys(SUBJECTS, True))
     regions: dict[str, bool] = field(default_factory=lambda: dict.fromkeys(REGIONS, True))
     allow_prints: bool = True
-    allow_abstract: bool = True
-    # For one choice from an automation, not stored: only works in the palette, and only these subjects.
+    styles: dict[str, bool] = field(default_factory=lambda: dict.fromkeys(STYLES, True))
+    # For one choice from an automation, not stored: only works in the palette, and only these subjects and styles.
     palette_only: bool = False
     only_subjects: frozenset[str] | None = None
+    only_styles: frozenset[str] | None = None
 
     @classmethod
     def occasion_defaults(cls, country: str | None) -> dict[str, bool]:
@@ -275,13 +291,15 @@ def palette_matches(works: Iterable[Work], palette: Palette) -> frozenset[str]:
 
 def _permitted(works: Iterable[Work], settings: Settings, excluded: set[str]) -> list[Work]:
     """Works the settings allow on some day: not hidden, Never, outside the selection, a hidden subject or region,
-    or a print or abstract work with those switched off."""
+    a print with prints switched off, or a work whose styles are all switched off."""
     never_seasons = {s for s, p in settings.seasons.items() if p is Preference.NEVER}
     never_weather = {w for w, p in settings.weather.items() if p is Preference.NEVER}
     tiers = SELECTION_TIERS[Selection(settings.selection)]
     hidden_subjects = {s for s, on in settings.subjects.items() if not on}
     only = settings.only_subjects
     hidden_regions = {r for r, on in settings.regions.items() if not on}
+    only_styles = settings.only_styles
+    hidden_styles = frozenset(s for s, on in settings.styles.items() if not on)
     return [
         w
         for w in works
@@ -292,7 +310,7 @@ def _permitted(works: Iterable[Work], settings: Settings, excluded: set[str]) ->
         and (w.subjects & only if only is not None else not (w.subjects & hidden_subjects))
         and w.region not in hidden_regions
         and (settings.allow_prints or w.medium != "print")
-        and (settings.allow_abstract or not w.abstract)
+        and (w.styles & only_styles if only_styles is not None else not w.styles or w.styles - hidden_styles)
     ]
 
 
@@ -363,6 +381,8 @@ def collection(
         "regions": tally(w.region or "other" for w in everyday),
         "subjects": tally(s for w in everyday for s in w.subjects),
         "media": tally(w.medium for w in everyday),
+        "styles": tally(s for w in everyday for s in w.styles),
+        "no_style": sum(1 for w in everyday if not w.styles),
         "season": season,
         "season_mode": settings.season_mode,
         "seasons": {s: len(pool(s)) for s in SEASONS},

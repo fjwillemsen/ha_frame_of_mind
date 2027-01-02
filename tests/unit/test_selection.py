@@ -373,27 +373,25 @@ def test_any_subject_switched_off_hides_the_work():
     assert ids(candidates(works, s, today=TODAY, season="winter")) == {"meadow"}
 
 
-def test_regions_prints_and_abstract_can_be_switched_off():
+def test_regions_and_prints_can_be_switched_off():
     works = [
         Work("seine", region="europe"),
         Work("hudson", region="americas"),
         Work("wave", region="east_asia", medium="print"),
-        Work("squares", region="europe", abstract=True),
         Work("old", region=None),  # a catalogue from before regions: always allowed
     ]
-    assert len(ids(candidates(works, Settings(), today=TODAY, season="winter"))) == 5
+    assert len(ids(candidates(works, Settings(), today=TODAY, season="winter"))) == 4
     s = Settings()
     s.regions["east_asia"] = False
-    s.allow_abstract = False
     assert ids(candidates(works, s, today=TODAY, season="winter")) == {"seine", "hudson", "old"}
     s = Settings(allow_prints=False)
     assert "wave" not in ids(candidates(works, s, today=TODAY, season="winter"))
 
 
 def test_work_reads_region_medium_and_styles():
-    tags = {"subjects": ["animals"], "region": "americas", "medium": "print", "styles": ["abstract"]}
+    tags = {"subjects": ["animals"], "region": "americas", "medium": "print", "styles": ["romanticism"]}
     work = Work.from_catalog({"id": "x", "tags": tags})
-    assert (work.region, work.medium, work.abstract, work.subjects) == ("americas", "print", True, {"animals"})
+    assert (work.region, work.medium, work.styles, work.subjects) == ("americas", "print", {"romanticism"}, {"animals"})
     assert Work.from_catalog({"id": "y"}).medium == "painting"
 
 

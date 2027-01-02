@@ -862,6 +862,11 @@ const COLLECTION_LABEL = {
   regions: { europe: "Europe", americas: "The Americas", east_asia: "East Asia", other: "Elsewhere" },
   subjects: { nature: "Nature", cityscape: "Cityscapes", still_life: "Still lifes", people: "People", animals: "Animals" },
   media: { painting: "Paintings", print: "Prints", drawing: "Drawings" },
+  styles: {
+    renaissance: "Renaissance", baroque: "Baroque", rococo: "Rococo", neoclassicism: "Neoclassicism",
+    romanticism: "Romanticism", realism: "Realism", impressionism: "Impressionism",
+    post_impressionism: "Post-Impressionism", modern: "Modern", abstract: "Abstract", none: "No style",
+  },
   seasons: { spring: "Spring", summer: "Summer", autumn: "Autumn", winter: "Winter" },
   weather: {
     sunny: "Sunny", calm: "Calm", wind: "Wind", storm: "Storm", rain: "Rain", fog: "Fog",
@@ -917,13 +922,20 @@ class FrameOfMindCollectionCard extends ListCard {
     }
 
     if (this._config.show_breakdown) {
-      const order = { tiers: TIER_ORDER };
-      for (const [key, heading] of [["tiers", "Tiers"], ["regions", "Regions"], ["subjects", "Subjects"], ["media", "Kinds"]]) {
-        const counts = a[key] ?? {};
+      const order = { tiers: TIER_ORDER, styles: [...STYLES, "none"] };
+      const styles = { ...(a.styles ?? {}) };
+      if (a.no_style) styles.none = a.no_style;
+      const sections = [["tiers", "Tiers"], ["regions", "Regions"], ["subjects", "Subjects"], ["media", "Kinds"], ["styles", "Styles"]];
+      for (const [key, heading] of sections) {
+        const counts = key === "styles" ? styles : (a[key] ?? {});
         const keys = order[key] ? order[key].filter((k) => k in counts) : Object.keys(counts);
         if (!keys.length) continue;
         const rows = keys.map((k) => ({ name: COLLECTION_LABEL[key][k] ?? k, value: counts[k] }));
-        card.append(section(heading, key === "subjects" ? "A work can have several subjects." : undefined, rows, total));
+        const aside = {
+          subjects: "A work can have several subjects.",
+          styles: "A work can have two styles. Works with no style, such as East Asian works, are always allowed.",
+        }[key];
+        card.append(section(heading, aside, rows, total));
       }
     }
 
@@ -1000,6 +1012,7 @@ function section(heading, aside, rows, scale, options = {}) {
 
 const GROUPS = {
   general: { label: "General", match: (k) => GENERAL.includes(k) || CONTENT.includes(k) || k.startsWith("subject_") || k.startsWith("region_") || KINDS.includes(k) },
+  styles: { label: "Styles", match: (k) => k.startsWith("style_") },
   occasions: { label: "Occasions", match: (k) => k.startsWith("occasion_") },
   seasons: { label: "Seasons", match: (k) => k === "season_mode" || k.startsWith("season_") },
   weather: { label: "Weather", match: (k) => k === "weather_mode" || k.startsWith("weather_") },
@@ -1028,7 +1041,8 @@ const CONFIRM_UNHIDE_ALL =
 
 const GENERAL = ["rotation", "change_time", "selection", "palette", "matte_style", "matte_color", "whole_painting", "repeat_days", "forget_recent", "unhide_all"];
 const CONTENT = ["allow_nudity", "allow_violence", "allow_religious", "allow_mythology"];
-const KINDS = ["allow_prints", "allow_abstract"];
+const KINDS = ["allow_prints"];
+const STYLES = ["renaissance", "baroque", "rococo", "neoclassicism", "romanticism", "realism", "impressionism", "post_impressionism", "modern", "abstract"];
 const REGIONS = ["region_europe", "region_americas", "region_east_asia", "region_other"];
 const OCCASION_CONTENT = ["occasion_nudity", "occasion_violence", "occasion_religious"];
 
@@ -1037,6 +1051,7 @@ function settingOrder(key) {
   if (key.startsWith("subject_")) return 10;
   if (REGIONS.includes(key)) return 11 + REGIONS.indexOf(key) / 10;
   if (KINDS.includes(key)) return 12 + KINDS.indexOf(key) / 10;
+  if (key.startsWith("style_")) return 13 + STYLES.indexOf(key.slice(6)) / 20;
   if (CONTENT.includes(key)) return 20 + CONTENT.indexOf(key);
   if (OCCASION_CONTENT.includes(key)) return 40 + OCCASION_CONTENT.indexOf(key);
   if (key.endsWith("_mode")) return 0;

@@ -77,6 +77,8 @@ tags:
     - cityscape
   region: europe
   medium: painting
+  styles:
+    - romanticism
 content:
   nudity: false
   violence: false

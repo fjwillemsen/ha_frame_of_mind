@@ -79,6 +79,8 @@ tags:
     - animals
   region: americas
   medium: painting
+  styles:
+    - romanticism
 content:
   nudity: false
   violence: true

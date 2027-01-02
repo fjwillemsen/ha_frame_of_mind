@@ -75,6 +75,8 @@ tags:
     - animals
   region: americas
   medium: painting
+  styles:
+    - realism
 content:
   nudity: false
   violence: false

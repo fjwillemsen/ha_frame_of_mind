@@ -56,6 +56,8 @@ tags:
     - nature
   region: americas
   medium: painting
+  styles:
+    - modern
 content:
   nudity: false
   violence: false
