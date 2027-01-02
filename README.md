@@ -15,7 +15,8 @@ Samsung The Frame TV every day, chosen to suit the season and the weather.
 ## What it does
 
 - **A painting a day.** Each morning Frame of Mind picks a work from a curated
-  catalogue of 4K (3840×2160) public-domain paintings and shows it in Art Mode.
+  catalogue of nearly 700 4K (3840×2160) public-domain paintings, prints and
+  drawings, and shows it in Art Mode.
 - **Season and weather aware.** Skaters on the ice when it freezes, blossom in
   spring, a stormy sky when a storm is forecast. Both modes can be switched off,
   and every season and weather type can be set to *Auto*, *Always* or *Never*.
@@ -277,6 +278,12 @@ Share it in the [discussions](https://github.com/fjwillemsen/ha_frame_of_mind/di
 so others can use it too.
 
 ## The catalogue
+
+The catalogue holds 697 works, most of them from the Cleveland Museum of Art
+(437) and the National Gallery of Art in Washington (185), the rest from
+museums such as the Metropolitan Museum of Art, the Musée d'Orsay, the Getty
+and the Rijksmuseum. New works reach every installation without a new
+release.
 
 The catalogue lives in [`catalog/artworks`](catalog/artworks): one YAML file per
 work, with its source, collection, licence and review status, its season and
