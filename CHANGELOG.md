@@ -10,6 +10,19 @@ new release.
 
 ## [Unreleased]
 
+## [0.5.0] - 2027-01-02
+
+The first stable release with the Cleveland collection, regions, prints and art
+styles. It holds everything from 0.5.0b1, listed below in full; in short:
+
+- 436 works from the Cleveland Museum of Art, as suggested in
+  [#1](https://github.com/fjwillemsen/ha_frame_of_mind/issues/1), among them
+  many Japanese, Chinese and Korean works, bringing the catalogue to 697 works.
+- Switches for regions, prints, an *Animals* subject, and art styles from the
+  Renaissance to modern art.
+- A *Collection* sensor and card that show how many works your settings leave,
+  per season, weather type and occasion.
+
 ### Added
 
 - Art styles: a switch for each art movement the catalogue has works in, from
@@ -18,13 +31,13 @@ new release.
   works without one, such as the East Asian works, always stay. `next` and
   `candidates` take a `styles` field, and a `set_styles` action sets them all
   at once. Every Western work in the catalogue has its styles, and the
-  collection card counts them. Based on the idea and code of Dan Baird in #5.
+  collection card counts them. Based on the idea and code of Dan Baird in
+  [#5](https://github.com/fjwillemsen/ha_frame_of_mind/pull/5).
 
 ### Changed
 
 - *Show abstract art* is now one of the style switches, and keeps its setting.
   Like every style switch, it only appears once the catalogue has works in it.
-
 - When the TV does not accept a work, the error now includes the reason
   SamsungTV Smart gives, such as a matte the TV does not have, so the cause
   shows without digging through its logs.
@@ -381,7 +394,8 @@ behaviour may still change between 0.x versions.
 - Catalogue of 145 works with sources, licences, colours and descriptions.
 - Icon and logo for Home Assistant and the Marketplace.
 
-[Unreleased]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.5.0b1...HEAD
+[Unreleased]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.5.0b1...v0.5.0
 [0.5.0b1]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.4.1...v0.5.0b1
 [0.4.1]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.1...v0.4.0
