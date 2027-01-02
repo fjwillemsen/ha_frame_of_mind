@@ -1,0 +1,97 @@
+schema_version: 1
+id: hokusai-an-ancient-picture-of-the-boat-bridge-at-sano-in-kozuke-province
+title: >-
+  An Ancient Picture of the Boat Bridge at Sano in Kozuke Province from the series Curious
+  Views of Famous Bridges in the Provinces
+artist:
+  name: Katsushika Hokusai
+  born: 1760
+  died: 1849
+  nationality: Japanese
+date:
+  display: early 1830s
+  year: 1834
+medium: color woodblock print
+dimensions_cm:
+  height: 25.4
+  width: 37.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1940.1001'
+  url: https://clevelandart.org/art/1940.1001
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1940.1001
+  file_url: https://openaccess-cdn.clevelandart.org/1940.1001/1940.1001_full.tif
+  width: 7609
+  height: 5147
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1849; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of James Parmelee
+image:
+  file: hokusai-an-ancient-picture-of-the-boat-bridge-at-sano-in-kozuke-province.jpg
+  crop:
+    x: 130
+    y: 272
+    width: 7198
+    height: 4049
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3449673
+  sha256: a45ee0d7de191d0cb0ba73aa515b8749a6aa1f1e455191e60c027586e0f350f2
+image_full:
+  file: hokusai-an-ancient-picture-of-the-boat-bridge-at-sano-in-kozuke-province.jpg
+  width: 6041
+  height: 3978
+  bytes: 9844588
+  sha256: 6c7a388250ec0502b0cc22c5430c230d2ef51d89a8afa0e2b8486b0b22912712
+colors:
+  dominant:
+    - hex: '#b1a592'
+      share: 0.453
+    - hex: '#8e8373'
+      share: 0.151
+    - hex: '#6a7b7c'
+      share: 0.149
+    - hex: '#665648'
+      share: 0.128
+    - hex: '#414c4b'
+      share: 0.07
+  brightness: 0.547
+  key: 0.692
+  shadows: 0.315
+  warmth: 0.271
+tier: b
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Travellers cross a snowy bridge of boats over a river at Sano, an ancient scene from poetry.
+    The print is from Hokusai's Remarkable Views of Bridges in Various Provinces.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

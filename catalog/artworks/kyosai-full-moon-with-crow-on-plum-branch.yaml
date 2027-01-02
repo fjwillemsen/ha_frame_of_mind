@@ -1,0 +1,95 @@
+schema_version: 1
+id: kyosai-full-moon-with-crow-on-plum-branch
+title: Full Moon with Crow on Plum Branch
+artist:
+  name: Kawanabe Kyōsai
+  born: 1831
+  died: 1889
+  nationality: Japanese
+date:
+  display: 1880s
+  year: 1889
+medium: color woodblock print
+dimensions_cm:
+  height: 37.5
+  width: 52.1
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1930.203'
+  url: https://clevelandart.org/art/1930.203
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1930.203
+  file_url: https://openaccess-cdn.clevelandart.org/1930.203/1930.203_full.tif
+  width: 7709
+  height: 5549
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1889; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Edward L. Whittemore
+image:
+  file: kyosai-full-moon-with-crow-on-plum-branch.jpg
+  crop:
+    x: 2375
+    y: 477
+    width: 5242
+    height: 2949
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2480116
+  sha256: 001be9f1f819829033af1da3eb7ff43da0b5e9e665581161f12979d67b962477
+image_full:
+  file: kyosai-full-moon-with-crow-on-plum-branch.jpg
+  width: 4081
+  height: 4169
+  bytes: 5340598
+  sha256: be6f6cb940d6e6dac469227df6a278f5bac809f2416cfd20d5da8544fa5a1b9e
+colors:
+  dominant:
+    - hex: '#ac9279'
+      share: 0.456
+    - hex: '#b69d84'
+      share: 0.173
+    - hex: '#1f1f1a'
+      share: 0.161
+    - hex: '#302f28'
+      share: 0.093
+    - hex: '#97806b'
+      share: 0.093
+  brightness: 0.497
+  key: 0.707
+  shadows: 0.12
+  warmth: 0.481
+tier: c
+tags:
+  seasons:
+    - spring
+  weather:
+    - clear_night
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A large crow perches on a plum branch in front of a pale full moon, painted in bold black
+    ink. Kawanabe Kyōsai was a brilliant and eccentric painter of the Meiji era.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

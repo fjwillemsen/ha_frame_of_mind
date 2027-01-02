@@ -1,0 +1,96 @@
+schema_version: 1
+id: terutada-duck-in-flight
+title: Duck in Flight
+artist:
+  name: Shikibu Terutada
+  born: null
+  died: null
+  nationality: Japanese
+date:
+  display: mid-1500s
+  year: 1575
+medium: fan painting mounted as hanging scroll; ink and gold on paper
+dimensions_cm:
+  height: 25.0
+  width: 50.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1992.140'
+  url: https://clevelandart.org/art/1992.140
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1992.140
+  file_url: https://openaccess-cdn.clevelandart.org/1992.140/1992.140_full.tif
+  width: 7743
+  height: 4179
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1575; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Seventy-fifth anniversary gift of Leighton Longhi in memory
+    of Yabumoto Soshiro
+image:
+  file: terutada-duck-in-flight.jpg
+  crop:
+    x: 157
+    y: 0
+    width: 7429
+    height: 4179
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2992993
+  sha256: 5d7892dccaf62eb8bdcccd5c2565a21de01fcfaaac2c3620352ccdc7a4425e2c
+image_full:
+  file: terutada-duck-in-flight.jpg
+  width: 7680
+  height: 4145
+  bytes: 10695056
+  sha256: 0922433c71ad8167db272a7849523842ca70343b3a643f00a14a269f30d0176c
+colors:
+  dominant:
+    - hex: '#5e3b1e'
+      share: 0.34
+    - hex: '#b48f5a'
+      share: 0.199
+    - hex: '#b8976a'
+      share: 0.194
+    - hex: '#744927'
+      share: 0.11
+    - hex: '#b99f7d'
+      share: 0.102
+  brightness: 0.479
+  key: 0.717
+  shadows: 0.274
+  warmth: 0.786
+tier: c
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A mandarin duck flies low over autumn grasses, painted on a fan. Shikibu Terutada made
+    it as one of twenty fan paintings once mounted on a screen.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

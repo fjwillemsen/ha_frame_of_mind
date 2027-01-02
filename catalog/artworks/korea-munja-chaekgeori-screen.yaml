@@ -1,0 +1,93 @@
+schema_version: 1
+id: korea-munja-chaekgeori-screen
+title: Munja-Chaekgeori Screen (Character-Books Screen)
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Korea
+date:
+  display: early 1900s
+  year: 1930
+medium: Eight-panel folding screen, ink on paper
+dimensions_cm:
+  height: 150.5
+  width: 330.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2017.6'
+  url: https://clevelandart.org/art/2017.6
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2017.6
+  file_url: https://openaccess-cdn.clevelandart.org/2017.6/2017.6_full.tif
+  width: 16879
+  height: 7907
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1930; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Severance and Greta Millikin Purchase Fund
+image:
+  file: korea-munja-chaekgeori-screen.jpg
+  crop:
+    x: 2347
+    y: 253
+    width: 12217
+    height: 6872
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2546123
+  sha256: cf282ac3094589ea3c814f5b5bf80c7d471fe214b1704d24fa7d5ef1edd6541f
+image_full:
+  file: korea-munja-chaekgeori-screen.jpg
+  width: 7418
+  height: 3127
+  bytes: 7543034
+  sha256: 897f6d370848105b05d322b5fec8cdfd636b45cbfb0e9a46b9894fda03a1ea56
+colors:
+  dominant:
+    - hex: '#86634f'
+      share: 0.319
+    - hex: '#e9caae'
+      share: 0.288
+    - hex: '#a37753'
+      share: 0.206
+    - hex: '#383537'
+      share: 0.084
+    - hex: '#605345'
+      share: 0.074
+  brightness: 0.552
+  key: 0.768
+  shadows: 0.321
+  warmth: 0.606
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Each panel of this Korean screen combines a large Chinese character with books, vases
+    and precious objects below. The characters name virtues such as loyalty and trust.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

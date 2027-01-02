@@ -1,0 +1,95 @@
+schema_version: 1
+id: nain-peasant-children-dancing-2
+title: Peasant Children Dancing
+artist:
+  name: Le Nain
+  born: null
+  died: null
+  nationality: French
+date:
+  display: 1650s
+  year: 1659
+medium: oil on canvas
+dimensions_cm:
+  height: 111.0
+  width: 142.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1958.175.2
+  url: https://clevelandart.org/art/1958.175.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1958.175.2
+  file_url: https://openaccess-cdn.clevelandart.org/1958.175.2/1958.175.2_full.tif
+  width: 6049
+  height: 4601
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1659; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Mrs. Salmon P. Halle in memory of Salmon Portland
+    Halle
+image:
+  file: nain-peasant-children-dancing-2.jpg
+  crop:
+    x: 0
+    y: 614
+    width: 6049
+    height: 3403
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2014195
+  sha256: 4721c87a43e2caaadc1ef46002701b73b055eea9eea39161a47484b06edf63a3
+image_full:
+  file: nain-peasant-children-dancing-2.jpg
+  width: 5680
+  height: 4320
+  bytes: 5900032
+  sha256: 524d6c6c3d80347f17dcf24b9a54b78c27d46ed35517557204f47ae5ada37429
+colors:
+  dominant:
+    - hex: '#25221c'
+      share: 0.272
+    - hex: '#383126'
+      share: 0.262
+    - hex: '#635847'
+      share: 0.192
+    - hex: '#524130'
+      share: 0.125
+    - hex: '#837a63'
+      share: 0.105
+  brightness: 0.272
+  key: 0.405
+  shadows: 0.125
+  warmth: 0.373
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Peasant children dance to a flute in front of their elders by a village house. The painting
+    is probably by the Master of the Béguins, a follower of the Le Nain brothers.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

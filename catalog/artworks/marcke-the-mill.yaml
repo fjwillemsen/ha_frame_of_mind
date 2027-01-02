@@ -1,0 +1,94 @@
+schema_version: 1
+id: marcke-the-mill
+title: The Mill
+artist:
+  name: Émile van Marcke
+  born: 1827
+  died: 1890
+  nationality: French
+date:
+  display: '1873'
+  year: 1873
+medium: oil on fabric
+dimensions_cm:
+  height: 70.6
+  width: 91.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1035'
+  url: https://clevelandart.org/art/1916.1035
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1035
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1035/1916.1035_full.tif
+  width: 6126
+  height: 4734
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1890; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: marcke-the-mill.jpg
+  crop:
+    x: 0
+    y: 852
+    width: 6126
+    height: 3445
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2381302
+  sha256: ddbecaf7e8b1e5fd46bc0a1a377f925255a9cd52cbbf340b4fa2f7eb2dd12edd
+image_full:
+  file: marcke-the-mill.jpg
+  width: 5590
+  height: 4320
+  bytes: 6118842
+  sha256: ca02f91c16777331d1c164320cd737b81fd3837cf57279ee93d049b7eb76bd38
+colors:
+  dominant:
+    - hex: '#2a2719'
+      share: 0.443
+    - hex: '#463e23'
+      share: 0.206
+    - hex: '#aca591'
+      share: 0.116
+    - hex: '#422a17'
+      share: 0.103
+    - hex: '#8b744e'
+      share: 0.07
+  brightness: 0.278
+  key: 0.466
+  shadows: 0.129
+  warmth: 0.52
+tier: b
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Cows graze and rest in a meadow before a thatched mill, under a blue summer sky. Van Marcke,
+    a pupil of Troyon, was one of the best-known animal painters of his time.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

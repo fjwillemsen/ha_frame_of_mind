@@ -1,0 +1,95 @@
+schema_version: 1
+id: japan-chinese-landscape-2
+title: Chinese Landscape
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: 1500s
+  year: 1599
+medium: One of a pair of six-fold screens; ink and slight color on paper
+dimensions_cm:
+  height: 155.5
+  width: 357.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1964.279.2
+  url: https://clevelandart.org/art/1964.279.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.279.2
+  file_url: https://openaccess-cdn.clevelandart.org/1964.279.2/1964.279.2_full.tif
+  width: 16896
+  height: 7793
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1599; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Severance and Greta Millikin Collection
+image:
+  file: japan-chinese-landscape-2.jpg
+  crop:
+    x: 1212
+    y: 451
+    width: 12305
+    height: 6921
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1648519
+  sha256: 1bd0211b65997bb73fefe7e1a9ff42e3dcc72d0064cd429e25acba63ee11648f
+image_full:
+  file: japan-chinese-landscape-2.jpg
+  width: 7296
+  height: 3146
+  bytes: 4117406
+  sha256: f19d63a5852a3cb22fe9f79a5758ea44c2584187ef5449b892e77da44b24e2d5
+colors:
+  dominant:
+    - hex: '#c1ab8c'
+      share: 0.353
+    - hex: '#ccb597'
+      share: 0.27
+    - hex: '#b49f83'
+      share: 0.204
+    - hex: '#a39078'
+      share: 0.09
+    - hex: '#8a7a66'
+      share: 0.057
+  brightness: 0.684
+  key: 0.805
+  shadows: 0.586
+  warmth: 0.608
+tier: b
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Snow lies on the peaks and pines of a mountain landscape under a small moon, on the second
+    of a pair of screens. Three gentlemen meet by moonlight, away from the village below.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

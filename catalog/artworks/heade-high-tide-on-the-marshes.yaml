@@ -1,0 +1,95 @@
+schema_version: 1
+id: heade-high-tide-on-the-marshes
+title: High Tide on the Marshes
+artist:
+  name: Martin Johnson Heade
+  born: 1819
+  died: 1904
+  nationality: American
+date:
+  display: '1872'
+  year: 1872
+medium: oil on canvas
+dimensions_cm:
+  height: 38.3
+  width: 76.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1915.697'
+  url: https://clevelandart.org/art/1915.697
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1915.697
+  file_url: https://openaccess-cdn.clevelandart.org/1915.697/1915.697_full.tif
+  width: 5619
+  height: 2778
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1904; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Hinman B. Hurlbut Collection
+image:
+  file: heade-high-tide-on-the-marshes.jpg
+  crop:
+    x: 340
+    y: 0
+    width: 4939
+    height: 2778
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2420564
+  sha256: 50e570300c3bed067e4d76231f89d97082ac3fc25d5fce8f04c4720787f0299a
+image_full:
+  file: heade-high-tide-on-the-marshes.jpg
+  width: 5619
+  height: 2778
+  bytes: 4273145
+  sha256: b3b8cb7f282ef071cbc4e9d78fbc346df39ed732e02a032e2cc72d0f81e96d9d
+colors:
+  dominant:
+    - hex: '#807059'
+      share: 0.216
+    - hex: '#988469'
+      share: 0.188
+    - hex: '#ab906e'
+      share: 0.183
+    - hex: '#5b422b'
+      share: 0.173
+    - hex: '#3b2d1e'
+      share: 0.133
+  brightness: 0.475
+  key: 0.664
+  shadows: 0.231
+  warmth: 0.618
+tier: a
+tags:
+  seasons:
+    - autumn
+  weather:
+    - fog
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    High tide floods a salt marsh dotted with haystacks, under a heavy, humid sky. Heade painted
+    the marshes of New England and New Jersey again and again.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

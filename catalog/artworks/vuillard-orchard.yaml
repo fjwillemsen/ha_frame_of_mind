@@ -1,0 +1,94 @@
+schema_version: 1
+id: vuillard-orchard
+title: Orchard
+artist:
+  name: Édouard Vuillard
+  born: 1868
+  died: 1940
+  nationality: French
+date:
+  display: '1897'
+  year: 1897
+medium: oil on board
+dimensions_cm:
+  height: 22.4
+  width: 29.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2020.120'
+  url: https://clevelandart.org/art/2020.120
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2020.120
+  file_url: https://openaccess-cdn.clevelandart.org/2020.120/2020.120_full.tif
+  width: 10220
+  height: 7678
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1940; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Nancy F. and Joseph P. Keithley Collection Gift
+image:
+  file: vuillard-orchard.jpg
+  crop:
+    x: 112
+    y: 683
+    width: 10026
+    height: 5640
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2502850
+  sha256: 8b77cb98ed48daf2718bd4ca1dba27c986ad0dd867b39cbc20915a043faccb18
+image_full:
+  file: vuillard-orchard.jpg
+  width: 5641
+  height: 4320
+  bytes: 7338979
+  sha256: c6e861be26ce1530c634dc0ef7e6dc5ae671d4941d3fc1a1e326b39058263754
+colors:
+  dominant:
+    - hex: '#846e56'
+      share: 0.367
+    - hex: '#6f5b50'
+      share: 0.202
+    - hex: '#8a837a'
+      share: 0.135
+    - hex: '#60614f'
+      share: 0.131
+    - hex: '#977f53'
+      share: 0.115
+  brightness: 0.471
+  key: 0.586
+  shadows: 0.388
+  warmth: 0.525
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    An orchard on a hillside is seen from above, with trees and fields in patterns of orange,
+    green and violet. The flat, patterned view is typical of Vuillard and the Nabis.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

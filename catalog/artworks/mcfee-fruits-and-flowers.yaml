@@ -1,0 +1,93 @@
+schema_version: 1
+id: mcfee-fruits-and-flowers
+title: Fruits and Flowers
+artist:
+  name: Henry Lee McFee
+  born: 1886
+  died: 1953
+  nationality: American
+date:
+  display: '1927'
+  year: 1927
+medium: oil on canvas
+dimensions_cm:
+  height: 51.5
+  width: 77.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1928.258'
+  url: https://clevelandart.org/art/1928.258
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1928.258
+  file_url: https://openaccess-cdn.clevelandart.org/1928.258/1928.258_full.tif
+  width: 5000
+  height: 3313
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1953; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Purchase from the J. H. Wade Fund
+image:
+  file: mcfee-fruits-and-flowers.jpg
+  crop:
+    x: 60
+    y: 267
+    width: 4940
+    height: 2779
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1525529
+  sha256: ceb971cf5e6b0b1ce0d0e30b2902c1035e89760393fe773fcc128057de08f671
+image_full:
+  file: mcfee-fruits-and-flowers.jpg
+  width: 4940
+  height: 3313
+  bytes: 2759458
+  sha256: 27a1ef82b55db52a48e4005d7b5b54f441161d933be6b523b85a3dafb4ac79e8
+colors:
+  dominant:
+    - hex: '#64564f'
+      share: 0.226
+    - hex: '#8e7768'
+      share: 0.205
+    - hex: '#413330'
+      share: 0.18
+    - hex: '#b7a08c'
+      share: 0.172
+    - hex: '#6d4239'
+      share: 0.145
+  brightness: 0.43
+  key: 0.596
+  shadows: 0.232
+  warmth: 0.393
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Apples, oranges and a bunch of red flowers stand on a table before a draped cloth, painted
+    in solid, simple forms. McFee was an American painter influenced by Cézanne.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

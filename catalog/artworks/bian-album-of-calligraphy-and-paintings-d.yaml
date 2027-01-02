@@ -1,0 +1,98 @@
+schema_version: 1
+id: bian-album-of-calligraphy-and-paintings-d
+title: Album of Calligraphy and Paintings
+artist:
+  name: Bian Shoumin
+  born: 1684
+  died: 1752
+  nationality: Chinese
+date:
+  display: first half of the 1700s
+  year: 1752
+medium: album leaf; ink and color on paper
+dimensions_cm:
+  height: 18.5
+  width: 27.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1999.260.d
+  url: https://clevelandart.org/art/1999.260.d
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1999.260.d
+  file_url: https://openaccess-cdn.clevelandart.org/1999.260.d/1999.260.d_full.tif
+  width: 6390
+  height: 4402
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1752; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Dr. and Mrs. Roger Y. K. Hsu, Dr. Daphne T. Hsu,
+    and Dr. Jeffrey T. Hsu in memory of Robert P. Bergman
+image:
+  file: bian-album-of-calligraphy-and-paintings-d.jpg
+  crop:
+    x: 223
+    y: 171
+    width: 6020
+    height: 3386
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1407479
+  sha256: 5253dbfee5a0a80722e2290d7362e369cdb45d32737bb8e6c50e1dd710e2f013
+image_full:
+  file: bian-album-of-calligraphy-and-paintings-d.jpg
+  width: 5908
+  height: 4078
+  bytes: 3686687
+  sha256: c0661ca9743e98298120fce32b8c167073a5f275ca1f6b716aebdc7168bb2a15
+colors:
+  dominant:
+    - hex: '#e6d3bf'
+      share: 0.63
+    - hex: '#e0cbb5'
+      share: 0.256
+    - hex: '#c9b5a1'
+      share: 0.065
+    - hex: '#b09d8d'
+      share: 0.041
+    - hex: '#82746c'
+      share: 0.006
+  brightness: 0.832
+  key: 0.91
+  shadows: 0.771
+  warmth: 0.47
+tier: c
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Three geese fly low over the water past reeds heavy with seed, with the painter's poem
+    written beside them. The leaf comes from an album by Bian Shoumin, who painted geese throughout
+    his life.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

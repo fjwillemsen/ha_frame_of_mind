@@ -1,0 +1,96 @@
+schema_version: 1
+id: corot-la-cervara-the-roman-campagna
+title: La Cervara, the Roman Campagna
+artist:
+  name: Jean Baptiste Camille Corot
+  born: 1796
+  died: 1875
+  nationality: French
+date:
+  display: c. 1830–31
+  year: 1831
+medium: oil on fabric
+dimensions_cm:
+  height: 130.0
+  width: 167.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1963.91'
+  url: https://clevelandart.org/art/1963.91
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1963.91
+  file_url: https://openaccess-cdn.clevelandart.org/1963.91/1963.91_full.tif
+  width: 5951
+  height: 4267
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1875; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: corot-la-cervara-the-roman-campagna.jpg
+  crop:
+    x: 0
+    y: 460
+    width: 5951
+    height: 3347
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1963709
+  sha256: fd43b99af24947dcccdfb6b590b465b13edd68fee08014ea3ea208202af23d6c
+image_full:
+  file: corot-la-cervara-the-roman-campagna.jpg
+  width: 5951
+  height: 4267
+  bytes: 5656245
+  sha256: e90218ff64512a4c76f4e0381dcd1cb06061b24f38b6eb9602d4d4db33b822b0
+colors:
+  dominant:
+    - hex: '#7898b0'
+      share: 0.264
+    - hex: '#595143'
+      share: 0.199
+    - hex: '#3f3a32'
+      share: 0.195
+    - hex: '#756a59'
+      share: 0.154
+    - hex: '#b2bdb9'
+      share: 0.103
+  brightness: 0.476
+  key: 0.635
+  shadows: 0.254
+  warmth: 0.086
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Travellers on donkeys and horses pass through the dry, sunlit hills of the Roman Campagna,
+    where a thin column of smoke rises. Corot based the painting on sketches made outdoors
+    during his years in Rome.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

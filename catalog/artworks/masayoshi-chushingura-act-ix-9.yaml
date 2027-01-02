@@ -1,0 +1,97 @@
+schema_version: 1
+id: masayoshi-chushingura-act-ix-9
+title: >-
+  Chushingura: Act IX (from the series Perspective Pictures for The Treasure House of Loyalty)
+artist:
+  name: Kitao Masayoshi
+  born: 1761
+  died: 1824
+  nationality: Japanese
+date:
+  display: c. 1790s
+  year: 1799
+medium: color woodblock print
+dimensions_cm:
+  height: 30.4
+  width: 42.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1985.338.9
+  url: https://clevelandart.org/art/1985.338.9
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.338.9
+  file_url: https://openaccess-cdn.clevelandart.org/1985.338.9/1985.338.9_full.tif
+  width: 7319
+  height: 5392
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1824; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: masayoshi-chushingura-act-ix-9.jpg
+  crop:
+    x: 220
+    y: 1271
+    width: 6266
+    height: 3525
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3066763
+  sha256: ea06362211ab43563be085b0e342d6ffd5ff74ee56578d5715a19cbdcd488cc2
+image_full:
+  file: masayoshi-chushingura-act-ix-9.jpg
+  width: 5020
+  height: 3762
+  bytes: 6398962
+  sha256: b1369d39b7ade5cd713e07631170a20a3ef78e8de4a9919cd6a99dd71152ad18
+colors:
+  dominant:
+    - hex: '#c1b6a3'
+      share: 0.327
+    - hex: '#a59885'
+      share: 0.243
+    - hex: '#867b6b'
+      share: 0.154
+    - hex: '#5f6359'
+      share: 0.144
+    - hex: '#bb9783'
+      share: 0.067
+  brightness: 0.601
+  key: 0.743
+  shadows: 0.393
+  warmth: 0.379
+tier: c
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Act IX of the Chūshingura, at the snowy retreat of Yuranosuke, leader of the loyal retainers.
+    The perspective print is by Kitao Masayoshi.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

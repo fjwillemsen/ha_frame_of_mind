@@ -1,0 +1,94 @@
+schema_version: 1
+id: weir-the-building-of-the-dam
+title: The Building of the Dam
+artist:
+  name: Julian Alden Weir
+  born: 1852
+  died: 1919
+  nationality: American
+date:
+  display: '1908'
+  year: 1908
+medium: oil on canvas
+dimensions_cm:
+  height: 93.5
+  width: 118.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1927.171'
+  url: https://clevelandart.org/art/1927.171
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1927.171
+  file_url: https://openaccess-cdn.clevelandart.org/1927.171/1927.171_full.tif
+  width: 7578
+  height: 5627
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1919; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Purchase from the J. H. Wade Fund
+image:
+  file: weir-the-building-of-the-dam.jpg
+  crop:
+    x: 0
+    y: 524
+    width: 7578
+    height: 4263
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3772577
+  sha256: 67d52a881bc540034e9191d3b758c97f2d53c22c000ec5b04e893dded53c7968
+image_full:
+  file: weir-the-building-of-the-dam.jpg
+  width: 5818
+  height: 4078
+  bytes: 9960918
+  sha256: e88c8fcafaf050b7effbd45b770380da21784d263a70513b524c014e9da6b040
+colors:
+  dominant:
+    - hex: '#697b62'
+      share: 0.254
+    - hex: '#8f8a6c'
+      share: 0.222
+    - hex: '#b7aa8a'
+      share: 0.186
+    - hex: '#4a5e50'
+      share: 0.185
+    - hex: '#6c6a59'
+      share: 0.12
+  brightness: 0.527
+  key: 0.675
+  shadows: 0.385
+  warmth: 0.454
+tier: b
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Workers build a dam among the trees in the Connecticut countryside, painted in the flickering
+    strokes of Impressionism. Weir watched the work near his summer home in Windham.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

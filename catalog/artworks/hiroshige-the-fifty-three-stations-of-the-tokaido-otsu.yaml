@@ -1,0 +1,94 @@
+schema_version: 1
+id: hiroshige-the-fifty-three-stations-of-the-tokaido-otsu
+title: 'The Fifty-Three Stations of the Tokaido: Otsu'
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: 1833–1834
+  year: 1834
+medium: color woodblock print
+dimensions_cm:
+  height: 22.5
+  width: 35.1
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.238'
+  url: https://clevelandart.org/art/1985.238
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.238
+  file_url: https://openaccess-cdn.clevelandart.org/1985.238/1985.238_full.tif
+  width: 7437
+  height: 5115
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Jeptha H. Wade in honor of Emily V. Wade
+image:
+  file: hiroshige-the-fifty-three-stations-of-the-tokaido-otsu.jpg
+  crop:
+    x: 186
+    y: 682
+    width: 7088
+    height: 3987
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3317971
+  sha256: ba2e4cf9d7815b86efa825dab06263a93b7429653d322d1cc6977697c466ee33
+image_full:
+  file: hiroshige-the-fifty-three-stations-of-the-tokaido-otsu.jpg
+  width: 5986
+  height: 3827
+  bytes: 9058337
+  sha256: 02aacb97414dd55d2e2697faed1caba8cb24319c95c3777b58ab5dac31e5a43c
+colors:
+  dominant:
+    - hex: '#9e988c'
+      share: 0.228
+    - hex: '#454440'
+      share: 0.224
+    - hex: '#c1b4a4'
+      share: 0.222
+    - hex: '#6a6f6a'
+      share: 0.147
+    - hex: '#8b6d5d'
+      share: 0.093
+  brightness: 0.543
+  key: 0.714
+  shadows: 0.282
+  warmth: 0.3
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - cityscape
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Carts loaded with goods pass the shops and thatched houses of Ōtsu, the last station before
+    Kyoto. The print is from Hiroshige's Fifty-three Stations of the Tōkaidō.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

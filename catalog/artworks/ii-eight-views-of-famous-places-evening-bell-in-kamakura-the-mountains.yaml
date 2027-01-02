@@ -1,0 +1,96 @@
+schema_version: 1
+id: ii-eight-views-of-famous-places-evening-bell-in-kamakura-the-mountains
+title: >-
+  Eight Views of Famous Places: Evening Bell in Kamakura: The Mountains in Awa Province from
+  the Hachiman Shrine in Tsurugaoka
+artist:
+  name: Utagawa Toyokuni II
+  born: 1777
+  died: 1835
+  nationality: Japanese
+date:
+  display: early 1830s
+  year: 1835
+medium: color woodblock print
+dimensions_cm:
+  height: 22.4
+  width: 35.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.357'
+  url: https://clevelandart.org/art/1985.357
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.357
+  file_url: https://openaccess-cdn.clevelandart.org/1985.357/1985.357_full.tif
+  width: 7587
+  height: 5270
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1835; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: ii-eight-views-of-famous-places-evening-bell-in-kamakura-the-mountains.jpg
+  crop:
+    x: 311
+    y: 627
+    width: 6988
+    height: 3931
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2992083
+  sha256: 4e15fb0e9971ee509a032a41ee68b3bfed79a65e23ae99eb238cc88b52d2f583
+image_full:
+  file: ii-eight-views-of-famous-places-evening-bell-in-kamakura-the-mountains.jpg
+  width: 5728
+  height: 3646
+  bytes: 7360204
+  sha256: 119cadd7ef80c143d96ed78a302931c944cccc605740af72d111a632d4ee9c06
+colors:
+  dominant:
+    - hex: '#b7ac9a'
+      share: 0.338
+    - hex: '#655c54'
+      share: 0.227
+    - hex: '#958372'
+      share: 0.182
+    - hex: '#353f40'
+      share: 0.173
+    - hex: '#56737e'
+      share: 0.072
+  brightness: 0.514
+  key: 0.671
+  shadows: 0.268
+  warmth: 0.24
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The rooftops of temples in Kamakura spread among the pines, with the mountains of Awa
+    across the bay. The print is by Utagawa Toyokuni II, from a series of eight famous views.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

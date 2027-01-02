@@ -1,0 +1,96 @@
+schema_version: 1
+id: inness-cows-in-a-field
+title: Cows in a Field
+artist:
+  name: George Inness
+  born: 1825
+  died: 1894
+  nationality: American
+date:
+  display: before 1956
+  year: 1956
+medium: oil on canvas
+dimensions_cm:
+  height: 45.3
+  width: 66.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1955.544'
+  url: https://clevelandart.org/art/1955.544
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1955.544
+  file_url: https://openaccess-cdn.clevelandart.org/1955.544/1955.544_full.tif
+  width: 5104
+  height: 3667
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1894; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Anonymous Gift, The Frank E. and Theano Wattles Case Memorial
+    Collection
+image:
+  file: inness-cows-in-a-field.jpg
+  crop:
+    x: 0
+    y: 416
+    width: 5104
+    height: 2871
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2842654
+  sha256: ca914ca4491d47e9f8976341d219eb74e653f3421371c1dfc0056ae38f7cbecf
+image_full:
+  file: inness-cows-in-a-field.jpg
+  width: 5104
+  height: 3667
+  bytes: 5772212
+  sha256: 10ddef8c2433da97346d097ef1ee88567db4a424dca024daa5048e86ca45f1d2
+colors:
+  dominant:
+    - hex: '#c5894f'
+      share: 0.239
+    - hex: '#412f20'
+      share: 0.196
+    - hex: '#573825'
+      share: 0.176
+    - hex: '#b1693d'
+      share: 0.154
+    - hex: '#2a211a'
+      share: 0.126
+  brightness: 0.371
+  key: 0.608
+  shadows: 0.159
+  warmth: 0.75
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Cows graze in a field under a glowing orange sky, beside a large dark tree. Inness painted
+    landscapes of mood and feeling more than exact places.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

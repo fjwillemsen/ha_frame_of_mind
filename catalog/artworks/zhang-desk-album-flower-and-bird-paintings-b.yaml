@@ -1,0 +1,95 @@
+schema_version: 1
+id: zhang-desk-album-flower-and-bird-paintings-b
+title: >-
+  Desk Album: Flower and Bird Paintings (Bats, rocks, flowers circular calligraphy)
+artist:
+  name: Zhang Ruoai
+  born: 1713
+  died: 1746
+  nationality: Chinese
+date:
+  display: 1700s
+  year: 1799
+medium: album leaf, ink and color on paper
+dimensions_cm:
+  height: 14.4
+  width: 20.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1967.193.b
+  url: https://clevelandart.org/art/1967.193.b
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1967.193.b
+  file_url: https://openaccess-cdn.clevelandart.org/1967.193.b/1967.193.b_full.tif
+  width: 6802
+  height: 4930
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1746; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Anonymous Gift
+image:
+  file: zhang-desk-album-flower-and-bird-paintings-b.jpg
+  crop:
+    x: 191
+    y: 248
+    width: 6462
+    height: 3635
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2642249
+  sha256: 0e7df40de2b661a442da3ec5018865d68b60cdb1cc77791078a4164b463ac639
+image_full:
+  file: zhang-desk-album-flower-and-bird-paintings-b.jpg
+  width: 5662
+  height: 4190
+  bytes: 6973357
+  sha256: 309119e15944d33f01cfee920deac9ff02e14139ef05d5c93893d87687fbab17
+colors:
+  dominant:
+    - hex: '#d3b18e'
+      share: 0.557
+    - hex: '#c09c76'
+      share: 0.229
+    - hex: '#948461'
+      share: 0.098
+    - hex: '#cea15d'
+      share: 0.044
+    - hex: '#999f98'
+      share: 0.041
+  brightness: 0.694
+  key: 0.839
+  shadows: 0.577
+  warmth: 0.733
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Bats, bamboo and flowering plants surround a round seal in red calligraphy. The leaf is
+    from a desk album by Zhang Ruoai, a Qing court painter.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

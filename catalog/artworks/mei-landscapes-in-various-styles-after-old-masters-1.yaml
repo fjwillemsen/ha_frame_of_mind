@@ -1,0 +1,93 @@
+schema_version: 1
+id: mei-landscapes-in-various-styles-after-old-masters-1
+title: Landscapes in Various Styles after Old Masters
+artist:
+  name: Mei Qing
+  born: 1623
+  died: 1697
+  nationality: Chinese
+date:
+  display: '1690'
+  year: 1690
+medium: 'album leaf: ink and color on paper'
+dimensions_cm:
+  height: 28.6
+  width: 44.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1962.157.1
+  url: https://clevelandart.org/art/1962.157.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1962.157.1
+  file_url: https://openaccess-cdn.clevelandart.org/1962.157.1/1962.157.1_full.tif
+  width: 6590
+  height: 4360
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1697; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: mei-landscapes-in-various-styles-after-old-masters-1.jpg
+  crop:
+    x: 112
+    y: 128
+    width: 6359
+    height: 3577
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2870915
+  sha256: e267b6d3e54995905dca5f16dba3f8b78685c485b228ed16d8e015b531978c57
+image_full:
+  file: mei-landscapes-in-various-styles-after-old-masters-1.jpg
+  width: 6301
+  height: 4091
+  bytes: 9027115
+  sha256: edeabaa0a6f17934f13c00b6adac5dab1d348e7671fc3bed42784c388c112f67
+colors:
+  dominant:
+    - hex: '#e2cba7'
+      share: 0.504
+    - hex: '#d6bf9c'
+      share: 0.253
+    - hex: '#c1ad8e'
+      share: 0.134
+    - hex: '#a5947b'
+      share: 0.069
+    - hex: '#7e7361'
+      share: 0.026
+  brightness: 0.777
+  key: 0.906
+  shadows: 0.674
+  warmth: 0.662
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Bare trees and cliffs frame a valley with a small pavilion, in pale ink and colour. The
+    leaf is from Mei Qing's album of landscapes in the styles of old masters.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

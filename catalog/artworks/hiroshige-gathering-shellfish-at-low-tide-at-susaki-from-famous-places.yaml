@@ -1,0 +1,97 @@
+schema_version: 1
+id: hiroshige-gathering-shellfish-at-low-tide-at-susaki-from-famous-places
+title: Gathering Shellfish at Low Tide at Susaki, from Famous Places in Edo
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: mid-1830s
+  year: 1837
+medium: color woodblock print
+dimensions_cm:
+  height: 22.3
+  width: 34.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.315'
+  url: https://clevelandart.org/art/1985.315
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.315
+  file_url: https://openaccess-cdn.clevelandart.org/1985.315/1985.315_full.tif
+  width: 11616
+  height: 7635
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: hiroshige-gathering-shellfish-at-low-tide-at-susaki-from-famous-places.jpg
+  crop:
+    x: 256
+    y: 834
+    width: 10651
+    height: 5991
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3616305
+  sha256: 022972d8c83949cc949429c0bf7f70d151232124c72d40803472124aad32caf8
+image_full:
+  file: hiroshige-gathering-shellfish-at-low-tide-at-susaki-from-famous-places.jpg
+  width: 6027
+  height: 3849
+  bytes: 9596547
+  sha256: f73636dbbdc46a4883cd34d8b274d1a67470cbadb089f8d87c6b067a0ffa8111
+colors:
+  dominant:
+    - hex: '#888578'
+      share: 0.276
+    - hex: '#e5d2b6'
+      share: 0.249
+    - hex: '#525048'
+      share: 0.202
+    - hex: '#acb1a6'
+      share: 0.188
+    - hex: '#4e6479'
+      share: 0.068
+  brightness: 0.605
+  key: 0.787
+  shadows: 0.331
+  warmth: 0.288
+tier: c
+tags:
+  seasons:
+    - spring
+  weather:
+    - wind
+  occasions: []
+  subjects:
+    - people
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Crowds gather shellfish on the flats at Susaki at low tide in spring, seen as if from
+    a boat in the bay. The print is from Hiroshige's Famous Places in Edo.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

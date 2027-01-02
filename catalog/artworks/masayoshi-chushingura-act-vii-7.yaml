@@ -1,0 +1,95 @@
+schema_version: 1
+id: masayoshi-chushingura-act-vii-7
+title: >-
+  Chushingura: Act VII (from the series Perspective Pictures for The Treasure House of Loyalty)
+artist:
+  name: Kitao Masayoshi
+  born: 1761
+  died: 1824
+  nationality: Japanese
+date:
+  display: c. 1790s
+  year: 1799
+medium: color woodblock print
+dimensions_cm:
+  height: 30.2
+  width: 43.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1985.338.7
+  url: https://clevelandart.org/art/1985.338.7
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.338.7
+  file_url: https://openaccess-cdn.clevelandart.org/1985.338.7/1985.338.7_full.tif
+  width: 7309
+  height: 5377
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1824; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: masayoshi-chushingura-act-vii-7.jpg
+  crop:
+    x: 256
+    y: 1363
+    width: 6322
+    height: 3556
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3257379
+  sha256: 3de9be97a50fb0ef531bacdcd03c331d974c157bc4bf5932d701fc6892b1729b
+image_full:
+  file: masayoshi-chushingura-act-vii-7.jpg
+  width: 5079
+  height: 3275
+  bytes: 5961728
+  sha256: 2a9788a6722e3b7222f5ab6d70b8a111e84f7cd19783f626065c328e99a1aa0a
+colors:
+  dominant:
+    - hex: '#bdac94'
+      share: 0.283
+    - hex: '#a29481'
+      share: 0.209
+    - hex: '#67675b'
+      share: 0.18
+    - hex: '#877969'
+      share: 0.166
+    - hex: '#494940'
+      share: 0.088
+  brightness: 0.566
+  key: 0.714
+  shadows: 0.381
+  warmth: 0.422
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Act VII of the Chūshingura, at the Ichiriki teahouse in Kyoto, where Yuranosuke pretends
+    to lead a life of pleasure to hide his plans. The print is by Kitao Masayoshi.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

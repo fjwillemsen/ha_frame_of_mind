@@ -1,0 +1,95 @@
+schema_version: 1
+id: gong-summer-in-the-water-country
+title: Summer in the Water Country
+artist:
+  name: Gong Xian
+  born: 1599
+  died: 1689
+  nationality: Chinese
+date:
+  display: 1670s
+  year: 1679
+medium: Album leaf; ink on paper
+dimensions_cm:
+  height: 25.6
+  width: 32.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1970.19'
+  url: https://clevelandart.org/art/1970.19
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1970.19
+  file_url: https://openaccess-cdn.clevelandart.org/1970.19/1970.19_full.tif
+  width: 6606
+  height: 5121
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1689; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund
+image:
+  file: gong-summer-in-the-water-country.jpg
+  crop:
+    x: 146
+    y: 1386
+    width: 6314
+    height: 3551
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1961323
+  sha256: 99026a6991ac6bff54b14a0402c2e3e8ca33badd65a4062db5bc13c4dd39ad76
+image_full:
+  file: gong-summer-in-the-water-country.jpg
+  width: 5327
+  height: 4117
+  bytes: 4434178
+  sha256: de1198f328d79d67eb105ec10a5370bfdb793302a93149ede3a10c73fe6cbd68
+colors:
+  dominant:
+    - hex: '#dfccb6'
+      share: 0.376
+    - hex: '#a3917f'
+      share: 0.18
+    - hex: '#8a796c'
+      share: 0.162
+    - hex: '#bfac98'
+      share: 0.129
+    - hex: '#6d6058'
+      share: 0.099
+  brightness: 0.655
+  key: 0.809
+  shadows: 0.414
+  warmth: 0.416
+tier: c
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Islands of trees and reeds lie scattered over still water, with a boat and a bridge, on
+    a summer day in the south of China. Gong Xian, a painter of the early Qing, was known
+    for his rich, dark ink.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

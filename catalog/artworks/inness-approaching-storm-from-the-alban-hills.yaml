@@ -1,0 +1,94 @@
+schema_version: 1
+id: inness-approaching-storm-from-the-alban-hills
+title: Approaching Storm from the Alban Hills
+artist:
+  name: George Inness
+  born: 1825
+  died: 1894
+  nationality: American
+date:
+  display: '1871'
+  year: 1871
+medium: oil on canvas
+dimensions_cm:
+  height: 73.8
+  width: 113.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1927.396'
+  url: https://clevelandart.org/art/1927.396
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1927.396
+  file_url: https://openaccess-cdn.clevelandart.org/1927.396/1927.396_full.tif
+  width: 5000
+  height: 3304
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1894; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Ralph M. Coe
+image:
+  file: inness-approaching-storm-from-the-alban-hills.jpg
+  crop:
+    x: 0
+    y: 367
+    width: 5000
+    height: 2812
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1487669
+  sha256: b96132e57de0b9e8f5f6f9bff1be5a054a1de57a2f7aaea6b4dab573c4b37e18
+image_full:
+  file: inness-approaching-storm-from-the-alban-hills.jpg
+  width: 5000
+  height: 3304
+  bytes: 2772496
+  sha256: f394712c8b461f21588be450832d0533167ec8bb325edf88714f8878c1a0deea
+colors:
+  dominant:
+    - hex: '#6d7876'
+      share: 0.229
+    - hex: '#8b8880'
+      share: 0.218
+    - hex: '#2f271a'
+      share: 0.211
+    - hex: '#4a3b29'
+      share: 0.15
+    - hex: '#ababa1'
+      share: 0.121
+  brightness: 0.422
+  key: 0.593
+  shadows: 0.166
+  warmth: 0.279
+tier: a
+tags:
+  seasons: []
+  weather:
+    - storm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Storm clouds roll in over the wide, green Roman Campagna from the Alban Hills. Inness
+    lived in Italy from 1870 to 1874 and painted its countryside in rich colour.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

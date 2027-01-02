@@ -1,0 +1,95 @@
+schema_version: 1
+id: okyo-winter-day-2
+title: Winter Day
+artist:
+  name: Maruyama Ōkyo
+  born: 1733
+  died: 1795
+  nationality: Japanese
+date:
+  display: '1784'
+  year: 1784
+medium: Six-panel folding screen, ink, gold, and silver on paper
+dimensions_cm:
+  height: 154.0
+  width: 362.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1973.156.2
+  url: https://clevelandart.org/art/1973.156.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1973.156.2
+  file_url: https://openaccess-cdn.clevelandart.org/1973.156.2/1973.156.2_full.tif
+  width: 16752
+  height: 7652
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1795; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: okyo-winter-day-2.jpg
+  crop:
+    x: 3034
+    y: 506
+    width: 11766
+    height: 6618
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1110844
+  sha256: 6a6fb85685bcc82f1ea038cce811f673a50c7d9cc88243c3cc42f595f2e18d51
+image_full:
+  file: okyo-winter-day-2.jpg
+  width: 7220
+  height: 3034
+  bytes: 2662299
+  sha256: 82841ba9afb4d1380a421a1fccbff45f5146f6c83914bb960f6b1c17086939e5
+colors:
+  dominant:
+    - hex: '#d1b898'
+      share: 0.298
+    - hex: '#c5ab8b'
+      share: 0.296
+    - hex: '#b69d7c'
+      share: 0.223
+    - hex: '#ad8e65'
+      share: 0.121
+    - hex: '#97836a'
+      share: 0.044
+  brightness: 0.691
+  key: 0.818
+  shadows: 0.6
+  warmth: 0.675
+tier: a
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Snow covers the hills and rocks of a winter landscape, with a bridge over a stream. It
+    is the companion of Ōkyo's Summer Night, painted in the summer of 1784.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

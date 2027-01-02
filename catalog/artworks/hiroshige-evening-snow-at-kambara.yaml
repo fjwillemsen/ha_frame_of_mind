@@ -1,0 +1,98 @@
+schema_version: 1
+id: hiroshige-evening-snow-at-kambara
+title: >-
+  Evening Snow at Kambara (number sixteen of the series Fifty-three Stations of the Tokaido)
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: '1833'
+  year: 1833
+medium: color woodblock print
+dimensions_cm:
+  height: 22.6
+  width: 35.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.317'
+  url: https://clevelandart.org/art/1985.317
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.317
+  file_url: https://openaccess-cdn.clevelandart.org/1985.317/1985.317_full.tif
+  width: 7675
+  height: 5115
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: hiroshige-evening-snow-at-kambara.jpg
+  crop:
+    x: 307
+    y: 476
+    width: 7115
+    height: 4002
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3244258
+  sha256: 0bdaa513a9954787ef9afd82dbc1b70efb53d7d6ad29919a652623060af879ca
+image_full:
+  file: hiroshige-evening-snow-at-kambara.jpg
+  width: 6009
+  height: 3836
+  bytes: 8899490
+  sha256: e657b6697877827746ba92bdc46edfac17078000d3cceaa5bac448907f99f1f2
+colors:
+  dominant:
+    - hex: '#c2b7a7'
+      share: 0.308
+    - hex: '#7f776e'
+      share: 0.212
+    - hex: '#9e9388'
+      share: 0.193
+    - hex: '#5a5650'
+      share: 0.148
+    - hex: '#353531'
+      share: 0.135
+  brightness: 0.542
+  key: 0.696
+  shadows: 0.253
+  warmth: 0.252
+tier: a
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Villagers trudge through deep snow at night in Kambara, a coastal town where snow rarely
+    falls. It is one of the most famous prints of Hiroshige's Fifty-three Stations of the
+    Tōkaidō.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

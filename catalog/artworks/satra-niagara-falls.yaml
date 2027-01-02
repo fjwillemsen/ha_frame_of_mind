@@ -1,0 +1,93 @@
+schema_version: 1
+id: satra-niagara-falls
+title: Niagara Falls
+artist:
+  name: Augustin Satra
+  born: 1877
+  died: 1909
+  nationality: American
+date:
+  display: c. 1906–9
+  year: 1909
+medium: oil on canvas
+dimensions_cm:
+  height: 105.5
+  width: 154.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1919.32'
+  url: https://clevelandart.org/art/1919.32
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1919.32
+  file_url: https://openaccess-cdn.clevelandart.org/1919.32/1919.32_full.tif
+  width: 6184
+  height: 4260
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1909; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. M. Satra, in memory of her husband
+image:
+  file: satra-niagara-falls.jpg
+  crop:
+    x: 0
+    y: 391
+    width: 6184
+    height: 3478
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2433351
+  sha256: f530c1a49dc1976d6a686dba57bc3d52688e4f3d01a354acfc302db5f3fa10bb
+image_full:
+  file: satra-niagara-falls.jpg
+  width: 6184
+  height: 4260
+  bytes: 8278899
+  sha256: 4dfba055ba912d164762493f6bf24032f50ac46b245930b14a886fb990d98ff6
+colors:
+  dominant:
+    - hex: '#a79c7f'
+      share: 0.311
+    - hex: '#828975'
+      share: 0.257
+    - hex: '#546f68'
+      share: 0.143
+    - hex: '#886e54'
+      share: 0.109
+    - hex: '#404d44'
+      share: 0.098
+  brightness: 0.528
+  key: 0.664
+  shadows: 0.362
+  warmth: 0.413
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The spray of Niagara Falls rises in a great cloud over the rushing green water. Satra
+    was a painter of the early 1900s.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

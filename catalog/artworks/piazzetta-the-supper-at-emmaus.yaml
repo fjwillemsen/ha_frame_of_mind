@@ -1,0 +1,93 @@
+schema_version: 1
+id: piazzetta-the-supper-at-emmaus
+title: The Supper at Emmaus
+artist:
+  name: Giovanni Battista Piazzetta
+  born: 1682
+  died: 1754
+  nationality: Italian
+date:
+  display: c. 1720
+  year: 1725
+medium: oil on canvas
+dimensions_cm:
+  height: 133.4
+  width: 167.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1931.245'
+  url: https://clevelandart.org/art/1931.245
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1931.245
+  file_url: https://openaccess-cdn.clevelandart.org/1931.245/1931.245_full.tif
+  width: 5500
+  height: 4199
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1754; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Purchase from the J. H. Wade Fund
+image:
+  file: piazzetta-the-supper-at-emmaus.jpg
+  crop:
+    x: 0
+    y: 211
+    width: 5500
+    height: 3094
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1973477
+  sha256: cb53b45f895dbf64ce0acb7fb2ce765aacaa97f5128a048a9f840eac8c12a967
+image_full:
+  file: piazzetta-the-supper-at-emmaus.jpg
+  width: 5500
+  height: 4199
+  bytes: 4861041
+  sha256: b5f78bdf8e3d552cbd515999b99d133b197892c0c26c17b3281c80596d2b23b1
+colors:
+  dominant:
+    - hex: '#271f1a'
+      share: 0.641
+    - hex: '#412b22'
+      share: 0.179
+    - hex: '#6d4334'
+      share: 0.088
+    - hex: '#b59478'
+      share: 0.048
+    - hex: '#667371'
+      share: 0.026
+  brightness: 0.194
+  key: 0.312
+  shadows: 0.097
+  warmth: 0.291
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Christ breaks bread at the supper at Emmaus, as his two astonished disciples recognise
+    him. Piazzetta, a Venetian painter, used strong contrasts of light and shadow.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: france-greek-pirates-attacking-a-turkish-vessel
+title: Greek Pirates Attacking a Turkish Vessel
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: France
+date:
+  display: not dated
+  year: 1850
+medium: oil on fabric
+dimensions_cm:
+  height: 55.3
+  width: 74.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1034'
+  url: https://clevelandart.org/art/1916.1034
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1034
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1034/1916.1034_full.tif
+  width: 7473
+  height: 5522
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1850; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: france-greek-pirates-attacking-a-turkish-vessel.jpg
+  crop:
+    x: 0
+    y: 660
+    width: 7473
+    height: 4203
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2288469
+  sha256: f57c476b82215fa6b76a3dcd9f79741f90e24360cf4511ed5b2ef333c836b45d
+image_full:
+  file: france-greek-pirates-attacking-a-turkish-vessel.jpg
+  width: 5846
+  height: 4320
+  bytes: 6672000
+  sha256: 2bcdbef2f6dcbb1feff72a53e13f2ec2740843cec59cea0d80765b96d876b1f7
+colors:
+  dominant:
+    - hex: '#393e46'
+      share: 0.394
+    - hex: '#232528'
+      share: 0.335
+    - hex: '#424742'
+      share: 0.096
+    - hex: '#aca68a'
+      share: 0.081
+    - hex: '#6e7269'
+      share: 0.08
+  brightness: 0.277
+  key: 0.413
+  shadows: 0.128
+  warmth: -0.038
+tier: c
+tags:
+  seasons: []
+  weather:
+    - storm
+    - wind
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: true
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A Greek ship with great white sails fires on a Turkish vessel in a stormy sea. The subject,
+    from the Greek War of Independence of the 1820s, was popular with French Romantic painters.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

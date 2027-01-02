@@ -1,0 +1,94 @@
+schema_version: 1
+id: lorrain-italian-landscape
+title: Italian Landscape
+artist:
+  name: Claude Lorrain
+  born: 1604
+  died: 1682
+  nationality: French
+date:
+  display: c. 1630
+  year: 1635
+medium: oil on canvas
+dimensions_cm:
+  height: 126.5
+  width: 162.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1946.73'
+  url: https://clevelandart.org/art/1946.73
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1946.73
+  file_url: https://openaccess-cdn.clevelandart.org/1946.73/1946.73_full.tif
+  width: 5500
+  height: 3983
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1682; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: lorrain-italian-landscape.jpg
+  crop:
+    x: 0
+    y: 716
+    width: 5500
+    height: 3094
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1711610
+  sha256: 552bce06b2de101d36051353ecb38fe9b6f9f2f410093f51ef8d755b998c22b2
+image_full:
+  file: lorrain-italian-landscape.jpg
+  width: 5500
+  height: 3983
+  bytes: 4305773
+  sha256: 490ecef576107f96fbb493780e30942309704545dd68f8249b3a67a35226537d
+colors:
+  dominant:
+    - hex: '#25211a'
+      share: 0.429
+    - hex: '#332e24'
+      share: 0.191
+    - hex: '#6d7776'
+      share: 0.112
+    - hex: '#889596'
+      share: 0.105
+    - hex: '#9da59f'
+      share: 0.1
+  brightness: 0.299
+  key: 0.437
+  shadows: 0.116
+  warmth: 0.175
+tier: a
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Figures rest by a river in the shade of great trees, with a wide, hazy plain stretching
+    to distant hills. Claude, French by birth, spent his whole career in Rome and changed
+    landscape painting for good.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

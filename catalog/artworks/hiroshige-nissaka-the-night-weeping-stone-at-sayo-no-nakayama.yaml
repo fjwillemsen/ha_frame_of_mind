@@ -1,0 +1,98 @@
+schema_version: 1
+id: hiroshige-nissaka-the-night-weeping-stone-at-sayo-no-nakayama
+title: >-
+  Nissaka: The Night-Weeping Stone at Sayo no Nakayama, from the series The Fifty-Three Stations
+  of the Tōkaidō
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: c. 1848–50
+  year: 1855
+medium: Color woodblock print
+dimensions_cm:
+  height: 22.0
+  width: 34.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.323'
+  url: https://clevelandart.org/art/1985.323
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.323
+  file_url: https://openaccess-cdn.clevelandart.org/1985.323/1985.323_full.tif
+  width: 7337
+  height: 4752
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: hiroshige-nissaka-the-night-weeping-stone-at-sayo-no-nakayama.jpg
+  crop:
+    x: 176
+    y: 293
+    width: 6955
+    height: 3913
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2925152
+  sha256: 5924104a37397cfbb45a47e613d80ca434f3cb56477e13cc2a2107dd1751294c
+image_full:
+  file: hiroshige-nissaka-the-night-weeping-stone-at-sayo-no-nakayama.jpg
+  width: 6323
+  height: 3952
+  bytes: 8534987
+  sha256: c0bfbdb1ae2899a9ff4e64e981bb5019cab18520bc9f27defba4bfacf80f8619
+colors:
+  dominant:
+    - hex: '#8d9281'
+      share: 0.255
+    - hex: '#6d6859'
+      share: 0.209
+    - hex: '#b59d75'
+      share: 0.203
+    - hex: '#724e3c'
+      share: 0.119
+    - hex: '#212729'
+      share: 0.115
+  brightness: 0.479
+  key: 0.653
+  shadows: 0.231
+  warmth: 0.376
+tier: a
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Travellers stop at the 'night-weeping stone' on a mountain pass at Nissaka, linked to
+    a legend of a murdered woman whose spirit cried in the rock. The print is from a late
+    Tōkaidō series by Hiroshige.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

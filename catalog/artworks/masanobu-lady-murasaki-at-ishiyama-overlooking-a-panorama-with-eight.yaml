@@ -1,0 +1,94 @@
+schema_version: 1
+id: masanobu-lady-murasaki-at-ishiyama-overlooking-a-panorama-with-eight
+title: Lady Murasaki at Ishiyama Overlooking a Panorama with Eight Views of Lake Biwa
+artist:
+  name: Okumura Masanobu
+  born: 1686
+  died: 1764
+  nationality: Japanese
+date:
+  display: 1740s
+  year: 1749
+medium: color woodblock print
+dimensions_cm:
+  height: 30.4
+  width: 43.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1147'
+  url: https://clevelandart.org/art/1916.1147
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1147
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1147/1916.1147_full.tif
+  width: 7561
+  height: 5448
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1764; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: masanobu-lady-murasaki-at-ishiyama-overlooking-a-panorama-with-eight.jpg
+  crop:
+    x: 113
+    y: 1009
+    width: 7448
+    height: 4189
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3625439
+  sha256: 8d0b2f70d834adfcf98253c8aa2dc4172c0249a7065750a664efc0f4a952e20c
+image_full:
+  file: masanobu-lady-murasaki-at-ishiyama-overlooking-a-panorama-with-eight.jpg
+  width: 5906
+  height: 4147
+  bytes: 10415834
+  sha256: c7d6c008e508ad31f2b616f34523928dc3b9f3d08317a2dcf82da6211bf78d0c
+colors:
+  dominant:
+    - hex: '#a18362'
+      share: 0.277
+    - hex: '#8f6d47'
+      share: 0.249
+    - hex: '#6e563b'
+      share: 0.248
+    - hex: '#8e5f40'
+      share: 0.087
+    - hex: '#3f3425'
+      share: 0.084
+  brightness: 0.447
+  key: 0.619
+  shadows: 0.29
+  warmth: 0.706
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Lady Murasaki, author of the Tale of Genji, sits at her desk at Ishiyama temple, with
+    the Eight Views of Lake Biwa on the walls. Masanobu was an early master of Edo prints
+    and an inventor of the perspective picture.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

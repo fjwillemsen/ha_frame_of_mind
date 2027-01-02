@@ -1,0 +1,96 @@
+schema_version: 1
+id: china-painting-eight-from-illustrated-book-of-flowers-and-butterflies-h
+title: Painting Eight from Illustrated Book of Flowers and Butterflies
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: China
+date:
+  display: 1800s
+  year: 1899
+medium: painting on pith paper
+dimensions_cm:
+  height: 25.2
+  width: 36.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1921.915.h
+  url: https://clevelandart.org/art/1921.915.h
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1921.915.h
+  file_url: https://openaccess-cdn.clevelandart.org/1921.915.h/1921.915.h_full.tif
+  width: 6810
+  height: 4483
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1899; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Henry F. Lyman
+image:
+  file: china-painting-eight-from-illustrated-book-of-flowers-and-butterflies-h.jpg
+  crop:
+    x: 334
+    y: 603
+    width: 6204
+    height: 3490
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2621831
+  sha256: 3221b48ac4f2ea7df7cb07dfc05a29372d81639164d0b3c0ce6e4229ea62ce6c
+image_full:
+  file: china-painting-eight-from-illustrated-book-of-flowers-and-butterflies-h.jpg
+  width: 5978
+  height: 4056
+  bytes: 7343431
+  sha256: 5e40ff7297b097f51453aa9804651a8964690d9e1a9bc625871c7c15dc740159
+colors:
+  dominant:
+    - hex: '#eee1c8'
+      share: 0.492
+    - hex: '#294132'
+      share: 0.24
+    - hex: '#537143'
+      share: 0.095
+    - hex: '#a74446'
+      share: 0.071
+    - hex: '#9b9f82'
+      share: 0.056
+  brightness: 0.642
+  key: 0.917
+  shadows: 0.239
+  warmth: 0.508
+tier: c
+tags:
+  seasons:
+    - spring
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Camellias, lilies and other flowers fill the page, with a butterfly hovering above, in
+    bright colours on paper. It comes from an album of flowers and butterflies painted in
+    China, probably for sale to Western visitors.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

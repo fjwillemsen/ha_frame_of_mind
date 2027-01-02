@@ -1,0 +1,94 @@
+schema_version: 1
+id: gentileschi-danae
+title: Danaë
+artist:
+  name: Orazio Gentileschi
+  born: 1563
+  died: 1639
+  nationality: Italian
+date:
+  display: c. 1623
+  year: 1628
+medium: oil on canvas
+dimensions_cm:
+  height: 202.5
+  width: 270.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1971.101'
+  url: https://clevelandart.org/art/1971.101
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1971.101
+  file_url: https://openaccess-cdn.clevelandart.org/1971.101/1971.101_full.tif
+  width: 13739
+  height: 9843
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1639; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: gentileschi-danae.jpg
+  crop:
+    x: 0
+    y: 64
+    width: 13739
+    height: 7728
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2079533
+  sha256: 864cc996dfb20f060a910b64b634170e74a2621c7bd7b5eb95642b7e17b816bf
+image_full:
+  file: gentileschi-danae.jpg
+  width: 6030
+  height: 4320
+  bytes: 6523119
+  sha256: 90a5a99f57055f1552b999e46127334558cc15fcfde306ea817947aeb67706dc
+colors:
+  dominant:
+    - hex: '#18130e'
+      share: 0.525
+    - hex: '#5c4022'
+      share: 0.105
+    - hex: '#b99578'
+      share: 0.103
+    - hex: '#aca59c'
+      share: 0.097
+    - hex: '#382716'
+      share: 0.091
+  brightness: 0.248
+  key: 0.433
+  shadows: 0.043
+  warmth: 0.367
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: true
+  violence: false
+  religious: false
+  mythology: true
+  notes: null
+description:
+  en: >-
+    Danaë reclines on a golden bed as Jupiter comes to her as a shower of gold coins, which
+    Cupid tries to catch. Orazio Gentileschi painted the subject several times for wealthy
+    collectors.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

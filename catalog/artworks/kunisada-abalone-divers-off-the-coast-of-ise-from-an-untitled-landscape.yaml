@@ -1,0 +1,94 @@
+schema_version: 1
+id: kunisada-abalone-divers-off-the-coast-of-ise-from-an-untitled-landscape
+title: Abalone Divers off the Coast of Ise, from an Untitled Landscape Series
+artist:
+  name: Utagawa Kunisada
+  born: 1786
+  died: 1865
+  nationality: Japanese
+date:
+  display: early 1830s
+  year: 1835
+medium: color woodblock print
+dimensions_cm:
+  height: 27.4
+  width: 40.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.944'
+  url: https://clevelandart.org/art/1916.944
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.944
+  file_url: https://openaccess-cdn.clevelandart.org/1916.944/1916.944_full.tif
+  width: 7667
+  height: 5193
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1865; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Anonymous Gift
+image:
+  file: kunisada-abalone-divers-off-the-coast-of-ise-from-an-untitled-landscape.jpg
+  crop:
+    x: 115
+    y: 262
+    width: 7452
+    height: 4192
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3117406
+  sha256: 4ae0e56fbb9db30ebe14b1d2605ea540c532772344c1067b04390e604c725440
+image_full:
+  file: kunisada-abalone-divers-off-the-coast-of-ise-from-an-untitled-landscape.jpg
+  width: 6199
+  height: 4126
+  bytes: 9240250
+  sha256: 27ba9411e6767140ded0e433f6c7d2a491d3320f95c9dba7e7eaf61561f690ce
+colors:
+  dominant:
+    - hex: '#929386'
+      share: 0.325
+    - hex: '#baa78d'
+      share: 0.289
+    - hex: '#797f75'
+      share: 0.14
+    - hex: '#4e5d58'
+      share: 0.092
+    - hex: '#855d47'
+      share: 0.089
+  brightness: 0.56
+  key: 0.699
+  shadows: 0.35
+  warmth: 0.358
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: true
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Women dive for abalone from red boats off the coast of Ise, while others rest in the water.
+    Kunisada was the most prolific printmaker of his time.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

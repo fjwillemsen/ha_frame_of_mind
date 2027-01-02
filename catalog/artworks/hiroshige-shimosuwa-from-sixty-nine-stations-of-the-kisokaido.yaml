@@ -1,0 +1,94 @@
+schema_version: 1
+id: hiroshige-shimosuwa-from-sixty-nine-stations-of-the-kisokaido
+title: Shimosuwa, from Sixty-Nine Stations of the Kisokaidō
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: 1835–38
+  year: 1838
+medium: Color woodblock print
+dimensions_cm:
+  height: 25.3
+  width: 37.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.322'
+  url: https://clevelandart.org/art/1985.322
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.322
+  file_url: https://openaccess-cdn.clevelandart.org/1985.322/1985.322_full.tif
+  width: 12302
+  height: 8444
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: hiroshige-shimosuwa-from-sixty-nine-stations-of-the-kisokaido.jpg
+  crop:
+    x: 579
+    y: 792
+    width: 11059
+    height: 6221
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3460812
+  sha256: 549ddec616d3d497daac6e453bb5b64e7671f1ef496077888c9548b74327e062
+image_full:
+  file: hiroshige-shimosuwa-from-sixty-nine-stations-of-the-kisokaido.jpg
+  width: 5658
+  height: 3667
+  bytes: 8380207
+  sha256: c26d0175a37a434edc5cc2c6d6fb02b1fbe48041b5f18a6f4fc452f0167ceb35
+colors:
+  dominant:
+    - hex: '#ac8b75'
+      share: 0.203
+    - hex: '#7e7163'
+      share: 0.201
+    - hex: '#565554'
+      share: 0.2
+    - hex: '#dccbb2'
+      share: 0.138
+    - hex: '#d0ae7d'
+      share: 0.138
+  brightness: 0.585
+  key: 0.775
+  shadows: 0.357
+  warmth: 0.467
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Travellers enjoy a meal at an inn at Shimosuwa, while another relaxes in a hot spring
+    bath in the back. The print is from Hiroshige's Sixty-nine Stations of the Kisokaidō.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

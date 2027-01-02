@@ -1,0 +1,96 @@
+schema_version: 1
+id: jongkind-the-seine-at-bas-meudon
+title: The Seine at Bas-Meudon
+artist:
+  name: Johan Barthold Jongkind
+  born: 1819
+  died: 1891
+  nationality: Dutch
+date:
+  display: '1865'
+  year: 1865
+medium: oil on fabric
+dimensions_cm:
+  height: 55.6
+  width: 69.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1993.236'
+  url: https://clevelandart.org/art/1993.236
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1993.236
+  file_url: https://openaccess-cdn.clevelandart.org/1993.236/1993.236_full.tif
+  width: 5000
+  height: 3531
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1891; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of the family of Constance Mather Bishop
+image:
+  file: jongkind-the-seine-at-bas-meudon.jpg
+  crop:
+    x: 0
+    y: 335
+    width: 5000
+    height: 2812
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2719441
+  sha256: 23350817dbd78389ed792044d13b22f05f16580900b48c5052c71e422566c16b
+image_full:
+  file: jongkind-the-seine-at-bas-meudon.jpg
+  width: 5000
+  height: 3482
+  bytes: 5082449
+  sha256: 0da2c0da1c2b3ced9111f521b3fb79f1c35bcce52ca5f0a80ec0cefd0a1c3cf6
+colors:
+  dominant:
+    - hex: '#a7a9a4'
+      share: 0.324
+    - hex: '#929ca4'
+      share: 0.214
+    - hex: '#c0b8aa'
+      share: 0.152
+    - hex: '#3c3c2f'
+      share: 0.122
+    - hex: '#615947'
+      share: 0.109
+  brightness: 0.591
+  key: 0.722
+  shadows: 0.294
+  warmth: 0.164
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The Seine flows past Bas-Meudon near Paris under a bright sky of scudding clouds, with
+    a cart on the road. Jongkind, born in the Netherlands, was an important forerunner of
+    Impressionism.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

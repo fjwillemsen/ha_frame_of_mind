@@ -1,0 +1,95 @@
+schema_version: 1
+id: bassano-lazarus-and-the-rich-man
+title: Lazarus and the Rich Man
+artist:
+  name: Jacopo Bassano
+  born: 1510
+  died: 1592
+  nationality: Italian
+date:
+  display: c. 1550
+  year: 1555
+medium: oil on canvas
+dimensions_cm:
+  height: 176.0
+  width: 251.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1939.68'
+  url: https://clevelandart.org/art/1939.68
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1939.68
+  file_url: https://openaccess-cdn.clevelandart.org/1939.68/1939.68_full.tif
+  width: 7494
+  height: 4924
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1592; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Delia E. Holden and L. E. Holden Funds
+image:
+  file: bassano-lazarus-and-the-rich-man.jpg
+  crop:
+    x: 0
+    y: 354
+    width: 7494
+    height: 4215
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1940028
+  sha256: 2389473672cf8826387176777dc96c91770049ce3bba9a7476988f4b9df599ad
+image_full:
+  file: bassano-lazarus-and-the-rich-man.jpg
+  width: 6575
+  height: 4320
+  bytes: 5537142
+  sha256: 6768840ad434beae6dc010b6ecd301f7c5428e395bf79e65d6757b39ff2da9c3
+colors:
+  dominant:
+    - hex: '#292320'
+      share: 0.402
+    - hex: '#43342b'
+      share: 0.25
+    - hex: '#635343'
+      share: 0.16
+    - hex: '#92816e'
+      share: 0.097
+    - hex: '#c7b7a0'
+      share: 0.064
+  brightness: 0.294
+  key: 0.465
+  shadows: 0.121
+  warmth: 0.292
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - animals
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A rich man feasts in a grand loggia, while the beggar Lazarus lies at his door and the
+    dogs lick his sores, as told in the Gospel of Luke. Bassano worked in the small town of
+    Bassano del Grappa, near Venice.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

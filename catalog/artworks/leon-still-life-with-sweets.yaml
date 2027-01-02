@@ -1,0 +1,93 @@
+schema_version: 1
+id: leon-still-life-with-sweets
+title: Still Life with Sweets
+artist:
+  name: Juan van der Hamen y Léon
+  born: 1596
+  died: 1631
+  nationality: Spanish
+date:
+  display: '1622'
+  year: 1622
+medium: oil on canvas
+dimensions_cm:
+  height: 83.0
+  width: 122.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1980.6'
+  url: https://clevelandart.org/art/1980.6
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.6
+  file_url: https://openaccess-cdn.clevelandart.org/1980.6/1980.6_full.tif
+  width: 6000
+  height: 3563
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1631; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: leon-still-life-with-sweets.jpg
+  crop:
+    x: 0
+    y: 94
+    width: 6000
+    height: 3375
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1813555
+  sha256: a444599739af25ab4992e0b59168ce7e67eb3044915698e6d9c1dcee62cbbb7f
+image_full:
+  file: leon-still-life-with-sweets.jpg
+  width: 6000
+  height: 3563
+  bytes: 4354304
+  sha256: 2fe2273cfec0e726313c73a036054fa63ece9804f1953268d8ac4353721d152c
+colors:
+  dominant:
+    - hex: '#181816'
+      share: 0.552
+    - hex: '#55514a'
+      share: 0.164
+    - hex: '#90775a'
+      share: 0.127
+    - hex: '#3f2e25'
+      share: 0.087
+    - hex: '#664f3a'
+      share: 0.059
+  brightness: 0.209
+  key: 0.346
+  shadows: 0.063
+  warmth: 0.229
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A wooden box, glasses and trays of nut sweets called turrones are set out on a plain stone
+    ledge. Van der Hamen was a leading still-life painter at the court of Madrid.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

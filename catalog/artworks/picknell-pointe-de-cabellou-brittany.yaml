@@ -1,0 +1,95 @@
+schema_version: 1
+id: picknell-pointe-de-cabellou-brittany
+title: Pointe de Cabellou, Brittany
+artist:
+  name: William L. Picknell
+  born: 1854
+  died: 1897
+  nationality: American
+date:
+  display: '1881'
+  year: 1881
+medium: oil on canvas
+dimensions_cm:
+  height: 60.3
+  width: 92.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1984.13'
+  url: https://clevelandart.org/art/1984.13
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1984.13
+  file_url: https://openaccess-cdn.clevelandart.org/1984.13/1984.13_full.tif
+  width: 5000
+  height: 3238
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1897; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Purchase from the J. H. Wade Fund
+image:
+  file: picknell-pointe-de-cabellou-brittany.jpg
+  crop:
+    x: 0
+    y: 213
+    width: 5000
+    height: 2812
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2375581
+  sha256: 80918ab761b5a8f8c1f4477e5c9148aaf78ffcb28e5bfa4df9d67cc5d60faad6
+image_full:
+  file: picknell-pointe-de-cabellou-brittany.jpg
+  width: 5000
+  height: 3238
+  bytes: 4184150
+  sha256: 94243588a3095391656a66e4ea3e00e920c3d585f2d37748ad58ff2de4e62eed
+colors:
+  dominant:
+    - hex: '#799eb7'
+      share: 0.312
+    - hex: '#9bb1bd'
+      share: 0.215
+    - hex: '#cbc3b7'
+      share: 0.166
+    - hex: '#ab9680'
+      share: 0.134
+    - hex: '#302927'
+      share: 0.113
+  brightness: 0.61
+  key: 0.765
+  shadows: 0.253
+  warmth: -0.129
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A sunlit beach stretches towards a dark line of pines at the Pointe de Cabellou in Brittany,
+    under a blue sky. Picknell, an American, painted in Brittany in the 1870s and 80s.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

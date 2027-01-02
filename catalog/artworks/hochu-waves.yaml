@@ -1,0 +1,93 @@
+schema_version: 1
+id: hochu-waves
+title: Waves
+artist:
+  name: Nakamura Hōchū
+  born: null
+  died: 1819
+  nationality: Japanese
+date:
+  display: late 1700s-early 1800s
+  year: 1825
+medium: fan painting mounted as a hanging scroll; ink and color with gold on paper
+dimensions_cm:
+  height: 39.8
+  width: 53.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1999.90'
+  url: https://clevelandart.org/art/1999.90
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1999.90
+  file_url: https://openaccess-cdn.clevelandart.org/1999.90/1999.90_full.tif
+  width: 7440
+  height: 5550
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1819; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: hochu-waves.jpg
+  crop:
+    x: 75
+    y: 687
+    width: 7313
+    height: 4114
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1967251
+  sha256: d28c0a7a04826ad0b63e07267bb2193a11c7a9dce300795b795377d6e7088727
+image_full:
+  file: hochu-waves.jpg
+  width: 5692
+  height: 4272
+  bytes: 5261299
+  sha256: 85b35316554ae6326a07b23109d033f610302e33adf395590523e58f4930c40b
+colors:
+  dominant:
+    - hex: '#e7d7c5'
+      share: 0.511
+    - hex: '#d3b89b'
+      share: 0.356
+    - hex: '#eac895'
+      share: 0.055
+    - hex: '#a49076'
+      share: 0.036
+    - hex: '#6b6d63'
+      share: 0.027
+  brightness: 0.799
+  key: 0.912
+  shadows: 0.716
+  warmth: 0.515
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Swirling waves are painted in blue ink and flecks of gold on a folding fan, to bring coolness
+    to whoever held it. Nakamura Hōchū was a follower of the Rinpa style of Kōrin.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

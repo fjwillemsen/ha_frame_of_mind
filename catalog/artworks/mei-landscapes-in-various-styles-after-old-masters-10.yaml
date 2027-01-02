@@ -1,0 +1,93 @@
+schema_version: 1
+id: mei-landscapes-in-various-styles-after-old-masters-10
+title: Landscapes in Various Styles after Old Masters
+artist:
+  name: Mei Qing
+  born: 1623
+  died: 1697
+  nationality: Chinese
+date:
+  display: '1690'
+  year: 1690
+medium: 'album leaf: ink and color on paper'
+dimensions_cm:
+  height: 28.6
+  width: 44.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1962.157.10
+  url: https://clevelandart.org/art/1962.157.10
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1962.157.10
+  file_url: https://openaccess-cdn.clevelandart.org/1962.157.10/1962.157.10_full.tif
+  width: 6668
+  height: 4384
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1697; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: mei-landscapes-in-various-styles-after-old-masters-10.jpg
+  crop:
+    x: 120
+    y: 280
+    width: 6401
+    height: 3600
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2865325
+  sha256: 2553a72e821a9d0944977c7091b6a5180a7a26ea8cef8181f181fac1e525f385
+image_full:
+  file: mei-landscapes-in-various-styles-after-old-masters-10.jpg
+  width: 6308
+  height: 4078
+  bytes: 8805112
+  sha256: 32e901dc463428eb582b5247e724b489011a4f97b5466940aa3c4328c05e1b51
+colors:
+  dominant:
+    - hex: '#ead3af'
+      share: 0.376
+    - hex: '#d9c3a0'
+      share: 0.244
+    - hex: '#c6b293'
+      share: 0.222
+    - hex: '#ad9b80'
+      share: 0.091
+    - hex: '#847966'
+      share: 0.043
+  brightness: 0.77
+  key: 0.916
+  shadows: 0.638
+  warmth: 0.646
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Rows of trees and pines climb a steep hillside towards a pale sky, beside a long inscription.
+    Mei Qing painted the album in 1690.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,93 @@
+schema_version: 1
+id: boucher-music-and-dance-1
+title: Music and Dance
+artist:
+  name: François Boucher
+  born: 1703
+  died: 1770
+  nationality: French
+date:
+  display: 1740s
+  year: 1749
+medium: oil on canvas
+dimensions_cm:
+  height: 77.5
+  width: 131.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1948.181.1
+  url: https://clevelandart.org/art/1948.181.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1948.181.1
+  file_url: https://openaccess-cdn.clevelandart.org/1948.181.1/1948.181.1_full.tif
+  width: 6600
+  height: 3680
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1770; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of the Louis Dudley Beaumont Foundation
+image:
+  file: boucher-music-and-dance-1.jpg
+  crop:
+    x: 29
+    y: 0
+    width: 6542
+    height: 3680
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2053655
+  sha256: b1f6c61e8a582ea548354def30b9bdeb22e4303a292bd1cee7fb8ce940a1245b
+image_full:
+  file: boucher-music-and-dance-1.jpg
+  width: 6600
+  height: 3680
+  bytes: 5417068
+  sha256: 3c454f87b91dc404606c96cb0f8cbeba33c326ab1d21da68a9a40502a0f1ffeb
+colors:
+  dominant:
+    - hex: '#a5b0a8'
+      share: 0.235
+    - hex: '#af9b83'
+      share: 0.192
+    - hex: '#5b5c4d'
+      share: 0.161
+    - hex: '#906f58'
+      share: 0.152
+    - hex: '#7d8170'
+      share: 0.138
+  brightness: 0.532
+  key: 0.693
+  shadows: 0.287
+  warmth: 0.377
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: true
+  violence: false
+  religious: false
+  mythology: true
+  notes: null
+description:
+  en: >-
+    Cupids play the flute and tambourine and dance by a splashing fountain. Boucher painted
+    it as a companion to Cupids in Conspiracy, probably for the same room.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

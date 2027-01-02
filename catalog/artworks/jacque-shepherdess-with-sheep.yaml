@@ -1,0 +1,94 @@
+schema_version: 1
+id: jacque-shepherdess-with-sheep
+title: Shepherdess with Sheep
+artist:
+  name: Charles-Émile Jacque
+  born: 1813
+  died: 1894
+  nationality: French
+date:
+  display: c. 1876
+  year: 1881
+medium: oil on wood panel
+dimensions_cm:
+  height: 31.5
+  width: 46.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1996.273'
+  url: https://clevelandart.org/art/1996.273
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1996.273
+  file_url: https://openaccess-cdn.clevelandart.org/1996.273/1996.273_full.tif
+  width: 7641
+  height: 5224
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1894; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of the Frances W. Ingalls Trust
+image:
+  file: jacque-shepherdess-with-sheep.jpg
+  crop:
+    x: 0
+    y: 463
+    width: 7641
+    height: 4298
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2728380
+  sha256: fae23d3a7ce0b38284dc3e0026e6990fb0d11c149ca4bb6d6226f8c538053285
+image_full:
+  file: jacque-shepherdess-with-sheep.jpg
+  width: 6319
+  height: 4320
+  bytes: 8250029
+  sha256: fddf7ca96f5b4656897b9c19ce838e7885960cdbfe2dc11bfdc27cd6059e91ee
+colors:
+  dominant:
+    - hex: '#1f2319'
+      share: 0.27
+    - hex: '#2e3020'
+      share: 0.227
+    - hex: '#323e24'
+      share: 0.194
+    - hex: '#46512b'
+      share: 0.117
+    - hex: '#58482f'
+      share: 0.111
+  brightness: 0.241
+  key: 0.379
+  shadows: 0.122
+  warmth: 0.463
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A shepherdess knits beside her flock in the shade of a wood, as two sheep nuzzle each
+    other. Jacque, one of the Barbizon painters, was famous for his sheep.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: zhang-desk-album-flower-and-bird-paintings-i
+title: 'Desk Album: Flower and Bird Paintings (Gossiping Sparrows)'
+artist:
+  name: Zhang Ruoai
+  born: 1713
+  died: 1746
+  nationality: Chinese
+date:
+  display: 1700s
+  year: 1799
+medium: album leaf, ink and color on paper
+dimensions_cm:
+  height: 14.4
+  width: 20.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1967.193.i
+  url: https://clevelandart.org/art/1967.193.i
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1967.193.i
+  file_url: https://openaccess-cdn.clevelandart.org/1967.193.i/1967.193.i_full.tif
+  width: 6709
+  height: 4810
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1746; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Anonymous Gift
+image:
+  file: zhang-desk-album-flower-and-bird-paintings-i.jpg
+  crop:
+    x: 148
+    y: 581
+    width: 6441
+    height: 3623
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2299527
+  sha256: 855ba20b5c9a093ffa29828d961951cdf7734328749095571fca32bcb4a778b2
+image_full:
+  file: zhang-desk-album-flower-and-bird-paintings-i.jpg
+  width: 5785
+  height: 4056
+  bytes: 6069589
+  sha256: 7fce5963b021c40ac0b15ddcee5199a980c597da6eeb51ccea1a1f9ef2194392
+colors:
+  dominant:
+    - hex: '#d3bc98'
+      share: 0.617
+    - hex: '#b2a685'
+      share: 0.205
+    - hex: '#877762'
+      share: 0.069
+    - hex: '#6d7e3c'
+      share: 0.056
+    - hex: '#49543d'
+      share: 0.049
+  brightness: 0.699
+  key: 0.858
+  shadows: 0.484
+  warmth: 0.672
+tier: c
+tags:
+  seasons:
+    - spring
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Two sparrows chatter on a branch in blossom, one calling down to the other. It is from
+    Zhang Ruoai's desk album.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

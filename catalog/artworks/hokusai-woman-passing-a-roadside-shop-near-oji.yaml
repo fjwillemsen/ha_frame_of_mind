@@ -1,0 +1,93 @@
+schema_version: 1
+id: hokusai-woman-passing-a-roadside-shop-near-oji
+title: Woman Passing a Roadside Shop Near Oji
+artist:
+  name: Katsushika Hokusai
+  born: 1760
+  died: 1849
+  nationality: Japanese
+date:
+  display: early 1800s
+  year: 1805
+medium: color woodblock print
+dimensions_cm:
+  height: 25.4
+  width: 38.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1133'
+  url: https://clevelandart.org/art/1916.1133
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1133
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1133/1916.1133_full.tif
+  width: 7751
+  height: 5227
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1849; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: hokusai-woman-passing-a-roadside-shop-near-oji.jpg
+  crop:
+    x: 194
+    y: 802
+    width: 7317
+    height: 4115
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3192229
+  sha256: 31c4ab44ee137f0575b23b4fa659ed14a24f929313f1e309f4ff29e7e04b72a4
+image_full:
+  file: hokusai-woman-passing-a-roadside-shop-near-oji.jpg
+  width: 6047
+  height: 4117
+  bytes: 9602519
+  sha256: 3d8c51ba4e9d30cdb207742e39ad80e5417d3ea1109ed3ded5b053360b6aef7f
+colors:
+  dominant:
+    - hex: '#b3a289'
+      share: 0.377
+    - hex: '#ad9774'
+      share: 0.221
+    - hex: '#99876e'
+      share: 0.144
+    - hex: '#605c4d'
+      share: 0.099
+    - hex: '#7b6f5a'
+      share: 0.096
+  brightness: 0.581
+  key: 0.73
+  shadows: 0.379
+  warmth: 0.551
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Women with children pass a roadside tea shop near Ōji, on the outskirts of Edo. Hokusai
+    made it early in his career, before his famous landscapes.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

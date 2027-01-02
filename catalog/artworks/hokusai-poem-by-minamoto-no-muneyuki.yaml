@@ -1,0 +1,100 @@
+schema_version: 1
+id: hokusai-poem-by-minamoto-no-muneyuki
+title: >-
+  Poem by Minamoto no Muneyuki from the series One Hundred Poems by One Hundred Poets Explained
+  by the Nurse
+artist:
+  name: Katsushika Hokusai
+  born: 1760
+  died: 1849
+  nationality: Japanese
+date:
+  display: 1835–36
+  year: 1836
+medium: Color woodblock print
+dimensions_cm:
+  height: 24.2
+  width: 35.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.327'
+  url: https://clevelandart.org/art/1985.327
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.327
+  file_url: https://openaccess-cdn.clevelandart.org/1985.327/1985.327_full.tif
+  width: 11587
+  height: 8053
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1849; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: hokusai-poem-by-minamoto-no-muneyuki.jpg
+  crop:
+    x: 255
+    y: 2574
+    width: 9304
+    height: 5232
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3343871
+  sha256: fad4d610358df5572090117981b1b537e69c98875ace04b4c63ec14b71ab7d8c
+image_full:
+  file: hokusai-poem-by-minamoto-no-muneyuki.jpg
+  width: 4991
+  height: 4126
+  bytes: 8004085
+  sha256: 51810268485b64a2701120ec193996ca2dfa5c4d7afdc391ae02224772e42caa
+colors:
+  dominant:
+    - hex: '#d6c6b1'
+      share: 0.398
+    - hex: '#564a44'
+      share: 0.204
+    - hex: '#ad9c8b'
+      share: 0.194
+    - hex: '#887a6d'
+      share: 0.134
+    - hex: '#353d50'
+      share: 0.045
+  brightness: 0.605
+  key: 0.785
+  shadows: 0.3
+  warmth: 0.335
+tier: b
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+    - freezing
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Hunters huddle around a fire in a snowy mountain hut, illustrating Minamoto no Muneyuki's
+    poem about loneliness in winter. It is from Hokusai's One Hundred Poems by One Hundred
+    Poets.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

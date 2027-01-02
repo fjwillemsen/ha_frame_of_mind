@@ -1,0 +1,95 @@
+schema_version: 1
+id: davies-hermes-and-the-infant-dionysus
+title: Hermes and the Infant Dionysus
+artist:
+  name: Arthur B. Davies
+  born: 1862
+  died: 1928
+  nationality: American
+date:
+  display: 1900–1915
+  year: 1915
+medium: oil on canvas
+dimensions_cm:
+  height: 61.0
+  width: 140.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1927.198'
+  url: https://clevelandart.org/art/1927.198
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1927.198
+  file_url: https://openaccess-cdn.clevelandart.org/1927.198/1927.198_full.tif
+  width: 6542
+  height: 2825
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1928; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, The Charles W. Harkness Endowment Fund
+image:
+  file: davies-hermes-and-the-infant-dionysus.jpg
+  crop:
+    x: 591
+    y: 0
+    width: 5022
+    height: 2825
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2573254
+  sha256: fd15fe5b36226c9c69dfd906a33cb14839caa45e33c313154247e14fdc58a10a
+image_full:
+  file: davies-hermes-and-the-infant-dionysus.jpg
+  width: 6542
+  height: 2825
+  bytes: 5684299
+  sha256: f93dc8444bf32581d597378ce5dfad94b63983bf9473492e339d202dd85799d7
+colors:
+  dominant:
+    - hex: '#494846'
+      share: 0.302
+    - hex: '#39688a'
+      share: 0.189
+    - hex: '#625646'
+      share: 0.168
+    - hex: '#225687'
+      share: 0.167
+    - hex: '#5b707a'
+      share: 0.11
+  brightness: 0.376
+  key: 0.503
+  shadows: 0.287
+  warmth: -0.26
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: true
+  violence: false
+  religious: false
+  mythology: true
+  notes: null
+description:
+  en: >-
+    Nude figures dance and recline in a blue, dreamlike landscape, as Hermes brings the infant
+    Dionysus to be raised by nymphs. Davies was an American painter and one of the organisers
+    of the Armory Show of 1913.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

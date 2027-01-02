@@ -1,0 +1,95 @@
+schema_version: 1
+id: kuncan-spring-landscape
+title: Spring Landscape
+artist:
+  name: Kuncan
+  born: 1612
+  died: 1673
+  nationality: Chinese
+date:
+  display: '1666'
+  year: 1666
+medium: double album leaf mounted as a handscroll; ink and color on paper
+dimensions_cm:
+  height: 31.8
+  width: 64.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1966.367'
+  url: https://clevelandart.org/art/1966.367
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1966.367
+  file_url: https://openaccess-cdn.clevelandart.org/1966.367/1966.367_full.tif
+  width: 10390
+  height: 4906
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1673; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Purchase from the J. H. Wade Fund
+image:
+  file: kuncan-spring-landscape.jpg
+  crop:
+    x: 833
+    y: 88
+    width: 8382
+    height: 4715
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2851434
+  sha256: 7366f143f6d06be9d399c9a6551ef2ededbec254044ece7c850da3d88cd2da7d
+image_full:
+  file: kuncan-spring-landscape.jpg
+  width: 7135
+  height: 3485
+  bytes: 7999560
+  sha256: ee21bae30abe91e2870255f712741430c076e48f5229420193ed6de0d40046b6
+colors:
+  dominant:
+    - hex: '#d5c6b3'
+      share: 0.403
+    - hex: '#c1af9a'
+      share: 0.178
+    - hex: '#a89785'
+      share: 0.16
+    - hex: '#8d8072'
+      share: 0.124
+    - hex: '#71685c'
+      share: 0.085
+  brightness: 0.678
+  key: 0.82
+  shadows: 0.458
+  warmth: 0.411
+tier: b
+tags:
+  seasons:
+    - spring
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Trees come into leaf around a mountain village by the water, painted with rough, lively
+    strokes beside a long poem. Kuncan was one of the 'Four Monks', great individualist painters
+    of early Qing China.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

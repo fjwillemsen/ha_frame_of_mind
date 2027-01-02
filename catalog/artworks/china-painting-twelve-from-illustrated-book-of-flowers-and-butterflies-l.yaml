@@ -1,0 +1,95 @@
+schema_version: 1
+id: china-painting-twelve-from-illustrated-book-of-flowers-and-butterflies-l
+title: Painting Twelve from Illustrated Book of Flowers and Butterflies
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: China
+date:
+  display: 1800s
+  year: 1899
+medium: painting on pith paper
+dimensions_cm:
+  height: 25.2
+  width: 36.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1921.915.l
+  url: https://clevelandart.org/art/1921.915.l
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1921.915.l
+  file_url: https://openaccess-cdn.clevelandart.org/1921.915.l/1921.915.l_full.tif
+  width: 6840
+  height: 4608
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1899; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Henry F. Lyman
+image:
+  file: china-painting-twelve-from-illustrated-book-of-flowers-and-butterflies-l.jpg
+  crop:
+    x: 335
+    y: 594
+    width: 6080
+    height: 3420
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2170491
+  sha256: de4901f37c960a948ffa43caa1e210d7d0d0bf9f2b1589faa027fc6ed0085080
+image_full:
+  file: china-painting-twelve-from-illustrated-book-of-flowers-and-butterflies-l.jpg
+  width: 5700
+  height: 4320
+  bytes: 6489702
+  sha256: 3cc984c59a6a0d37908ef8cedc769abcd84062ad3e016453afde669d7436c087
+colors:
+  dominant:
+    - hex: '#ecdec8'
+      share: 0.577
+    - hex: '#63764f'
+      share: 0.128
+    - hex: '#bca886'
+      share: 0.105
+    - hex: '#364d39'
+      share: 0.099
+    - hex: '#a13f45'
+      share: 0.051
+  brightness: 0.714
+  key: 0.94
+  shadows: 0.34
+  warmth: 0.522
+tier: c
+tags:
+  seasons:
+    - spring
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Pink and white blossoms with dark foliage spread across the page, visited by a striped
+    butterfly. It is one of the paintings in a 19th-century Chinese album of flowers and butterflies.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

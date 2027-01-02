@@ -1,0 +1,96 @@
+schema_version: 1
+id: boudin-view-of-the-port-of-saint-valery-sur-somme
+title: View of the Port of Saint-Valéry-sur-Somme
+artist:
+  name: Eugène Boudin
+  born: 1824
+  died: 1898
+  nationality: French
+date:
+  display: '1891'
+  year: 1891
+medium: oil on canvas
+dimensions_cm:
+  height: 45.2
+  width: 64.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2010.23'
+  url: https://clevelandart.org/art/2010.23
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2010.23
+  file_url: https://openaccess-cdn.clevelandart.org/2010.23/2010.23_full.tif
+  width: 7079
+  height: 5050
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1898; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Muriel Butkin
+image:
+  file: boudin-view-of-the-port-of-saint-valery-sur-somme.jpg
+  crop:
+    x: 0
+    y: 512
+    width: 7079
+    height: 3981
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2986635
+  sha256: 02482f3553a035e8be98bbfec9423645a83ca448a04a78de046b80d50187f302
+image_full:
+  file: boudin-view-of-the-port-of-saint-valery-sur-somme.jpg
+  width: 6056
+  height: 4281
+  bytes: 8600373
+  sha256: 40f52cbf372abf0ac9a373e8a1f1f0db38baeaf613cd4a5d6ebfa84ae378ddcd
+colors:
+  dominant:
+    - hex: '#a0a5a5'
+      share: 0.319
+    - hex: '#8c9391'
+      share: 0.266
+    - hex: '#b8b9b4'
+      share: 0.154
+    - hex: '#3d4432'
+      share: 0.109
+    - hex: '#767162'
+      share: 0.079
+  brightness: 0.589
+  key: 0.695
+  shadows: 0.344
+  warmth: 0.144
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - cityscape
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The river Somme winds towards the little port of Saint-Valéry under a sky full of clouds,
+    with sailing ships moored by the town. Boudin painted it late in life, still working outdoors.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

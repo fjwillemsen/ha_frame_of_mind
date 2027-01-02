@@ -1,0 +1,94 @@
+schema_version: 1
+id: zhang-desk-album-flower-and-bird-paintings-a
+title: 'Desk Album: Flower and Bird Paintings (Bats, rocks, flowers oval calligraphy)'
+artist:
+  name: Zhang Ruoai
+  born: 1713
+  died: 1746
+  nationality: Chinese
+date:
+  display: 1700s
+  year: 1799
+medium: album leaf, ink and color on paper
+dimensions_cm:
+  height: 14.4
+  width: 20.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1967.193.a
+  url: https://clevelandart.org/art/1967.193.a
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1967.193.a
+  file_url: https://openaccess-cdn.clevelandart.org/1967.193.a/1967.193.a_full.tif
+  width: 6798
+  height: 4967
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1746; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Anonymous Gift
+image:
+  file: zhang-desk-album-flower-and-bird-paintings-a.jpg
+  crop:
+    x: 156
+    y: 499
+    width: 6485
+    height: 3647
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2626807
+  sha256: 930e7627785b649411a7703f9bb8312429e2fb6c8d1a707130efa4084b052883
+image_full:
+  file: zhang-desk-album-flower-and-bird-paintings-a.jpg
+  width: 5640
+  height: 3996
+  bytes: 6583421
+  sha256: 52f9657711d4d7e56d8a66c882ebbb16852fea33df93b6c5713525956fa1b91c
+colors:
+  dominant:
+    - hex: '#cca986'
+      share: 0.53
+    - hex: '#b7926b'
+      share: 0.193
+    - hex: '#847d66'
+      share: 0.11
+    - hex: '#b0a892'
+      share: 0.066
+    - hex: '#cbac6e'
+      share: 0.061
+  brightness: 0.669
+  key: 0.816
+  shadows: 0.543
+  warmth: 0.726
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Red bats fly among bamboo and flowers around a rock, with a seal in calligraphy. In Chinese,
+    the word for bat sounds like the word for good fortune.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: terutada-pan-lang
+title: Pan Lang (Han Rō)
+artist:
+  name: Shikibu Terutada
+  born: null
+  died: null
+  nationality: Japanese
+date:
+  display: mid-1500s
+  year: 1575
+medium: Fan-shaped painting mounted as hanging scroll; ink and gold on paper
+dimensions_cm:
+  height: 25.0
+  width: 50.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2015.591'
+  url: https://clevelandart.org/art/2015.591
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2015.591
+  file_url: https://openaccess-cdn.clevelandart.org/2015.591/2015.591_full.tif
+  width: 7722
+  height: 4148
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1575; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift from the Collection of George Gund III
+image:
+  file: terutada-pan-lang.jpg
+  crop:
+    x: 175
+    y: 0
+    width: 7373
+    height: 4148
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2708505
+  sha256: b4ca3f11cd9143f6711f4c80f0a7ffd8f6c5ee927ddec3be3824e75c4e3b0a1a
+image_full:
+  file: terutada-pan-lang.jpg
+  width: 7680
+  height: 4125
+  bytes: 9573843
+  sha256: cff57657768b438c6a19aec391a77aa3dc5d913628552a2c37755ed33b4156cf
+colors:
+  dominant:
+    - hex: '#7f5026'
+      share: 0.426
+    - hex: '#bc9c61'
+      share: 0.287
+    - hex: '#a18a5e'
+      share: 0.093
+    - hex: '#bfa97e'
+      share: 0.09
+    - hex: '#81714d'
+      share: 0.076
+  brightness: 0.518
+  key: 0.706
+  shadows: 0.37
+  warmth: 0.844
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The Chinese official Pan Lang rides backwards on a donkey so he can admire the mountains
+    behind him, painted on a fan. It is one of a set of fan paintings by Shikibu Terutada.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

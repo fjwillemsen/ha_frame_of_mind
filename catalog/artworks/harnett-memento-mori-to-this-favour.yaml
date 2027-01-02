@@ -1,0 +1,94 @@
+schema_version: 1
+id: harnett-memento-mori-to-this-favour
+title: Memento Mori, "To This Favour"
+artist:
+  name: William Michael Harnett
+  born: 1848
+  died: 1892
+  nationality: American
+date:
+  display: '1879'
+  year: 1879
+medium: oil on canvas
+dimensions_cm:
+  height: 77.9
+  width: 98.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1965.235'
+  url: https://clevelandart.org/art/1965.235
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1965.235
+  file_url: https://openaccess-cdn.clevelandart.org/1965.235/1965.235_full.tif
+  width: 4741
+  height: 3525
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1892; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: harnett-memento-mori-to-this-favour.jpg
+  crop:
+    x: 0
+    y: 466
+    width: 4741
+    height: 2667
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1266777
+  sha256: f8bb06d479db292d0ac832b75964415502e886a1edfc73e08097f7a8dbb0af4f
+image_full:
+  file: harnett-memento-mori-to-this-favour.jpg
+  width: 4741
+  height: 3525
+  bytes: 2300525
+  sha256: f103ade0238a2631ecd69177f9312b9786870c9385941c62d15c920664b559c3
+colors:
+  dominant:
+    - hex: '#181411'
+      share: 0.398
+    - hex: '#463622'
+      share: 0.247
+    - hex: '#2a2019'
+      share: 0.229
+    - hex: '#816a51'
+      share: 0.062
+    - hex: '#c1a789'
+      share: 0.057
+  brightness: 0.185
+  key: 0.321
+  shadows: 0.045
+  warmth: 0.331
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A skull, an hourglass, a snuffed candle and old books sit on a table, reminders that life
+    is short. A line from Hamlet is written on the note in front; Harnett was a master of
+    deceptive still life.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

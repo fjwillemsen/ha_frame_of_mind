@@ -1,0 +1,93 @@
+schema_version: 1
+id: homer-white-mare
+title: White Mare
+artist:
+  name: Winslow Homer
+  born: 1836
+  died: 1910
+  nationality: American
+date:
+  display: c. 1868
+  year: 1873
+medium: oil on panel
+dimensions_cm:
+  height: 32.5
+  width: 45.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1958.33'
+  url: https://clevelandart.org/art/1958.33
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1958.33
+  file_url: https://openaccess-cdn.clevelandart.org/1958.33/1958.33_full.tif
+  width: 5376
+  height: 3261
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1910; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr.
+image:
+  file: homer-white-mare.jpg
+  crop:
+    x: 0
+    y: 131
+    width: 5376
+    height: 3024
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2210890
+  sha256: a6e54004fdce1a2a090489f2359d3c5a56bbcf06fa648681a5db318133f40069
+image_full:
+  file: homer-white-mare.jpg
+  width: 5376
+  height: 3261
+  bytes: 4107075
+  sha256: 14140ecff4a48c0fbc3abd8c9159d5120fd9cce43a498b9928e7f2ffd2f39133
+colors:
+  dominant:
+    - hex: '#2f1a18'
+      share: 0.246
+    - hex: '#7a7362'
+      share: 0.235
+    - hex: '#978f79'
+      share: 0.211
+    - hex: '#605548'
+      share: 0.129
+    - hex: '#382f2b'
+      share: 0.103
+  brightness: 0.395
+  key: 0.589
+  shadows: 0.111
+  warmth: 0.348
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A white mare stands against a dark ground, in a quick oil sketch by Winslow Homer. He
+    made it in the White Mountains in 1868, as a study for his painting The Bridal Path.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

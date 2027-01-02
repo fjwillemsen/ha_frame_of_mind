@@ -1,0 +1,96 @@
+schema_version: 1
+id: sukoku-spring-and-autumn-farming-1
+title: Spring and Autumn Farming (Spring)
+artist:
+  name: Kō Sūkoku
+  born: 1730
+  died: 1804
+  nationality: Japanese
+date:
+  display: 1700s
+  year: 1799
+medium: Six-panel folding screen, ink, light color, gold, and silver on paper
+dimensions_cm:
+  height: 170.2
+  width: 353.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2012.72.1
+  url: https://clevelandart.org/art/2012.72.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2012.72.1
+  file_url: https://openaccess-cdn.clevelandart.org/2012.72.1/2012.72.1_full.tif
+  width: 17044
+  height: 7724
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1804; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Dr. Norman Zaworski
+image:
+  file: sukoku-spring-and-autumn-farming-1.jpg
+  crop:
+    x: 2605
+    y: 601
+    width: 11851
+    height: 6667
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2278513
+  sha256: f842252a28ffb2379db97b02bfe8ed2b9df1d9e15add93d8e0dd8d630b773dd9
+image_full:
+  file: sukoku-spring-and-autumn-farming-1.jpg
+  width: 7258
+  height: 3004
+  bytes: 6011965
+  sha256: 928c72e072fc2f33af51ebe4bf9451d76fa248b8bf76757f867a1ce64681e6d6
+colors:
+  dominant:
+    - hex: '#c0a17b'
+      share: 0.289
+    - hex: '#d2b590'
+      share: 0.276
+    - hex: '#a98f6e'
+      share: 0.192
+    - hex: '#d0ae74'
+      share: 0.111
+    - hex: '#8a785b'
+      share: 0.09
+  brightness: 0.666
+  key: 0.83
+  shadows: 0.532
+  warmth: 0.732
+tier: b
+tags:
+  seasons:
+    - spring
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Farmers plough, plant and tend the rice fields in spring, among villages, shrines and
+    hills. Kō Sūkoku painted the whole cycle of the farming year on a pair of screens.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,93 @@
+schema_version: 1
+id: mitsuyoshi-peacocks-and-bamboo-2
+title: Peacocks and Bamboo
+artist:
+  name: Tosa Mitsuyoshi
+  born: 1539
+  died: 1613
+  nationality: Japanese
+date:
+  display: late 1500s
+  year: 1599
+medium: One of a pair of six-panel screens; ink, color, and gold on gilded paper
+dimensions_cm:
+  height: 160.5
+  width: 362.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1986.2.2
+  url: https://clevelandart.org/art/1986.2.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1986.2.2
+  file_url: https://openaccess-cdn.clevelandart.org/1986.2.2/1986.2.2_full.tif
+  width: 13917
+  height: 6456
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1613; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: mitsuyoshi-peacocks-and-bamboo-2.jpg
+  crop:
+    x: 375
+    y: 400
+    width: 10019
+    height: 5636
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2695007
+  sha256: 16028124f8db4fbefee612a0ef9cd87c622acc86e58fda8ba08bd38cc305f0fd
+image_full:
+  file: mitsuyoshi-peacocks-and-bamboo-2.jpg
+  width: 7526
+  height: 3110
+  bytes: 7458539
+  sha256: 464bd3b56931756a4f15f4222c44adbf9686034edca0fbc4b24bdc3fd77ffbba
+colors:
+  dominant:
+    - hex: '#e4bd68'
+      share: 0.328
+    - hex: '#c49d58'
+      share: 0.204
+    - hex: '#4d583f'
+      share: 0.17
+    - hex: '#45453b'
+      share: 0.12
+    - hex: '#6d5f46'
+      share: 0.104
+  brightness: 0.573
+  key: 0.891
+  shadows: 0.315
+  warmth: 0.844
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Peacocks spread their tails among tall bamboo on a gleaming gold ground. The grand screens
+    reflect the bold taste of Japan's Momoyama period.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

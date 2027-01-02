@@ -1,0 +1,94 @@
+schema_version: 1
+id: dahl-feige-waterfall-lysterfjord-norway
+title: Feige Waterfall (Feigefossen), Lysterfjord, Norway
+artist:
+  name: Johan Christian Clausen Dahl
+  born: 1788
+  died: 1857
+  nationality: Norwegian
+date:
+  display: '1848'
+  year: 1848
+medium: Oil on canvas
+dimensions_cm:
+  height: 42.0
+  width: 58.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2019.76'
+  url: https://clevelandart.org/art/2019.76
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2019.76
+  file_url: https://openaccess-cdn.clevelandart.org/2019.76/2019.76_full.tif
+  width: 7930
+  height: 5746
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1857; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Sundry Art - Miscellaneous Fund
+image:
+  file: dahl-feige-waterfall-lysterfjord-norway.jpg
+  crop:
+    x: 0
+    y: 642
+    width: 7930
+    height: 4461
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1828165
+  sha256: 8837b3624e4793bf9f57d91ac97f866d52880f0cc8ed38cb810796dcca45a7b0
+image_full:
+  file: dahl-feige-waterfall-lysterfjord-norway.jpg
+  width: 5962
+  height: 4320
+  bytes: 5187662
+  sha256: c1227f6bfd4ac9b13d53bc53a0e471a669b06fedb0cada2b9fee549f3c602f7b
+colors:
+  dominant:
+    - hex: '#373232'
+      share: 0.337
+    - hex: '#201510'
+      share: 0.227
+    - hex: '#48423f'
+      share: 0.131
+    - hex: '#38291d'
+      share: 0.13
+    - hex: '#63636a'
+      share: 0.12
+  brightness: 0.219
+  key: 0.324
+  shadows: 0.072
+  warmth: 0.138
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The Feige waterfall plunges from a great height into a rocky valley by the Lysterfjord
+    in western Norway, where a shepherd tends his sheep. Dahl, the father of Norwegian landscape
+    painting, worked mainly in Dresden.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: sosetsu-flowers-and-grasses-1
+title: Flowers and Grasses
+artist:
+  name: Kitagawa Sōsetsu
+  born: null
+  died: null
+  nationality: Japanese
+date:
+  display: mid-1600s
+  year: 1660
+medium: One of a pair of six-panel folding screens; ink and color on paper
+dimensions_cm:
+  height: 153.7
+  width: 329.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1968.193.1
+  url: https://clevelandart.org/art/1968.193.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1968.193.1
+  file_url: https://openaccess-cdn.clevelandart.org/1968.193.1/1968.193.1_full.tif
+  width: 15676
+  height: 7759
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1660; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: sosetsu-flowers-and-grasses-1.jpg
+  crop:
+    x: 1021
+    y: 496
+    width: 12124
+    height: 6819
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1973457
+  sha256: 4ab38e6ad6d8c04e89a08e81b3d1aafb41e88c1a8ea5240a52b6e8a3384d955c
+image_full:
+  file: sosetsu-flowers-and-grasses-1.jpg
+  width: 7258
+  height: 3341
+  bytes: 5203955
+  sha256: 2935417de21b61128cb41a63085e66ea1aeb85f4f4a1bb91bd5335ce3e5d2885
+colors:
+  dominant:
+    - hex: '#b39b7a'
+      share: 0.352
+    - hex: '#c5ac8d'
+      share: 0.303
+    - hex: '#978062'
+      share: 0.153
+    - hex: '#77664b'
+      share: 0.13
+    - hex: '#564b38'
+      share: 0.054
+  brightness: 0.609
+  key: 0.771
+  shadows: 0.425
+  warmth: 0.649
+tier: b
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Summer flowers and grasses bloom across a pale screen in soft colour. Kitagawa Sōsetsu
+    painted for the Maeda family, lords of Kaga on the Sea of Japan coast.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

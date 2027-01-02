@@ -1,0 +1,96 @@
+schema_version: 1
+id: prendergast-st-malo
+title: St. Malo
+artist:
+  name: Maurice Prendergast
+  born: 1858
+  died: 1924
+  nationality: American
+date:
+  display: c. 1907
+  year: 1912
+medium: oil on wood
+dimensions_cm:
+  height: 26.7
+  width: 35.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1982.162'
+  url: https://clevelandart.org/art/1982.162
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1982.162
+  file_url: https://openaccess-cdn.clevelandart.org/1982.162/1982.162_full.tif
+  width: 4760
+  height: 3625
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1924; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. Charles G. Prasse Collection
+image:
+  file: prendergast-st-malo.jpg
+  crop:
+    x: 0
+    y: 799
+    width: 4760
+    height: 2678
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2202818
+  sha256: e5982d9b35253a9a8510244685c6d68496b22b596de7d30ca39325fc5321910a
+image_full:
+  file: prendergast-st-malo.jpg
+  width: 4760
+  height: 3585
+  bytes: 4138558
+  sha256: c85e8dd92b5c4b01522f2faed67f9fe2978ecac8ad763b21da1758354306d98d
+colors:
+  dominant:
+    - hex: '#5b7970'
+      share: 0.346
+    - hex: '#829683'
+      share: 0.235
+    - hex: '#a17655'
+      share: 0.121
+    - hex: '#9e9470'
+      share: 0.116
+    - hex: '#786e5a'
+      share: 0.115
+  brightness: 0.519
+  key: 0.641
+  shadows: 0.423
+  warmth: 0.361
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - people
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Holidaymakers gather on the beach at St. Malo in Brittany, with white sails on the blue
+    sea beyond. Prendergast, an American, painted seaside crowds in France and New England.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: mei-landscapes-after-various-styles-of-old-masters-9
+title: Landscapes after Various Styles of Old Masters
+artist:
+  name: Mei Qing
+  born: 1623
+  died: 1697
+  nationality: Chinese
+date:
+  display: '1690'
+  year: 1690
+medium: 'album leaf: ink and color on paper'
+dimensions_cm:
+  height: 28.6
+  width: 44.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1962.157.9
+  url: https://clevelandart.org/art/1962.157.9
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1962.157.9
+  file_url: https://openaccess-cdn.clevelandart.org/1962.157.9/1962.157.9_full.tif
+  width: 6756
+  height: 4408
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1697; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: mei-landscapes-after-various-styles-of-old-masters-9.jpg
+  crop:
+    x: 222
+    y: 216
+    width: 6399
+    height: 3599
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3141416
+  sha256: 01e8a841b4ab31fff0adbcf8ebb67a89319d014f543b18f5daac74e9f6fc9b9b
+image_full:
+  file: mei-landscapes-after-various-styles-of-old-masters-9.jpg
+  width: 6271
+  height: 4052
+  bytes: 9400293
+  sha256: 2cf2b1a74dd784f2e46aedebaf79cda416c09e54914fbb87385622bd324c9eab
+colors:
+  dominant:
+    - hex: '#dec6a2'
+      share: 0.394
+    - hex: '#cab391'
+      share: 0.202
+    - hex: '#ae9b80'
+      share: 0.132
+    - hex: '#90836d'
+      share: 0.121
+    - hex: '#716858'
+      share: 0.096
+  brightness: 0.681
+  key: 0.866
+  shadows: 0.443
+  warmth: 0.61
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A waterfall pours down a mountain above a village, painted after an old master, with the
+    painter's inscription. Mei Qing, from Anhui, made an album of landscapes in the styles
+    of earlier painters.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

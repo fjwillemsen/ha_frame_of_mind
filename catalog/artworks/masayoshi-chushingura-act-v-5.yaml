@@ -1,0 +1,97 @@
+schema_version: 1
+id: masayoshi-chushingura-act-v-5
+title: >-
+  Chushingura: Act V (from the series Perspective Pictures for The Treasure House of Loyalty)
+artist:
+  name: Kitao Masayoshi
+  born: 1761
+  died: 1824
+  nationality: Japanese
+date:
+  display: c. 1790s
+  year: 1799
+medium: color woodblock print
+dimensions_cm:
+  height: 30.7
+  width: 43.1
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1985.338.5
+  url: https://clevelandart.org/art/1985.338.5
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.338.5
+  file_url: https://openaccess-cdn.clevelandart.org/1985.338.5/1985.338.5_full.tif
+  width: 7419
+  height: 5445
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1824; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: masayoshi-chushingura-act-v-5.jpg
+  crop:
+    x: 260
+    y: 1182
+    width: 6306
+    height: 3547
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3270688
+  sha256: a750bcb3ac8bd1e8e9ee5f635f705e5f1649cc1b545f2f5d3ffd6eec508eee03
+image_full:
+  file: masayoshi-chushingura-act-v-5.jpg
+  width: 5003
+  height: 4082
+  bytes: 7137214
+  sha256: 835b4c5332b77fe97a7a7a9cdbced1e896ff89852a6ab6276e7b8a4899034ce9
+colors:
+  dominant:
+    - hex: '#bdb19d'
+      share: 0.276
+    - hex: '#62685e'
+      share: 0.182
+    - hex: '#a29682'
+      share: 0.179
+    - hex: '#4d534b'
+      share: 0.164
+    - hex: '#867d6d'
+      share: 0.145
+  brightness: 0.534
+  key: 0.69
+  shadows: 0.327
+  warmth: 0.33
+tier: c
+tags:
+  seasons: []
+  weather:
+    - rain
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: true
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Act V of the Chūshingura, in which a robber kills a traveller on a mountain road in the
+    rain at night. Kitao Masayoshi set each act of the play in a deep perspective view.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

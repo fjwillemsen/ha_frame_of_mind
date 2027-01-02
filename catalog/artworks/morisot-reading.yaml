@@ -1,0 +1,95 @@
+schema_version: 1
+id: morisot-reading
+title: Reading
+artist:
+  name: Berthe Morisot
+  born: 1841
+  died: 1895
+  nationality: French
+date:
+  display: '1873'
+  year: 1873
+medium: oil on canvas
+dimensions_cm:
+  height: 74.3
+  width: 100.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1950.89'
+  url: https://clevelandart.org/art/1950.89
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1950.89
+  file_url: https://openaccess-cdn.clevelandart.org/1950.89/1950.89_full.tif
+  width: 13576
+  height: 8679
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1895; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of the Hanna Fund
+image:
+  file: morisot-reading.jpg
+  crop:
+    x: 0
+    y: 293
+    width: 13576
+    height: 7637
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2763705
+  sha256: 159a27c6a8b98d0da3b4c332dc1d9ee76d2e118d6501f7cae585c3f4826ece64
+image_full:
+  file: morisot-reading.jpg
+  width: 6757
+  height: 4320
+  bytes: 10105797
+  sha256: 9865d08ddc8dd7c3e67b0a0cedd31df9cdcc02c86913ef9d06770fabbb71a9c7
+colors:
+  dominant:
+    - hex: '#455c45'
+      share: 0.407
+    - hex: '#666d59'
+      share: 0.164
+    - hex: '#bbb8b4'
+      share: 0.149
+    - hex: '#8f8d70'
+      share: 0.129
+    - hex: '#98918b'
+      share: 0.089
+  brightness: 0.478
+  key: 0.614
+  shadows: 0.33
+  warmth: 0.339
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Morisot's sister Edma sits reading on her shawl in a green field, with her parasol and
+    fan laid aside. Berthe Morisot was one of the founding members of the Impressionist group.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

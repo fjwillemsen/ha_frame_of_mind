@@ -1,0 +1,96 @@
+schema_version: 1
+id: japan-scenes-from-the-tale-of-genji-2
+title: Scenes from the Tale of Genji
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: late 1700s
+  year: 1799
+medium: One of a pair of six-panel folding screens; ink and color on gilded paper
+dimensions_cm:
+  height: 154.5
+  width: 351.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1948.124.2
+  url: https://clevelandart.org/art/1948.124.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1948.124.2
+  file_url: https://openaccess-cdn.clevelandart.org/1948.124.2/1948.124.2_full.tif
+  width: 16527
+  height: 7786
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1799; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of William G. Mather
+image:
+  file: japan-scenes-from-the-tale-of-genji-2.jpg
+  crop:
+    x: 658
+    y: 560
+    width: 11922
+    height: 6705
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2767624
+  sha256: d7b39f36bfbe9849d9da3bd073f221fae76aaba2be9f0e489745d25a22b8b9d7
+image_full:
+  file: japan-scenes-from-the-tale-of-genji-2.jpg
+  width: 7335
+  height: 3116
+  bytes: 7674722
+  sha256: 047fe439c31bfeef4bd06bfab8bd70f83ac384c39292eb108fd70c9d47da9fa9
+colors:
+  dominant:
+    - hex: '#ddb06e'
+      share: 0.264
+    - hex: '#f3c880'
+      share: 0.251
+    - hex: '#4e4a37'
+      share: 0.212
+    - hex: '#cdb399'
+      share: 0.105
+    - hex: '#8a674d'
+      share: 0.091
+  brightness: 0.639
+  key: 0.935
+  shadows: 0.31
+  warmth: 0.823
+tier: c
+tags:
+  seasons:
+    - spring
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Courtiers gather in pavilions among cherry blossoms and pines, in scenes from the Tale
+    of Genji, set on gold clouds. The tale, written around 1000 by Murasaki Shikibu, is Japan's
+    most celebrated work of literature.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

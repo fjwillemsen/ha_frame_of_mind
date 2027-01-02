@@ -1,0 +1,95 @@
+schema_version: 1
+id: sotatsu-god-of-thunder
+title: God of Thunder (Raijin)
+artist:
+  name: Tawaraya Sōtatsu
+  born: 1570
+  died: 1640
+  nationality: Japanese
+date:
+  display: mid-1600s
+  year: 1670
+medium: six-panel folding screen; ink, color, and gold on paper
+dimensions_cm:
+  height: 150.4
+  width: 343.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2004.86'
+  url: https://clevelandart.org/art/2004.86
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2004.86
+  file_url: https://openaccess-cdn.clevelandart.org/2004.86/2004.86_full.tif
+  width: 16715
+  height: 7749
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1640; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund
+image:
+  file: sotatsu-god-of-thunder.jpg
+  crop:
+    x: 2993
+    y: 448
+    width: 12234
+    height: 6882
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 4024217
+  sha256: bec4402a886614c3d00b320ea0be1a3647364b9dad6154230a1fbcb2745ddc8f
+image_full:
+  file: sotatsu-god-of-thunder.jpg
+  width: 7296
+  height: 3162
+  bytes: 11562034
+  sha256: ac5d7f512f2a15274b5f77fab23297f221c5fc272119f9453f78298c43b42e57
+colors:
+  dominant:
+    - hex: '#ba9253'
+      share: 0.319
+    - hex: '#d1a961'
+      share: 0.311
+    - hex: '#9d7a49'
+      share: 0.158
+    - hex: '#765e45'
+      share: 0.109
+    - hex: '#413b33'
+      share: 0.064
+  brightness: 0.598
+  key: 0.845
+  shadows: 0.388
+  warmth: 0.874
+tier: b
+tags:
+  seasons: []
+  weather:
+    - storm
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: true
+  notes: null
+description:
+  en: >-
+    The god of thunder, Raijin, leaps through the clouds beating a ring of drums, on a gold
+    ground. The image comes from Buddhist art and is famous from Tawaraya Sōtatsu's screens
+    of the wind and thunder gods.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,93 @@
+schema_version: 1
+id: guardi-pontifical-ceremony-in-saints-giovanni-e-paolo-venice-1782-2
+title: Pontifical Ceremony in Saints Giovanni e Paolo, Venice, 1782
+artist:
+  name: Francesco Guardi
+  born: 1712
+  died: 1793
+  nationality: Italian
+date:
+  display: c. 1783
+  year: 1788
+medium: oil on canvas
+dimensions_cm:
+  height: 69.2
+  width: 87.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1949.187.2
+  url: https://clevelandart.org/art/1949.187.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1949.187.2
+  file_url: https://openaccess-cdn.clevelandart.org/1949.187.2/1949.187.2_full.tif
+  width: 5196
+  height: 3856
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1793; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of the Hanna Fund
+image:
+  file: guardi-pontifical-ceremony-in-saints-giovanni-e-paolo-venice-1782-2.jpg
+  crop:
+    x: 114
+    y: 937
+    width: 4988
+    height: 2806
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2074433
+  sha256: f742bc99eebf774d5c459768568b6ff28842c788ee37418e0be6a1016db6a943
+image_full:
+  file: guardi-pontifical-ceremony-in-saints-giovanni-e-paolo-venice-1782-2.jpg
+  width: 4988
+  height: 3744
+  bytes: 4143216
+  sha256: eb198f65af087cd31a9ea3fc3a7236fead7e1bab6a45580a597c267ef7837f52
+colors:
+  dominant:
+    - hex: '#342c20'
+      share: 0.306
+    - hex: '#423c2e'
+      share: 0.226
+    - hex: '#231c12'
+      share: 0.172
+    - hex: '#362015'
+      share: 0.132
+    - hex: '#5d5441'
+      share: 0.084
+  brightness: 0.203
+  key: 0.298
+  shadows: 0.113
+  warmth: 0.389
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Pope Pius VI celebrates mass in the huge Venetian church of Santi Giovanni e Paolo, during
+    his visit to the city in 1782. Guardi painted a series of views recording the pope's stay.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

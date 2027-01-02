@@ -1,0 +1,94 @@
+schema_version: 1
+id: togan-su-shi-1
+title: Su Shi (So Shoku)
+artist:
+  name: Unkoku Tōgan
+  born: 1547
+  died: 1618
+  nationality: Japanese
+date:
+  display: early 1600s
+  year: 1620
+medium: one of a pair of six-panel folding screens; ink, light color, and gold on paper
+dimensions_cm:
+  height: 155.5
+  width: 360.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2006.135.1
+  url: https://clevelandart.org/art/2006.135.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2006.135.1
+  file_url: https://openaccess-cdn.clevelandart.org/2006.135.1/2006.135.1_full.tif
+  width: 7000
+  height: 2999
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1618; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: togan-su-shi-1.jpg
+  crop:
+    x: 834
+    y: 0
+    width: 5332
+    height: 2999
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1576989
+  sha256: 617900cbbae0e4e4975b822573d7165260046a58ddce7236bc0bfbd2971777fc
+image_full:
+  file: togan-su-shi-1.jpg
+  width: 7000
+  height: 2999
+  bytes: 3488548
+  sha256: bb043525c7a709f8e73c9ca3418a99f8559c959337ba45f7542a90ec47676ce7
+colors:
+  dominant:
+    - hex: '#b7a48c'
+      share: 0.302
+    - hex: '#c2b29b'
+      share: 0.248
+    - hex: '#a9967e'
+      share: 0.232
+    - hex: '#95846f'
+      share: 0.113
+    - hex: '#786958'
+      share: 0.075
+  brightness: 0.641
+  key: 0.761
+  shadows: 0.499
+  warmth: 0.512
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The poet Su Shi walks in a straw hat beside a donkey, on the companion screen. Both Su
+    Shi and Pan Lang were banished from court and found solace in nature.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,97 @@
+schema_version: 1
+id: grailly-the-oxbow-seen-from-mount-holyoke
+title: The Oxbow Seen from Mount Holyoke
+artist:
+  name: Victor de Grailly
+  born: 1804
+  died: 1889
+  nationality: French
+date:
+  display: after 1840
+  year: 1850
+medium: oil on fabric
+dimensions_cm:
+  height: 41.0
+  width: 54.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1938.130'
+  url: https://clevelandart.org/art/1938.130
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1938.130
+  file_url: https://openaccess-cdn.clevelandart.org/1938.130/1938.130_full.tif
+  width: 7212
+  height: 5350
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1889; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Bequest of Mrs. Henry A. Everett for the Dorothy Burnham
+    Everett Memorial Collection
+image:
+  file: grailly-the-oxbow-seen-from-mount-holyoke.jpg
+  crop:
+    x: 0
+    y: 646
+    width: 7212
+    height: 4057
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1823414
+  sha256: 96f0cf98d85cfc00b102a698b2e133f3d6bdffb330327b5a12034b1356a39d17
+image_full:
+  file: grailly-the-oxbow-seen-from-mount-holyoke.jpg
+  width: 5824
+  height: 4320
+  bytes: 5094623
+  sha256: 7164afe47292e7022ebaaa2dd8af507d64e5cc8da2be0502dae7b316257ab348
+colors:
+  dominant:
+    - hex: '#7e836f'
+      share: 0.252
+    - hex: '#312b1c'
+      share: 0.243
+    - hex: '#899986'
+      share: 0.154
+    - hex: '#545742'
+      share: 0.129
+    - hex: '#a99f7a'
+      share: 0.119
+  brightness: 0.437
+  key: 0.626
+  shadows: 0.163
+  warmth: 0.483
+tier: b
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Visitors picnic on Mount Holyoke, looking down on the great bend of the Connecticut River
+    known as the Oxbow. Grailly, a French painter, made many views of American sights from
+    prints, without visiting.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,96 @@
+schema_version: 1
+id: duncanson-view-of-lake-pepin-minnesota
+title: View of Lake Pepin, Minnesota
+artist:
+  name: Robert S. Duncanson
+  born: 1821
+  died: 1872
+  nationality: American
+date:
+  display: '1862'
+  year: 1862
+medium: oil on canvas
+dimensions_cm:
+  height: 38.5
+  width: 63.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1947.198'
+  url: https://clevelandart.org/art/1947.198
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1947.198
+  file_url: https://openaccess-cdn.clevelandart.org/1947.198/1947.198_full.tif
+  width: 6333
+  height: 3466
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1872; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of William Macbeth
+image:
+  file: duncanson-view-of-lake-pepin-minnesota.jpg
+  crop:
+    x: 86
+    y: 0
+    width: 6162
+    height: 3466
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1695319
+  sha256: f99bbe0f471ea64b45582babc7e51a365096520c0950373b97818335ce26b2cf
+image_full:
+  file: duncanson-view-of-lake-pepin-minnesota.jpg
+  width: 6333
+  height: 3466
+  bytes: 4114004
+  sha256: 3e16208f25c77b2208498337a49253e8118089246672e71d0c7e59d44cb0f59a
+colors:
+  dominant:
+    - hex: '#b6a497'
+      share: 0.272
+    - hex: '#8b654d'
+      share: 0.177
+    - hex: '#aeb1ad'
+      share: 0.176
+    - hex: '#8fa7b3'
+      share: 0.154
+    - hex: '#67412b'
+      share: 0.14
+  brightness: 0.558
+  key: 0.724
+  shadows: 0.266
+  warmth: 0.33
+tier: a
+tags:
+  seasons: []
+  weather:
+    - sunny
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Lake Pepin, a wide stretch of the Mississippi, lies calm under a clear sky between long
+    bluffs. Duncanson painted it on a journey up the river to Canada, where he went during
+    the Civil War.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: corot-lormes-goat-girl-sitting-beside-a-stream-in-a-forest
+title: 'Lormes: Goat-Girl Sitting Beside a Stream in a Forest'
+artist:
+  name: Jean Baptiste Camille Corot
+  born: 1796
+  died: 1875
+  nationality: French
+date:
+  display: '1842'
+  year: 1842
+medium: oil on fabric
+dimensions_cm:
+  height: 52.3
+  width: 70.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1962.35'
+  url: https://clevelandart.org/art/1962.35
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1962.35
+  file_url: https://openaccess-cdn.clevelandart.org/1962.35/1962.35_full.tif
+  width: 4822
+  height: 3527
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1875; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: corot-lormes-goat-girl-sitting-beside-a-stream-in-a-forest.jpg
+  crop:
+    x: 0
+    y: 637
+    width: 4822
+    height: 2712
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1518520
+  sha256: e53aabb81c7a86711d756099b69e164c546c21eb0e7afa7fae9b3b360b92650e
+image_full:
+  file: corot-lormes-goat-girl-sitting-beside-a-stream-in-a-forest.jpg
+  width: 4822
+  height: 3527
+  bytes: 2954874
+  sha256: cd03095afd8ade98105aff45e660cd1be2be0677f188386d66ed9922675b7a2a
+colors:
+  dominant:
+    - hex: '#251d16'
+      share: 0.299
+    - hex: '#1b1510'
+      share: 0.222
+    - hex: '#28261b'
+      share: 0.199
+    - hex: '#392c1f'
+      share: 0.117
+    - hex: '#333322'
+      share: 0.113
+  brightness: 0.142
+  key: 0.216
+  shadows: 0.073
+  warmth: 0.289
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A goat-girl sits quietly by a stream in a dark, rocky forest, near the village of Lormes
+    in Burgundy. Corot painted it in the summer of 1842, drawn by the woods and waterfalls
+    of the region.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,98 @@
+schema_version: 1
+id: bian-album-of-calligraphy-and-paintings-i
+title: Album of Calligraphy and Paintings
+artist:
+  name: Bian Shoumin
+  born: 1684
+  died: 1752
+  nationality: Chinese
+date:
+  display: first half of the 1700s
+  year: 1752
+medium: album leaf; ink and color on paper
+dimensions_cm:
+  height: 18.5
+  width: 27.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1999.260.i
+  url: https://clevelandart.org/art/1999.260.i
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1999.260.i
+  file_url: https://openaccess-cdn.clevelandart.org/1999.260.i/1999.260.i_full.tif
+  width: 6528
+  height: 4488
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1752; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Dr. and Mrs. Roger Y. K. Hsu, Dr. Daphne T. Hsu,
+    and Dr. Jeffrey T. Hsu in memory of Robert P. Bergman
+image:
+  file: bian-album-of-calligraphy-and-paintings-i.jpg
+  crop:
+    x: 229
+    y: 272
+    width: 6117
+    height: 3441
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1359317
+  sha256: dccb170fad1f3761e75f39ca3d3f67ad431497805b8d95efcd449666e2361b0f
+image_full:
+  file: bian-album-of-calligraphy-and-paintings-i.jpg
+  width: 5888
+  height: 4320
+  bytes: 3872759
+  sha256: 0686bc27965f80b1fa3718d4ebfcd1b6f56c198f68c02974c28fd00e9477a674
+colors:
+  dominant:
+    - hex: '#eedec4'
+      share: 0.393
+    - hex: '#e3d1b8'
+      share: 0.206
+    - hex: '#d4c6b1'
+      share: 0.197
+    - hex: '#cbbda9'
+      share: 0.17
+    - hex: '#b19d89'
+      share: 0.027
+  brightness: 0.836
+  key: 0.935
+  shadows: 0.774
+  warmth: 0.499
+tier: c
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Two geese stand on a spit of land under a single reed, with broad bands of water and cloud
+    behind them. The leaf is from an album by Bian Shoumin, the Qing painter known for geese
+    and reeds.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,93 @@
+schema_version: 1
+id: ranger-the-lone-sentinel
+title: The Lone Sentinel
+artist:
+  name: Henry Ward Ranger
+  born: 1858
+  died: 1916
+  nationality: American
+date:
+  display: '1895'
+  year: 1895
+medium: oil on canvas
+dimensions_cm:
+  height: 71.5
+  width: 92.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1942.121'
+  url: https://clevelandart.org/art/1942.121
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1942.121
+  file_url: https://openaccess-cdn.clevelandart.org/1942.121/1942.121_full.tif
+  width: 6103
+  height: 4727
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1916; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Julia Morgan Marlatt
+image:
+  file: ranger-the-lone-sentinel.jpg
+  crop:
+    x: 0
+    y: 669
+    width: 6103
+    height: 3433
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2779862
+  sha256: d891954d1096fed626b2bfb4885f95abe46c9a342acf156029d840257bcc4101
+image_full:
+  file: ranger-the-lone-sentinel.jpg
+  width: 5578
+  height: 4281
+  bytes: 7726964
+  sha256: 92c51dd840202badd31f7614700be01b9fb996fa9c03875cdbbc4fce0eb25b6e
+colors:
+  dominant:
+    - hex: '#32291e'
+      share: 0.236
+    - hex: '#867960'
+      share: 0.235
+    - hex: '#60503a'
+      share: 0.196
+    - hex: '#a99776'
+      share: 0.172
+    - hex: '#cfb486'
+      share: 0.109
+  brightness: 0.45
+  key: 0.669
+  shadows: 0.163
+  warmth: 0.551
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A lone tree stands against a sky of rolling clouds on open land. Ranger painted in the
+    tradition of the Barbizon and Hague schools.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

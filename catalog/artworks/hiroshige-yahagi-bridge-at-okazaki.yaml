@@ -1,0 +1,95 @@
+schema_version: 1
+id: hiroshige-yahagi-bridge-at-okazaki
+title: >-
+  Yahagi Bridge at Okazaki (Station 39), From the series Fifty-Three Stations of the Tokaido
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: '1833'
+  year: 1833
+medium: color woodblock print
+dimensions_cm:
+  height: 23.0
+  width: 35.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.939'
+  url: https://clevelandart.org/art/1916.939
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.939
+  file_url: https://openaccess-cdn.clevelandart.org/1916.939/1916.939_full.tif
+  width: 7203
+  height: 4744
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. Henry S. Upson
+image:
+  file: hiroshige-yahagi-bridge-at-okazaki.jpg
+  crop:
+    x: 87
+    y: 404
+    width: 7023
+    height: 3950
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2530881
+  sha256: ae738e481e9d699889d7eb9bb26108b13b3cf47090e47083081ba6d469e1ca9b
+image_full:
+  file: hiroshige-yahagi-bridge-at-okazaki.jpg
+  width: 6395
+  height: 4135
+  bytes: 6889821
+  sha256: 5abb1dcd609ddb0057622598c6cdd1f1342f670b3c9c3115b1f46ca2471b4447
+colors:
+  dominant:
+    - hex: '#bbac98'
+      share: 0.376
+    - hex: '#4a423b'
+      share: 0.2
+    - hex: '#969185'
+      share: 0.145
+    - hex: '#785d50'
+      share: 0.098
+    - hex: '#284766'
+      share: 0.096
+  brightness: 0.525
+  key: 0.691
+  shadows: 0.263
+  warmth: 0.211
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - cityscape
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A long procession crosses the great wooden bridge over the Yahagi River at Okazaki, with
+    a castle beyond. The bridge was one of the longest on the Tōkaidō.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

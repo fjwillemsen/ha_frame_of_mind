@@ -1,0 +1,97 @@
+schema_version: 1
+id: griffier-winter-landscape
+title: Winter Landscape
+artist:
+  name: Jan Griffier
+  born: 1648
+  died: 1718
+  nationality: Dutch
+date:
+  display: c. 1680–1718
+  year: 1718
+medium: oil on copper, mounted on wood
+dimensions_cm:
+  height: 32.0
+  width: 41.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2008.287'
+  url: https://clevelandart.org/art/2008.287
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2008.287
+  file_url: https://openaccess-cdn.clevelandart.org/2008.287/2008.287_full.tif
+  width: 10294
+  height: 6970
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1718; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Muriel Butkin
+image:
+  file: griffier-winter-landscape.jpg
+  crop:
+    x: 124
+    y: 733
+    width: 10036
+    height: 5646
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2049089
+  sha256: 8d5f33f58961193988603512a4afdee17f430decc29d6519d853332711d1f792
+image_full:
+  file: griffier-winter-landscape.jpg
+  width: 6220
+  height: 4234
+  bytes: 6277361
+  sha256: 828a6733d4ed770a1e21923cdb12b922ca388a81c8b71c63fe0f7129d4561926
+colors:
+  dominant:
+    - hex: '#4c5452'
+      share: 0.278
+    - hex: '#5a6563'
+      share: 0.213
+    - hex: '#36352d'
+      share: 0.193
+    - hex: '#46473e'
+      share: 0.164
+    - hex: '#27231e'
+      share: 0.08
+  brightness: 0.322
+  key: 0.408
+  shadows: 0.19
+  warmth: 0.091
+tier: a
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+    - freezing
+  occasions: []
+  subjects:
+    - nature
+    - cityscape
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Skaters and villagers move about a frozen river below a town with towers and churches,
+    under a dark winter sky. The attribution to Jan Griffier, painted on copper, is not certain.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

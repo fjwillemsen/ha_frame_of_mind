@@ -1,0 +1,95 @@
+schema_version: 1
+id: masanobu-perspective-view-of-the-interior-of-the-nakamura-theater-with
+title: >-
+  Perspective View of the Interior of the Nakamura Theater with Ichikawa Ebizo II as Yanone
+  Goro
+artist:
+  name: Okumura Masanobu
+  born: 1686
+  died: 1764
+  nationality: Japanese
+date:
+  display: '1740'
+  year: 1740
+medium: hand-colored woodblock print
+dimensions_cm:
+  height: 40.2
+  width: 63.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1154'
+  url: https://clevelandart.org/art/1916.1154
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1154
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1154/1916.1154_full.tif
+  width: 5412
+  height: 3389
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1764; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: masanobu-perspective-view-of-the-interior-of-the-nakamura-theater-with.jpg
+  crop:
+    x: 0
+    y: 186
+    width: 5412
+    height: 3044
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2855409
+  sha256: d30da4b2c6802cdd6a1357d86f7a8dfcfca8014890829bc1fe2f72e2a22d222b
+image_full:
+  file: masanobu-perspective-view-of-the-interior-of-the-nakamura-theater-with.jpg
+  width: 5412
+  height: 3389
+  bytes: 5498002
+  sha256: 24509375df37c3c9475fe11b38f9b20de49857843a1892c4fcfa2cdf8180d9fe
+colors:
+  dominant:
+    - hex: '#a2866b'
+      share: 0.251
+    - hex: '#bc9f84'
+      share: 0.224
+    - hex: '#8c6d56'
+      share: 0.167
+    - hex: '#675345'
+      share: 0.132
+    - hex: '#b08e64'
+      share: 0.127
+  brightness: 0.533
+  key: 0.707
+  shadows: 0.328
+  warmth: 0.615
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The Nakamura theatre in Edo is seen in deep perspective, with the audience, boxes and
+    the kabuki stage. Masanobu was among the first Japanese artists to use Western perspective.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

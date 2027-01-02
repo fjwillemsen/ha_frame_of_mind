@@ -1,0 +1,95 @@
+schema_version: 1
+id: roshu-ivy-lane
+title: Ivy Lane
+artist:
+  name: Fukae Roshū
+  born: 1699
+  died: 1757
+  nationality: Japanese
+date:
+  display: 1700s
+  year: 1757
+medium: six-panel folding screen; ink and color on gilded paper
+dimensions_cm:
+  height: 133.1
+  width: 267.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1954.127'
+  url: https://clevelandart.org/art/1954.127
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1954.127
+  file_url: https://openaccess-cdn.clevelandart.org/1954.127/1954.127_full.tif
+  width: 12837
+  height: 6373
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1757; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: roshu-ivy-lane.jpg
+  crop:
+    x: 849
+    y: 109
+    width: 11137
+    height: 6265
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2093574
+  sha256: f0675dd5074ed914a9e4a72e581298794b8c8eac1b1db83aa8810172c623678e
+image_full:
+  file: roshu-ivy-lane.jpg
+  width: 7572
+  height: 3748
+  bytes: 7184247
+  sha256: 67b36a291034dbdf5c90db460a70e721e2a14019f28482da715291b34d7339cb
+colors:
+  dominant:
+    - hex: '#834f33'
+      share: 0.238
+    - hex: '#987d5f'
+      share: 0.205
+    - hex: '#74634b'
+      share: 0.186
+    - hex: '#514637'
+      share: 0.178
+    - hex: '#d7b574'
+      share: 0.121
+  brightness: 0.474
+  key: 0.704
+  shadows: 0.31
+  warmth: 0.71
+tier: c
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A courtier on horseback meets a priest on an ivy-covered mountain pass, from the Tales
+    of Ise. Fukae Roshū, a follower of Kōrin, painted it in the bold Rinpa style.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

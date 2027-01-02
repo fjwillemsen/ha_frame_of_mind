@@ -1,0 +1,93 @@
+schema_version: 1
+id: sekkei-lions-and-tigers-in-peony-and-bamboo-2
+title: Lions and Tigers in Peony and Bamboo
+artist:
+  name: Yamaguchi Sekkei
+  born: 1644
+  died: 1732
+  nationality: Japanese
+date:
+  display: '1668'
+  year: 1668
+medium: One of a pair of six-panel folding screens; ink and color on gilded paper
+dimensions_cm:
+  height: 149.0
+  width: 330.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1972.10.2
+  url: https://clevelandart.org/art/1972.10.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1972.10.2
+  file_url: https://openaccess-cdn.clevelandart.org/1972.10.2/1972.10.2_full.tif
+  width: 15767
+  height: 7784
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1732; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: sekkei-lions-and-tigers-in-peony-and-bamboo-2.jpg
+  crop:
+    x: 881
+    y: 677
+    width: 11059
+    height: 6221
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2477590
+  sha256: 44baa5b5ca607a55784006556aaa6c7c93fcc8c859a12c21379d5271c5b203cd
+image_full:
+  file: sekkei-lions-and-tigers-in-peony-and-bamboo-2.jpg
+  width: 7411
+  height: 3030
+  bytes: 6329869
+  sha256: a6eb16eee16db873f49de8088378976abb2f097adc340d104ac992981b020dea
+colors:
+  dominant:
+    - hex: '#98754a'
+      share: 0.257
+    - hex: '#b08c5f'
+      share: 0.2
+    - hex: '#7d5c3b'
+      share: 0.184
+    - hex: '#60452d'
+      share: 0.174
+    - hex: '#443424'
+      share: 0.11
+  brightness: 0.431
+  key: 0.638
+  shadows: 0.247
+  warmth: 0.737
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A tiger and a leopard prowl among bamboo on the second of Sekkei's pair of gold screens.
+    In Japan, leopards were once thought to be female tigers.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

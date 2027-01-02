@@ -1,0 +1,95 @@
+schema_version: 1
+id: zhang-desk-album-flower-and-bird-paintings-j
+title: 'Desk Album: Flower and Bird Paintings (Bird with Plum Blossoms)'
+artist:
+  name: Zhang Ruoai
+  born: 1713
+  died: 1746
+  nationality: Chinese
+date:
+  display: 1700s
+  year: 1799
+medium: album leaf, ink and color on paper
+dimensions_cm:
+  height: 14.4
+  width: 20.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1967.193.j
+  url: https://clevelandart.org/art/1967.193.j
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1967.193.j
+  file_url: https://openaccess-cdn.clevelandart.org/1967.193.j/1967.193.j_full.tif
+  width: 6762
+  height: 4849
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1746; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Anonymous Gift
+image:
+  file: zhang-desk-album-flower-and-bird-paintings-j.jpg
+  crop:
+    x: 447
+    y: 146
+    width: 6159
+    height: 3464
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2516958
+  sha256: 3e32408e7f754d68393310dd19c10b80abce6a54aabaebb6dfb3bc8d8c9a8cf9
+image_full:
+  file: zhang-desk-album-flower-and-bird-paintings-j.jpg
+  width: 5487
+  height: 4047
+  bytes: 6211921
+  sha256: 40d9a7b64b0c0a41204a895b6fc53e1151ada70671851468d3ab3df463526662
+colors:
+  dominant:
+    - hex: '#c4ad8f'
+      share: 0.468
+    - hex: '#c3ab85'
+      share: 0.306
+    - hex: '#a28f72'
+      share: 0.092
+    - hex: '#766452'
+      share: 0.067
+    - hex: '#b58e84'
+      share: 0.053
+  brightness: 0.679
+  key: 0.81
+  shadows: 0.557
+  warmth: 0.636
+tier: c
+tags:
+  seasons:
+    - spring
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A blue-green bird with a long tail perches on a branch of pink plum blossom, a sign of
+    early spring. The leaf is from Zhang Ruoai's desk album.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

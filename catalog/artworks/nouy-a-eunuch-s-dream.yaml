@@ -1,0 +1,96 @@
+schema_version: 1
+id: nouy-a-eunuch-s-dream
+title: A Eunuch's Dream
+artist:
+  name: Jean Lecomte du Nouÿ
+  born: 1842
+  died: 1923
+  nationality: French
+date:
+  display: '1874'
+  year: 1874
+medium: oil on wood
+dimensions_cm:
+  height: 54.0
+  width: 74.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1991.173'
+  url: https://clevelandart.org/art/1991.173
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1991.173
+  file_url: https://openaccess-cdn.clevelandart.org/1991.173/1991.173_full.tif
+  width: 6356
+  height: 3808
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1923; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Seventy-fifth anniversary gift of Mrs. Noah L. Butkin
+image:
+  file: nouy-a-eunuch-s-dream.jpg
+  crop:
+    x: 0
+    y: 116
+    width: 6356
+    height: 3575
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2332286
+  sha256: 969be62a887d6be1466aea96f2c0088a191b34fdbc6f767bb4525f020399627c
+image_full:
+  file: nouy-a-eunuch-s-dream.jpg
+  width: 6356
+  height: 3808
+  bytes: 7609463
+  sha256: 91baabbd3c9f57a4f87ad7d25f1f1007aa590a2b3afac9afce14dc5f1b181a10
+colors:
+  dominant:
+    - hex: '#2a2c28'
+      share: 0.289
+    - hex: '#3d4a4b'
+      share: 0.268
+    - hex: '#7f8169'
+      share: 0.167
+    - hex: '#527e88'
+      share: 0.145
+    - hex: '#99aca8'
+      share: 0.098
+  brightness: 0.371
+  key: 0.529
+  shadows: 0.163
+  warmth: 0.06
+tier: b
+tags:
+  seasons: []
+  weather:
+    - clear_night
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: true
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A eunuch dreams on a rooftop by night, while the woman he longs for appears to him in
+    the smoke of his opium pipe. Lecomte du Nouÿ took the story from Montesquieu's Persian
+    Letters.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

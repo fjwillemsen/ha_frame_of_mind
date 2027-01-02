@@ -1,0 +1,95 @@
+schema_version: 1
+id: camphuysen-an-estuary-scene-with-fisherman
+title: An Estuary Scene with Fisherman
+artist:
+  name: Rafel Govertsz. Camphuysen
+  born: null
+  died: null
+  nationality: Dutch
+date:
+  display: 1625–50
+  year: 1650
+medium: oil on wood
+dimensions_cm:
+  height: 24.0
+  width: 33.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2008.288'
+  url: https://clevelandart.org/art/2008.288
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2008.288
+  file_url: https://openaccess-cdn.clevelandart.org/2008.288/2008.288_full.tif
+  width: 5993
+  height: 3670
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1650; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Muriel Butkin
+image:
+  file: camphuysen-an-estuary-scene-with-fisherman.jpg
+  crop:
+    x: 0
+    y: 150
+    width: 5993
+    height: 3371
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1566594
+  sha256: 055af3f4d4a156b8b129f6282d5686a096c2c6cf809266c3dfd4e058ededf2b1
+image_full:
+  file: camphuysen-an-estuary-scene-with-fisherman.jpg
+  width: 5993
+  height: 3670
+  bytes: 3860813
+  sha256: 67dfaeff0a0de1b20e314ce84f944573e42fff8857dbfd8d61c65cdd25997f88
+colors:
+  dominant:
+    - hex: '#3c3a33'
+      share: 0.239
+    - hex: '#6e6656'
+      share: 0.189
+    - hex: '#534f43'
+      share: 0.184
+    - hex: '#2a2b2b'
+      share: 0.153
+    - hex: '#27241e'
+      share: 0.144
+  brightness: 0.298
+  key: 0.412
+  shadows: 0.148
+  warmth: 0.251
+tier: b
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Fishermen haul in their nets from small boats in a calm estuary under a heavy, darkening
+    sky. Camphuysen was a Dutch painter of quiet river and moonlit scenes.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: bellows-stag-at-sharkey-s
+title: Stag at Sharkey's
+artist:
+  name: George Bellows
+  born: 1882
+  died: 1925
+  nationality: American
+date:
+  display: '1909'
+  year: 1909
+medium: oil on canvas
+dimensions_cm:
+  height: 110.0
+  width: 140.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1922.1133'
+  url: https://clevelandart.org/art/1922.1133
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1922.1133
+  file_url: https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_full.tif
+  width: 10552
+  height: 7890
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1925; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Hinman B. Hurlbut Collection
+image:
+  file: bellows-stag-at-sharkey-s.jpg
+  crop:
+    x: 159
+    y: 489
+    width: 10287
+    height: 5787
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1998699
+  sha256: 73c01e389ddfbf8bb45418a9d9126cd0d44bbd2358329c3713ee5e95b2ebbb79
+image_full:
+  file: bellows-stag-at-sharkey-s.jpg
+  width: 5633
+  height: 4203
+  bytes: 5213533
+  sha256: c5c166a12380eb448f05da26f9950f9b8c88bce9080724319a142ca274c3c565
+colors:
+  dominant:
+    - hex: '#131417'
+      share: 0.551
+    - hex: '#2a2a2b'
+      share: 0.185
+    - hex: '#bba48f'
+      share: 0.083
+    - hex: '#514f4f'
+      share: 0.068
+    - hex: '#7f7f7f'
+      share: 0.058
+  brightness: 0.2
+  key: 0.365
+  shadows: 0.047
+  warmth: 0.041
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: true
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Two boxers clash in a smoky ring, lit from above, while a crowd of faces watches from
+    below. Bellows painted the fights in the back room of a saloon near his New York studio,
+    where boxing matches were held.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

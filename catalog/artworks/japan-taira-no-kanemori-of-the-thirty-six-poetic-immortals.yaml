@@ -1,0 +1,94 @@
+schema_version: 1
+id: japan-taira-no-kanemori-of-the-thirty-six-poetic-immortals
+title: Taira no Kanemori of the Thirty-Six Poetic Immortals
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: 1200s
+  year: 1299
+medium: Section of a handscroll mounted as a hanging scroll; ink and color on paper
+dimensions_cm:
+  height: 28.5
+  width: 46.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1951.397'
+  url: https://clevelandart.org/art/1951.397
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1951.397
+  file_url: https://openaccess-cdn.clevelandart.org/1951.397/1951.397_full.tif
+  width: 7552
+  height: 5459
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1299; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: japan-taira-no-kanemori-of-the-thirty-six-poetic-immortals.jpg
+  crop:
+    x: 129
+    y: 650
+    width: 7325
+    height: 4120
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2088049
+  sha256: c2a2b0169a6559d64b2269ec972ab8368d15dfbaf62bc622d13d00c00787509d
+image_full:
+  file: japan-taira-no-kanemori-of-the-thirty-six-poetic-immortals.jpg
+  width: 5796
+  height: 4169
+  bytes: 6151587
+  sha256: f5f18ac4dee826a346d07ccf59eef531876c764a22b7da18ce03e44446a41809
+colors:
+  dominant:
+    - hex: '#bfa274'
+      share: 0.633
+    - hex: '#292927'
+      share: 0.115
+    - hex: '#cbb188'
+      share: 0.086
+    - hex: '#968262'
+      share: 0.063
+    - hex: '#b69059'
+      share: 0.06
+  brightness: 0.602
+  key: 0.809
+  shadows: 0.196
+  warmth: 0.742
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The poet Taira no Kanemori sits in dark court robes beside his poem, written in flowing
+    calligraphy. The painting is a fragment of a 13th-century scroll of the Thirty-six Immortal
+    Poets.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

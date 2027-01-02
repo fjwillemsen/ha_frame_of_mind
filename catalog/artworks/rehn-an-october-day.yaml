@@ -1,0 +1,94 @@
+schema_version: 1
+id: rehn-an-october-day
+title: An October Day
+artist:
+  name: Frank K. M. Rehn
+  born: 1848
+  died: 1914
+  nationality: American
+date:
+  display: before 1915
+  year: 1915
+medium: oil on canvas
+dimensions_cm:
+  height: 40.8
+  width: 71.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1924.963'
+  url: https://clevelandart.org/art/1924.963
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1924.963
+  file_url: https://openaccess-cdn.clevelandart.org/1924.963/1924.963_full.tif
+  width: 5000
+  height: 2960
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1914; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Frank K. M. Rehn Jr.
+image:
+  file: rehn-an-october-day.jpg
+  crop:
+    x: 0
+    y: 74
+    width: 5000
+    height: 2812
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2306509
+  sha256: 992f6607285438e5231eb55d6a6f4dadb844bbe68134955e9065250379a7f868
+image_full:
+  file: rehn-an-october-day.jpg
+  width: 5000
+  height: 2960
+  bytes: 3833107
+  sha256: a348690d0749afcc9aed758fe831bd65473ec6d0d3b890bf2b50691b7e962ad1
+colors:
+  dominant:
+    - hex: '#30515d'
+      share: 0.209
+    - hex: '#b9baab'
+      share: 0.194
+    - hex: '#426771'
+      share: 0.191
+    - hex: '#2a3c45'
+      share: 0.179
+    - hex: '#91a59e'
+      share: 0.12
+  brightness: 0.471
+  key: 0.631
+  shadows: 0.249
+  warmth: -0.181
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather:
+    - wind
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Deep blue waves roll under a grey October sky. Rehn was an American marine painter.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

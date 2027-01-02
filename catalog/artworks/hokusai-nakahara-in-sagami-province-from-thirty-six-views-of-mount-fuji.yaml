@@ -1,0 +1,94 @@
+schema_version: 1
+id: hokusai-nakahara-in-sagami-province-from-thirty-six-views-of-mount-fuji
+title: Nakahara in Sagami Province from Thirty-six Views of Mount Fuji
+artist:
+  name: Katsushika Hokusai
+  born: 1760
+  died: 1849
+  nationality: Japanese
+date:
+  display: ca. 1835
+  year: 1840
+medium: color woodblock print
+dimensions_cm:
+  height: 25.1
+  width: 37.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1940.997'
+  url: https://clevelandart.org/art/1940.997
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1940.997
+  file_url: https://openaccess-cdn.clevelandart.org/1940.997/1940.997_full.tif
+  width: 7609
+  height: 5067
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1849; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of James Parmelee
+image:
+  file: hokusai-nakahara-in-sagami-province-from-thirty-six-views-of-mount-fuji.jpg
+  crop:
+    x: 99
+    y: 168
+    width: 7510
+    height: 4225
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3073249
+  sha256: 897b309b0c8a3964dba41426174a7d1997d8dd0954f673e230c91adf2f840eb4
+image_full:
+  file: hokusai-nakahara-in-sagami-province-from-thirty-six-views-of-mount-fuji.jpg
+  width: 6403
+  height: 4134
+  bytes: 9880003
+  sha256: 4a1840d79c8e7c70076db6ee5d73b261dd876577c964f6a9eccc181d8ed18652
+colors:
+  dominant:
+    - hex: '#937e66'
+      share: 0.356
+    - hex: '#7e6d56'
+      share: 0.18
+    - hex: '#5e5545'
+      share: 0.176
+    - hex: '#3f4134'
+      share: 0.158
+    - hex: '#242b26'
+      share: 0.116
+  brightness: 0.414
+  key: 0.568
+  shadows: 0.201
+  warmth: 0.437
+tier: a
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Travellers and porters cross a small bridge over a stream at Nakahara, with Mount Fuji
+    rising across the fields. The print is from Hokusai's Thirty-six Views of Mount Fuji.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

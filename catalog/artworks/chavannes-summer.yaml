@@ -1,0 +1,97 @@
+schema_version: 1
+id: chavannes-summer
+title: Summer
+artist:
+  name: Pierre Puvis de Chavannes
+  born: 1824
+  died: 1898
+  nationality: French
+date:
+  display: '1891'
+  year: 1891
+medium: oil on fabric
+dimensions_cm:
+  height: 189.5
+  width: 270.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1056'
+  url: https://clevelandart.org/art/1916.1056
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1056
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1056/1916.1056_full.tif
+  width: 6292
+  height: 4032
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1898; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: chavannes-summer.jpg
+  crop:
+    x: 0
+    y: 246
+    width: 6292
+    height: 3539
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2201117
+  sha256: 94d5e5fb1f2042f3d752bf5ca2b2788241fcc5fbe5ca38bbe7411add7d4fa0a1
+image_full:
+  file: chavannes-summer.jpg
+  width: 6292
+  height: 4032
+  bytes: 7339845
+  sha256: 89a1f3d64039e6862a83070ffafb386d9bd45b5402fb5a1c4179d3795efbc56e
+colors:
+  dominant:
+    - hex: '#798170'
+      share: 0.209
+    - hex: '#99a698'
+      share: 0.205
+    - hex: '#8c9578'
+      share: 0.186
+    - hex: '#9dbed2'
+      share: 0.155
+    - hex: '#879496'
+      share: 0.143
+  brightness: 0.639
+  key: 0.749
+  shadows: 0.528
+  warmth: 0.155
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - people
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: true
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Bathers rest, dry themselves and swim by a quiet river on a summer's day, while a boatman
+    poles past. Puvis de Chavannes painted it as a smaller version of his mural for the Hôtel
+    de Ville in Paris.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

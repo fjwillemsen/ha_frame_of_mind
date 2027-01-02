@@ -1,0 +1,94 @@
+schema_version: 1
+id: japan-famous-views-of-omi-1
+title: Famous Views of Ōmi
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: 1660s–90s
+  year: 1699
+medium: One of a pair of six-panel folding screens; ink, color, and gold on gilded paper
+dimensions_cm:
+  height: 152.4
+  width: 345.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1983.19.1
+  url: https://clevelandart.org/art/1983.19.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1983.19.1
+  file_url: https://openaccess-cdn.clevelandart.org/1983.19.1/1983.19.1_full.tif
+  width: 16693
+  height: 7865
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1699; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Purchase from the J. H. Wade Fund
+image:
+  file: japan-famous-views-of-omi-1.jpg
+  crop:
+    x: 3034
+    y: 504
+    width: 12202
+    height: 6864
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2469605
+  sha256: 954ea5c3a6f78c2f2f1df2e54b36d6b5b418e5ec5c7561a71fec849d1b0e06f5
+image_full:
+  file: japan-famous-views-of-omi-1.jpg
+  width: 7488
+  height: 3158
+  bytes: 6892031
+  sha256: b8353c9820d266a5e306433ed44b8949ed7b2f73fa06b657cf651bd68dbfcbc2
+colors:
+  dominant:
+    - hex: '#d1a54b'
+      share: 0.291
+    - hex: '#4d442d'
+      share: 0.182
+    - hex: '#2e2c29'
+      share: 0.163
+    - hex: '#bd925b'
+      share: 0.148
+    - hex: '#dbc9b1'
+      share: 0.122
+  brightness: 0.525
+  key: 0.847
+  shadows: 0.189
+  warmth: 0.797
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - cityscape
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Pilgrims and travellers crowd the roads and boats around Lake Biwa near Kyoto, among shrines
+    and temples, under clouds of gold. The pair of screens shows the famous sights of Ōmi.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

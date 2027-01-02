@@ -1,0 +1,93 @@
+schema_version: 1
+id: terutada-hanshan-and-shide
+title: Hanshan and Shide (Kanzan and Jittoku)
+artist:
+  name: Shikibu Terutada
+  born: null
+  died: null
+  nationality: Japanese
+date:
+  display: mid-1500s
+  year: 1575
+medium: Fan-shaped painting mounted as hanging scroll; ink and gold on paper
+dimensions_cm:
+  height: 25.0
+  width: 49.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2015.592'
+  url: https://clevelandart.org/art/2015.592
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2015.592
+  file_url: https://openaccess-cdn.clevelandart.org/2015.592/2015.592_full.tif
+  width: 7658
+  height: 4223
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1575; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift from the Collection of George Gund III
+image:
+  file: terutada-hanshan-and-shide.jpg
+  crop:
+    x: 75
+    y: 0
+    width: 7508
+    height: 4223
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2075337
+  sha256: 290b26b5d28c45af3e2601031edc26b61ef7e5f617eeacdaac92634086a9f233
+image_full:
+  file: terutada-hanshan-and-shide.jpg
+  width: 7658
+  height: 4223
+  bytes: 8222404
+  sha256: 26c2a09fdc2f3d798c76c2a6d895a185dfebcc7749e5a31755b4643f7a0b093e
+colors:
+  dominant:
+    - hex: '#c1a779'
+      share: 0.494
+    - hex: '#b5955b'
+      share: 0.207
+    - hex: '#c09c59'
+      share: 0.149
+    - hex: '#a28a5f'
+      share: 0.08
+    - hex: '#826c48'
+      share: 0.042
+  brightness: 0.65
+  key: 0.813
+  shadows: 0.572
+  warmth: 0.836
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The eccentric Zen monks Hanshan and Shide laugh together, painted on a fan. They were
+    favourite figures in Zen painting, symbols of freedom from worldly cares.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

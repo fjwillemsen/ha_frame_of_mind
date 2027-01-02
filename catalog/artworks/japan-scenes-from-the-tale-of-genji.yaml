@@ -1,0 +1,95 @@
+schema_version: 1
+id: japan-scenes-from-the-tale-of-genji
+title: Scenes from the Tale of Genji
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: 1700s
+  year: 1799
+medium: Six-panel folding screen; ink, color, gold and gilding on paper
+dimensions_cm:
+  height: 123.8
+  width: 289.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2024.160'
+  url: https://clevelandart.org/art/2024.160
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2024.160
+  file_url: https://openaccess-cdn.clevelandart.org/2024.160/2024.160_full.tif
+  width: 21566
+  height: 9599
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1799; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Ross W. Comer
+image:
+  file: japan-scenes-from-the-tale-of-genji.jpg
+  crop:
+    x: 6540
+    y: 901
+    width: 14007
+    height: 7879
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2275414
+  sha256: 18a4abed1a00febb6ef70071ef8980023f351f512d66096e2e0d0b9102bd2853
+image_full:
+  file: japan-scenes-from-the-tale-of-genji.jpg
+  width: 7680
+  height: 2806
+  bytes: 5706053
+  sha256: 4db61b84bb8e941492ff7d5d04cc3c47820258e2ba3f77cc4d5302fdeff3cd66
+colors:
+  dominant:
+    - hex: '#c59d6b'
+      share: 0.267
+    - hex: '#b48e63'
+      share: 0.234
+    - hex: '#55544a'
+      share: 0.201
+    - hex: '#766a57'
+      share: 0.117
+    - hex: '#b3a18e'
+      share: 0.091
+  brightness: 0.557
+  key: 0.764
+  shadows: 0.355
+  warmth: 0.686
+tier: c
+tags:
+  seasons:
+    - spring
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Palaces, gardens and ox-carts appear between gold clouds, in scenes from the Tale of Genji.
+    Screens like this served as movable walls in Japanese houses.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

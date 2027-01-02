@@ -1,0 +1,95 @@
+schema_version: 1
+id: sosetsu-flowers-and-grasses-2
+title: Flowers and Grasses
+artist:
+  name: Kitagawa Sōsetsu
+  born: null
+  died: null
+  nationality: Japanese
+date:
+  display: mid-1600s
+  year: 1660
+medium: pair of six-fold screens, ink and color on paper
+dimensions_cm:
+  height: 153.7
+  width: 329.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1968.193.2
+  url: https://clevelandart.org/art/1968.193.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1968.193.2
+  file_url: https://openaccess-cdn.clevelandart.org/1968.193.2/1968.193.2_full.tif
+  width: 15702
+  height: 7722
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1660; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: sosetsu-flowers-and-grasses-2.jpg
+  crop:
+    x: 509
+    y: 470
+    width: 12122
+    height: 6819
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2050336
+  sha256: 00b83026b24e9cf648408c16e3562570a749b6c6a9896a4f3c2c71e268c62ba7
+image_full:
+  file: sosetsu-flowers-and-grasses-2.jpg
+  width: 7227
+  height: 3335
+  bytes: 5268572
+  sha256: e9f600b2973f982a25b455b6d2da4dc0921bb696c1874e151ff22963f27b4418
+colors:
+  dominant:
+    - hex: '#b29a7b'
+      share: 0.366
+    - hex: '#bfa88b'
+      share: 0.249
+    - hex: '#9d8669'
+      share: 0.171
+    - hex: '#7b6d53'
+      share: 0.124
+    - hex: '#584f3b'
+      share: 0.061
+  brightness: 0.6
+  key: 0.749
+  shadows: 0.421
+  warmth: 0.626
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Red and white chrysanthemums and autumn grasses fill the second of Sōsetsu's pair of screens.
+    Screens like these were used to divide the rooms of a house.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

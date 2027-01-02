@@ -1,0 +1,95 @@
+schema_version: 1
+id: kensett-view-near-newport
+title: View near Newport
+artist:
+  name: John Frederick Kensett
+  born: 1816
+  died: 1872
+  nationality: American
+date:
+  display: 1860s
+  year: 1869
+medium: oil on canvas
+dimensions_cm:
+  height: 31.7
+  width: 56.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1946.255'
+  url: https://clevelandart.org/art/1946.255
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1946.255
+  file_url: https://openaccess-cdn.clevelandart.org/1946.255/1946.255_full.tif
+  width: 5000
+  height: 2790
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1872; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: kensett-view-near-newport.jpg
+  crop:
+    x: 20
+    y: 0
+    width: 4960
+    height: 2790
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2935888
+  sha256: f8dccc3d7c59cc11d30693707365c06d6e44c8643fc4a985b45c5463ac55da26
+image_full:
+  file: kensett-view-near-newport.jpg
+  width: 5000
+  height: 2790
+  bytes: 4451754
+  sha256: b2bc3aac6ac73ae7b1dc34c66370a3192ddb4960f3b81810e85f43ea7cb394b3
+colors:
+  dominant:
+    - hex: '#a19d93'
+      share: 0.354
+    - hex: '#808078'
+      share: 0.209
+    - hex: '#c3b69e'
+      share: 0.179
+    - hex: '#644c2d'
+      share: 0.107
+    - hex: '#493a25'
+      share: 0.095
+  brightness: 0.56
+  key: 0.71
+  shadows: 0.305
+  warmth: 0.397
+tier: a
+tags:
+  seasons:
+    - summer
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A rocky point runs out into the calm, shining water near Newport, Rhode Island. Kensett
+    painted dozens of such quiet coastal scenes in the last two decades of his life.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

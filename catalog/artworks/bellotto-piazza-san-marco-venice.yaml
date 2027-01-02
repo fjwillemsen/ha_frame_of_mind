@@ -1,0 +1,95 @@
+schema_version: 1
+id: bellotto-piazza-san-marco-venice
+title: Piazza San Marco, Venice
+artist:
+  name: Bernardo Bellotto
+  born: 1721
+  died: 1780
+  nationality: Italian
+date:
+  display: c. 1740
+  year: 1745
+medium: oil on canvas
+dimensions_cm:
+  height: 164.5
+  width: 264.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1962.169'
+  url: https://clevelandart.org/art/1962.169
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1962.169
+  file_url: https://openaccess-cdn.clevelandart.org/1962.169/1962.169_full.tif
+  width: 7000
+  height: 3996
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1780; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: bellotto-piazza-san-marco-venice.jpg
+  crop:
+    x: 0
+    y: 29
+    width: 7000
+    height: 3938
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2254061
+  sha256: e4c5854ee6e8ffb2a4f773b98b168dc9bb3d1a23e878ed3656d479e8be0712ed
+image_full:
+  file: bellotto-piazza-san-marco-venice.jpg
+  width: 7000
+  height: 3996
+  bytes: 7330226
+  sha256: 068780032c19769ba374bb2f2e5833dfdf2606f4c40d467972a9cdead0c3788e
+colors:
+  dominant:
+    - hex: '#363530'
+      share: 0.207
+    - hex: '#aeb0a7'
+      share: 0.204
+    - hex: '#939d97'
+      share: 0.191
+    - hex: '#5b5345'
+      share: 0.166
+    - hex: '#c6c3b6'
+      share: 0.143
+  brightness: 0.531
+  key: 0.722
+  shadows: 0.22
+  warmth: 0.227
+tier: a
+tags:
+  seasons: []
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - cityscape
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The great square of Venice opens out under a bright sky, with the Basilica of San Marco
+    on the left and the tall bell tower in the middle. Bellotto was Canaletto's nephew and
+    trained in his workshop.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,97 @@
+schema_version: 1
+id: hokusai-poem-by-emperor-tenchi
+title: >-
+  Poem by Emperor Tenchi, from the series One Hundred Poems by One Hundred Poets Explained
+  by the Nurse
+artist:
+  name: Katsushika Hokusai
+  born: 1760
+  died: 1849
+  nationality: Japanese
+date:
+  display: 1835–36
+  year: 1836
+medium: color woodblock print
+dimensions_cm:
+  height: 24.4
+  width: 37.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1164'
+  url: https://clevelandart.org/art/1916.1164
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1164
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1164/1916.1164_full.tif
+  width: 7680
+  height: 5133
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1849; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: hokusai-poem-by-emperor-tenchi.jpg
+  crop:
+    x: 131
+    y: 347
+    width: 7411
+    height: 4169
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3166586
+  sha256: 4a46145a611139b544cfc445071146a85270e2ddb3e63e5a2b8f4b365520e5da
+image_full:
+  file: hokusai-poem-by-emperor-tenchi.jpg
+  width: 6238
+  height: 4104
+  bytes: 8878756
+  sha256: 38669bfb18da6f28de0ff78f9cafe952847d664fd5a840599469f3e2fcf1cd69
+colors:
+  dominant:
+    - hex: '#aa9a84'
+      share: 0.319
+    - hex: '#84765e'
+      share: 0.189
+    - hex: '#433b32'
+      share: 0.163
+    - hex: '#263d49'
+      share: 0.157
+    - hex: '#5e6c66'
+      share: 0.144
+  brightness: 0.458
+  key: 0.622
+  shadows: 0.218
+  warmth: 0.291
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Farmers harvest rice in an autumn landscape, illustrating a poem by Emperor Tenchi about
+    a harvest hut. It is from Hokusai's One Hundred Poems by One Hundred Poets.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

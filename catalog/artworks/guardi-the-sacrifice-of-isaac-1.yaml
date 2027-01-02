@@ -1,0 +1,93 @@
+schema_version: 1
+id: guardi-the-sacrifice-of-isaac-1
+title: The Sacrifice of Isaac
+artist:
+  name: Francesco Guardi
+  born: 1712
+  died: 1793
+  nationality: Italian
+date:
+  display: 1750s
+  year: 1759
+medium: oil on canvas
+dimensions_cm:
+  height: 71.0
+  width: 90.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1952.235.1
+  url: https://clevelandart.org/art/1952.235.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1952.235.1
+  file_url: https://openaccess-cdn.clevelandart.org/1952.235.1/1952.235.1_full.tif
+  width: 5301
+  height: 3914
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1793; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: guardi-the-sacrifice-of-isaac-1.jpg
+  crop:
+    x: 0
+    y: 350
+    width: 5301
+    height: 2982
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2409170
+  sha256: 33fc00023363363f5aa11e5b8b8ea649c361a2b2cb96bae630501adc4908958e
+image_full:
+  file: guardi-the-sacrifice-of-isaac-1.jpg
+  width: 5301
+  height: 3914
+  bytes: 5658765
+  sha256: 12bfd856a90f420a462cf00218e409766465c591f97dc5227b309a7a6aabe3a5
+colors:
+  dominant:
+    - hex: '#889185'
+      share: 0.308
+    - hex: '#4f392d'
+      share: 0.234
+    - hex: '#2e2721'
+      share: 0.23
+    - hex: '#7e6850'
+      share: 0.11
+    - hex: '#b6a280'
+      share: 0.099
+  brightness: 0.405
+  key: 0.577
+  shadows: 0.15
+  warmth: 0.346
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: true
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    An angel stays Abraham's hand just as he is about to sacrifice his son Isaac. The scene
+    from Genesis is part of Francesco Guardi's series of humans and angels.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: shiko-eight-views-of-xiao-xiang-1968-267
+title: Eight Views of Xiao-Xiang
+artist:
+  name: Watanabe Shikō
+  born: 1683
+  died: 1755
+  nationality: Japanese
+date:
+  display: early-mid 1700s
+  year: 1755
+medium: One of a pair of six-panel folding screens, ink on paper
+dimensions_cm:
+  height: 150.0
+  width: 356.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1968.267'
+  url: https://clevelandart.org/art/1968.267
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1968.267
+  file_url: https://openaccess-cdn.clevelandart.org/1968.267/1968.267_full.tif
+  width: 14188
+  height: 6420
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1755; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of N. V. Hammer
+image:
+  file: shiko-eight-views-of-xiao-xiang-1968-267.jpg
+  crop:
+    x: 3233
+    y: 423
+    width: 9909
+    height: 5574
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1648172
+  sha256: 7af8cce6c22239da198f8f79106078749707f710c1f066d44aa848aac00db2c8
+image_full:
+  file: shiko-eight-views-of-xiao-xiang-1968-267.jpg
+  width: 7558
+  height: 3017
+  bytes: 4536757
+  sha256: b0054a66b562c417f5b653f159b0c968744eaee096d9c0d7d25bc29912635675
+colors:
+  dominant:
+    - hex: '#d4bd9e'
+      share: 0.301
+    - hex: '#dcc7a8'
+      share: 0.287
+    - hex: '#c6b194'
+      share: 0.2
+    - hex: '#b4a188'
+      share: 0.121
+    - hex: '#9a8c79'
+      share: 0.069
+  brightness: 0.745
+  key: 0.867
+  shadows: 0.641
+  warmth: 0.601
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A lone tree, rocks and distant peaks under a small moon, on the second screen of Shikō's
+    Eight Views of Xiao-Xiang. The theme came from Chinese poetry about the rivers of southern
+    China.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: hiroshige-evening-bell-at-mii-temple
+title: Evening Bell at Mii Temple, from the series Eight Views of Omi Province
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: late 1830s or early 1840s
+  year: 1845
+medium: color woodblock print
+dimensions_cm:
+  height: 15.0
+  width: 21.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1921.1274'
+  url: https://clevelandart.org/art/1921.1274
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1921.1274
+  file_url: https://openaccess-cdn.clevelandart.org/1921.1274/1921.1274_full.tif
+  width: 7330
+  height: 5374
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift from J. H. Wade
+image:
+  file: hiroshige-evening-bell-at-mii-temple.jpg
+  crop:
+    x: 565
+    y: 651
+    width: 6215
+    height: 3496
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2894355
+  sha256: 549a99a20a8103524008efc158e1f37502988d451021dc011c1f67a3dbb19871
+image_full:
+  file: hiroshige-evening-bell-at-mii-temple.jpg
+  width: 4996
+  height: 3910
+  bytes: 6604244
+  sha256: ab5ecef3b972bba6b4717efa4889d9fa25ab225ff62e22daa09e8e38bfafab49
+colors:
+  dominant:
+    - hex: '#bca586'
+      share: 0.451
+    - hex: '#353f38'
+      share: 0.214
+    - hex: '#5f6d68'
+      share: 0.144
+    - hex: '#56493c'
+      share: 0.103
+    - hex: '#1c303f'
+      share: 0.061
+  brightness: 0.485
+  key: 0.661
+  shadows: 0.209
+  warmth: 0.394
+tier: b
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Mii Temple stands on the wooded hills above the blue water of Lake Biwa, with sails on
+    the lake in the evening light. The print is from Hiroshige's Eight Views of Ōmi.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

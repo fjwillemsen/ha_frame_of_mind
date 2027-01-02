@@ -1,0 +1,96 @@
+schema_version: 1
+id: cropsey-mount-washington-new-hampshire
+title: Mount Washington, New Hampshire
+artist:
+  name: Jasper F. Cropsey
+  born: 1823
+  died: 1900
+  nationality: American
+date:
+  display: '1870'
+  year: 1870
+medium: oil on canvas
+dimensions_cm:
+  height: 50.6
+  width: 83.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1968.209'
+  url: https://clevelandart.org/art/1968.209
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1968.209
+  file_url: https://openaccess-cdn.clevelandart.org/1968.209/1968.209_full.tif
+  width: 5786
+  height: 3464
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1900; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: cropsey-mount-washington-new-hampshire.jpg
+  crop:
+    x: 0
+    y: 136
+    width: 5786
+    height: 3255
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2645206
+  sha256: 18f317a0dcea9a72010a658453df4760a5363fbbdb2bf769cf43995f1bbecdbc
+image_full:
+  file: cropsey-mount-washington-new-hampshire.jpg
+  width: 5786
+  height: 3464
+  bytes: 5461378
+  sha256: 6113f0023c648421d2bf372876437fe2eebd24e78840e45b89fd49c12000712c
+colors:
+  dominant:
+    - hex: '#a9a89c'
+      share: 0.391
+    - hex: '#38251a'
+      share: 0.148
+    - hex: '#503825'
+      share: 0.142
+    - hex: '#918469'
+      share: 0.119
+    - hex: '#7c5f40'
+      share: 0.109
+  brightness: 0.47
+  key: 0.665
+  shadows: 0.183
+  warmth: 0.466
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A calm river reflects trees ablaze with autumn colour, with the snowy summit of Mount
+    Washington in the distance. Cropsey painted the White Mountains of New Hampshire many
+    times.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

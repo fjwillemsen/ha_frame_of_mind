@@ -1,0 +1,98 @@
+schema_version: 1
+id: naonobu-winter-scene-with-plum-trees-and-pheasants-1
+title: Winter Scene with Plum Trees and Pheasants (Birds Left)
+artist:
+  name: Kano Naonobu
+  born: 1607
+  died: 1650
+  nationality: Japanese
+date:
+  display: early 1600s
+  year: 1699
+medium: pair of six-fold screens, mineral pigments and gold leaf on paper
+dimensions_cm:
+  height: 170.2
+  width: 369.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2006.142.1
+  url: https://clevelandart.org/art/2006.142.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2006.142.1
+  file_url: https://openaccess-cdn.clevelandart.org/2006.142.1/2006.142.1_full.tif
+  width: 5736
+  height: 2542
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1650; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of William Kelly Simpson in memory of his wife Marilyn
+    M. Simpson and her grandparents Mr. and Mrs. John D. Rockefeller Jr.
+image:
+  file: naonobu-winter-scene-with-plum-trees-and-pheasants-1.jpg
+  crop:
+    x: 1345
+    y: 76
+    width: 4316
+    height: 2428
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1705632
+  sha256: 03f4c64382d21afbcc5321b79628d905305d53aad660a3f62f39b0021aed866a
+image_full:
+  file: naonobu-winter-scene-with-plum-trees-and-pheasants-1.jpg
+  width: 5586
+  height: 2428
+  bytes: 2585033
+  sha256: f6db8c93855561e445ae701f3d07c70d7959f9d5a2d54977157c62e136ad0d75
+colors:
+  dominant:
+    - hex: '#7d654d'
+      share: 0.315
+    - hex: '#93795e'
+      share: 0.292
+    - hex: '#86705a'
+      share: 0.207
+    - hex: '#695847'
+      share: 0.088
+    - hex: '#a79280'
+      share: 0.059
+  brightness: 0.475
+  key: 0.589
+  shadows: 0.399
+  warmth: 0.569
+tier: b
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A gnarled plum tree stretches over snowy rocks, with pheasants below and early blossom
+    on its branches. Kano Naonobu was the younger brother of Kano Tan'yū.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

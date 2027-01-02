@@ -1,0 +1,95 @@
+schema_version: 1
+id: inness-montclair-new-jersey
+title: Montclair, New Jersey
+artist:
+  name: George Inness
+  born: 1825
+  died: 1894
+  nationality: American
+date:
+  display: c. 1878
+  year: 1883
+medium: oil on canvas
+dimensions_cm:
+  height: 46.5
+  width: 60.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1955.670'
+  url: https://clevelandart.org/art/1955.670
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1955.670
+  file_url: https://openaccess-cdn.clevelandart.org/1955.670/1955.670_full.tif
+  width: 5127
+  height: 3513
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1894; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Anonymous Gift, The Frank E. and Theano Wattles Case Memorial
+    Collection
+image:
+  file: inness-montclair-new-jersey.jpg
+  crop:
+    x: 0
+    y: 314
+    width: 5127
+    height: 2884
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1902211
+  sha256: 6ad142ca0ca3f2c77bf0bb49f1acbed66cf863c611a9f14f8106ee02e643e00c
+image_full:
+  file: inness-montclair-new-jersey.jpg
+  width: 5127
+  height: 3513
+  bytes: 3711948
+  sha256: 189741c96ba37a47afc4eabbfa6212475ae3676d8070372fd7021a4723e53684
+colors:
+  dominant:
+    - hex: '#2f3028'
+      share: 0.314
+    - hex: '#41453b'
+      share: 0.233
+    - hex: '#50513a'
+      share: 0.178
+    - hex: '#a9a895'
+      share: 0.107
+    - hex: '#757e73'
+      share: 0.098
+  brightness: 0.344
+  key: 0.494
+  shadows: 0.186
+  warmth: 0.314
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A valley opens out below a dark ridge near Montclair, New Jersey, where Inness lived from
+    1885. The storm light and soft forms show his later, more atmospheric style.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

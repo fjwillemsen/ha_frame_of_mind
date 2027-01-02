@@ -1,0 +1,95 @@
+schema_version: 1
+id: chase-marine
+title: Marine
+artist:
+  name: William Merritt Chase
+  born: 1849
+  died: 1916
+  nationality: American
+date:
+  display: c. 1888
+  year: 1893
+medium: oil on wood
+dimensions_cm:
+  height: 23.3
+  width: 31.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1957.422'
+  url: https://clevelandart.org/art/1957.422
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1957.422
+  file_url: https://openaccess-cdn.clevelandart.org/1957.422/1957.422_full.tif
+  width: 5744
+  height: 4292
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1916; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. John B. Dempsey
+image:
+  file: chase-marine.jpg
+  crop:
+    x: 0
+    y: 530
+    width: 5744
+    height: 3231
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1884666
+  sha256: bfdcd63f80f444f689b297c4e22ea9ece7ed7a4532f0ab7cc21c99e186361b78
+image_full:
+  file: chase-marine.jpg
+  width: 5744
+  height: 4292
+  bytes: 5466330
+  sha256: c7053b1b1103be956baafd86c490684fc8dc6079d7cc888be1069f0244d736b8
+colors:
+  dominant:
+    - hex: '#968d76'
+      share: 0.303
+    - hex: '#a29e89'
+      share: 0.216
+    - hex: '#8a8068'
+      share: 0.213
+    - hex: '#a79c80'
+      share: 0.13
+    - hex: '#b6ac90'
+      share: 0.112
+  brightness: 0.607
+  key: 0.703
+  shadows: 0.534
+  warmth: 0.506
+tier: c
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A calm, pale sea stretches out under a cloudy sky, with just a few boats and a sail. Chase's
+    bare harbour views were unusual for their time; one critic complained they hardly contained
+    enough to be worth a frame.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: vallotton-corn-fields
+title: Corn Fields
+artist:
+  name: Félix Vallotton
+  born: 1865
+  died: 1925
+  nationality: Swiss French
+date:
+  display: '1900'
+  year: 1900
+medium: oil on board
+dimensions_cm:
+  height: 26.2
+  width: 46.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2020.115'
+  url: https://clevelandart.org/art/2020.115
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2020.115
+  file_url: https://openaccess-cdn.clevelandart.org/2020.115/2020.115_full.tif
+  width: 13057
+  height: 7411
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1925; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Nancy F. and Joseph P. Keithley Collection Gift
+image:
+  file: vallotton-corn-fields.jpg
+  crop:
+    x: 0
+    y: 34
+    width: 13057
+    height: 7344
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2654125
+  sha256: f32a00bac0cf24a2b7232990ea206285d782518d704266085b5c1364caa57f80
+image_full:
+  file: vallotton-corn-fields.jpg
+  width: 7611
+  height: 4320
+  bytes: 10492646
+  sha256: 93917cc8fb92113e3cb91612ac71595293059ee5448a81e5d83703ee85c74682
+colors:
+  dominant:
+    - hex: '#1d7a47'
+      share: 0.468
+    - hex: '#94a3bb'
+      share: 0.272
+    - hex: '#206035'
+      share: 0.123
+    - hex: '#507e58'
+      share: 0.05
+    - hex: '#dcc386'
+      share: 0.043
+  brightness: 0.524
+  key: 0.697
+  shadows: 0.387
+  warmth: 0.41
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Bright green hills and fields of ripe corn lie under a sky of pink and blue clouds. Vallotton,
+    Swiss by birth, was one of the Nabis in Paris.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

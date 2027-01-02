@@ -1,0 +1,94 @@
+schema_version: 1
+id: shoei-birds-and-flowers-1
+title: Birds and Flowers
+artist:
+  name: Kano Shōei
+  born: 1519
+  died: 1592
+  nationality: Japanese
+date:
+  display: late 1500s
+  year: 1592
+medium: One of a pair of six-panel folding screens; ink, color, and gold on paper
+dimensions_cm:
+  height: 155.9
+  width: 339.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1948.128.1
+  url: https://clevelandart.org/art/1948.128.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1948.128.1
+  file_url: https://openaccess-cdn.clevelandart.org/1948.128.1/1948.128.1_full.tif
+  width: 8832
+  height: 4234
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1592; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of William G. Mather
+image:
+  file: shoei-birds-and-flowers-1.jpg
+  crop:
+    x: 394
+    y: 220
+    width: 6747
+    height: 3795
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2382601
+  sha256: 1cc52907accd6c7cce3f6d42d77af08120d6c45087c34f3abd2c53aa7b062eb0
+image_full:
+  file: shoei-birds-and-flowers-1.jpg
+  width: 7680
+  height: 3300
+  bytes: 6736967
+  sha256: f91892e08dd1ae0ff6afdf220531d4a5ad8ae7704f4af18ad7c6fc0dd6327535
+colors:
+  dominant:
+    - hex: '#bba281'
+      share: 0.297
+    - hex: '#a89176'
+      share: 0.178
+    - hex: '#908373'
+      share: 0.165
+    - hex: '#b1a595'
+      share: 0.153
+    - hex: '#6e685e'
+      share: 0.134
+  brightness: 0.591
+  key: 0.735
+  shadows: 0.408
+  warmth: 0.488
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Cranes, hawks and peacocks gather among pines, peonies and rocks by a river, on a gold-washed
+    screen. Kano Shōei painted it in the late 1500s.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

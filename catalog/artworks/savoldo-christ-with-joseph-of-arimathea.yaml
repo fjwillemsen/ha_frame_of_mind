@@ -1,0 +1,93 @@
+schema_version: 1
+id: savoldo-christ-with-joseph-of-arimathea
+title: Christ with Joseph of Arimathea
+artist:
+  name: Giovanni Girolamo Savoldo
+  born: null
+  died: null
+  nationality: Italian
+date:
+  display: c. 1525
+  year: 1530
+medium: oil on wood
+dimensions_cm:
+  height: 134.6
+  width: 221.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1952.512'
+  url: https://clevelandart.org/art/1952.512
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1952.512
+  file_url: https://openaccess-cdn.clevelandart.org/1952.512/1952.512_full.tif
+  width: 7721
+  height: 4175
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1530; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of the Hanna Fund
+image:
+  file: savoldo-christ-with-joseph-of-arimathea.jpg
+  crop:
+    x: 149
+    y: 0
+    width: 7422
+    height: 4175
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2299172
+  sha256: 16e20223d2430362e56513be1aeee0f8985c6a950b387ba8cfec65e6db132c64
+image_full:
+  file: savoldo-christ-with-joseph-of-arimathea.jpg
+  width: 7680
+  height: 4153
+  bytes: 9639975
+  sha256: ea5e39964abc038876445f46f7743f11316b21a909d6c3606aad1ad373ceb667
+colors:
+  dominant:
+    - hex: '#7b7061'
+      share: 0.287
+    - hex: '#a28e76'
+      share: 0.231
+    - hex: '#5e7180'
+      share: 0.192
+    - hex: '#7c5433'
+      share: 0.101
+    - hex: '#4b301e'
+      share: 0.099
+  brightness: 0.44
+  key: 0.599
+  shadows: 0.196
+  warmth: 0.345
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Joseph of Arimathea holds the body of Christ against a cloudy sky, before his burial.
+    Savoldo, from Brescia, worked mostly in Venice.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

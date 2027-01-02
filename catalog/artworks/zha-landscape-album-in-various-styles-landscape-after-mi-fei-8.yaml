@@ -1,0 +1,94 @@
+schema_version: 1
+id: zha-landscape-album-in-various-styles-landscape-after-mi-fei-8
+title: 'Landscape Album in Various Styles: Landscape after Mi Fei'
+artist:
+  name: Zha Shibiao
+  born: 1615
+  died: 1698
+  nationality: Chinese
+date:
+  display: '1684'
+  year: 1684
+medium: album leaf, ink and light color on paper
+dimensions_cm:
+  height: 29.9
+  width: 39.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1955.37.8
+  url: https://clevelandart.org/art/1955.37.8
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1955.37.8
+  file_url: https://openaccess-cdn.clevelandart.org/1955.37.8/1955.37.8_full.tif
+  width: 5482
+  height: 4230
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1698; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Severance A. Millikin
+image:
+  file: zha-landscape-album-in-various-styles-landscape-after-mi-fei-8.jpg
+  crop:
+    x: 153
+    y: 826
+    width: 5099
+    height: 2868
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2251707
+  sha256: 20e6171cb2ab9d4b0e64c2415fb8d7ca78ce1ea3abb213d7ad97d93d174608f9
+image_full:
+  file: zha-landscape-album-in-various-styles-landscape-after-mi-fei-8.jpg
+  width: 5099
+  height: 3748
+  bytes: 5638879
+  sha256: 0d954b0d2ae51b260d1a042257202c113fe863874ae9a54a8be0b35bb60a7cc4
+colors:
+  dominant:
+    - hex: '#d5cab6'
+      share: 0.342
+    - hex: '#bfb5a3'
+      share: 0.204
+    - hex: '#a9a293'
+      share: 0.175
+    - hex: '#918d80'
+      share: 0.137
+    - hex: '#77756a'
+      share: 0.087
+  brightness: 0.69
+  key: 0.817
+  shadows: 0.499
+  warmth: 0.356
+tier: c
+tags:
+  seasons: []
+  weather:
+    - fog
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Mist and rain cover a landscape of rounded hills, painted in soft dots of ink after the
+    Song master Mi Fu. The leaf is from Zha Shibiao's album in various styles.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

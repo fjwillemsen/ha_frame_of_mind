@@ -1,0 +1,93 @@
+schema_version: 1
+id: corot-the-pond-at-the-entrance-of-the-woods
+title: The Pond at the Entrance of the Woods
+artist:
+  name: Jean Baptiste Camille Corot
+  born: 1796
+  died: 1875
+  nationality: French
+date:
+  display: c. 1860–75
+  year: 1875
+medium: oil on fabric
+dimensions_cm:
+  height: 46.0
+  width: 61.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1951.330'
+  url: https://clevelandart.org/art/1951.330
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1951.330
+  file_url: https://openaccess-cdn.clevelandart.org/1951.330/1951.330_full.tif
+  width: 7367
+  height: 5547
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1875; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of William G. Mather
+image:
+  file: corot-the-pond-at-the-entrance-of-the-woods.jpg
+  crop:
+    x: 0
+    y: 918
+    width: 7367
+    height: 4144
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2559128
+  sha256: 511c9a09e01e8e31ad8fd0a99c516ce428eb90b29c745dd536cda912ece49791
+image_full:
+  file: corot-the-pond-at-the-entrance-of-the-woods.jpg
+  width: 5737
+  height: 4320
+  bytes: 7996472
+  sha256: 0a3c7109d492c97f41f5f7cccd8caea4380f10e8c0244402f3bda66a05e3ca4a
+colors:
+  dominant:
+    - hex: '#312b1f'
+      share: 0.231
+    - hex: '#413620'
+      share: 0.218
+    - hex: '#534626'
+      share: 0.213
+    - hex: '#6b5b34'
+      share: 0.137
+    - hex: '#8a7844'
+      share: 0.104
+  brightness: 0.325
+  key: 0.532
+  shadows: 0.177
+  warmth: 0.668
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Large, leafy trees frame a pond at the edge of a wood, glowing in a hazy golden light.
+    The scene echoes Corot's famous views of the ponds at Ville-d'Avray.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

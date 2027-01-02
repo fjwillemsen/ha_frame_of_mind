@@ -1,0 +1,95 @@
+schema_version: 1
+id: masayoshi-chushingura-act-vi-6
+title: >-
+  Chushingura: Act VI (from the series Perspective Pictures for The Treasure House of Loyalty)
+artist:
+  name: Kitao Masayoshi
+  born: 1761
+  died: 1824
+  nationality: Japanese
+date:
+  display: c. 1790s
+  year: 1799
+medium: color woodblock print
+dimensions_cm:
+  height: 30.5
+  width: 43.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1985.338.6
+  url: https://clevelandart.org/art/1985.338.6
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.338.6
+  file_url: https://openaccess-cdn.clevelandart.org/1985.338.6/1985.338.6_full.tif
+  width: 7400
+  height: 5479
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1824; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: masayoshi-chushingura-act-vi-6.jpg
+  crop:
+    x: 200
+    y: 1422
+    width: 6333
+    height: 3562
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3232293
+  sha256: 8aec7f3535f97ed7169b5cb28c6c0e59b1104ff17f8b420a72efb19b9212d59a
+image_full:
+  file: masayoshi-chushingura-act-vi-6.jpg
+  width: 4994
+  height: 3668
+  bytes: 6480465
+  sha256: 7702027784e1c283339c3296d902ae07ab4dfcf50ffc335aa8f6279b5e3c68b3
+colors:
+  dominant:
+    - hex: '#beb19b'
+      share: 0.318
+    - hex: '#a79882'
+      share: 0.223
+    - hex: '#8e826f'
+      share: 0.182
+    - hex: '#67685a'
+      share: 0.14
+    - hex: '#4c4f45'
+      share: 0.099
+  brightness: 0.587
+  key: 0.732
+  shadows: 0.383
+  warmth: 0.428
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: true
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Act VI of the Chūshingura, in which the retainer Kanpei takes his own life at a farmhouse,
+    believing he has killed his father-in-law. The print is from Kitao Masayoshi's series.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

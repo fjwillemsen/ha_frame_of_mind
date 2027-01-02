@@ -1,0 +1,93 @@
+schema_version: 1
+id: zha-landscape-album-in-various-styles-landscape-with-artist-on-a-bridge-7
+title: 'Landscape Album in Various Styles: Landscape with Artist on a Bridge'
+artist:
+  name: Zha Shibiao
+  born: 1615
+  died: 1698
+  nationality: Chinese
+date:
+  display: '1684'
+  year: 1684
+medium: album leaf, ink and light color on paper
+dimensions_cm:
+  height: 29.9
+  width: 39.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1955.37.7
+  url: https://clevelandart.org/art/1955.37.7
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1955.37.7
+  file_url: https://openaccess-cdn.clevelandart.org/1955.37.7/1955.37.7_full.tif
+  width: 5464
+  height: 4368
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1698; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Severance A. Millikin
+image:
+  file: zha-landscape-album-in-various-styles-landscape-with-artist-on-a-bridge-7.jpg
+  crop:
+    x: 202
+    y: 996
+    width: 5087
+    height: 2861
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2679806
+  sha256: 45c39897cb85e5341c825850b55b00ba1016f82d2670e8661d3b0d7f2951a4f6
+image_full:
+  file: zha-landscape-album-in-various-styles-landscape-with-artist-on-a-bridge-7.jpg
+  width: 5031
+  height: 4320
+  bytes: 6897447
+  sha256: ee93dca37196cdc471786ba9f062b606c61cebce9ecadfbec73ab2518310c361
+colors:
+  dominant:
+    - hex: '#d7cdba'
+      share: 0.378
+    - hex: '#c0b7a5'
+      share: 0.174
+    - hex: '#a69e8f'
+      share: 0.153
+    - hex: '#8a8578'
+      share: 0.144
+    - hex: '#6e6b60'
+      share: 0.101
+  brightness: 0.685
+  key: 0.829
+  shadows: 0.456
+  warmth: 0.356
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The artist stands on a bridge beneath willows and pines, looking at the water. It is a
+    leaf from Zha Shibiao's landscape album.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

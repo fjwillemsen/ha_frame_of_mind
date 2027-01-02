@@ -1,0 +1,93 @@
+schema_version: 1
+id: shen-cloud-climbing-pavilion-from-twelve-views-of-tiger-hill-suzhou-12
+title: Cloud-Climbing Pavilion, from Twelve Views of Tiger Hill, Suzhou
+artist:
+  name: Shen Zhou
+  born: 1427
+  died: 1509
+  nationality: Chinese
+date:
+  display: after 1490
+  year: 1509
+medium: Album leaf; ink on paper or ink and slight color on paper
+dimensions_cm:
+  height: 31.6
+  width: 40.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1964.371.12
+  url: https://clevelandart.org/art/1964.371.12
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.371.12
+  file_url: https://openaccess-cdn.clevelandart.org/1964.371.12/1964.371.12_full.tif
+  width: 4595
+  height: 3607
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1509; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: shen-cloud-climbing-pavilion-from-twelve-views-of-tiger-hill-suzhou-12.jpg
+  crop:
+    x: 64
+    y: 998
+    width: 4476
+    height: 2518
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2372114
+  sha256: 730fa1efef7c6a0dab23d118ca27856ce4e63cfa97915dc287b1be0cac230e0a
+image_full:
+  file: shen-cloud-climbing-pavilion-from-twelve-views-of-tiger-hill-suzhou-12.jpg
+  width: 4476
+  height: 3456
+  bytes: 4068718
+  sha256: f61b3b2f348213f9e6b7164300926aff4b716137f4220030e8054a3bf2ec6831
+colors:
+  dominant:
+    - hex: '#b3a99e'
+      share: 0.236
+    - hex: '#989188'
+      share: 0.229
+    - hex: '#7e7971'
+      share: 0.22
+    - hex: '#646059'
+      share: 0.174
+    - hex: '#464340'
+      share: 0.136
+  brightness: 0.529
+  key: 0.649
+  shadows: 0.317
+  warmth: 0.205
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The Cloud-Climbing Pavilion rises among the pines of Tiger Hill. Shen Zhou, the founder
+    of the Wu school of painting, lived near Suzhou.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

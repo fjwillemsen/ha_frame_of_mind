@@ -1,0 +1,96 @@
+schema_version: 1
+id: kensett-an-october-day-in-the-white-mountains
+title: An October Day in the White Mountains
+artist:
+  name: John Frederick Kensett
+  born: 1816
+  died: 1872
+  nationality: American
+date:
+  display: '1854'
+  year: 1854
+medium: oil on canvas
+dimensions_cm:
+  height: 107.6
+  width: 152.1
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1967.5'
+  url: https://clevelandart.org/art/1967.5
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1967.5
+  file_url: https://openaccess-cdn.clevelandart.org/1967.5/1967.5_full.tif
+  width: 5000
+  height: 3237
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1872; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, John L. Severance Fund and various donors by exchange
+image:
+  file: kensett-an-october-day-in-the-white-mountains.jpg
+  crop:
+    x: 0
+    y: 212
+    width: 5000
+    height: 2812
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1993446
+  sha256: 30763401f330b726dab6f468b3f89ba2b515dddfee520aeccec54c2170793bf6
+image_full:
+  file: kensett-an-october-day-in-the-white-mountains.jpg
+  width: 5000
+  height: 3237
+  bytes: 3629025
+  sha256: 1190a032279c6d9e27cc61f71dcd71f800989c7dab5ee609643157316e3bee8b
+colors:
+  dominant:
+    - hex: '#c4b29f'
+      share: 0.294
+    - hex: '#afada4'
+      share: 0.204
+    - hex: '#2e241a'
+      share: 0.197
+    - hex: '#523626'
+      share: 0.113
+    - hex: '#755943'
+      share: 0.106
+  brightness: 0.511
+  key: 0.746
+  shadows: 0.148
+  warmth: 0.405
+tier: a
+tags:
+  seasons:
+    - autumn
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Trees in brilliant autumn colour fill a wide valley in the White Mountains of New Hampshire.
+    The mountains became a favourite with artists and tourists once the railway reached them.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

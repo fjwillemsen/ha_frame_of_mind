@@ -1,0 +1,97 @@
+schema_version: 1
+id: okyo-summer-night-1
+title: Summer Night
+artist:
+  name: Maruyama Ōkyo
+  born: 1733
+  died: 1795
+  nationality: Japanese
+date:
+  display: '1784'
+  year: 1784
+medium: Six-panel folding screen, ink, gold, and silver on paper
+dimensions_cm:
+  height: 154.0
+  width: 362.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1973.156.1
+  url: https://clevelandart.org/art/1973.156.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1973.156.1
+  file_url: https://openaccess-cdn.clevelandart.org/1973.156.1/1973.156.1_full.tif
+  width: 16742
+  height: 7643
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1795; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: okyo-summer-night-1.jpg
+  crop:
+    x: 3104
+    y: 528
+    width: 11754
+    height: 6612
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1217260
+  sha256: db5e374cac3c4d8ce6b4dc874a8863d3a684ecc88d692bc560c79d32bc01332f
+image_full:
+  file: okyo-summer-night-1.jpg
+  width: 7258
+  height: 3033
+  bytes: 3183835
+  sha256: fccf73e8fb3f90d56edf63f32fbedb17aadfae6b49beecf7e9a1b1500b491fa8
+colors:
+  dominant:
+    - hex: '#cbb597'
+      share: 0.257
+    - hex: '#baa386'
+      share: 0.236
+    - hex: '#a38f72'
+      share: 0.164
+    - hex: '#ab8c62'
+      share: 0.144
+    - hex: '#8b795f'
+      share: 0.115
+  brightness: 0.633
+  key: 0.777
+  shadows: 0.482
+  warmth: 0.63
+tier: a
+tags:
+  seasons:
+    - summer
+  weather:
+    - clear_night
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A full moon rises over a quiet lake on a summer night, with trees and mist along the shore.
+    Maruyama Ōkyo, the leading painter in Kyoto, studied Western painting and sketching from
+    life.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

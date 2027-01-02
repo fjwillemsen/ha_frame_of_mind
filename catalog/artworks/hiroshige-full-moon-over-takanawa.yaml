@@ -1,0 +1,96 @@
+schema_version: 1
+id: hiroshige-full-moon-over-takanawa
+title: Full Moon over Takanawa, from the series Famous Places in the Eastern Capital
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: c. 1831
+  year: 1836
+medium: color woodblock print
+dimensions_cm:
+  height: 23.6
+  width: 36.9
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1930.187'
+  url: https://clevelandart.org/art/1930.187
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1930.187
+  file_url: https://openaccess-cdn.clevelandart.org/1930.187/1930.187_full.tif
+  width: 7763
+  height: 5003
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Edward L. Whittemore
+image:
+  file: hiroshige-full-moon-over-takanawa.jpg
+  crop:
+    x: 334
+    y: 530
+    width: 7080
+    height: 3983
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3245757
+  sha256: 6104ec7c95b491fa798fcc8e8563c301d790f8ff2f42854558a76abe3cd64e80
+image_full:
+  file: hiroshige-full-moon-over-takanawa.jpg
+  width: 6113
+  height: 3685
+  bytes: 8680252
+  sha256: f16f97617c6bbb687db4b49d34d8f5b43825359c9b9dd4ff9ef8077e8866ceb3
+colors:
+  dominant:
+    - hex: '#beaf9c'
+      share: 0.387
+    - hex: '#5a808b'
+      share: 0.205
+    - hex: '#3b3e36'
+      share: 0.18
+    - hex: '#1a3f5d'
+      share: 0.107
+    - hex: '#8d9086'
+      share: 0.061
+  brightness: 0.523
+  key: 0.701
+  shadows: 0.221
+  warmth: 0.089
+tier: a
+tags:
+  seasons:
+    - autumn
+  weather:
+    - clear_night
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A flight of geese passes a full moon over the curve of Takanawa bay in Edo. Hiroshige
+    often combined birds and the moon in his views of the city.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

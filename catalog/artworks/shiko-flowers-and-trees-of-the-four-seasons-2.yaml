@@ -1,0 +1,94 @@
+schema_version: 1
+id: shiko-flowers-and-trees-of-the-four-seasons-2
+title: Flowers and Trees of the Four Seasons (left screen)
+artist:
+  name: Watanabe Shikō
+  born: 1683
+  died: 1755
+  nationality: Japanese
+date:
+  display: early to mid-1700s
+  year: 1725
+medium: Six-panel folding screen; ink, color, gold, silver, and gilding on paper
+dimensions_cm:
+  height: 155.0
+  width: 368.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2021.132.2
+  url: https://clevelandart.org/art/2021.132.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2021.132.2
+  file_url: https://openaccess-cdn.clevelandart.org/2021.132.2/2021.132.2_full.tif
+  width: 29937
+  height: 14031
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1755; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Severance and Greta Millikin Purchase Fund
+image:
+  file: shiko-flowers-and-trees-of-the-four-seasons-2.jpg
+  crop:
+    x: 1337
+    y: 1037
+    width: 21322
+    height: 11994
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2879099
+  sha256: 60bde7dd919b66807a379c60124d064333e7703faf19f7b55e7262166de00733
+image_full:
+  file: shiko-flowers-and-trees-of-the-four-seasons-2.jpg
+  width: 7680
+  height: 3077
+  bytes: 8061000
+  sha256: c9eedc8f4e4af415197595122ac90988d716727a98320a629870035ffd182819
+colors:
+  dominant:
+    - hex: '#c5a477'
+      share: 0.402
+    - hex: '#f2ca83'
+      share: 0.195
+    - hex: '#dbb375'
+      share: 0.154
+    - hex: '#a68c67'
+      share: 0.139
+    - hex: '#7d7154'
+      share: 0.071
+  brightness: 0.691
+  key: 0.905
+  shadows: 0.52
+  warmth: 0.836
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Autumn grasses and flowers grow beneath a tree on the second screen of Shikō's Flowers
+    and Trees of the Four Seasons. The gold ground is typical of the Rinpa style.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

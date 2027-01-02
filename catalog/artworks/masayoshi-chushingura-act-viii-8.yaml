@@ -1,0 +1,96 @@
+schema_version: 1
+id: masayoshi-chushingura-act-viii-8
+title: >-
+  Chushingura: Act VIII (from the series Perspective Pictures for The Treasure House of Loyalty)
+artist:
+  name: Kitao Masayoshi
+  born: 1761
+  died: 1824
+  nationality: Japanese
+date:
+  display: c. 1790s
+  year: 1799
+medium: color woodblock print
+dimensions_cm:
+  height: 30.5
+  width: 42.9
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1985.338.8
+  url: https://clevelandart.org/art/1985.338.8
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.338.8
+  file_url: https://openaccess-cdn.clevelandart.org/1985.338.8/1985.338.8_full.tif
+  width: 7338
+  height: 5442
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1824; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: masayoshi-chushingura-act-viii-8.jpg
+  crop:
+    x: 205
+    y: 1636
+    width: 6281
+    height: 3534
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3066356
+  sha256: d76e918ef4510f7c2c233c23261e78fb42e85666af0926aecfe70372c62de753
+image_full:
+  file: masayoshi-chushingura-act-viii-8.jpg
+  width: 4986
+  height: 4009
+  bytes: 6660074
+  sha256: e62a52e45056d04a70040c6b47935e1737f8f25a208197247be94b05153906c0
+colors:
+  dominant:
+    - hex: '#bdae98'
+      share: 0.414
+    - hex: '#a99b86'
+      share: 0.237
+    - hex: '#8f8471'
+      share: 0.153
+    - hex: '#494b41'
+      share: 0.09
+    - hex: '#6c6859'
+      share: 0.088
+  brightness: 0.613
+  key: 0.751
+  shadows: 0.392
+  warmth: 0.443
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Act VIII of the Chūshingura, the journey of a bride and her mother along the coast to
+    Kyoto. It is the one peaceful landscape in Kitao Masayoshi's series.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

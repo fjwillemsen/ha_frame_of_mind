@@ -1,0 +1,96 @@
+schema_version: 1
+id: buncho-evening-snow-blending-river-and-sky-from-eight-views-of-xiao-2
+title: Evening Snow Blending River and Sky, from Eight Views of Xiao-Xiang
+artist:
+  name: Tani Bunchō
+  born: 1763
+  died: 1841
+  nationality: Japanese
+date:
+  display: '1788'
+  year: 1788
+medium: album leaf remounted as a hanging scroll; ink and color on paper
+dimensions_cm:
+  height: 29.5
+  width: 49.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1980.188.2
+  url: https://clevelandart.org/art/1980.188.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.188.2
+  file_url: https://openaccess-cdn.clevelandart.org/1980.188.2/1980.188.2_full.tif
+  width: 13138
+  height: 8235
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1841; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund
+image:
+  file: buncho-evening-snow-blending-river-and-sky-from-eight-views-of-xiao-2.jpg
+  crop:
+    x: 263
+    y: 322
+    width: 12585
+    height: 7080
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2510292
+  sha256: da6425013d50aea7af2603a69037955aa20f368de24c93faad5f346839001f7f
+image_full:
+  file: buncho-evening-snow-blending-river-and-sky-from-eight-views-of-xiao-2.jpg
+  width: 6602
+  height: 3988
+  bytes: 7979259
+  sha256: be8859670d0f2650390693faa8cb9781f49bc20df9bc173f6a980992042ad02c
+colors:
+  dominant:
+    - hex: '#988b82'
+      share: 0.272
+    - hex: '#a89a8e'
+      share: 0.187
+    - hex: '#8a7f77'
+      share: 0.185
+    - hex: '#bcab9c'
+      share: 0.147
+    - hex: '#d5c4b1'
+      share: 0.139
+  brightness: 0.629
+  key: 0.737
+  shadows: 0.519
+  warmth: 0.305
+tier: b
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Snow covers the rocks and trees along a river, where a few travellers make their way home
+    at dusk. The leaf comes from a set of the Eight Views of Xiao-Xiang, a classic Chinese
+    theme painted by Tani Bunchō.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

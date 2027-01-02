@@ -1,0 +1,94 @@
+schema_version: 1
+id: shoei-the-four-accomplishments-2
+title: The Four Accomplishments
+artist:
+  name: Kano Shōei
+  born: 1519
+  died: 1592
+  nationality: Japanese
+date:
+  display: late 1500s–early 1600s
+  year: 1615
+medium: One of a pair of six-panel folding screens; ink and slight color on paper
+dimensions_cm:
+  height: 153.0
+  width: 358.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1979.46.2
+  url: https://clevelandart.org/art/1979.46.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1979.46.2
+  file_url: https://openaccess-cdn.clevelandart.org/1979.46.2/1979.46.2_full.tif
+  width: 17447
+  height: 7988
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1592; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: shoei-the-four-accomplishments-2.jpg
+  crop:
+    x: 1561
+    y: 584
+    width: 12124
+    height: 6820
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2447346
+  sha256: 5d20aa9c20395ba151c90ef5a4dab267f69d7c1fa62b8c497b8c04a03e980508
+image_full:
+  file: shoei-the-four-accomplishments-2.jpg
+  width: 7319
+  height: 3002
+  bytes: 6129301
+  sha256: 473ede5f925ac7a0ce05e513f593e1317f141589d580b73755a78213f125500f
+colors:
+  dominant:
+    - hex: '#a89071'
+      share: 0.283
+    - hex: '#b3a188'
+      share: 0.238
+    - hex: '#948066'
+      share: 0.217
+    - hex: '#7b6a56'
+      share: 0.13
+    - hex: '#605345'
+      share: 0.085
+  brightness: 0.553
+  key: 0.699
+  shadows: 0.376
+  warmth: 0.557
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A gentleman considers a painting in progress, while others write and look on, on the second
+    of Shōei's screens. Such scenes showed the ideal pastimes of the educated gentleman.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

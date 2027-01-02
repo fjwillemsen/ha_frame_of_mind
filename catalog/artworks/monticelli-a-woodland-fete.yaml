@@ -1,0 +1,93 @@
+schema_version: 1
+id: monticelli-a-woodland-fete
+title: A Woodland Fête
+artist:
+  name: Adolphe Monticelli
+  born: 1824
+  died: 1886
+  nationality: French
+date:
+  display: c. 1853–1857 or c. 1862
+  year: 1862
+medium: oil on fabric
+dimensions_cm:
+  height: 74.0
+  width: 123.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1954.832'
+  url: https://clevelandart.org/art/1954.832
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1954.832
+  file_url: https://openaccess-cdn.clevelandart.org/1954.832/1954.832_full.tif
+  width: 7684
+  height: 3872
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1886; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Alfred W. Kleinbaum
+image:
+  file: monticelli-a-woodland-fete.jpg
+  crop:
+    x: 400
+    y: 0
+    width: 6884
+    height: 3872
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1962909
+  sha256: e4d7616729b22a4dd7f7aede9fc37a49e1e4d82d28259b6624365adc489bf4ce
+image_full:
+  file: monticelli-a-woodland-fete.jpg
+  width: 7680
+  height: 3870
+  bytes: 6677252
+  sha256: 5d96ad1e037996e50d5a89308c4ec333beabfe0b403e8bc8c56e18b0405b7e60
+colors:
+  dominant:
+    - hex: '#2e1b0f'
+      share: 0.307
+    - hex: '#3a1f0e'
+      share: 0.256
+    - hex: '#21180e'
+      share: 0.181
+    - hex: '#4a2810'
+      share: 0.132
+    - hex: '#5e3814'
+      share: 0.09
+  brightness: 0.156
+  key: 0.291
+  shadows: 0.089
+  warmth: 0.559
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Elegant figures in silk dresses gather in a shadowy wood around a statue, glowing like
+    jewels. Monticelli, from Marseilles, built up his paintings in thick, rich layers of paint.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

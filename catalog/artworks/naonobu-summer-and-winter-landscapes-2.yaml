@@ -1,0 +1,95 @@
+schema_version: 1
+id: naonobu-summer-and-winter-landscapes-2
+title: Summer and Winter Landscapes (one of a pair)
+artist:
+  name: Kano Naonobu
+  born: 1607
+  died: 1650
+  nationality: Japanese
+date:
+  display: 1600s
+  year: 1650
+medium: six-panel folding screen; ink on gold- and silver-decorated paper
+dimensions_cm:
+  height: 170.0
+  width: 354.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2015.481.2
+  url: https://clevelandart.org/art/2015.481.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2015.481.2
+  file_url: https://openaccess-cdn.clevelandart.org/2015.481.2/2015.481.2_full.tif
+  width: 16123
+  height: 7880
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1650; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift from the Collection of George Gund III
+image:
+  file: naonobu-summer-and-winter-landscapes-2.jpg
+  crop:
+    x: 1734
+    y: 458
+    width: 12384
+    height: 6966
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2621697
+  sha256: d99e0bf002bade59822f6b34ffeba0b3b351eb916daca68286224b2b68937d75
+image_full:
+  file: naonobu-summer-and-winter-landscapes-2.jpg
+  width: 7350
+  height: 3318
+  bytes: 7507358
+  sha256: 39b196176be22055322e79b52d76d590e123762b339c2874157ee2452d98cd43
+colors:
+  dominant:
+    - hex: '#c8b08f'
+      share: 0.368
+    - hex: '#d3b683'
+      share: 0.21
+    - hex: '#c1a67c'
+      share: 0.18
+    - hex: '#af9879'
+      share: 0.159
+    - hex: '#8e7a60'
+      share: 0.061
+  brightness: 0.695
+  key: 0.84
+  shadows: 0.601
+  warmth: 0.717
+tier: c
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Snow covers the hills, trees and villages of a winter landscape under a golden sky, on
+    the second of Naonobu's pair of screens.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

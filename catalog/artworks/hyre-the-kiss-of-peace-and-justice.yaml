@@ -1,0 +1,95 @@
+schema_version: 1
+id: hyre-the-kiss-of-peace-and-justice
+title: The Kiss of Peace and Justice
+artist:
+  name: Laurent de La Hyre
+  born: 1606
+  died: 1656
+  nationality: French
+date:
+  display: '1654'
+  year: 1654
+medium: oil on canvas
+dimensions_cm:
+  height: 68.5
+  width: 89.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1971.102'
+  url: https://clevelandart.org/art/1971.102
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1971.102
+  file_url: https://openaccess-cdn.clevelandart.org/1971.102/1971.102_full.tif
+  width: 5500
+  height: 3899
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1656; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: hyre-the-kiss-of-peace-and-justice.jpg
+  crop:
+    x: 0
+    y: 636
+    width: 5500
+    height: 3094
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1864375
+  sha256: 842b7ef7433f3c865ec4e92f6edbdb5848fb44ed95fc274161bb7a4cf533a2e4
+image_full:
+  file: hyre-the-kiss-of-peace-and-justice.jpg
+  width: 5500
+  height: 3899
+  bytes: 4456106
+  sha256: e08d2c7939c4cc3796ad176069b09c3eba628425ade26a0162442e6b5888ae49
+colors:
+  dominant:
+    - hex: '#312b25'
+      share: 0.361
+    - hex: '#493a2f'
+      share: 0.286
+    - hex: '#6b5341'
+      share: 0.127
+    - hex: '#aba898'
+      share: 0.126
+    - hex: '#8b7b68'
+      share: 0.078
+  brightness: 0.32
+  key: 0.498
+  shadows: 0.163
+  warmth: 0.304
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Peace and Justice embrace in a quiet classical landscape beside an antique urn, as Peace
+    burns the weapons of war. The Latin inscription quotes a psalm: 'Justice and peace have
+    kissed'. La Hyre was a French painter of the classical school.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

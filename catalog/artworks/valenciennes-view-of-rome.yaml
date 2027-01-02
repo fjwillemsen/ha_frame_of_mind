@@ -1,0 +1,94 @@
+schema_version: 1
+id: valenciennes-view-of-rome
+title: View of Rome
+artist:
+  name: Pierre Henri de Valenciennes
+  born: 1750
+  died: 1819
+  nationality: French
+date:
+  display: c. 1782–84
+  year: 1784
+medium: oil on paper, mounted on board
+dimensions_cm:
+  height: 30.0
+  width: 49.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1970.55'
+  url: https://clevelandart.org/art/1970.55
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1970.55
+  file_url: https://openaccess-cdn.clevelandart.org/1970.55/1970.55_full.tif
+  width: 5950
+  height: 2935
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1819; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Purchase from the J. H. Wade Fund
+image:
+  file: valenciennes-view-of-rome.jpg
+  crop:
+    x: 366
+    y: 0
+    width: 5218
+    height: 2935
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2416705
+  sha256: 6bb73d6632b14048b00ec357117a739f39a67e7950802fa07d450807b0c6971d
+image_full:
+  file: valenciennes-view-of-rome.jpg
+  width: 5950
+  height: 2935
+  bytes: 4960709
+  sha256: 5383b0bb556222dec167af2fceaa27deca3b4e1b7c8e7b0aea1a25b053c2fed5
+colors:
+  dominant:
+    - hex: '#6c614e'
+      share: 0.19
+    - hex: '#d4c9ab'
+      share: 0.188
+    - hex: '#8da2b1'
+      share: 0.182
+    - hex: '#b3b8b1'
+      share: 0.174
+    - hex: '#887050'
+      share: 0.142
+  brightness: 0.581
+  key: 0.781
+  shadows: 0.307
+  warmth: 0.305
+tier: b
+tags:
+  seasons: []
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - cityscape
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The dome of St. Peter's rises beyond the rooftops of Rome in the evening light. Valenciennes
+    was a pioneer of painting oil sketches outdoors.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

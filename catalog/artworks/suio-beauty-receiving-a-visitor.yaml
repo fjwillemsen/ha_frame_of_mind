@@ -1,0 +1,94 @@
+schema_version: 1
+id: suio-beauty-receiving-a-visitor
+title: Beauty Receiving a Visitor
+artist:
+  name: Tamura Suio
+  born: null
+  died: null
+  nationality: Japanese
+date:
+  display: late 1600s–early 1700s
+  year: 1730
+medium: Hanging scroll; ink and color on silk
+dimensions_cm:
+  height: 50.4
+  width: 82.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.275'
+  url: https://clevelandart.org/art/1985.275
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.275
+  file_url: https://openaccess-cdn.clevelandart.org/1985.275/1985.275_full.tif
+  width: 6721
+  height: 4100
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1730; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: suio-beauty-receiving-a-visitor.jpg
+  crop:
+    x: 0
+    y: 160
+    width: 6721
+    height: 3781
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2242834
+  sha256: 06278b46570b4855028cb3ee67b70813db79db4b1f056bc6018f6092896602cd
+image_full:
+  file: suio-beauty-receiving-a-visitor.jpg
+  width: 6721
+  height: 4100
+  bytes: 6569632
+  sha256: f2a359352cac61fbb9c6d75020a10685cafb4cd50017e977f7397ba0dec2a441
+colors:
+  dominant:
+    - hex: '#97754b'
+      share: 0.383
+    - hex: '#886843'
+      share: 0.35
+    - hex: '#ac997f'
+      share: 0.099
+    - hex: '#6d5e41'
+      share: 0.083
+    - hex: '#707c5e'
+      share: 0.06
+  brightness: 0.494
+  key: 0.636
+  shadows: 0.42
+  warmth: 0.741
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Elegant women greet a visitor on the veranda of a house, as a breeze blows through the
+    room. Tamura Suiō was a painter of beauties in the early ukiyo-e style.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

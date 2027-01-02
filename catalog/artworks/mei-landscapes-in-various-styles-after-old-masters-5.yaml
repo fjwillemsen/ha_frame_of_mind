@@ -1,0 +1,93 @@
+schema_version: 1
+id: mei-landscapes-in-various-styles-after-old-masters-5
+title: Landscapes in Various Styles after Old Masters
+artist:
+  name: Mei Qing
+  born: 1623
+  died: 1697
+  nationality: Chinese
+date:
+  display: '1690'
+  year: 1690
+medium: 'album leaf: ink and color on paper'
+dimensions_cm:
+  height: 28.6
+  width: 44.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1962.157.5
+  url: https://clevelandart.org/art/1962.157.5
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1962.157.5
+  file_url: https://openaccess-cdn.clevelandart.org/1962.157.5/1962.157.5_full.tif
+  width: 6556
+  height: 4336
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1697; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: mei-landscapes-in-various-styles-after-old-masters-5.jpg
+  crop:
+    x: 98
+    y: 208
+    width: 6359
+    height: 3577
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2732109
+  sha256: 48033d1ca06aa8646d51a6dc28ef42376e8f58d11ac479cfeb6ef8412f1fd11c
+image_full:
+  file: mei-landscapes-in-various-styles-after-old-masters-5.jpg
+  width: 6336
+  height: 4126
+  bytes: 8838291
+  sha256: 29ba9c13396023c4ec33b44833f29e33d370a438dcd5260b36b30f7f7fab28bc
+colors:
+  dominant:
+    - hex: '#e7d0ae'
+      share: 0.545
+    - hex: '#dec7a2'
+      share: 0.326
+    - hex: '#beab8e'
+      share: 0.069
+    - hex: '#8a7f6b'
+      share: 0.036
+    - hex: '#555045'
+      share: 0.021
+  brightness: 0.803
+  key: 0.927
+  shadows: 0.723
+  warmth: 0.658
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A small pavilion stands among scattered pines on a misty hillside, painted in the manner
+    of the Yuan master Ni Zan. The leaf comes from Mei Qing's album of 1690.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

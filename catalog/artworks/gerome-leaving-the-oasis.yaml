@@ -1,0 +1,98 @@
+schema_version: 1
+id: gerome-leaving-the-oasis
+title: Leaving the Oasis
+artist:
+  name: Jean-Léon Gérôme
+  born: 1824
+  died: 1904
+  nationality: French
+date:
+  display: 1880s
+  year: 1889
+medium: oil on wood panel
+dimensions_cm:
+  height: 67.3
+  width: 98.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1977.126'
+  url: https://clevelandart.org/art/1977.126
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1977.126
+  file_url: https://openaccess-cdn.clevelandart.org/1977.126/1977.126_full.tif
+  width: 5988
+  height: 3655
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1904; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Noah L. Butkin
+image:
+  file: gerome-leaving-the-oasis.jpg
+  crop:
+    x: 0
+    y: 144
+    width: 5988
+    height: 3368
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1651005
+  sha256: a10b1b82f602f36d9a8c32cb80597500f1a629214e864a10d6776e87989d03fe
+image_full:
+  file: gerome-leaving-the-oasis.jpg
+  width: 5988
+  height: 3655
+  bytes: 4784674
+  sha256: e4507a67c8df7a0ab52f3830c0b4e6e9ec182de5d038918a3ba09a97130b3267
+colors:
+  dominant:
+    - hex: '#abafa7'
+      share: 0.366
+    - hex: '#d5c1a9'
+      share: 0.147
+    - hex: '#675a49'
+      share: 0.129
+    - hex: '#4f4438'
+      share: 0.125
+    - hex: '#a0805f'
+      share: 0.121
+  brightness: 0.581
+  key: 0.754
+  shadows: 0.332
+  warmth: 0.416
+tier: b
+tags:
+  seasons: []
+  weather:
+    - sunny
+    - hot
+  occasions: []
+  subjects:
+    - nature
+    - people
+    - animals
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A camel caravan sets off from a palm-shaded oasis into the desert, under a pale evening
+    sky. Gérôme travelled often in Egypt and the Near East and painted such scenes in meticulous
+    detail.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

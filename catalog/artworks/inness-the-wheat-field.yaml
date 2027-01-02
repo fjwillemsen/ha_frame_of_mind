@@ -1,0 +1,95 @@
+schema_version: 1
+id: inness-the-wheat-field
+title: The Wheat Field
+artist:
+  name: George Inness
+  born: 1825
+  died: 1894
+  nationality: American
+date:
+  display: c. 1875–77
+  year: 1877
+medium: oil on canvas
+dimensions_cm:
+  height: 50.8
+  width: 76.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1978.74'
+  url: https://clevelandart.org/art/1978.74
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1978.74
+  file_url: https://openaccess-cdn.clevelandart.org/1978.74/1978.74_full.tif
+  width: 5692
+  height: 3760
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1894; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Robert S. Copelin
+image:
+  file: inness-the-wheat-field.jpg
+  crop:
+    x: 46
+    y: 444
+    width: 5572
+    height: 3134
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2366287
+  sha256: ced159e238880b634308704c934dc60379e86104b39552c4bd08af506da07792
+image_full:
+  file: inness-the-wheat-field.jpg
+  width: 5572
+  height: 3722
+  bytes: 6087614
+  sha256: 6bacb66f9d3a5cb988c97f5398905fcc117b1c8bf6ef559b2a92f77bfa16fd30
+colors:
+  dominant:
+    - hex: '#2e2e28'
+      share: 0.268
+    - hex: '#55503e'
+      share: 0.213
+    - hex: '#443819'
+      share: 0.191
+    - hex: '#7d570e'
+      share: 0.12
+    - hex: '#643f0e'
+      share: 0.112
+  brightness: 0.303
+  key: 0.514
+  shadows: 0.168
+  warmth: 0.705
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - storm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A golden wheat field glows under a dark, stormy sky, with harvesters at work. Inness was
+    one of the most influential American landscape painters of the 19th century.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

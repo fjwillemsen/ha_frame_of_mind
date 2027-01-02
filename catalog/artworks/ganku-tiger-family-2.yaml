@@ -1,0 +1,94 @@
+schema_version: 1
+id: ganku-tiger-family-2
+title: Tiger Family
+artist:
+  name: Kishi Ganku
+  born: null
+  died: null
+  nationality: Japanese
+date:
+  display: early 1800s
+  year: 1838
+medium: One of a pair of six-panel folding screens; ink and color on paper
+dimensions_cm:
+  height: 164.8
+  width: 362.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1983.3.2
+  url: https://clevelandart.org/art/1983.3.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1983.3.2
+  file_url: https://openaccess-cdn.clevelandart.org/1983.3.2/1983.3.2_full.tif
+  width: 16315
+  height: 7812
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1838; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: ganku-tiger-family-2.jpg
+  crop:
+    x: 1122
+    y: 499
+    width: 12221
+    height: 6874
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2220260
+  sha256: 62d66256a6ac7e03fed796817bd4bb4c5fcd031f7d1f8866e90445bf1b3f8ce1
+image_full:
+  file: ganku-tiger-family-2.jpg
+  width: 7580
+  height: 3236
+  bytes: 5423180
+  sha256: 42c3bc45528a63369c2d0376f75ccf6d352d2bfd63392436c5cf95b911f4be62
+colors:
+  dominant:
+    - hex: '#d3c2aa'
+      share: 0.245
+    - hex: '#c4b49b'
+      share: 0.206
+    - hex: '#b1a28b'
+      share: 0.167
+    - hex: '#9c8e7a'
+      share: 0.158
+    - hex: '#827c6d'
+      share: 0.144
+  brightness: 0.662
+  key: 0.799
+  shadows: 0.486
+  warmth: 0.471
+tier: a
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A tiger crouches on a rock beneath a pine, while another family member prowls below, on
+    the second of Ganku's pair of screens. His tigers were in great demand among the nobles
+    of Kyoto.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

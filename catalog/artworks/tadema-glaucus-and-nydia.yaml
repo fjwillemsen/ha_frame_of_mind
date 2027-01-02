@@ -1,0 +1,93 @@
+schema_version: 1
+id: tadema-glaucus-and-nydia
+title: Glaucus and Nydia
+artist:
+  name: Lawrence Alma-Tadema
+  born: 1836
+  died: 1912
+  nationality: British
+date:
+  display: '1867'
+  year: 1867
+medium: oil on wood panel
+dimensions_cm:
+  height: 55.5
+  width: 81.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1977.128'
+  url: https://clevelandart.org/art/1977.128
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1977.128
+  file_url: https://openaccess-cdn.clevelandart.org/1977.128/1977.128_full.tif
+  width: 5408
+  height: 3293
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1912; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Noah L. Butkin
+image:
+  file: tadema-glaucus-and-nydia.jpg
+  crop:
+    x: 81
+    y: 85
+    width: 5327
+    height: 2996
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1923789
+  sha256: 2ad825375b3462b5a7e22db106bd66689996c430000a73f0b0ca2dfb78b4b6bb
+image_full:
+  file: tadema-glaucus-and-nydia.jpg
+  width: 5327
+  height: 3139
+  bytes: 3623636
+  sha256: 55dbb5b1d73498bfc288ae98715a00950a8f89eb3cd27dec569f9107717ff14c
+colors:
+  dominant:
+    - hex: '#241d18'
+      share: 0.326
+    - hex: '#413124'
+      share: 0.261
+    - hex: '#60462c'
+      share: 0.162
+    - hex: '#625043'
+      share: 0.118
+    - hex: '#967b5f'
+      share: 0.07
+  brightness: 0.269
+  key: 0.444
+  shadows: 0.096
+  warmth: 0.413
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The blind flower-seller Nydia weaves a rose garland for Glaucus, whom she secretly loves,
+    in a Pompeian villa. The story comes from Bulwer-Lytton's novel The Last Days of Pompeii.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

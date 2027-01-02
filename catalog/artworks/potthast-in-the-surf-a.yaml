@@ -1,0 +1,98 @@
+schema_version: 1
+id: potthast-in-the-surf-a
+title: In the Surf (recto)
+artist:
+  name: Edward H. Potthast
+  born: 1857
+  died: 1927
+  nationality: American
+date:
+  display: c. 1910
+  year: 1915
+medium: oil on panel
+dimensions_cm:
+  height: 31.8
+  width: 40.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2001.41.a
+  url: https://clevelandart.org/art/2001.41.a
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2001.41.a
+  file_url: https://openaccess-cdn.clevelandart.org/2001.41.a/2001.41.a_full.tif
+  width: 7399
+  height: 5717
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1927; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Virginia Rose Glidden and family and Mr. and Mrs.
+    William H. Marlatt Fund
+image:
+  file: potthast-in-the-surf-a.jpg
+  crop:
+    x: 0
+    y: 778
+    width: 7399
+    height: 4162
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3712126
+  sha256: 0b888bd795fa7300be03c412a444436abb55246831d67b3417a82931c6c10c7c
+image_full:
+  file: potthast-in-the-surf-a.jpg
+  width: 5591
+  height: 4320
+  bytes: 9640127
+  sha256: 1739256be353474a2a90b5775f90536512fbdc72c14c686cfb9d6725d018c02b
+colors:
+  dominant:
+    - hex: '#7a8381'
+      share: 0.253
+    - hex: '#ae976b'
+      share: 0.231
+    - hex: '#c5beae'
+      share: 0.227
+    - hex: '#6e6b47'
+      share: 0.146
+    - hex: '#4e3a33'
+      share: 0.106
+  brightness: 0.574
+  key: 0.752
+  shadows: 0.338
+  warmth: 0.51
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+    - hot
+  occasions: []
+  subjects:
+    - people
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A girl in yellow sits on the beach as bathers play in the surf beyond. Potthast painted
+    many carefree beach scenes in the early 1900s.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

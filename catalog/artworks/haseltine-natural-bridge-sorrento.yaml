@@ -1,0 +1,95 @@
+schema_version: 1
+id: haseltine-natural-bridge-sorrento
+title: Natural Bridge, Sorrento
+artist:
+  name: William Stanley Haseltine
+  born: 1835
+  died: 1900
+  nationality: American
+date:
+  display: '1856'
+  year: 1856
+medium: oil on paper mounted on canvas
+dimensions_cm:
+  height: 33.1
+  width: 47.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1961.228'
+  url: https://clevelandart.org/art/1961.228
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1961.228
+  file_url: https://openaccess-cdn.clevelandart.org/1961.228/1961.228_full.tif
+  width: 5299
+  height: 3661
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1900; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Helen Haseltine Plowden
+image:
+  file: haseltine-natural-bridge-sorrento.jpg
+  crop:
+    x: 0
+    y: 340
+    width: 5299
+    height: 2981
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2386182
+  sha256: 9f8151eb4e6e9e94008bccc62fb4af38975f3931e677a01faa299eb202f5a02b
+image_full:
+  file: haseltine-natural-bridge-sorrento.jpg
+  width: 5299
+  height: 3661
+  bytes: 5052258
+  sha256: e70b4b791f818fb0c8e37e1d24441f47e94b4eacd602858329ec9a8f2b28b3d4
+colors:
+  dominant:
+    - hex: '#1d160e'
+      share: 0.245
+    - hex: '#8d8d8b'
+      share: 0.213
+    - hex: '#3f2518'
+      share: 0.188
+    - hex: '#beb6ad'
+      share: 0.155
+    - hex: '#514726'
+      share: 0.1
+  brightness: 0.363
+  key: 0.583
+  shadows: 0.066
+  warmth: 0.352
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A natural rock arch spans an inlet on the coast near Sorrento, with the sea and the mountains
+    of the bay beyond. Haseltine painted it early in his career, after studying in Düsseldorf.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

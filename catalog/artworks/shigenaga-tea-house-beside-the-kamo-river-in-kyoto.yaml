@@ -1,0 +1,94 @@
+schema_version: 1
+id: shigenaga-tea-house-beside-the-kamo-river-in-kyoto
+title: Tea House Beside the Kamo River in Kyoto
+artist:
+  name: Nishimura Shigenaga
+  born: null
+  died: null
+  nationality: '?'
+date:
+  display: 1740s
+  year: 1749
+medium: color woodblock print
+dimensions_cm:
+  height: 29.5
+  width: 41.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1920.515'
+  url: https://clevelandart.org/art/1920.515
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1920.515
+  file_url: https://openaccess-cdn.clevelandart.org/1920.515/1920.515_full.tif
+  width: 7387
+  height: 5306
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1749; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift from J. H. Wade
+image:
+  file: shigenaga-tea-house-beside-the-kamo-river-in-kyoto.jpg
+  crop:
+    x: 52
+    y: 377
+    width: 7335
+    height: 4126
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3814417
+  sha256: 8e0937b10e14b7112127a81492917784b59275d45f5ce6aeb3c077e376a48111
+image_full:
+  file: shigenaga-tea-house-beside-the-kamo-river-in-kyoto.jpg
+  width: 5972
+  height: 4242
+  bytes: 11250369
+  sha256: 13d1661d999386cc69345b1485f4e4b8c5d7e62cbf3adfa4248bf96937a54eec
+colors:
+  dominant:
+    - hex: '#bf9367'
+      share: 0.319
+    - hex: '#8c6947'
+      share: 0.236
+    - hex: '#524234'
+      share: 0.164
+    - hex: '#b07d40'
+      share: 0.152
+    - hex: '#ca9237'
+      share: 0.086
+  brightness: 0.521
+  key: 0.758
+  shadows: 0.313
+  warmth: 0.823
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Guests eat, drink and play music in a teahouse beside the Kamo River in Kyoto, with more
+    revellers on the riverbank beyond. Nishimura Shigenaga was an early designer of Edo perspective
+    prints.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

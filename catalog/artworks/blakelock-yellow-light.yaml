@@ -1,0 +1,98 @@
+schema_version: 1
+id: blakelock-yellow-light
+title: Yellow Light
+artist:
+  name: Ralph A. Blakelock
+  born: 1847
+  died: 1919
+  nationality: American
+date:
+  display: before 1905
+  year: 1905
+medium: oil on canvas
+dimensions_cm:
+  height: 35.5
+  width: 61.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1931.440'
+  url: https://clevelandart.org/art/1931.440
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1931.440
+  file_url: https://openaccess-cdn.clevelandart.org/1931.440/1931.440_full.tif
+  width: 5000
+  height: 2845
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1919; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Mrs. Henry A. Everett for the Dorothy Burnham Everett
+    Memorial Collection
+image:
+  file: blakelock-yellow-light.jpg
+  crop:
+    x: 0
+    y: 26
+    width: 4965
+    height: 2793
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3125511
+  sha256: 2ad817f43c668a682201ac90e9b6359d75855ca4039a4febffbf66e2ac516c5c
+image_full:
+  file: blakelock-yellow-light.jpg
+  width: 4965
+  height: 2845
+  bytes: 4801029
+  sha256: e64de204a85727bc2e9801f3e93f6e70c2b7e0ff7433c57ab09c35e9c064f155
+colors:
+  dominant:
+    - hex: '#b59f77'
+      share: 0.319
+    - hex: '#aa8f65'
+      share: 0.282
+    - hex: '#4c3625'
+      share: 0.127
+    - hex: '#654c32'
+      share: 0.113
+    - hex: '#34271d'
+      share: 0.089
+  brightness: 0.501
+  key: 0.741
+  shadows: 0.213
+  warmth: 0.693
+tier: c
+tags:
+  seasons:
+    - autumn
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A low, golden light spreads over a quiet meadow and a pond, framed by dark, feathery trees.
+    Blakelock's dreamy twilight landscapes were little valued in his lifetime, but much sought
+    after later.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

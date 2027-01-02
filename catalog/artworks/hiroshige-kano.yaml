@@ -1,0 +1,94 @@
+schema_version: 1
+id: hiroshige-kano
+title: Kanō, from the series Sixty-nine Stations of the Kisokaidō
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: c. 1835–37
+  year: 1837
+medium: Color woodblock print, ink and color on paper
+dimensions_cm:
+  height: 22.1
+  width: 34.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.321'
+  url: https://clevelandart.org/art/1985.321
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.321
+  file_url: https://openaccess-cdn.clevelandart.org/1985.321/1985.321_full.tif
+  width: 7567
+  height: 5066
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: hiroshige-kano.jpg
+  crop:
+    x: 311
+    y: 609
+    width: 6946
+    height: 3907
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3044382
+  sha256: 07732405d482e041bc0ae73093bb622174f2ddcde481b93754bc29aa3eddc56c
+image_full:
+  file: hiroshige-kano.jpg
+  width: 5923
+  height: 3793
+  bytes: 7874620
+  sha256: 1023a7474abcb9aa261f170ae04afff9ae41e9e8deec88b9d2bdfc2debb50de8
+colors:
+  dominant:
+    - hex: '#bead95'
+      share: 0.37
+    - hex: '#788673'
+      share: 0.182
+    - hex: '#9e917e'
+      share: 0.171
+    - hex: '#33322b'
+      share: 0.136
+    - hex: '#5f5e4f'
+      share: 0.112
+  brightness: 0.548
+  key: 0.718
+  shadows: 0.235
+  warmth: 0.392
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Travellers walk beneath tall pines along the Kisokaidō road at Kanō. The road linked Edo
+    and Kyoto through the mountains and had 69 post stations.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

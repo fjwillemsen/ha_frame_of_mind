@@ -1,0 +1,95 @@
+schema_version: 1
+id: li-new-year-s-day-in-a-village-at-stone-lake
+title: New Year's Day in a Village at Stone Lake
+artist:
+  name: Li Shida
+  born: 1549
+  died: 1621
+  nationality: Chinese
+date:
+  display: '1609'
+  year: 1609
+medium: Album leaf; ink and light color on paper
+dimensions_cm:
+  height: 33.3
+  width: 53.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1980.178'
+  url: https://clevelandart.org/art/1980.178
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.178
+  file_url: https://openaccess-cdn.clevelandart.org/1980.178/1980.178_full.tif
+  width: 12490
+  height: 7694
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1621; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund
+image:
+  file: li-new-year-s-day-in-a-village-at-stone-lake.jpg
+  crop:
+    x: 1336
+    y: 1104
+    width: 9819
+    height: 5523
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3720630
+  sha256: 2ab403e5106fbb5faaf54c0f2d107102774cf6a9473c36ae4f58c482a6deae36
+image_full:
+  file: li-new-year-s-day-in-a-village-at-stone-lake.jpg
+  width: 5513
+  height: 3478
+  bytes: 8390276
+  sha256: e23f6307ed9cf3956a548c1c40361a8306b699a6986e915d1d08ffc215e69e67
+colors:
+  dominant:
+    - hex: '#af9e8f'
+      share: 0.283
+    - hex: '#a19182'
+      share: 0.273
+    - hex: '#918275'
+      share: 0.197
+    - hex: '#807267'
+      share: 0.134
+    - hex: '#6b5f58'
+      share: 0.078
+  brightness: 0.572
+  key: 0.673
+  shadows: 0.44
+  warmth: 0.347
+tier: b
+tags:
+  seasons:
+    - winter
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Villagers visit the elders on New Year's Day, while boys set off firecrackers in a courtyard
+    among bare willows. Li Shida was a Ming dynasty painter from Suzhou.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: japan-horse-stable-2
+title: Horse Stable
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: early 1500s
+  year: 1525
+medium: One of a pair of six-panel folding screens; ink, color, and gold on paper
+dimensions_cm:
+  height: 146.1
+  width: 346.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1934.373.2
+  url: https://clevelandart.org/art/1934.373.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1934.373.2
+  file_url: https://openaccess-cdn.clevelandart.org/1934.373.2/1934.373.2_full.tif
+  width: 16943
+  height: 7587
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1525; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Edward L. Whittemore Fund
+image:
+  file: japan-horse-stable-2.jpg
+  crop:
+    x: 3929
+    y: 1577
+    width: 9833
+    height: 5531
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2289110
+  sha256: 26a571af16e7e86174b426c4f7f714c59cac5a1026b7f1cda88de979fe2ace68
+image_full:
+  file: japan-horse-stable-2.jpg
+  width: 7181
+  height: 2507
+  bytes: 5040056
+  sha256: 813956387b6e6c72afdd4415b4378290e6b4478bf8790e0b189a9e04b6d413f9
+colors:
+  dominant:
+    - hex: '#95724a'
+      share: 0.282
+    - hex: '#44352d'
+      share: 0.215
+    - hex: '#806b53'
+      share: 0.181
+    - hex: '#6c553e'
+      share: 0.178
+    - hex: '#4f4531'
+      share: 0.106
+  brightness: 0.4
+  key: 0.569
+  shadows: 0.238
+  warmth: 0.599
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Horses of every colour stand in a row of stalls, while falconers and their guests gather
+    on the veranda below. The screen is the companion of another showing the same stable.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

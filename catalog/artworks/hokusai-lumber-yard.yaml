@@ -1,0 +1,94 @@
+schema_version: 1
+id: hokusai-lumber-yard
+title: Lumber Yard
+artist:
+  name: Katsushika Hokusai
+  born: 1760
+  died: 1849
+  nationality: Japanese
+date:
+  display: 1760–1849
+  year: 1849
+medium: color woodblock print
+dimensions_cm:
+  height: 26.2
+  width: 38.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1166'
+  url: https://clevelandart.org/art/1916.1166
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1166
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1166/1916.1166_full.tif
+  width: 7437
+  height: 5190
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1849; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: hokusai-lumber-yard.jpg
+  crop:
+    x: 163
+    y: 320
+    width: 7066
+    height: 3974
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2648843
+  sha256: e0914c042dd22fbe1ab685d45b2b1b94c33832f63c1dc36ff5cefe337098da6e
+image_full:
+  file: hokusai-lumber-yard.jpg
+  width: 5881
+  height: 3949
+  bytes: 6881955
+  sha256: 21fe9ff826a2c3c2fae0973cefc5557345175adc7bdcfb301fa1455b09775ffd
+colors:
+  dominant:
+    - hex: '#a98763'
+      share: 0.366
+    - hex: '#957453'
+      share: 0.24
+    - hex: '#79664b'
+      share: 0.17
+    - hex: '#4a5141'
+      share: 0.103
+    - hex: '#604b36'
+      share: 0.072
+  brightness: 0.481
+  key: 0.656
+  shadows: 0.305
+  warmth: 0.651
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - cityscape
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Workers stack and saw timber in a lumber yard in Edo, with Mount Fuji seen between the
+    tall poles. Hokusai loved to show people at work against the mountain.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

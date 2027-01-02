@@ -1,0 +1,94 @@
+schema_version: 1
+id: beckmann-perseus-s-last-duty
+title: Perseus's Last Duty
+artist:
+  name: Max Beckmann
+  born: 1884
+  died: 1950
+  nationality: German
+date:
+  display: '1949'
+  year: 1949
+medium: oil on canvas
+dimensions_cm:
+  height: 125.0
+  width: 178.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2013.7'
+  url: https://clevelandart.org/art/2013.7
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2013.7
+  file_url: https://openaccess-cdn.clevelandart.org/2013.7/2013.7_full.tif
+  width: 7712
+  height: 4796
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1950; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. Henry White Cannon by exchange
+image:
+  file: beckmann-perseus-s-last-duty.jpg
+  crop:
+    x: 0
+    y: 229
+    width: 7712
+    height: 4338
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3175971
+  sha256: badd72e62b675313729b1c9d6420aa51a60fbbfcb38a67effd31e7567d3f60df
+image_full:
+  file: beckmann-perseus-s-last-duty.jpg
+  width: 6947
+  height: 4320
+  bytes: 10878476
+  sha256: ed06cf86be06226f666f795e3b94a63487645ad29c3d29b289f877bd841832d3
+colors:
+  dominant:
+    - hex: '#262628'
+      share: 0.577
+    - hex: '#9f7e7c'
+      share: 0.175
+    - hex: '#544443'
+      share: 0.12
+    - hex: '#4e5e48'
+      share: 0.062
+    - hex: '#91483d'
+      share: 0.047
+  brightness: 0.275
+  key: 0.422
+  shadows: 0.123
+  warmth: 0.125
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: true
+  violence: true
+  religious: false
+  mythology: true
+  notes: null
+description:
+  en: >-
+    A warrior raises his sword among tangled, brightly coloured figures, in Beckmann's dark
+    retelling of the story of Perseus. It was one of the last large works of the German painter,
+    who died in New York in 1950.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

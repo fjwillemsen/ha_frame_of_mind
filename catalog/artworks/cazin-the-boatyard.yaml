@@ -1,0 +1,94 @@
+schema_version: 1
+id: cazin-the-boatyard
+title: The Boatyard
+artist:
+  name: Jean-Charles Cazin
+  born: 1841
+  died: 1901
+  nationality: French
+date:
+  display: c. 1875
+  year: 1880
+medium: oil on fabric
+dimensions_cm:
+  height: 105.4
+  width: 149.9
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1977.123'
+  url: https://clevelandart.org/art/1977.123
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1977.123
+  file_url: https://openaccess-cdn.clevelandart.org/1977.123/1977.123_full.tif
+  width: 5933
+  height: 3743
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1901; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Noah L. Butkin
+image:
+  file: cazin-the-boatyard.jpg
+  crop:
+    x: 0
+    y: 283
+    width: 5933
+    height: 3337
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2194225
+  sha256: 1b9a027603a177ae9392b7bdeb05296086803781346ed1b468931575fa6560d2
+image_full:
+  file: cazin-the-boatyard.jpg
+  width: 5933
+  height: 3743
+  bytes: 5484485
+  sha256: f3fd6fb5c2de99db256f6f5f5bf019f4709613e76a782f0cc313cc6ff360d5ca
+colors:
+  dominant:
+    - hex: '#9f8a6d'
+      share: 0.228
+    - hex: '#b6a58b'
+      share: 0.185
+    - hex: '#d5cebd'
+      share: 0.172
+    - hex: '#826c50'
+      share: 0.171
+    - hex: '#645442'
+      share: 0.139
+  brightness: 0.56
+  key: 0.757
+  shadows: 0.294
+  warmth: 0.526
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Men build wooden boats on the shore at Boulogne, while a young man tends a smoky fire
+    to melt tar. Cazin showed the painting at the Paris Salon of 1876, the start of his official
+    career.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

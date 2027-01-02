@@ -1,0 +1,94 @@
+schema_version: 1
+id: schonfeld-abduction-of-the-sabine-women
+title: Abduction of the Sabine Women
+artist:
+  name: Johann Heinrich Schönfeld
+  born: 1609
+  died: 1684
+  nationality: German
+date:
+  display: c. 1640
+  year: 1645
+medium: oil on canvas
+dimensions_cm:
+  height: 129.0
+  width: 178.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1982.143'
+  url: https://clevelandart.org/art/1982.143
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1982.143
+  file_url: https://openaccess-cdn.clevelandart.org/1982.143/1982.143_full.tif
+  width: 6194
+  height: 4250
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1684; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: schonfeld-abduction-of-the-sabine-women.jpg
+  crop:
+    x: 0
+    y: 383
+    width: 6194
+    height: 3484
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1851225
+  sha256: 7ec148ad1c76fbb0cd539f3b8f83f3b24c75ed03120089eabc971cb6574f3207
+image_full:
+  file: schonfeld-abduction-of-the-sabine-women.jpg
+  width: 6194
+  height: 4250
+  bytes: 5618103
+  sha256: e3c4452a8b19500f0496f189244ca35910149184a07ab4f30edfccfe7590796e
+colors:
+  dominant:
+    - hex: '#322d27'
+      share: 0.263
+    - hex: '#61645e'
+      share: 0.231
+    - hex: '#4e4a42'
+      share: 0.194
+    - hex: '#6a858e'
+      share: 0.16
+    - hex: '#8d9086'
+      share: 0.122
+  brightness: 0.379
+  key: 0.52
+  shadows: 0.175
+  warmth: 0.115
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: true
+  religious: false
+  mythology: true
+  notes: null
+description:
+  en: >-
+    Roman soldiers seize the Sabine women in a grand square full of classical buildings, as
+    told in the legend of the founding of Rome. Schönfeld was a German painter who spent years
+    in Italy.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

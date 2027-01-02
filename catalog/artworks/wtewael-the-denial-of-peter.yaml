@@ -1,0 +1,93 @@
+schema_version: 1
+id: wtewael-the-denial-of-peter
+title: The Denial of Peter
+artist:
+  name: Peter Wtewael
+  born: 1596
+  died: 1660
+  nationality: Dutch
+date:
+  display: c. 1624–28
+  year: 1628
+medium: oil on wood
+dimensions_cm:
+  height: 43.8
+  width: 61.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1972.169'
+  url: https://clevelandart.org/art/1972.169
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1972.169
+  file_url: https://openaccess-cdn.clevelandart.org/1972.169/1972.169_full.tif
+  width: 6000
+  height: 3698
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1660; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Noah L. Butkin
+image:
+  file: wtewael-the-denial-of-peter.jpg
+  crop:
+    x: 0
+    y: 36
+    width: 6000
+    height: 3375
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1896166
+  sha256: 62e61b14fb98b29363375911ba1e193a179d7b1d691cb81519534692ae285e2d
+image_full:
+  file: wtewael-the-denial-of-peter.jpg
+  width: 6000
+  height: 3698
+  bytes: 4487140
+  sha256: 68d8647df36fc03b2dda2733fb9789732d7d3e77dfc0c0206ca0a0333869ded8
+colors:
+  dominant:
+    - hex: '#241b18'
+      share: 0.37
+    - hex: '#39261f'
+      share: 0.273
+    - hex: '#4e2921'
+      share: 0.13
+    - hex: '#6b5140'
+      share: 0.103
+    - hex: '#a17d5f'
+      share: 0.064
+  brightness: 0.212
+  key: 0.369
+  shadows: 0.093
+  warmth: 0.363
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Peter denies knowing Jesus, in a dark room lit by a fire, as a maid and soldiers question
+    him. Peter Wtewael was the son of the Utrecht painter Joachim Wtewael.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

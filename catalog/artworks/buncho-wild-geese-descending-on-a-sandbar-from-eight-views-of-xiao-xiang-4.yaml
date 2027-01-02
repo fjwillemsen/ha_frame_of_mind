@@ -1,0 +1,95 @@
+schema_version: 1
+id: buncho-wild-geese-descending-on-a-sandbar-from-eight-views-of-xiao-xiang-4
+title: Wild Geese Descending on a Sandbar, from Eight Views of Xiao-Xiang
+artist:
+  name: Tani Bunchō
+  born: 1763
+  died: 1841
+  nationality: Japanese
+date:
+  display: '1788'
+  year: 1788
+medium: album leaf remounted as a hanging scroll; ink and color on paper
+dimensions_cm:
+  height: 29.5
+  width: 49.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1980.188.4
+  url: https://clevelandart.org/art/1980.188.4
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.188.4
+  file_url: https://openaccess-cdn.clevelandart.org/1980.188.4/1980.188.4_full.tif
+  width: 13077
+  height: 8097
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1841; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund
+image:
+  file: buncho-wild-geese-descending-on-a-sandbar-from-eight-views-of-xiao-xiang-4.jpg
+  crop:
+    x: 236
+    y: 298
+    width: 12605
+    height: 7090
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1904558
+  sha256: 96353f5b6cb0a4024078cf8293db066a5fce8635397c279c0807863698c609a6
+image_full:
+  file: buncho-wild-geese-descending-on-a-sandbar-from-eight-views-of-xiao-xiang-4.jpg
+  width: 6725
+  height: 4030
+  bytes: 6470464
+  sha256: dfa3ee7d61ac2505cb73903d20758e2b38e207a59ab1298e6db64472159b4949
+colors:
+  dominant:
+    - hex: '#d8c8b5'
+      share: 0.515
+    - hex: '#c4b6a7'
+      share: 0.18
+    - hex: '#b1a395'
+      share: 0.106
+    - hex: '#9a9187'
+      share: 0.088
+    - hex: '#c8ae9a'
+      share: 0.064
+  brightness: 0.75
+  key: 0.851
+  shadows: 0.616
+  warmth: 0.386
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A long line of geese comes down to rest on a sandbar among reeds, under a pink evening
+    sky. The scene is one of the Eight Views of Xiao-Xiang, painted by Tani Bunchō in 1788.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

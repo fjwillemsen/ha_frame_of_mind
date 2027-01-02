@@ -1,0 +1,95 @@
+schema_version: 1
+id: yusho-winter-and-summer-flowers-1
+title: Winter and Summer Flowers
+artist:
+  name: Kaihō Yūshō
+  born: 1533
+  died: 1615
+  nationality: Japanese
+date:
+  display: c. 1600
+  year: 1605
+medium: One of a pair of six-panel folding screens; ink, color, and gold on paper
+dimensions_cm:
+  height: 157.0
+  width: 357.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1987.40.1
+  url: https://clevelandart.org/art/1987.40.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1987.40.1
+  file_url: https://openaccess-cdn.clevelandart.org/1987.40.1/1987.40.1_full.tif
+  width: 17262
+  height: 7975
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1615; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: yusho-winter-and-summer-flowers-1.jpg
+  crop:
+    x: 4244
+    y: 432
+    width: 12587
+    height: 7080
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1605394
+  sha256: e30cde2cc467e54e20bb50572c75e4942fc557d435a0799e55bb545ae5e55094
+image_full:
+  file: yusho-winter-and-summer-flowers-1.jpg
+  width: 7488
+  height: 3150
+  bytes: 4447190
+  sha256: 181c1b4af2070d3c37ea3dd4f2c7bed5cca72b56efd8aa08243b4ae8b98ac877
+colors:
+  dominant:
+    - hex: '#b08c5c'
+      share: 0.274
+    - hex: '#bb9c76'
+      share: 0.248
+    - hex: '#a78865'
+      share: 0.19
+    - hex: '#947450'
+      share: 0.153
+    - hex: '#836a4f'
+      share: 0.103
+  brightness: 0.579
+  key: 0.742
+  shadows: 0.469
+  warmth: 0.762
+tier: b
+tags:
+  seasons:
+    - winter
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    White camellias bloom behind a great pine by a stream in winter, on a pale screen. Kaihō
+    Yūshō was one of the great painters of the Momoyama period.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

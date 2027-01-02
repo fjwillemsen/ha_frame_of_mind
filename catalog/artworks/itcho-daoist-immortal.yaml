@@ -1,0 +1,94 @@
+schema_version: 1
+id: itcho-daoist-immortal
+title: Daoist Immortal
+artist:
+  name: Hanabusa Itchō
+  born: 1652
+  died: 1724
+  nationality: Japanese
+date:
+  display: 1615–1868
+  year: 1868
+medium: hanging scroll, ink and color on paper
+dimensions_cm:
+  height: 38.2
+  width: 51.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1998.293'
+  url: https://clevelandart.org/art/1998.293
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1998.293
+  file_url: https://openaccess-cdn.clevelandart.org/1998.293/1998.293_full.tif
+  width: 7253
+  height: 5451
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1724; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Leighton R. and Rosemarie Longhi
+image:
+  file: itcho-daoist-immortal.jpg
+  crop:
+    x: 58
+    y: 776
+    width: 7137
+    height: 4015
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1764365
+  sha256: fa8043f941c870286e731951f7e5cf95d4313b4124dd9a9d47199a420c503ac6
+image_full:
+  file: itcho-daoist-immortal.jpg
+  width: 5656
+  height: 4195
+  bytes: 4680836
+  sha256: 0532912a02a71cf469a8a7119f6f23ea19dd50962817595f711bf58e7372a808
+colors:
+  dominant:
+    - hex: '#bfb198'
+      share: 0.373
+    - hex: '#c6b7a2'
+      share: 0.294
+    - hex: '#b5a78f'
+      share: 0.213
+    - hex: '#9f927d'
+      share: 0.063
+    - hex: '#817563'
+      share: 0.038
+  brightness: 0.704
+  key: 0.795
+  shadows: 0.63
+  warmth: 0.496
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A Daoist immortal rides through the clouds, while a figure below looks up in wonder, in
+    a few swift strokes of ink. Hanabusa Itchō was a witty Edo painter, at one time exiled
+    to a remote island.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,93 @@
+schema_version: 1
+id: zha-landscape-album-in-various-styles-landscape-after-wu-zhen-10
+title: 'Landscape Album in Various Styles: Landscape after Wu Zhen'
+artist:
+  name: Zha Shibiao
+  born: 1615
+  died: 1698
+  nationality: Chinese
+date:
+  display: '1684'
+  year: 1684
+medium: album leaf, ink and light color on paper
+dimensions_cm:
+  height: 29.9
+  width: 39.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1955.37.10
+  url: https://clevelandart.org/art/1955.37.10
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1955.37.10
+  file_url: https://openaccess-cdn.clevelandart.org/1955.37.10/1955.37.10_full.tif
+  width: 5482
+  height: 4236
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1698; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Severance A. Millikin
+image:
+  file: zha-landscape-album-in-various-styles-landscape-after-wu-zhen-10.jpg
+  crop:
+    x: 230
+    y: 767
+    width: 5099
+    height: 2868
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2662659
+  sha256: 5daf32ab2e66f7029dd161fceb44c080a97dc8a4ad534d982f2f3ef747b02add
+image_full:
+  file: zha-landscape-album-in-various-styles-landscape-after-wu-zhen-10.jpg
+  width: 5099
+  height: 3668
+  bytes: 5924240
+  sha256: b5ee4fc8d81e700f8faa7b0ba42207c00c165e08d752a89f7dfbcf66d358f5fa
+colors:
+  dominant:
+    - hex: '#d4cab5'
+      share: 0.244
+    - hex: '#b8af9c'
+      share: 0.192
+    - hex: '#817d70'
+      share: 0.188
+    - hex: '#9c9586'
+      share: 0.161
+    - hex: '#67655a'
+      share: 0.136
+  brightness: 0.617
+  key: 0.77
+  shadows: 0.387
+  warmth: 0.339
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A figure crosses a bridge towards houses hidden among tall trees, in the manner of Wu
+    Zhen. Zha Shibiao painted each leaf of the album in a different master's style.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

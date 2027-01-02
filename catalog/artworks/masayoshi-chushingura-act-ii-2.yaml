@@ -1,0 +1,95 @@
+schema_version: 1
+id: masayoshi-chushingura-act-ii-2
+title: >-
+  Chushingura: Act II (from the series Perspective Pictures for The Treasure House of Loyalty)
+artist:
+  name: Kitao Masayoshi
+  born: 1761
+  died: 1824
+  nationality: Japanese
+date:
+  display: c. 1790s
+  year: 1799
+medium: color woodblock print
+dimensions_cm:
+  height: 30.7
+  width: 42.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1985.338.2
+  url: https://clevelandart.org/art/1985.338.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.338.2
+  file_url: https://openaccess-cdn.clevelandart.org/1985.338.2/1985.338.2_full.tif
+  width: 7345
+  height: 5414
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1824; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: masayoshi-chushingura-act-ii-2.jpg
+  crop:
+    x: 331
+    y: 1556
+    width: 6280
+    height: 3533
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3208545
+  sha256: 8447077a5136c88af73b39d29e542bb22586094629dabb0bd2b6ee0e3d45bff0
+image_full:
+  file: masayoshi-chushingura-act-ii-2.jpg
+  width: 5011
+  height: 4143
+  bytes: 7013284
+  sha256: ad0c4be0f90b61ef2795db2a71eb7a478ca50f87741007f537c953762808a90f
+colors:
+  dominant:
+    - hex: '#a99a86'
+      share: 0.27
+    - hex: '#c2b49e'
+      share: 0.218
+    - hex: '#8c7f6e'
+      share: 0.201
+    - hex: '#6a6558'
+      share: 0.118
+    - hex: '#ae7f6c'
+      share: 0.1
+  brightness: 0.581
+  key: 0.729
+  shadows: 0.381
+  warmth: 0.435
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Act II of the Chūshingura, in a courtyard where a retainer tries a sword on a pine branch,
+    drawn in deep perspective. The play tells of the revenge of 47 masterless samurai.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

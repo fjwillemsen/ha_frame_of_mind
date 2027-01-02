@@ -392,3 +392,478 @@
   revisit: false
   decided: '2026-12-28'
   notes: 'From the NGA open data (object 321, 1939.1.180), 6007 × 3489 px.'
+
+- id: bian-album-of-calligraphy-and-paintings-a
+  title: Album of Calligraphy and Paintings
+  artist: Bian Shoumin
+  date: first half of the 1700s
+  reason: not_painting
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1999.260.a. Suggested: Mostly calligraphy.'
+
+- id: bian-album-of-calligraphy-and-paintings-b
+  title: Album of Calligraphy and Paintings
+  artist: Bian Shoumin
+  date: first half of the 1700s
+  reason: not_painting
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1999.260.b. Suggested: Mostly calligraphy.'
+
+- id: bian-album-of-calligraphy-and-paintings-e
+  title: Album of Calligraphy and Paintings
+  artist: Bian Shoumin
+  date: first half of the 1700s
+  reason: not_painting
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1999.260.e. Suggested: Mostly calligraphy.'
+
+- id: bian-album-of-calligraphy-and-paintings-h
+  title: Album of Calligraphy and Paintings
+  artist: Bian Shoumin
+  date: first half of the 1700s
+  reason: not_painting
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1999.260.h. Suggested: Mostly calligraphy.'
+
+- id: bian-album-of-calligraphy-and-paintings-k
+  title: Album of Calligraphy and Paintings
+  artist: Bian Shoumin
+  date: first half of the 1700s
+  reason: not_painting
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1999.260.k. Suggested: Mostly calligraphy.'
+
+- id: fan-album-of-miscellaneous-subjects-colophon-11
+  title: Album of Miscellaneous Subjects, Colophon
+  artist: Fan Qi
+  date: early 1650s
+  reason: not_painting
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1975.22.11. Suggested: Mostly calligraphy.'
+
+- id: fan-album-of-miscellaneous-subjects-leaf-3-3
+  title: Album of Miscellaneous Subjects, Leaf 3
+  artist: Fan Qi
+  date: early 1650s
+  reason: format
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1975.22.3. Suggested
+
+- id: fan-album-of-miscellaneous-subjects-leaf-4-4
+  title: Album of Miscellaneous Subjects, Leaf 4
+  artist: Fan Qi
+  date: early 1650s
+  reason: format
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1975.22.4. Suggested
+
+- id: fan-album-of-miscellaneous-subjects-leaf-5-5
+  title: Album of Miscellaneous Subjects, Leaf 5
+  artist: Fan Qi
+  date: early 1650s
+  reason: format
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1975.22.5. Suggested
+
+- id: fan-album-of-miscellaneous-subjects-leaf-6-6
+  title: Album of Miscellaneous Subjects, Leaf 6
+  artist: Fan Qi
+  date: early 1650s
+  reason: format
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1975.22.6. Suggested
+
+- id: fan-album-of-miscellaneous-subjects-leaf-7-7
+  title: Album of Miscellaneous Subjects, Leaf 7
+  artist: Fan Qi
+  date: early 1650s
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1975.22.7. Suggested
+
+- id: fan-album-of-miscellaneous-subjects-leaf-8-8
+  title: Album of Miscellaneous Subjects, Leaf 8
+  artist: Fan Qi
+  date: early 1650s
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1975.22.8. Suggested
+
+- id: fan-album-of-miscellaneous-subjects-leaf-9-9
+  title: Album of Miscellaneous Subjects, Leaf 9
+  artist: Fan Qi
+  date: early 1650s
+  reason: format
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1975.22.9. Suggested
+
+- id: ichijun-portrait-of-basho
+  title: Portrait of Basho
+  artist: Ichijun
+  date: 1700s
+  reason: format
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1988.72. Suggested: A portrait.'
+
+- id: taiga-west-lake
+  title: West Lake
+  artist: Ike Taiga
+  date: mid-1700s
+  reason: quality
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1970.69. Suggested
+
+- id: hoitsu-chrysanthemums-by-the-water
+  title: Chrysanthemums by the Water
+  artist: Sakai Hōitsu
+  date: 1761–1828
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1961.259. Suggested
+
+- id: nichokuan-tiger-2
+  title: Tiger
+  artist: Soga Nichokuan
+  date: early to mid-1600s
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1985.134.2. Suggested
+
+- id: tessai-sake-party-with-no-light
+  title: Sake Party with No Light
+  artist: Tomioka Tessai
+  date: late 1800s–early 1900s
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1982.156. Suggested
+
+- id: korea-gathering-among-the-members-of-office-censor-general
+  title: Gathering among the Members of Office Censor-General
+  artist: Unknown artist
+  date: 1700s
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1997.147. Suggested
+
+- id: china-the-killing-of-three-warriors-with-two-peaches
+  title: The Killing of Three Warriors with Two Peaches
+  artist: Unknown artist
+  date: 202 BCE–220 CE
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1946.238. Suggested (image size unknown)
+
+- id: japan-thirty-six-poetic-immortals-of-the-buddhist-clergy
+  title: Thirty-Six Poetic Immortals of the Buddhist Clergy
+  artist: Unknown artist
+  date: late 1300s–1400s
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1985.88. Suggested
+
+- id: japan-toba-e
+  title: Toba-e (Comic Picture)
+  artist: Unknown artist
+  date: c. 1615–99
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1917.100. Suggested
+
+- id: china-water-buffalo-and-herdboys
+  title: Water Buffalo and Herdboys
+  artist: Unknown artist
+  date: late 1200s–early 1300s
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1977.200. Suggested
+
+- id: donshu-fish-in-a-lotus-pond
+  title: Fish in a Lotus Pond
+  artist: Ōhara Donshū
+  date: 1800s
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1973.188. Suggested
+
+- id: masanobu-no-title
+  title: No Title
+  artist: Okumura Masanobu
+  date: 1742–1755
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1949.125. Suggested
+
+- id: masanobu-three-courtesans-with-a-client
+  title: Three Courtesans with a Client
+  artist: Okumura Masanobu
+  date: early 1700s
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1985.337. Suggested: Pleasure-quarter scene.'
+
+- id: masanobu-twilight-at-nakanocho
+  title: Twilight at Nakanocho
+  artist: Okumura Masanobu
+  date: 1686–1764
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1985.243. Suggested
+
+- id: harunobu-woman-watching-young-couple-embrace-on-a-veranda
+  title: Woman Watching Young Couple Embrace on a Veranda
+  artist: Suzuki Harunobu
+  date: late 1760s
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1985.308. Suggested: Pleasure-quarter scene.'
+
+- id: trioson-sketch-for-the-revolt-at-cairo
+  title: Sketch for "The Revolt at Cairo"
+  artist: Anne-Louis Girodet de Roucy-Trioson
+  date: c. 1809
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1965.310. Suggested: A study or sketch.'
+
+- id: cinier-chateauvieux-sur-suran
+  title: Châteauvieux-sur-Suran
+  artist: Antoine-Claude Ponthus-Cinier
+  date: '1848'
+  reason: quality
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1980.251. Suggested: The full-size image is too small for
+    a sharp 4K crop.'
+
+- id: lisse-mercury-and-argus-in-a-landscape
+  title: Mercury and Argus in a Landscape
+  artist: Dirck van der Lisse
+  date: c. 1635
+  reason: format
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1989.248. Reject because of shape
+
+- id: meissonier-bridge-at-poissy
+  title: Bridge at Poissy (Pêcheurs à ligne)
+  artist: Ernest Meissonier
+  date: '1881'
+  reason: format
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 2022.432. Suggested
+
+- id: jansson-evening-mood-lidingo
+  title: Evening Mood-Lidingö
+  artist: Eugène Jansson
+  date: '1900'
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 2005.4. Suggested
+
+- id: dughet-rocky-landscape-with-hunters
+  title: Rocky Landscape with Hunters
+  artist: Gaspard Dughet
+  date: c. 1635
+  reason: format
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1970.30. Suggested
+
+- id: inness-fleecy-clouds
+  title: Fleecy Clouds
+  artist: George Inness
+  date: '1881'
+  reason: quality
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1942.889. Suggested: The full-size image is too small for
+    a sharp 4K crop.'
+
+- id: inness-harvest-time
+  title: Harvest Time
+  artist: George Inness
+  date: '1864'
+  reason: quality
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1939.234. Suggested: The full-size image is too small for
+    a sharp 4K crop.'
+
+- id: seurat-study-for-bathers-at-asnieres
+  title: Study for "Bathers at Asnières"
+  artist: Georges Seurat
+  date: c. 1883–84
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1958.51. Suggested: A study or sketch. (probably nudity)'
+
+- id: pils-study-of-a-reclining-nude
+  title: Study of a Reclining Nude
+  artist: Isidore Pils
+  date: c. 1841
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1939.63. Suggested: A study or sketch. (probably nudity)'
+
+- id: benouville-landscape-with-rider-on-white-horse
+  title: Landscape with Rider on White Horse
+  artist: Jean Achille Benouville
+  date: '1846'
+  reason: format
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 2010.19. Suggested
+
+- id: nouy-sketch-for-the-oriental-dream
+  title: Sketch for "The Oriental Dream"
+  artist: Jean Lecomte du Nouÿ
+  date: before 1904
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1996.300. Suggested: A study or sketch.'
+
+- id: nain-vintage-scene-1
+  title: Vintage Scene
+  artist: Le Nain
+  date: 1650s
+  reason: quality
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1958.175.1. Suggested: The full-size image is too small
+    for a sharp 4K crop.'
+
+- id: pena-the-pyrenees-the-peak-of-the-midi-de-bigorre
+  title: The Pyrenees, the Peak of the Midi de Bigorre
+  artist: Narcisse Diaz de la Peña
+  date: 1871–1872
+  reason: quality
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1964.293. Suggested: The full-size image is too small for
+    a sharp 4K crop.'
+
+- id: hackert-view-of-the-gulf-of-pozzuoli-from-solfatara
+  title: View of the Gulf of Pozzuoli from Solfatara
+  artist: Philipp Hackert
+  date: '1803'
+  reason: quality
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1983.14. Suggested: The full-size image is too small for
+    a sharp 4K crop.'
+
+- id: rousseau-marshlands
+  title: Marshlands
+  artist: Théodore Rousseau
+  date: not dated
+  reason: format
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1964.290. Suggested
+
+- id: bouguereau-arion-on-a-sea-horse-1
+  title: Arion on a Sea Horse
+  artist: William Adolphe Bouguereau
+  date: '1855'
+  reason: format
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1980.238.1. Suggested (mythology)
+
+- id: bouguereau-bacchante-on-a-panther-2
+  title: Bacchante on a Panther
+  artist: William Adolphe Bouguereau
+  date: '1855'
+  reason: format
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1980.238.2. Suggested (mythology, probably nudity)
+
+- id: homer-women-working-in-a-field
+  title: Women Working in a Field
+  artist: Winslow Homer
+  date: '1867'
+  reason: quality
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1992.315. Suggested: The full-size image is too small for
+    a sharp 4K crop.'
+
+- id: spain-or-northern-italy-head-of-saint-john-the-baptist
+  title: Head of Saint John the Baptist
+  artist: Unknown artist
+  date: c. 1550–1650
+  reason: quality
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1953.424. Suggested (religious, violence)
+
+- id: possibly-france-old-woman-asleep
+  title: Old Woman Asleep
+  artist: Unknown artist
+  date: Mid 19th century
+  reason: quality
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1916.777. Suggested
+
+- id: northern-italy-portrait-of-a-couple
+  title: Portrait of a Couple
+  artist: Unknown artist
+  date: c. 1580–88
+  reason: format
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1916.793. Suggested: A portrait.'
+
+- id: france-studies-of-ram-heads
+  title: Studies of Ram Heads
+  artist: Unknown artist
+  date: 1700s
+  reason: choice
+  revisit: false
+  decided: '2027-01-02'
+  notes: 'Cleveland Museum of Art 1980.229. Suggested: A study or sketch.'
+
+- id: italy-virgin-and-child-with-saints
+  title: Virgin and Child with Saints
+  artist: Unknown artist
+  date: c. 1510
+  reason: quality
+  revisit: false
+  decided: '2027-01-02'
+  notes: Cleveland Museum of Art 1916.796. Suggested (religious)

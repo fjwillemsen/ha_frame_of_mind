@@ -1,0 +1,93 @@
+schema_version: 1
+id: toeki-chinese-pavilions-in-a-landscape
+title: Chinese Pavilions in a Landscape
+artist:
+  name: Unkoku Tōeki
+  born: 1591
+  died: 1644
+  nationality: Japanese
+date:
+  display: 1600s
+  year: 1650
+medium: Six-panel folding screen, ink and light color on paper
+dimensions_cm:
+  height: 155.3
+  width: 358.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2015.471'
+  url: https://clevelandart.org/art/2015.471
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2015.471
+  file_url: https://openaccess-cdn.clevelandart.org/2015.471/2015.471_full.tif
+  width: 28013
+  height: 13033
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1644; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift from the Collection of George Gund III
+image:
+  file: toeki-chinese-pavilions-in-a-landscape.jpg
+  crop:
+    x: 4063
+    y: 963
+    width: 19883
+    height: 11183
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1884095
+  sha256: e4aefdd05fb38e8558dc23e6e71ccb04c874b23235bb3105faee2b49218990ae
+image_full:
+  file: toeki-chinese-pavilions-in-a-landscape.jpg
+  width: 7680
+  height: 3066
+  bytes: 5063342
+  sha256: 6cbc56ffec0f7e86d19bd0aac4f6ab096da64a015f78adb3b7c201b9b4bd1ae2
+colors:
+  dominant:
+    - hex: '#bfa589'
+      share: 0.316
+    - hex: '#b0987e'
+      share: 0.221
+    - hex: '#ccb194'
+      share: 0.207
+    - hex: '#9a8670'
+      share: 0.131
+    - hex: '#7e6e5e'
+      share: 0.088
+  brightness: 0.643
+  key: 0.78
+  shadows: 0.501
+  warmth: 0.578
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Pavilions and pine trees stand on islands and shores in a spacious ink landscape. Unkoku
+    Tōeki led the Unkoku school, founded by his father Tōgan.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

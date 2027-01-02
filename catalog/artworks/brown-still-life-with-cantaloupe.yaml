@@ -1,0 +1,95 @@
+schema_version: 1
+id: brown-still-life-with-cantaloupe
+title: Still Life with Cantaloupe
+artist:
+  name: William Mason Brown
+  born: 1828
+  died: 1898
+  nationality: American
+date:
+  display: c. 1880
+  year: 1885
+medium: oil on canvas
+dimensions_cm:
+  height: 35.5
+  width: 46.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1969.20'
+  url: https://clevelandart.org/art/1969.20
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1969.20
+  file_url: https://openaccess-cdn.clevelandart.org/1969.20/1969.20_full.tif
+  width: 4470
+  height: 3438
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1898; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund
+image:
+  file: brown-still-life-with-cantaloupe.jpg
+  crop:
+    x: 0
+    y: 359
+    width: 4470
+    height: 2514
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2453180
+  sha256: 8e98734b0c31114e714bf709fc527a664350ac75f876764ad8290d334bd2f9fe
+image_full:
+  file: brown-still-life-with-cantaloupe.jpg
+  width: 4470
+  height: 3438
+  bytes: 4285776
+  sha256: f37ab522115aec52bd6a43fafa360cfe042ceab2ec6513d97af7a6bc18cd8672
+colors:
+  dominant:
+    - hex: '#3b291e'
+      share: 0.498
+    - hex: '#554630'
+      share: 0.161
+    - hex: '#251d1a'
+      share: 0.156
+    - hex: '#8f6d49'
+      share: 0.084
+    - hex: '#784532'
+      share: 0.055
+  brightness: 0.239
+  key: 0.383
+  shadows: 0.124
+  warmth: 0.448
+tier: c
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A cantaloupe, peaches, pears and grapes are heaped together with a glass of wine, painted
+    in close detail. Brown began as a portrait and landscape painter before turning to still
+    life.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

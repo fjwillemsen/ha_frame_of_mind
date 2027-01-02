@@ -1,0 +1,93 @@
+schema_version: 1
+id: shukei-dragon-and-tiger-2
+title: Dragon and Tiger
+artist:
+  name: Sesson Shūkei
+  born: 1492
+  died: 1577
+  nationality: Japanese
+date:
+  display: c. 1546–56
+  year: 1556
+medium: One of a pair of six-panel folding screens; ink on paper
+dimensions_cm:
+  height: 157.3
+  width: 339.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1959.136.2
+  url: https://clevelandart.org/art/1959.136.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1959.136.2
+  file_url: https://openaccess-cdn.clevelandart.org/1959.136.2/1959.136.2_full.tif
+  width: 6610
+  height: 3309
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1577; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Purchase from the J. H. Wade Fund
+image:
+  file: shukei-dragon-and-tiger-2.jpg
+  crop:
+    x: 500
+    y: 278
+    width: 4894
+    height: 2753
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1984619
+  sha256: dec2ca47f3d2d16836c1cf5b572f3bb1d87e71b4c4131367c0da64d9215f2b73
+image_full:
+  file: shukei-dragon-and-tiger-2.jpg
+  width: 6120
+  height: 2753
+  bytes: 3656961
+  sha256: 5de973f6f9f18c2e874f16e06b40647f3dd5cdaf1a4a21b3505d56b50572d4d0
+colors:
+  dominant:
+    - hex: '#c4b299'
+      share: 0.281
+    - hex: '#b3a289'
+      share: 0.249
+    - hex: '#9f9078'
+      share: 0.173
+    - hex: '#867963'
+      share: 0.133
+    - hex: '#6d6350'
+      share: 0.097
+  brightness: 0.61
+  key: 0.755
+  shadows: 0.409
+  warmth: 0.515
+tier: a
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A tiger crouches beneath wind-blown bamboo by a waterfall, on the second of Sesson's pair
+    of screens. The tiger's roar was said to bring the wind.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

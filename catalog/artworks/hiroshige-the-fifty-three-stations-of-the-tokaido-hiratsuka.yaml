@@ -1,0 +1,93 @@
+schema_version: 1
+id: hiroshige-the-fifty-three-stations-of-the-tokaido-hiratsuka
+title: 'The Fifty-Three Stations of the Tokaido: Hiratsuka'
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: c. 1840
+  year: 1845
+medium: color woodblock print
+dimensions_cm:
+  height: 15.6
+  width: 21.1
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.237'
+  url: https://clevelandart.org/art/1985.237
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.237
+  file_url: https://openaccess-cdn.clevelandart.org/1985.237/1985.237_full.tif
+  width: 6625
+  height: 5015
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Jeptha H. Wade in honor of Emily V. Wade
+image:
+  file: hiroshige-the-fifty-three-stations-of-the-tokaido-hiratsuka.jpg
+  crop:
+    x: 629
+    y: 1528
+    width: 5631
+    height: 3168
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3184172
+  sha256: 9d772d1191447ab744197768dcee8fc13fc6797012acb899ecc3c43aec793aa7
+image_full:
+  file: hiroshige-the-fifty-three-stations-of-the-tokaido-hiratsuka.jpg
+  width: 4851
+  height: 3806
+  bytes: 6468400
+  sha256: 8aedb4d551dcb3f849fffd2588cda01bc92f61f8b308a1c020573f3a3a93ded1
+colors:
+  dominant:
+    - hex: '#a39885'
+      share: 0.229
+    - hex: '#446b79'
+      share: 0.213
+    - hex: '#5a7473'
+      share: 0.205
+    - hex: '#32352f'
+      share: 0.173
+    - hex: '#14405a'
+      share: 0.104
+  brightness: 0.428
+  key: 0.588
+  shadows: 0.202
+  warmth: -0.044
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Boats ferry travellers across a river at Hiratsuka, with snowy Mount Fuji rising beyond
+    the hills. The print is from a later Tōkaidō series by Hiroshige.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

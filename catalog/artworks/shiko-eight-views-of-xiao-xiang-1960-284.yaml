@@ -1,0 +1,94 @@
+schema_version: 1
+id: shiko-eight-views-of-xiao-xiang-1960-284
+title: Eight Views of Xiao-Xiang
+artist:
+  name: Watanabe Shikō
+  born: 1683
+  died: 1755
+  nationality: Japanese
+date:
+  display: early-mid 1700s
+  year: 1755
+medium: One of a pair of six-panel folding screens; ink on paper
+dimensions_cm:
+  height: 150.0
+  width: 356.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1960.284'
+  url: https://clevelandart.org/art/1960.284
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1960.284
+  file_url: https://openaccess-cdn.clevelandart.org/1960.284/1960.284_full.tif
+  width: 14404
+  height: 6485
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1755; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Dr. and Mrs. Sherman E. Lee
+image:
+  file: shiko-eight-views-of-xiao-xiang-1960-284.jpg
+  crop:
+    x: 587
+    y: 506
+    width: 9775
+    height: 5499
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1704515
+  sha256: 8365784a3f0195f92466513c6adbdba05a52724d469115329be85e486a053df3
+image_full:
+  file: shiko-eight-views-of-xiao-xiang-1960-284.jpg
+  width: 7411
+  height: 2932
+  bytes: 4298847
+  sha256: 00eb36e7fb174f75de1b4ff1221470ac9f726bb7c4c3a7d6833939d48f6e765f
+colors:
+  dominant:
+    - hex: '#d3b389'
+      share: 0.277
+    - hex: '#dcbe93'
+      share: 0.263
+    - hex: '#c7a77f'
+      share: 0.227
+    - hex: '#b69875'
+      share: 0.145
+    - hex: '#968167'
+      share: 0.061
+  brightness: 0.713
+  key: 0.865
+  shadows: 0.616
+  warmth: 0.75
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Mountains, pavilions and trees spread thinly across a pair of pale screens, showing the
+    Eight Views of Xiao-Xiang. Watanabe Shikō, a Kyoto painter, combined the Kano and Rinpa
+    styles.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

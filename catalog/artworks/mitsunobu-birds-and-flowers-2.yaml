@@ -1,0 +1,95 @@
+schema_version: 1
+id: mitsunobu-birds-and-flowers-2
+title: Birds and Flowers
+artist:
+  name: Kano Mitsunobu
+  born: 1565
+  died: 1608
+  nationality: Japanese
+date:
+  display: late 1500s
+  year: 1592
+medium: One of a pair of six-panel folding screens; ink, color, and gold on paper
+dimensions_cm:
+  height: 155.9
+  width: 339.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1948.128.2
+  url: https://clevelandart.org/art/1948.128.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1948.128.2
+  file_url: https://openaccess-cdn.clevelandart.org/1948.128.2/1948.128.2_full.tif
+  width: 8742
+  height: 4179
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1608; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of William G. Mather
+image:
+  file: mitsunobu-birds-and-flowers-2.jpg
+  crop:
+    x: 1047
+    y: 188
+    width: 6708
+    height: 3773
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2398623
+  sha256: ab12e8667c26f6ff4fb2a81e6c6456d890bae51a1bffde9fbc5d6e202ca6830c
+image_full:
+  file: mitsunobu-birds-and-flowers-2.jpg
+  width: 7626
+  height: 3315
+  bytes: 6422619
+  sha256: cb34f49e3fce97cdc9e0a9db968a72680472187a02e15526228a137ff234f3e1
+colors:
+  dominant:
+    - hex: '#ad906f'
+      share: 0.355
+    - hex: '#b4a08a'
+      share: 0.214
+    - hex: '#948270'
+      share: 0.187
+    - hex: '#72685e'
+      share: 0.132
+    - hex: '#4e4849'
+      share: 0.064
+  brightness: 0.562
+  key: 0.71
+  shadows: 0.379
+  warmth: 0.503
+tier: a
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Peacocks, pheasants and small birds gather among flowering trees and rocks, moving through
+    the seasons from plum blossom to late peonies. Kano Mitsunobu led the Kano school in the
+    late 1500s.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

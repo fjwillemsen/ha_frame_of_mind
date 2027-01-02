@@ -1,0 +1,95 @@
+schema_version: 1
+id: masayoshi-chushingura-act-iv-4
+title: >-
+  Chushingura: Act IV (from the series Perspective Pictures for The Treasure House of Loyalty)
+artist:
+  name: Kitao Masayoshi
+  born: 1764
+  died: 1824
+  nationality: Japanese
+date:
+  display: c. 1790s
+  year: 1799
+medium: color woodblock print
+dimensions_cm:
+  height: 30.1
+  width: 43.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1985.338.4
+  url: https://clevelandart.org/art/1985.338.4
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.338.4
+  file_url: https://openaccess-cdn.clevelandart.org/1985.338.4/1985.338.4_full.tif
+  width: 7433
+  height: 5429
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1824; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: masayoshi-chushingura-act-iv-4.jpg
+  crop:
+    x: 245
+    y: 1323
+    width: 6318
+    height: 3554
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3150529
+  sha256: c049bec86899087d528d945100d33597b3cab673a47a1328b0ddab16f2eb36ba
+image_full:
+  file: masayoshi-chushingura-act-iv-4.jpg
+  width: 5028
+  height: 4152
+  bytes: 7162722
+  sha256: 8bf047571e6d6f6b42a8199e4de053f821e44564a58e900fcd37db38f14d3a97
+colors:
+  dominant:
+    - hex: '#c2b29c'
+      share: 0.294
+    - hex: '#ac9b85'
+      share: 0.238
+    - hex: '#928370'
+      share: 0.194
+    - hex: '#6f6a5b'
+      share: 0.126
+    - hex: '#514f44'
+      share: 0.078
+  brightness: 0.598
+  key: 0.74
+  shadows: 0.411
+  warmth: 0.465
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Act IV of the Chūshingura, in which Enya's retainers gather at the mansion after his death.
+    The series by Kitao Masayoshi shows each act of the famous play.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

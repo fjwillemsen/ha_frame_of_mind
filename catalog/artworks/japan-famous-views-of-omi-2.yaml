@@ -1,0 +1,95 @@
+schema_version: 1
+id: japan-famous-views-of-omi-2
+title: Famous Views of Ōmi
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: 1660s–90s
+  year: 1699
+medium: One of a pair of six-panel folding screens; ink, color, and gold on gilded paper
+dimensions_cm:
+  height: 152.8
+  width: 344.1
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1983.19.2
+  url: https://clevelandart.org/art/1983.19.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1983.19.2
+  file_url: https://openaccess-cdn.clevelandart.org/1983.19.2/1983.19.2_full.tif
+  width: 16684
+  height: 7828
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1699; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Purchase from the J. H. Wade Fund
+image:
+  file: japan-famous-views-of-omi-2.jpg
+  crop:
+    x: 602
+    y: 541
+    width: 12050
+    height: 6778
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2616939
+  sha256: 33cef89a4aece12fd7b35c2140ebfffe5972d508a21bc1b2927364540f462a80
+image_full:
+  file: japan-famous-views-of-omi-2.jpg
+  width: 7434
+  height: 3120
+  bytes: 6988594
+  sha256: c22fb7f81cf1b74f6d00f3397fe9100fad1974c47a77c46181216250b0b6546d
+colors:
+  dominant:
+    - hex: '#d4a44c'
+      share: 0.306
+    - hex: '#3f3c2a'
+      share: 0.191
+    - hex: '#bc8c43'
+      share: 0.154
+    - hex: '#c7a782'
+      share: 0.13
+    - hex: '#635844'
+      share: 0.126
+  brightness: 0.539
+  key: 0.853
+  shadows: 0.258
+  warmth: 0.859
+tier: b
+tags:
+  seasons:
+    - spring
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - cityscape
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Temples and blossoming trees on the hills above Lake Biwa, with crowds of visitors, on
+    a gold ground. The screens show the sights of Ōmi, including the temple of Ishiyama-dera.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

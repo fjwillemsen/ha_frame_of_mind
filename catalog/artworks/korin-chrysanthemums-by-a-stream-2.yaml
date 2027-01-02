@@ -1,0 +1,95 @@
+schema_version: 1
+id: korin-chrysanthemums-by-a-stream-2
+title: Chrysanthemums by a Stream
+artist:
+  name: Ogata Kōrin
+  born: 1658
+  died: 1716
+  nationality: Japanese
+date:
+  display: c. 1715–30 or after
+  year: 1930
+medium: One of a pair of six-panel folding screens; ink and color on gilded paper
+dimensions_cm:
+  height: 163.2
+  width: 369.9
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1958.206.2
+  url: https://clevelandart.org/art/1958.206.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1958.206.2
+  file_url: https://openaccess-cdn.clevelandart.org/1958.206.2/1958.206.2_full.tif
+  width: 34076
+  height: 16081
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1716; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of the Hanna Fund
+image:
+  file: korin-chrysanthemums-by-a-stream-2.jpg
+  crop:
+    x: 892
+    y: 1060
+    width: 25557
+    height: 14376
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2266673
+  sha256: d64cadb684fe20bdfb5df9dfe33b7f68f5934f0090a0d5b3f66b0995a702444f
+image_full:
+  file: korin-chrysanthemums-by-a-stream-2.jpg
+  width: 7380
+  height: 3240
+  bytes: 6512991
+  sha256: aa8fa3296d5d91a62556343b42bf457316252b7ec0020aac074c9f4b943b538e
+colors:
+  dominant:
+    - hex: '#c3a065'
+      share: 0.359
+    - hex: '#ab8d58'
+      share: 0.26
+    - hex: '#272e32'
+      share: 0.199
+    - hex: '#4a6d49'
+      share: 0.089
+    - hex: '#3e3f38'
+      share: 0.048
+  brightness: 0.526
+  key: 0.803
+  shadows: 0.184
+  warmth: 0.717
+tier: a
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    More white chrysanthemums grow beside a stream of deep blue on the second of the pair
+    of gold screens. In Japan, chrysanthemums are a flower of autumn.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

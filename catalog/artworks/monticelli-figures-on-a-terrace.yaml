@@ -1,0 +1,93 @@
+schema_version: 1
+id: monticelli-figures-on-a-terrace
+title: Figures on a Terrace
+artist:
+  name: Adolphe Monticelli
+  born: 1824
+  died: 1886
+  nationality: French
+date:
+  display: not dated
+  year: 1886
+medium: oil on wood panel
+dimensions_cm:
+  height: 46.5
+  width: 69.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1972.281'
+  url: https://clevelandart.org/art/1972.281
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1972.281
+  file_url: https://openaccess-cdn.clevelandart.org/1972.281/1972.281_full.tif
+  width: 7704
+  height: 5100
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1886; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Edgar A. Hahn
+image:
+  file: monticelli-figures-on-a-terrace.jpg
+  crop:
+    x: 0
+    y: 382
+    width: 7704
+    height: 4334
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2691771
+  sha256: 50fffd7d993f211d4001d8d90a749a714caa6cb45cf47c1491fba189e1fe87a6
+image_full:
+  file: monticelli-figures-on-a-terrace.jpg
+  width: 6526
+  height: 4320
+  bytes: 8081836
+  sha256: 6177ec65edf3aed5cf94b62642e24ee70f0dae9c3a8e876f869dcbdbe18861d9
+colors:
+  dominant:
+    - hex: '#301f14'
+      share: 0.245
+    - hex: '#1e1712'
+      share: 0.224
+    - hex: '#432c17'
+      share: 0.177
+    - hex: '#583d1b'
+      share: 0.147
+    - hex: '#71501f'
+      share: 0.121
+  brightness: 0.213
+  key: 0.399
+  shadows: 0.077
+  warmth: 0.606
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Figures in rich costumes gather on a terrace among dark trees, painted in glowing, jewel-like
+    colours. Monticelli's fêtes recall the 18th-century paintings of Watteau.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

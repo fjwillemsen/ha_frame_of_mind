@@ -1,0 +1,94 @@
+schema_version: 1
+id: tanyu-seven-sages-of-the-bamboo-grove-1
+title: Seven Sages of the Bamboo Grove
+artist:
+  name: Kano Tan’yū
+  born: 1602
+  died: 1674
+  nationality: Japanese
+date:
+  display: 1600s
+  year: 1674
+medium: One of a pair of six-panel folding screens; ink on paper
+dimensions_cm:
+  height: 161.0
+  width: 339.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1979.78.1
+  url: https://clevelandart.org/art/1979.78.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1979.78.1
+  file_url: https://openaccess-cdn.clevelandart.org/1979.78.1/1979.78.1_full.tif
+  width: 5000
+  height: 2552
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1674; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Osborne and Gratia Hauge and Victor and Takako Hauge
+image:
+  file: tanyu-seven-sages-of-the-bamboo-grove-1.jpg
+  crop:
+    x: 890
+    y: 151
+    width: 3991
+    height: 2245
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1489954
+  sha256: 64ba74fa0ca9cad577b7e3bff24b92cd0d42ef8f6b21b8984bca588e20e7388a
+image_full:
+  file: tanyu-seven-sages-of-the-bamboo-grove-1.jpg
+  width: 4865
+  height: 2245
+  bytes: 1905822
+  sha256: a01da66aa27275aaf623abaa0118e9bf623c3588c2d134a9107b31e3cb0ff042
+colors:
+  dominant:
+    - hex: '#d3bf9e'
+      share: 0.297
+    - hex: '#c2af90'
+      share: 0.241
+    - hex: '#e2cfaf'
+      share: 0.213
+    - hex: '#ad9a7f'
+      share: 0.146
+    - hex: '#8f7e68'
+      share: 0.073
+  brightness: 0.73
+  key: 0.871
+  shadows: 0.591
+  warmth: 0.609
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The Seven Sages of the Bamboo Grove, Chinese scholars who withdrew from politics, gather
+    in a bamboo grove. Kano Tan'yū painted them with a light, spare touch.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,93 @@
+schema_version: 1
+id: shen-the-enlightened-stone-retreat-from-twelve-views-of-tiger-hill-4
+title: The Enlightened Stone Retreat, from Twelve Views of Tiger Hill, Suzhou
+artist:
+  name: Shen Zhou
+  born: 1427
+  died: 1509
+  nationality: Chinese
+date:
+  display: after 1490
+  year: 1509
+medium: Album leaf; ink on paper or ink and slight color on paper
+dimensions_cm:
+  height: 31.2
+  width: 40.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1964.371.4
+  url: https://clevelandart.org/art/1964.371.4
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.371.4
+  file_url: https://openaccess-cdn.clevelandart.org/1964.371.4/1964.371.4_full.tif
+  width: 4642
+  height: 3596
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1509; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: shen-the-enlightened-stone-retreat-from-twelve-views-of-tiger-hill-4.jpg
+  crop:
+    x: 84
+    y: 531
+    width: 4465
+    height: 2512
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2434455
+  sha256: b609e10976d1f96669e9cca0bff9ede6320760654dc2dbd7681f9acf3e4bf95f
+image_full:
+  file: shen-the-enlightened-stone-retreat-from-twelve-views-of-tiger-hill-4.jpg
+  width: 4465
+  height: 3402
+  bytes: 4325018
+  sha256: 973e058cd60af87c2d9c53f9985f1cb19b790116f0c94552f90c4a7e70e6866d
+colors:
+  dominant:
+    - hex: '#c1b6aa'
+      share: 0.25
+    - hex: '#a9a096'
+      share: 0.199
+    - hex: '#908a82'
+      share: 0.188
+    - hex: '#7a756e'
+      share: 0.159
+    - hex: '#635f59'
+      share: 0.117
+  brightness: 0.58
+  key: 0.704
+  shadows: 0.366
+  warmth: 0.217
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A retreat built into the rocks of Tiger Hill, with buildings and stairs among the trees.
+    The leaf is one of Shen Zhou's Twelve Views of Tiger Hill.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,98 @@
+schema_version: 1
+id: bian-album-of-calligraphy-and-paintings-f
+title: Album of Calligraphy and Paintings
+artist:
+  name: Bian Shoumin
+  born: 1684
+  died: 1752
+  nationality: Chinese
+date:
+  display: first half of the 1700s
+  year: 1752
+medium: album leaf; ink and color on paper
+dimensions_cm:
+  height: 18.5
+  width: 27.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1999.260.f
+  url: https://clevelandart.org/art/1999.260.f
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1999.260.f
+  file_url: https://openaccess-cdn.clevelandart.org/1999.260.f/1999.260.f_full.tif
+  width: 6528
+  height: 4456
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1752; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Dr. and Mrs. Roger Y. K. Hsu, Dr. Daphne T. Hsu,
+    and Dr. Jeffrey T. Hsu in memory of Robert P. Bergman
+image:
+  file: bian-album-of-calligraphy-and-paintings-f.jpg
+  crop:
+    x: 196
+    y: 299
+    width: 6189
+    height: 3481
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1455836
+  sha256: 8ca9adf57e419dee9b7afd1a5ec1899a2c48ba3a095644b3e1b4716abd1b464f
+image_full:
+  file: bian-album-of-calligraphy-and-paintings-f.jpg
+  width: 6000
+  height: 4026
+  bytes: 3683838
+  sha256: a84c7a5b81eb54d80fb1d465e1549b96b23e0c8880784349a00a1283f7c2588d
+colors:
+  dominant:
+    - hex: '#eeddca'
+      share: 0.508
+    - hex: '#e6d2bf'
+      share: 0.282
+    - hex: '#d7c2af'
+      share: 0.114
+    - hex: '#c3ab98'
+      share: 0.053
+    - hex: '#9f8d81'
+      share: 0.029
+  brightness: 0.845
+  key: 0.933
+  shadows: 0.761
+  warmth: 0.435
+tier: c
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Geese fly over reeds while two more swim below, painted in a few washes of pale ink and
+    colour. Bian Shoumin lived by the marshes near Huai'an, where he could watch the birds
+    he painted.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

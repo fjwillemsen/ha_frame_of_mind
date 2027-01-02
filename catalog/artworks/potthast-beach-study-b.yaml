@@ -1,0 +1,98 @@
+schema_version: 1
+id: potthast-beach-study-b
+title: Beach Study (verso)
+artist:
+  name: Edward H. Potthast
+  born: 1857
+  died: 1927
+  nationality: American
+date:
+  display: c. 1910
+  year: 1915
+medium: oil on panel
+dimensions_cm:
+  height: 31.8
+  width: 40.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2001.41.b
+  url: https://clevelandart.org/art/2001.41.b
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2001.41.b
+  file_url: https://openaccess-cdn.clevelandart.org/2001.41.b/2001.41.b_full.tif
+  width: 7215
+  height: 5734
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1927; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Virginia Rose Glidden and family and Mr. and Mrs.
+    William H. Marlatt Fund
+image:
+  file: potthast-beach-study-b.jpg
+  crop:
+    x: 210
+    y: 134
+    width: 6833
+    height: 3844
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2637175
+  sha256: b9125c7dcb86d761e9e7f1b9248d2d0e8c476b65f8910c3877dac7ee541e45cd
+image_full:
+  file: potthast-beach-study-b.jpg
+  width: 5148
+  height: 4320
+  bytes: 6750350
+  sha256: 4c4dbe0bea81488ecbc3c42ad680aefd5e431f7ae45d232a6064b0fc2fadcbe3
+colors:
+  dominant:
+    - hex: '#7a7e6c'
+      share: 0.264
+    - hex: '#8c8661'
+      share: 0.217
+    - hex: '#65664b'
+      share: 0.199
+    - hex: '#62746f'
+      share: 0.172
+    - hex: '#312e2d'
+      share: 0.085
+  brightness: 0.46
+  key: 0.59
+  shadows: 0.297
+  warmth: 0.406
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+    - hot
+  occasions: []
+  subjects:
+    - people
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Bathers splash and wade in the waves on a summer day, painted in quick, bright strokes.
+    Potthast, born in Cincinnati, spent his summers painting on the beaches of New England.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

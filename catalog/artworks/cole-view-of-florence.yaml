@@ -1,0 +1,96 @@
+schema_version: 1
+id: cole-view-of-florence
+title: View of Florence
+artist:
+  name: Thomas Cole
+  born: 1801
+  died: 1848
+  nationality: American
+date:
+  display: '1837'
+  year: 1837
+medium: oil on canvas
+dimensions_cm:
+  height: 125.4
+  width: 186.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1961.39'
+  url: https://clevelandart.org/art/1961.39
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1961.39
+  file_url: https://openaccess-cdn.clevelandart.org/1961.39/1961.39_full.tif
+  width: 7570
+  height: 4659
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1848; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: cole-view-of-florence.jpg
+  crop:
+    x: 0
+    y: 201
+    width: 7570
+    height: 4258
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1936869
+  sha256: ced2665728a690413b506b13d34b7e75dd9e3827af5ae59a5999b28d6ec1f694
+image_full:
+  file: cole-view-of-florence.jpg
+  width: 7019
+  height: 4320
+  bytes: 7320745
+  sha256: 0f3c896b97e5c382a4d36bf70363f91816e84b85cddf8ceb8198b0d768797ede
+colors:
+  dominant:
+    - hex: '#a29f99'
+      share: 0.268
+    - hex: '#cdb49f'
+      share: 0.184
+    - hex: '#6c4628'
+      share: 0.181
+    - hex: '#372716'
+      share: 0.165
+    - hex: '#4b3915'
+      share: 0.134
+  brightness: 0.469
+  key: 0.675
+  shadows: 0.183
+  warmth: 0.536
+tier: b
+tags:
+  seasons: []
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - cityscape
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Florence spreads along the Arno in the late afternoon sun, with the Duomo and Palazzo
+    Vecchio rising above the rooftops. Cole sketched the view on a visit in 1831 and painted
+    it in New York six years later.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

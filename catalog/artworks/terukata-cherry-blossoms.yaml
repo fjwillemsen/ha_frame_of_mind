@@ -1,0 +1,95 @@
+schema_version: 1
+id: terukata-cherry-blossoms
+title: Cherry Blossoms, from the series Brocades of Edo
+artist:
+  name: Ikeda Terukata
+  born: 1883
+  died: 1921
+  nationality: Japanese
+date:
+  display: '1903'
+  year: 1903
+medium: Woodblock print, ink and color on paper
+dimensions_cm:
+  height: 24.9
+  width: 37.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2000.61'
+  url: https://clevelandart.org/art/2000.61
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2000.61
+  file_url: https://openaccess-cdn.clevelandart.org/2000.61/2000.61_full.tif
+  width: 5000
+  height: 3392
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1921; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Frederick and Tina Zwegat
+image:
+  file: terukata-cherry-blossoms.jpg
+  crop:
+    x: 130
+    y: 282
+    width: 4535
+    height: 2551
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2363772
+  sha256: 8e019eed8632801be9e6c706f82fb8db75230205067eac3cf8fc0178255d16b8
+image_full:
+  file: terukata-cherry-blossoms.jpg
+  width: 4535
+  height: 3392
+  bytes: 4206862
+  sha256: e41d7bf5fade63facb922cd3644cc2bdd472a76cf0baaa207b655643bdb6af8e
+colors:
+  dominant:
+    - hex: '#d6ccbc'
+      share: 0.632
+    - hex: '#5e423b'
+      share: 0.112
+    - hex: '#516a6f'
+      share: 0.09
+    - hex: '#1b1b1a'
+      share: 0.082
+    - hex: '#887c6e'
+      share: 0.053
+  brightness: 0.649
+  key: 0.863
+  shadows: 0.268
+  warmth: 0.301
+tier: b
+tags:
+  seasons:
+    - spring
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A fashionable woman holds a parasol beside her palanquin, as cherry blossoms drift past.
+    Ikeda Terukata made the print in 1903 for the series Brocades of Edo, looking back to
+    the old city.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

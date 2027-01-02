@@ -1,0 +1,93 @@
+schema_version: 1
+id: vernet-the-waterfalls-at-tivoli
+title: The Waterfalls at Tivoli
+artist:
+  name: Claude-Joseph Vernet
+  born: 1714
+  died: 1789
+  nationality: French
+date:
+  display: '1737'
+  year: 1737
+medium: oil on canvas
+dimensions_cm:
+  height: 142.5
+  width: 192.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1984.175'
+  url: https://clevelandart.org/art/1984.175
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1984.175
+  file_url: https://openaccess-cdn.clevelandart.org/1984.175/1984.175_full.tif
+  width: 7000
+  height: 4984
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1789; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: vernet-the-waterfalls-at-tivoli.jpg
+  crop:
+    x: 0
+    y: 252
+    width: 7000
+    height: 3938
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1775328
+  sha256: 68428f2feb52f9bd36fa40ece72be59df126c27dc0aa55c20891a4a598a85bf4
+image_full:
+  file: vernet-the-waterfalls-at-tivoli.jpg
+  width: 6067
+  height: 4320
+  bytes: 5156762
+  sha256: 3aea430ebd1349c1ee391567785fb9932e3cb1aeb9d3d232e79a2b891596962d
+colors:
+  dominant:
+    - hex: '#29251c'
+      share: 0.258
+    - hex: '#423b2c'
+      share: 0.199
+    - hex: '#635942'
+      share: 0.15
+    - hex: '#a6a8a2'
+      share: 0.148
+    - hex: '#5b5b56'
+      share: 0.126
+  brightness: 0.357
+  key: 0.526
+  shadows: 0.139
+  warmth: 0.315
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The waterfalls at Tivoli tumble down a wooded gorge, with the town and a temple on the
+    cliffs above. Vernet painted it during his early years in Rome.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

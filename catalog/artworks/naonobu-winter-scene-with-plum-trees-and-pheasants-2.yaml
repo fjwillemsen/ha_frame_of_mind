@@ -1,0 +1,98 @@
+schema_version: 1
+id: naonobu-winter-scene-with-plum-trees-and-pheasants-2
+title: Winter Scene with Plum Trees and Pheasants (Birds Right)
+artist:
+  name: Kano Naonobu
+  born: 1607
+  died: 1650
+  nationality: Japanese
+date:
+  display: early 1600s
+  year: 1699
+medium: 'pair of six-fold screens, mineral pigments and gold leaf on paper, '
+dimensions_cm:
+  height: 170.2
+  width: 369.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2006.142.2
+  url: https://clevelandart.org/art/2006.142.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2006.142.2
+  file_url: https://openaccess-cdn.clevelandart.org/2006.142.2/2006.142.2_full.tif
+  width: 5275
+  height: 2358
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1650; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of William Kelly Simpson in memory of his wife Marilyn
+    M. Simpson and her grandparents Mr. and Mrs. John D. Rockefeller Jr.
+image:
+  file: naonobu-winter-scene-with-plum-trees-and-pheasants-2.jpg
+  crop:
+    x: 766
+    y: 61
+    width: 3957
+    height: 2226
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1629916
+  sha256: 69398fc426121a5b1a047200b780ef879b563761436519685439c2ba6b3e6b87
+image_full:
+  file: naonobu-winter-scene-with-plum-trees-and-pheasants-2.jpg
+  width: 5159
+  height: 2226
+  bytes: 2177421
+  sha256: 5f723f3902d1aa6ec8d939b104bdb8d5299cdd2f16420ffdb424b22eaeaa147e
+colors:
+  dominant:
+    - hex: '#75604a'
+      share: 0.294
+    - hex: '#6a5641'
+      share: 0.278
+    - hex: '#846e57'
+      share: 0.149
+    - hex: '#5c4b3b'
+      share: 0.125
+    - hex: '#98856e'
+      share: 0.114
+  brightness: 0.417
+  key: 0.536
+  shadows: 0.335
+  warmth: 0.533
+tier: b
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    An old plum tree in snow reaches over a stream, where pheasants look for food. It is the
+    companion to Naonobu's other screen of plum trees and pheasants in winter.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

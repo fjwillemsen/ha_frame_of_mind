@@ -1,0 +1,95 @@
+schema_version: 1
+id: yusho-winter-and-summer-flowers-2
+title: Winter and Summer Flowers
+artist:
+  name: Kaihō Yūshō
+  born: 1533
+  died: 1615
+  nationality: Japanese
+date:
+  display: c. 1600
+  year: 1605
+medium: One of a pair of six-panel folding screens; ink, color, and gold on paper
+dimensions_cm:
+  height: 157.0
+  width: 358.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1987.40.2
+  url: https://clevelandart.org/art/1987.40.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1987.40.2
+  file_url: https://openaccess-cdn.clevelandart.org/1987.40.2/1987.40.2_full.tif
+  width: 17262
+  height: 7990
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1615; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: yusho-winter-and-summer-flowers-2.jpg
+  crop:
+    x: 3909
+    y: 432
+    width: 12614
+    height: 7096
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1601449
+  sha256: b9346f714c31011a88502aebd6b7a5ba8510ce86843919588b0d526b2c7f21f8
+image_full:
+  file: yusho-winter-and-summer-flowers-2.jpg
+  width: 7488
+  height: 3157
+  bytes: 4502334
+  sha256: 2aa2d80ec51fdfcb159c03f28aa6f47904755aeabf763ee283067fa8ee78643c
+colors:
+  dominant:
+    - hex: '#b1916b'
+      share: 0.323
+    - hex: '#aa8657'
+      share: 0.233
+    - hex: '#bda07d'
+      share: 0.213
+    - hex: '#9b7d5b'
+      share: 0.171
+    - hex: '#725e49'
+      share: 0.041
+  brightness: 0.601
+  key: 0.745
+  shadows: 0.522
+  warmth: 0.758
+tier: b
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Blue morning glories climb through bamboo in summer, on the second of Yūshō's pair of
+    screens. Mountains and a bridge link the two seasons.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

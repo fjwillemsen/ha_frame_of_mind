@@ -1,0 +1,97 @@
+schema_version: 1
+id: baiitsu-geese-reeds-and-water-1
+title: Geese, Reeds, and Water
+artist:
+  name: Yamamoto Baiitsu
+  born: 1783
+  died: 1856
+  nationality: Japanese
+date:
+  display: 1800s
+  year: 1856
+medium: >-
+  One of a pair of four-panel folding screens; ink, color, and cut gold foil on paper
+dimensions_cm:
+  height: 169.0
+  width: 350.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1997.109.1
+  url: https://clevelandart.org/art/1997.109.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1997.109.1
+  file_url: https://openaccess-cdn.clevelandart.org/1997.109.1/1997.109.1_full.tif
+  width: 15669
+  height: 7712
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1856; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Mrs. A. Dean Perry
+image:
+  file: baiitsu-geese-reeds-and-water-1.jpg
+  crop:
+    x: 1145
+    y: 239
+    width: 12917
+    height: 7265
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1644589
+  sha256: ed236d74cbe812473aad07783da0dc101a1f4e4392610023f8ee6957bc2bc99b
+image_full:
+  file: baiitsu-geese-reeds-and-water-1.jpg
+  width: 7450
+  height: 3561
+  bytes: 4983544
+  sha256: 9bb78bd64a6acfcedf5b73b144db1cd7aabc12c91f82b091b9075b72f5d0951d
+colors:
+  dominant:
+    - hex: '#d4ba99'
+      share: 0.319
+    - hex: '#dec4a5'
+      share: 0.278
+    - hex: '#c8ae8c'
+      share: 0.221
+    - hex: '#b89d76'
+      share: 0.083
+    - hex: '#b29a7f'
+      share: 0.065
+  brightness: 0.744
+  key: 0.865
+  shadows: 0.656
+  warmth: 0.658
+tier: c
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Geese rest among the reeds at the water's edge while another glides in over the empty
+    gold-flecked sky. Baiitsu, a painter from Nagoya, often worked with a light, soft brush
+    on wide screens like these.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,97 @@
+schema_version: 1
+id: benouville-capri
+title: Capri
+artist:
+  name: Jean Achille Benouville
+  born: 1815
+  died: 1891
+  nationality: French
+date:
+  display: c. 1845
+  year: 1850
+medium: oil on fabric
+dimensions_cm:
+  height: 43.0
+  width: 60.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1980.5'
+  url: https://clevelandart.org/art/1980.5
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.5
+  file_url: https://openaccess-cdn.clevelandart.org/1980.5/1980.5_full.tif
+  width: 7681
+  height: 4791
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1891; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: benouville-capri.jpg
+  crop:
+    x: 0
+    y: 235
+    width: 7681
+    height: 4321
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2016551
+  sha256: dfde8b9eb7cd1ec91216bfabe84a1cd5fc228440ae0d693fb2c0973444cc7404
+image_full:
+  file: benouville-capri.jpg
+  width: 6926
+  height: 4320
+  bytes: 6926819
+  sha256: 0ad3473b0cb5506283dfd3dd74c98c641d4da79086bb1f846539bb45a61853b5
+colors:
+  dominant:
+    - hex: '#a6a499'
+      share: 0.365
+    - hex: '#504d48'
+      share: 0.192
+    - hex: '#38332d'
+      share: 0.181
+    - hex: '#5c483a'
+      share: 0.139
+    - hex: '#78776e'
+      share: 0.078
+  brightness: 0.452
+  key: 0.579
+  shadows: 0.225
+  warmth: 0.266
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The steep cliffs of Capri rise from a calm sea in the warm light of a Mediterranean afternoon.
+    Benouville won the Prix de Rome and spent years in Italy, painting its landscapes from
+    life.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

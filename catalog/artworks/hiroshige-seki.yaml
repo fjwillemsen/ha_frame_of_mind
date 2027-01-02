@@ -1,0 +1,96 @@
+schema_version: 1
+id: hiroshige-seki
+title: Seki, from the series The Fifty-Three Stations of the Tōkaidō
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: c. 1848–49
+  year: 1854
+medium: Color woodblock print
+dimensions_cm:
+  height: 24.8
+  width: 37.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1930.186'
+  url: https://clevelandart.org/art/1930.186
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1930.186
+  file_url: https://openaccess-cdn.clevelandart.org/1930.186/1930.186_full.tif
+  width: 7735
+  height: 5176
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Edward L. Whittemore
+image:
+  file: hiroshige-seki.jpg
+  crop:
+    x: 325
+    y: 625
+    width: 6954
+    height: 3912
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3064919
+  sha256: 74ad44640844c2d89aac1211d25a3f1f1cc4573c1636c3ad43257e3a9292238e
+image_full:
+  file: hiroshige-seki.jpg
+  width: 5804
+  height: 3599
+  bytes: 7471038
+  sha256: b606dd5a465f2231d456d867ec5f789f18858772ec723c3186e502b3fbb2caf3
+colors:
+  dominant:
+    - hex: '#c0b29b'
+      share: 0.333
+    - hex: '#505049'
+      share: 0.307
+    - hex: '#aba290'
+      share: 0.169
+    - hex: '#2d2d28'
+      share: 0.093
+    - hex: '#82796a'
+      share: 0.075
+  brightness: 0.527
+  key: 0.727
+  shadows: 0.271
+  warmth: 0.354
+tier: b
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Snow falls thickly at night on the post station of Seki, with its shrine gate and snow-laden
+    trees. In this late Tōkaidō series, Hiroshige reimagined the station in the depths of
+    winter.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

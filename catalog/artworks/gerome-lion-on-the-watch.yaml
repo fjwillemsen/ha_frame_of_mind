@@ -1,0 +1,97 @@
+schema_version: 1
+id: gerome-lion-on-the-watch
+title: Lion on the Watch
+artist:
+  name: Jean-Léon Gérôme
+  born: 1824
+  died: 1904
+  nationality: French
+date:
+  display: c. 1885
+  year: 1890
+medium: oil on wood panel
+dimensions_cm:
+  height: 105.0
+  width: 133.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1945.25'
+  url: https://clevelandart.org/art/1945.25
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1945.25
+  file_url: https://openaccess-cdn.clevelandart.org/1945.25/1945.25_full.tif
+  width: 5904
+  height: 4236
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1904; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Mrs. F. W. Gehring in memory of her husband, F. W.
+    Gehring
+image:
+  file: gerome-lion-on-the-watch.jpg
+  crop:
+    x: 0
+    y: 458
+    width: 5904
+    height: 3321
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1601542
+  sha256: 14efc8472f046e396168661d9cd0f79e9948d2470810fc042e5acc8cebe2caaa
+image_full:
+  file: gerome-lion-on-the-watch.jpg
+  width: 5904
+  height: 4236
+  bytes: 4853182
+  sha256: 0236c29c034ec06b0e651eb375ecfbb417b651eacc49770b286d79023d01af41
+colors:
+  dominant:
+    - hex: '#77adc4'
+      share: 0.356
+    - hex: '#c5b8a9'
+      share: 0.173
+    - hex: '#838789'
+      share: 0.153
+    - hex: '#6c6860'
+      share: 0.139
+    - hex: '#928368'
+      share: 0.101
+  brightness: 0.597
+  key: 0.75
+  shadows: 0.397
+  warmth: -0.065
+tier: b
+tags:
+  seasons: []
+  weather:
+    - sunny
+    - hot
+  occasions: []
+  subjects:
+    - animals
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A lion stands on a sunlit rock and looks out over a vast, empty plain. Gérôme painted
+    many lions late in his career, as part of his scenes of the Near East.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,96 @@
+schema_version: 1
+id: monet-gardener-s-house-at-antibes
+title: Gardener's House at Antibes
+artist:
+  name: Claude Monet
+  born: 1840
+  died: 1926
+  nationality: French
+date:
+  display: '1888'
+  year: 1888
+medium: oil on canvas
+dimensions_cm:
+  height: 91.1
+  width: 118.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1044'
+  url: https://clevelandart.org/art/1916.1044
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1044
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_full.tif
+  width: 15628
+  height: 11116
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1926; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: monet-gardener-s-house-at-antibes.jpg
+  crop:
+    x: 0
+    y: 2069
+    width: 15628
+    height: 8791
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 4328127
+  sha256: 670ed580f3eeafc1c47c32a111963bea349316c01531c390104724d1aaf3e961
+image_full:
+  file: monet-gardener-s-house-at-antibes.jpg
+  width: 6073
+  height: 4234
+  bytes: 12750565
+  sha256: 83c4920971cc47c215d9ab16a7cdafdd466caae6e5311dda0e0056e04efc4e0e
+colors:
+  dominant:
+    - hex: '#8d9fb3'
+      share: 0.25
+    - hex: '#a89f9a'
+      share: 0.243
+    - hex: '#6f7881'
+      share: 0.167
+    - hex: '#b68b7b'
+      share: 0.135
+    - hex: '#9e9e67'
+      share: 0.109
+  brightness: 0.609
+  key: 0.726
+  shadows: 0.494
+  warmth: 0.13
+tier: a
+tags:
+  seasons:
+    - spring
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A pink-roofed house at Antibes lies among flowering trees, with the blue Mediterranean
+    and the old town beyond. Monet spent four months there in 1888, painting in the bright
+    southern light.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

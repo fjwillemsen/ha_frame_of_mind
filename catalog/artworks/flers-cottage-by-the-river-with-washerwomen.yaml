@@ -1,0 +1,96 @@
+schema_version: 1
+id: flers-cottage-by-the-river-with-washerwomen
+title: Cottage by the River with Washerwomen
+artist:
+  name: Camille Flers
+  born: 1802
+  died: 1868
+  nationality: French
+date:
+  display: '1835'
+  year: 1835
+medium: oil on fabric
+dimensions_cm:
+  height: 29.8
+  width: 46.1
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1980.259'
+  url: https://clevelandart.org/art/1980.259
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.259
+  file_url: https://openaccess-cdn.clevelandart.org/1980.259/1980.259_full.tif
+  width: 7508
+  height: 4748
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1868; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Noah L. Butkin
+image:
+  file: flers-cottage-by-the-river-with-washerwomen.jpg
+  crop:
+    x: 0
+    y: 312
+    width: 7508
+    height: 4223
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1907917
+  sha256: 1be6230cf09efac6e67854e9a39fd5c99cb23b3b31e82ee869add1b0fb1cf1d7
+image_full:
+  file: flers-cottage-by-the-river-with-washerwomen.jpg
+  width: 6831
+  height: 4320
+  bytes: 6331153
+  sha256: 9897a62bff24145ce824b100ee3478d4350d61206babe0f027c9d24f10d6e835
+colors:
+  dominant:
+    - hex: '#2c2a22'
+      share: 0.244
+    - hex: '#bcb797'
+      share: 0.239
+    - hex: '#48402c'
+      share: 0.166
+    - hex: '#c6b78b'
+      share: 0.152
+    - hex: '#afb4a0'
+      share: 0.113
+  brightness: 0.497
+  key: 0.777
+  shadows: 0.161
+  warmth: 0.509
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Washerwomen work by a quiet river beside a cottage, under tall trees and a wide sky. Flers
+    was one of the first French painters to work directly from nature, and the teacher of
+    Louis Cabat.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

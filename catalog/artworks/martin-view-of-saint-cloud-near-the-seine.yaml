@@ -1,0 +1,96 @@
+schema_version: 1
+id: martin-view-of-saint-cloud-near-the-seine
+title: View of Saint-Cloud, Near the Seine
+artist:
+  name: Alexandre Pau de St. Martin
+  born: null
+  died: null
+  nationality: French
+date:
+  display: '1809'
+  year: 1809
+medium: oil on fabric
+dimensions_cm:
+  height: 43.9
+  width: 67.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1977.121'
+  url: https://clevelandart.org/art/1977.121
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1977.121
+  file_url: https://openaccess-cdn.clevelandart.org/1977.121/1977.121_full.tif
+  width: 6885
+  height: 4435
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1809; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Noah L. Butkin
+image:
+  file: martin-view-of-saint-cloud-near-the-seine.jpg
+  crop:
+    x: 0
+    y: 281
+    width: 6885
+    height: 3873
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2272098
+  sha256: 127bfbb1b60a3f3116c6e460479274dac770f22bb39488ecd54233dd1c40fc3e
+image_full:
+  file: martin-view-of-saint-cloud-near-the-seine.jpg
+  width: 6706
+  height: 4320
+  bytes: 7426187
+  sha256: 9e896dfedd5dc9f236e5f2762b18fef39c21d3913d529e59f62a2694fd08a4ad
+colors:
+  dominant:
+    - hex: '#28271e'
+      share: 0.252
+    - hex: '#727e86'
+      share: 0.24
+    - hex: '#413924'
+      share: 0.188
+    - hex: '#5f502e'
+      share: 0.121
+    - hex: '#958d75'
+      share: 0.112
+  brightness: 0.372
+  key: 0.563
+  shadows: 0.144
+  warmth: 0.386
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The wooded park of the Château de Saint-Cloud slopes down towards the Seine, with a gazebo
+    among the trees in the evening light. Pau de Saint-Martin painted views of the country
+    around Paris.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

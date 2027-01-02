@@ -1,0 +1,97 @@
+schema_version: 1
+id: fisher-a-calm-watering-placeextensive-and-boundless-scene-with-cattle
+title: A Calm Watering Place—Extensive and Boundless Scene with Cattle
+artist:
+  name: Alvan Fisher
+  born: 1792
+  died: 1863
+  nationality: American
+date:
+  display: '1816'
+  year: 1816
+medium: oil on panel
+dimensions_cm:
+  height: 78.0
+  width: 102.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1994.106'
+  url: https://clevelandart.org/art/1994.106
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1994.106
+  file_url: https://openaccess-cdn.clevelandart.org/1994.106/1994.106_full.tif
+  width: 5000
+  height: 3536
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1863; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: fisher-a-calm-watering-placeextensive-and-boundless-scene-with-cattle.jpg
+  crop:
+    x: 0
+    y: 491
+    width: 5000
+    height: 2812
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1923738
+  sha256: 6e7563c9151f0bd308a31c0e53c7eb9140ffa6a2dd76af22d6cef5af7decef66
+image_full:
+  file: fisher-a-calm-watering-placeextensive-and-boundless-scene-with-cattle.jpg
+  width: 5000
+  height: 3536
+  bytes: 3657756
+  sha256: 28a9f9f6b2801ac1cf8692c7d3a015f90735b39b0b9088fa247bd8c88026ad5b
+colors:
+  dominant:
+    - hex: '#dfd6b6'
+      share: 0.258
+    - hex: '#271f15'
+      share: 0.213
+    - hex: '#473622'
+      share: 0.192
+    - hex: '#6f5736'
+      share: 0.126
+    - hex: '#9c875c'
+      share: 0.113
+  brightness: 0.481
+  key: 0.73
+  shadows: 0.13
+  warmth: 0.574
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Cattle rest by the water while a ferry brings passengers ashore, in a broad, peaceful
+    landscape. Fisher, based in Boston, was one of the first American artists to specialise
+    in landscape.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

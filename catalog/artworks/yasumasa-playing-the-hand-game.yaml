@@ -1,0 +1,94 @@
+schema_version: 1
+id: yasumasa-playing-the-hand-game
+title: Playing the "Hand Game"
+artist:
+  name: Hasegawa Yasumasa
+  born: null
+  died: null
+  nationality: Japanese
+date:
+  display: c. 1760
+  year: 1765
+medium: hanging scroll; ink and color on paper
+dimensions_cm:
+  height: 39.0
+  width: 55.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.258'
+  url: https://clevelandart.org/art/1985.258
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.258
+  file_url: https://openaccess-cdn.clevelandart.org/1985.258/1985.258_full.tif
+  width: 7822
+  height: 5598
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1765; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: yasumasa-playing-the-hand-game.jpg
+  crop:
+    x: 54
+    y: 697
+    width: 7713
+    height: 4339
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2498474
+  sha256: 510206a5908e9824de2da48369a23eee8ac2005c5baafbbdbe878f5de95d2500
+image_full:
+  file: yasumasa-playing-the-hand-game.jpg
+  width: 5952
+  height: 4221
+  bytes: 6951878
+  sha256: b3012cc320dc63cc1a0aa4263afcdf33ba08d340d85ca004f6b833ad11c488f7
+colors:
+  dominant:
+    - hex: '#9f8467'
+      share: 0.286
+    - hex: '#856d55'
+      share: 0.215
+    - hex: '#b4a694'
+      share: 0.195
+    - hex: '#d2c8ba'
+      share: 0.18
+    - hex: '#925746'
+      share: 0.074
+  brightness: 0.592
+  key: 0.748
+  shadows: 0.413
+  warmth: 0.531
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Elegant women sit on a veranda playing a hand game, like rock, paper, scissors. Hasegawa
+    Yasumasa was a painter of the 1700s.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

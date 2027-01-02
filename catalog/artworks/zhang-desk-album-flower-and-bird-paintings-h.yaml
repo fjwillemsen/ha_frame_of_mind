@@ -1,0 +1,95 @@
+schema_version: 1
+id: zhang-desk-album-flower-and-bird-paintings-h
+title: 'Desk Album: Flower and Bird Paintings (Preening Bird)'
+artist:
+  name: Zhang Ruoai
+  born: 1713
+  died: 1746
+  nationality: Chinese
+date:
+  display: 1700s
+  year: 1799
+medium: album leaf, ink and color on paper
+dimensions_cm:
+  height: 14.4
+  width: 20.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1967.193.h
+  url: https://clevelandart.org/art/1967.193.h
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1967.193.h
+  file_url: https://openaccess-cdn.clevelandart.org/1967.193.h/1967.193.h_full.tif
+  width: 6853
+  height: 4938
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1746; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Anonymous Gift
+image:
+  file: zhang-desk-album-flower-and-bird-paintings-h.jpg
+  crop:
+    x: 158
+    y: 618
+    width: 6537
+    height: 3677
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2238156
+  sha256: f4baf4a0a083672c3cfa4fe0df3249dead40e7a6fc9c58670007ae6727586d98
+image_full:
+  file: zhang-desk-album-flower-and-bird-paintings-h.jpg
+  width: 5719
+  height: 4039
+  bytes: 5694946
+  sha256: 1f20ab003beabe48a8388a50d4b58744795ad2d2a83da812e643dfb090c20652
+colors:
+  dominant:
+    - hex: '#d5be98'
+      share: 0.678
+    - hex: '#b1a682'
+      share: 0.101
+    - hex: '#6c803b'
+      share: 0.066
+    - hex: '#807863'
+      share: 0.064
+    - hex: '#4f683a'
+      share: 0.052
+  brightness: 0.698
+  key: 0.874
+  shadows: 0.452
+  warmth: 0.702
+tier: c
+tags:
+  seasons:
+    - spring
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A small bird preens itself on a flowering branch. The leaf is from Zhang Ruoai's desk
+    album of flowers and birds.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

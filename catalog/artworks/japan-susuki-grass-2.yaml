@@ -1,0 +1,94 @@
+schema_version: 1
+id: japan-susuki-grass-2
+title: Susuki Grass
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: c. 1525
+  year: 1550
+medium: One of a pair of six-panel folding screens; ink, color, and gold on paper
+dimensions_cm:
+  height: 150.4
+  width: 349.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1984.43.2
+  url: https://clevelandart.org/art/1984.43.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1984.43.2
+  file_url: https://openaccess-cdn.clevelandart.org/1984.43.2/1984.43.2_full.tif
+  width: 26004
+  height: 12334
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1550; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: japan-susuki-grass-2.jpg
+  crop:
+    x: 2719
+    y: 1124
+    width: 18240
+    height: 10259
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1887857
+  sha256: 864c52e111d2dc7e2ed24d284f9c46d5e499b770d63b12d84354447786fefbaf
+image_full:
+  file: japan-susuki-grass-2.jpg
+  width: 7680
+  height: 3030
+  bytes: 5580185
+  sha256: d0a6ca18c08798b15b0e412fb53eb2418da61b6158d127c6ea9ae08556ac4c6b
+colors:
+  dominant:
+    - hex: '#af9679'
+      share: 0.358
+    - hex: '#bba386'
+      share: 0.259
+    - hex: '#a0876b'
+      share: 0.245
+    - hex: '#8c8566'
+      share: 0.072
+    - hex: '#686f52'
+      share: 0.052
+  brightness: 0.615
+  key: 0.732
+  shadows: 0.534
+  warmth: 0.622
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Arching blades of susuki grass sweep across the second of a pair of screens, painted around
+    1525. In Japan the grass is a traditional sign of autumn.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

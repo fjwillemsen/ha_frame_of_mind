@@ -1,0 +1,94 @@
+schema_version: 1
+id: ranger-seascape
+title: Seascape
+artist:
+  name: Henry Ward Ranger
+  born: 1858
+  died: 1916
+  nationality: American
+date:
+  display: '1892'
+  year: 1892
+medium: oil on canvas
+dimensions_cm:
+  height: 46.3
+  width: 64.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1967.21'
+  url: https://clevelandart.org/art/1967.21
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1967.21
+  file_url: https://openaccess-cdn.clevelandart.org/1967.21/1967.21_full.tif
+  width: 4291
+  height: 3103
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1916; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, The A. W. Ellenberger, Sr., Endowment Fund
+image:
+  file: ranger-seascape.jpg
+  crop:
+    x: 60
+    y: 374
+    width: 4162
+    height: 2341
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1510163
+  sha256: c378557fcc8372ef7921d4830c3a97de1a050c162c44be6be60a1c6feff06229
+image_full:
+  file: ranger-seascape.jpg
+  width: 4162
+  height: 2988
+  bytes: 2202185
+  sha256: 85265f126aef8713dbe92e3fe731b15e744c4747fe9d22e1bd691a5956ed3ea3
+colors:
+  dominant:
+    - hex: '#cfccaa'
+      share: 0.307
+    - hex: '#bfbc99'
+      share: 0.288
+    - hex: '#dcd1a7'
+      share: 0.24
+    - hex: '#787f5d'
+      share: 0.082
+    - hex: '#9c9f7a'
+      share: 0.066
+  brightness: 0.76
+  key: 0.9
+  shadows: 0.584
+  warmth: 0.639
+tier: b
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Steamboats and sails move through a hazy, pale bay under a sky of soft clouds. Ranger
+    was a leading American Tonalist and founder of the Old Lyme art colony.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

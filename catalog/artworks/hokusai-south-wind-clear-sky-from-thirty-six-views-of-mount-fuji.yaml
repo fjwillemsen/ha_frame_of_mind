@@ -1,0 +1,97 @@
+schema_version: 1
+id: hokusai-south-wind-clear-sky-from-thirty-six-views-of-mount-fuji
+title: South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji
+artist:
+  name: Katsushika Hokusai
+  born: 1760
+  died: 1849
+  nationality: Japanese
+date:
+  display: early 1830s
+  year: 1835
+medium: color woodblock print
+dimensions_cm:
+  height: 25.6
+  width: 37.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1930.189'
+  url: https://clevelandart.org/art/1930.189
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1930.189
+  file_url: https://openaccess-cdn.clevelandart.org/1930.189/1930.189_full.tif
+  width: 12310
+  height: 8433
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1849; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Edward L. Whittemore
+image:
+  file: hokusai-south-wind-clear-sky-from-thirty-six-views-of-mount-fuji.jpg
+  crop:
+    x: 271
+    y: 812
+    width: 11756
+    height: 6612
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3294347
+  sha256: 4ddaf30e625c39be78e482695d776b9e51748a3c38694fc8804ddd734e0c2b60
+image_full:
+  file: hokusai-south-wind-clear-sky-from-thirty-six-views-of-mount-fuji.jpg
+  width: 6022
+  height: 4078
+  bytes: 9733118
+  sha256: 4828945b71e25ae46d3c175d68df2fa22d43bd5e0022136133719cdc5534ff0b
+colors:
+  dominant:
+    - hex: '#c19884'
+      share: 0.277
+    - hex: '#cec8b9'
+      share: 0.224
+    - hex: '#7d949b'
+      share: 0.21
+    - hex: '#475a6d'
+      share: 0.132
+    - hex: '#a3aaa6'
+      share: 0.104
+  brightness: 0.637
+  key: 0.784
+  shadows: 0.423
+  warmth: 0.145
+tier: a
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Mount Fuji glows red in the early morning light of late summer, under a sky of little
+    clouds. Known as Red Fuji, it is one of the most famous prints from Hokusai's Thirty-six
+    Views of Mount Fuji.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: sekkei-lions-and-tigers-in-peony-and-bamboo-1
+title: Lions and Tigers in Peony and Bamboo
+artist:
+  name: Yamaguchi Sekkei
+  born: 1644
+  died: 1732
+  nationality: Japanese
+date:
+  display: '1668'
+  year: 1668
+medium: One of a pair of six-panel folding screens; ink and color on gilded paper
+dimensions_cm:
+  height: 149.0
+  width: 330.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1972.10.1
+  url: https://clevelandart.org/art/1972.10.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1972.10.1
+  file_url: https://openaccess-cdn.clevelandart.org/1972.10.1/1972.10.1_full.tif
+  width: 15720
+  height: 7752
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1732; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: sekkei-lions-and-tigers-in-peony-and-bamboo-1.jpg
+  crop:
+    x: 3036
+    y: 628
+    width: 11407
+    height: 6417
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2282140
+  sha256: 9cf4ccce56bcce7a2f4782b36eb323265ad296a4933af74ccf3b8c8d0eb8caed
+image_full:
+  file: sekkei-lions-and-tigers-in-peony-and-bamboo-1.jpg
+  width: 7434
+  height: 3135
+  bytes: 6040870
+  sha256: 139c9885118845ae6d621f50d87b177660f3ec836b51b9574870a63b8ffe3816
+colors:
+  dominant:
+    - hex: '#aa8756'
+      share: 0.312
+    - hex: '#90714e'
+      share: 0.169
+    - hex: '#413827'
+      share: 0.167
+    - hex: '#553a28'
+      share: 0.157
+    - hex: '#6e543a'
+      share: 0.15
+  brightness: 0.435
+  key: 0.646
+  shadows: 0.233
+  warmth: 0.709
+tier: b
+tags:
+  seasons:
+    - spring
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Chinese lions play among peonies on a gold ground. Sekkei studied in Kyoto with the Kano
+    school.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

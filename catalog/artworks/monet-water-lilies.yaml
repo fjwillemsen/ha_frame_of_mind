@@ -1,0 +1,95 @@
+schema_version: 1
+id: monet-water-lilies
+title: Water Lilies (Agapanthus)
+artist:
+  name: Claude Monet
+  born: 1840
+  died: 1926
+  nationality: French
+date:
+  display: c. 1915–26
+  year: 1926
+medium: oil on canvas
+dimensions_cm:
+  height: 204.9
+  width: 430.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1960.81'
+  url: https://clevelandart.org/art/1960.81
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1960.81
+  file_url: https://openaccess-cdn.clevelandart.org/1960.81/1960.81_full.tif
+  width: 6388
+  height: 2970
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1926; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund and an anonymous gift
+image:
+  file: monet-water-lilies.jpg
+  crop:
+    x: 554
+    y: 0
+    width: 5280
+    height: 2970
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2710876
+  sha256: b77a755988221973d0989cea147a8dfe9ec30a1f4805a5936040ace1102a4794
+image_full:
+  file: monet-water-lilies.jpg
+  width: 6388
+  height: 2970
+  bytes: 6088909
+  sha256: d50918e010458bf704596e3c9622b3a037d087204402f77e15fe7bd4ccb8bde7
+colors:
+  dominant:
+    - hex: '#696b63'
+      share: 0.26
+    - hex: '#686576'
+      share: 0.211
+    - hex: '#5a694d'
+      share: 0.189
+    - hex: '#827b92'
+      share: 0.176
+    - hex: '#44473c'
+      share: 0.092
+  brightness: 0.457
+  key: 0.558
+  shadows: 0.349
+  warmth: 0.028
+tier: a
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Water lilies float on the pond at Giverny among reflections of sky and plants, painted
+    in broad strokes of blue and violet. Monet spent the last thirty years of his life painting
+    his garden.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

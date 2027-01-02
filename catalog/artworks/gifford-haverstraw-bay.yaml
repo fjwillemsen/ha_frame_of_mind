@@ -1,0 +1,95 @@
+schema_version: 1
+id: gifford-haverstraw-bay
+title: Haverstraw Bay
+artist:
+  name: Sanford Robinson Gifford
+  born: 1823
+  died: 1880
+  nationality: American
+date:
+  display: '1868'
+  year: 1868
+medium: oil on canvas
+dimensions_cm:
+  height: 24.2
+  width: 50.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2011.43'
+  url: https://clevelandart.org/art/2011.43
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2011.43
+  file_url: https://openaccess-cdn.clevelandart.org/2011.43/2011.43_full.tif
+  width: 13621
+  height: 6409
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1880; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Dr. Paul J. Vignos Jr.
+image:
+  file: gifford-haverstraw-bay.jpg
+  crop:
+    x: 1114
+    y: 0
+    width: 11395
+    height: 6410
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3068605
+  sha256: d250fef6c545f8b5d2dd58cb643c9639d10ea67c1d98a324fb76c2ea4ceacf85
+image_full:
+  file: gifford-haverstraw-bay.jpg
+  width: 7680
+  height: 3614
+  bytes: 9072707
+  sha256: d3aa44a44516b5b339c401d4bd09dd675ad0f928549e66ccc0c32e82bf8f70fa
+colors:
+  dominant:
+    - hex: '#918d83'
+      share: 0.298
+    - hex: '#83796c'
+      share: 0.283
+    - hex: '#988c7d'
+      share: 0.276
+    - hex: '#9a826e'
+      share: 0.123
+    - hex: '#b18c71'
+      share: 0.016
+  brightness: 0.563
+  key: 0.627
+  shadows: 0.503
+  warmth: 0.344
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Fishing boats and sails dot the calm, hazy water of Haverstraw Bay, the widest point of
+    the Hudson River. Gifford bathed the scene in soft, glowing light.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

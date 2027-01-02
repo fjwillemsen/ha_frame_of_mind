@@ -1,0 +1,93 @@
+schema_version: 1
+id: sosen-monkeys
+title: Monkeys
+artist:
+  name: Mori Sosen
+  born: 1747
+  died: 1821
+  nationality: Japanese
+date:
+  display: early 1800s
+  year: 1821
+medium: hanging scroll; ink and light color on silk
+dimensions_cm:
+  height: 34.2
+  width: 45.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1990.129'
+  url: https://clevelandart.org/art/1990.129
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1990.129
+  file_url: https://openaccess-cdn.clevelandart.org/1990.129/1990.129_full.tif
+  width: 14374
+  height: 10944
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1821; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Charlotte van der Veer
+image:
+  file: sosen-monkeys.jpg
+  crop:
+    x: 101
+    y: 1371
+    width: 14128
+    height: 7947
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2234853
+  sha256: 654813c32082e3509fd996307e36003fc63d45c2413035ecb0c14634a9495841
+image_full:
+  file: sosen-monkeys.jpg
+  width: 5577
+  height: 4264
+  bytes: 6486646
+  sha256: e641978096131c6f428f65023ba0f7403d1fee591be08243d1cf63be5a6226bc
+colors:
+  dominant:
+    - hex: '#c1a881'
+      share: 0.34
+    - hex: '#af9974'
+      share: 0.2
+    - hex: '#766650'
+      share: 0.183
+    - hex: '#635544'
+      share: 0.175
+    - hex: '#917e61'
+      share: 0.092
+  brightness: 0.568
+  key: 0.76
+  shadows: 0.383
+  warmth: 0.65
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A mother monkey hugs her baby, painted with soft, furry strokes. Mori Sosen was famous
+    for his monkeys, which he studied in the wild.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

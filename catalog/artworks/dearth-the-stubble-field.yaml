@@ -1,0 +1,94 @@
+schema_version: 1
+id: dearth-the-stubble-field
+title: The Stubble Field
+artist:
+  name: Henry Golden Dearth
+  born: 1864
+  died: 1918
+  nationality: American
+date:
+  display: c. 1909
+  year: 1914
+medium: oil on canvas
+dimensions_cm:
+  height: 81.0
+  width: 115.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1924.198'
+  url: https://clevelandart.org/art/1924.198
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1924.198
+  file_url: https://openaccess-cdn.clevelandart.org/1924.198/1924.198_full.tif
+  width: 5202
+  height: 3649
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1918; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of George E. Gage and Frederic S. Porter
+image:
+  file: dearth-the-stubble-field.jpg
+  crop:
+    x: 0
+    y: 408
+    width: 5202
+    height: 2926
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2251626
+  sha256: b33b76fa83fd218bcc924bca4433a4424cd91a8d47d403f20a266aff4fa3064e
+image_full:
+  file: dearth-the-stubble-field.jpg
+  width: 5202
+  height: 3649
+  bytes: 4770352
+  sha256: 563c69564ea763f85d2b7ac123b67028aaad24543d88c6083fcfd1cca91e70ed
+colors:
+  dominant:
+    - hex: '#c9c1a0'
+      share: 0.255
+    - hex: '#685737'
+      share: 0.171
+    - hex: '#53442c'
+      share: 0.17
+    - hex: '#3a382c'
+      share: 0.161
+    - hex: '#aea17f'
+      share: 0.138
+  brightness: 0.501
+  key: 0.707
+  shadows: 0.239
+  warmth: 0.594
+tier: c
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A farmer leads two white workhorses across a harvested field at dusk, past tall haystacks,
+    under a pale moon. Dearth was an American painter of quiet, moody landscapes.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: hokuju-a-view-of-the-great-bridge-at-senju-in-musashi-province
+title: A View of the Great Bridge at Senju in Musashi Province
+artist:
+  name: Shōtei Hokuju
+  born: null
+  died: null
+  nationality: Japanese
+date:
+  display: c. 1820s
+  year: 1829
+medium: color woodblock print
+dimensions_cm:
+  height: 27.0
+  width: 38.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.946'
+  url: https://clevelandart.org/art/1916.946
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.946
+  file_url: https://openaccess-cdn.clevelandart.org/1916.946/1916.946_full.tif
+  width: 7813
+  height: 5347
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1829; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. Henry S. Upson
+image:
+  file: hokuju-a-view-of-the-great-bridge-at-senju-in-musashi-province.jpg
+  crop:
+    x: 78
+    y: 865
+    width: 7641
+    height: 4298
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3401213
+  sha256: 4cdeaa1cde1a42649abc88ee929eb719822736340aaf78a498f5e3ec4f6172c6
+image_full:
+  file: hokuju-a-view-of-the-great-bridge-at-senju-in-musashi-province.jpg
+  width: 6173
+  height: 4143
+  bytes: 10374420
+  sha256: dd13af91e4f07cc2a47f8e420a2f3f8e2b03b199bf9dbb0f80c9b5b257745eab
+colors:
+  dominant:
+    - hex: '#b5a78e'
+      share: 0.517
+    - hex: '#5d6964'
+      share: 0.12
+    - hex: '#938b75'
+      share: 0.115
+    - hex: '#5c4031'
+      share: 0.096
+    - hex: '#766b56'
+      share: 0.078
+  brightness: 0.562
+  key: 0.735
+  shadows: 0.317
+  warmth: 0.449
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - cityscape
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The great bridge at Senju crosses a wide river, with boats below and a town on the banks.
+    Shōtei Hokuju, a pupil of Hokusai, brought Western-style perspective and bold colour to
+    his views.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

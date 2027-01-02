@@ -1,0 +1,96 @@
+schema_version: 1
+id: tosa-school-scenes-from-the-tale-of-genji-1
+title: Scenes from the Tale of Genji
+artist:
+  name: Tosa School
+  born: null
+  died: null
+  nationality: Japanese
+date:
+  display: late 1700s
+  year: 1799
+medium: One of a pair of six-panel folding screens; ink, color, and gold on gilded paper
+dimensions_cm:
+  height: 154.5
+  width: 351.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1948.124.1
+  url: https://clevelandart.org/art/1948.124.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1948.124.1
+  file_url: https://openaccess-cdn.clevelandart.org/1948.124.1/1948.124.1_full.tif
+  width: 16553
+  height: 7815
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1799; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of William G. Mather
+image:
+  file: tosa-school-scenes-from-the-tale-of-genji-1.jpg
+  crop:
+    x: 1520
+    y: 571
+    width: 11852
+    height: 6666
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2719332
+  sha256: f4642a66f7aff0225162083cb91c01708bc1c440a3d722211997234e37fdc0a0
+image_full:
+  file: tosa-school-scenes-from-the-tale-of-genji-1.jpg
+  width: 7188
+  height: 3093
+  bytes: 6762588
+  sha256: 484a15ecb9a76f438d149e9458465ee7411df722bbb6f0d916d1ab0a34b7aca8
+colors:
+  dominant:
+    - hex: '#e4b773'
+      share: 0.388
+    - hex: '#544f3b'
+      share: 0.224
+    - hex: '#9f845f'
+      share: 0.196
+    - hex: '#d4bca2'
+      share: 0.105
+    - hex: '#2d373e'
+      share: 0.061
+  brightness: 0.591
+  key: 0.871
+  shadows: 0.283
+  warmth: 0.764
+tier: b
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - people
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Courtiers gather in palaces with snow on the roofs and pines, in scenes from the Tale
+    of Genji on gold clouds. The screens were painted by artists of the Tosa school.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

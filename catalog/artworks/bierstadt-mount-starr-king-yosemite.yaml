@@ -1,0 +1,95 @@
+schema_version: 1
+id: bierstadt-mount-starr-king-yosemite
+title: Mount Starr King, Yosemite
+artist:
+  name: Albert Bierstadt
+  born: 1830
+  died: 1902
+  nationality: American
+date:
+  display: '1866'
+  year: 1866
+medium: oil on canvas on panel-back stretcher
+dimensions_cm:
+  height: 135.3
+  width: 181.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1922.684'
+  url: https://clevelandart.org/art/1922.684
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1922.684
+  file_url: https://openaccess-cdn.clevelandart.org/1922.684/1922.684_full.tif
+  width: 6000
+  height: 4064
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1902; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Hinman B. Hurlbut Collection
+image:
+  file: bierstadt-mount-starr-king-yosemite.jpg
+  crop:
+    x: 0
+    y: 575
+    width: 6000
+    height: 3375
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2119200
+  sha256: 74b01b1186edaea352a47d547092987b9cc428f08f3ad59e93c4e2a35d6efeff
+image_full:
+  file: bierstadt-mount-starr-king-yosemite.jpg
+  width: 6000
+  height: 4064
+  bytes: 5787397
+  sha256: a85006842ad5ef602416d3ca6b868877dc79d4f00d768843dd830b583239e65d
+colors:
+  dominant:
+    - hex: '#2c2920'
+      share: 0.3
+    - hex: '#48494b'
+      share: 0.211
+    - hex: '#76777c'
+      share: 0.187
+    - hex: '#484029'
+      share: 0.127
+    - hex: '#b2aca1'
+      share: 0.103
+  brightness: 0.341
+  key: 0.48
+  shadows: 0.15
+  warmth: 0.229
+tier: a
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A still river winds through Yosemite Valley beneath sheer granite walls, with the distant
+    peak of Mount Starr King in a burst of light. Bierstadt based it on sketches made on his
+    first visit to Yosemite in 1863.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

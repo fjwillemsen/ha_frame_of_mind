@@ -1,0 +1,95 @@
+schema_version: 1
+id: sanraku-wild-geese-1
+title: Wild Geese
+artist:
+  name: Kano Sanraku
+  born: 1559
+  died: 1635
+  nationality: Japanese
+date:
+  display: late 1500s-early 1600s
+  year: 1635
+medium: pair of six-fold screens; ink on paper
+dimensions_cm:
+  height: 152.0
+  width: 359.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1987.9.1
+  url: https://clevelandart.org/art/1987.9.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1987.9.1
+  file_url: https://openaccess-cdn.clevelandart.org/1987.9.1/1987.9.1_full.tif
+  width: 16699
+  height: 7610
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1635; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: sanraku-wild-geese-1.jpg
+  crop:
+    x: 2748
+    y: 648
+    width: 11202
+    height: 6301
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1802408
+  sha256: 86d45217bc62e98fe5d5ae2a8dd5929a81b5050f5a3893edd5331c8577e240be
+image_full:
+  file: sanraku-wild-geese-1.jpg
+  width: 7496
+  height: 2898
+  bytes: 4776051
+  sha256: dfe8584992a3166cecdd28b8bbc2e2c8fc567950adda4fce53652794f8341981
+colors:
+  dominant:
+    - hex: '#aa9170'
+      share: 0.338
+    - hex: '#9c8466'
+      share: 0.236
+    - hex: '#b69d7c'
+      share: 0.21
+    - hex: '#89755b'
+      share: 0.116
+    - hex: '#71604c'
+      share: 0.07
+  brightness: 0.577
+  key: 0.713
+  shadows: 0.462
+  warmth: 0.645
+tier: c
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Wild geese land and rest among the reeds on the riverbank, painted in ink on a pair of
+    screens. Kano Sanraku was a leading painter of the Momoyama period.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

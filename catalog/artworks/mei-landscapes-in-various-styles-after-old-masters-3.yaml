@@ -1,0 +1,93 @@
+schema_version: 1
+id: mei-landscapes-in-various-styles-after-old-masters-3
+title: Landscapes in Various Styles after Old Masters
+artist:
+  name: Mei Qing
+  born: 1623
+  died: 1697
+  nationality: Chinese
+date:
+  display: '1690'
+  year: 1690
+medium: 'album leaf: ink and color on paper'
+dimensions_cm:
+  height: 28.6
+  width: 44.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1962.157.3
+  url: https://clevelandart.org/art/1962.157.3
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1962.157.3
+  file_url: https://openaccess-cdn.clevelandart.org/1962.157.3/1962.157.3_full.tif
+  width: 6668
+  height: 4408
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1697; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: mei-landscapes-in-various-styles-after-old-masters-3.jpg
+  crop:
+    x: 113
+    y: 177
+    width: 6441
+    height: 3623
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2761423
+  sha256: a8bac89c12e4a422c406f488b2efc51f5ba66b2f89d6dae42bf638f60fedd856
+image_full:
+  file: mei-landscapes-in-various-styles-after-old-masters-3.jpg
+  width: 6313
+  height: 4082
+  bytes: 8647355
+  sha256: 5e4989da32d5425def89aa44f1294023cf8e1db050f2f8e6081fe0bcdc8b24ac
+colors:
+  dominant:
+    - hex: '#e8d7ba'
+      share: 0.552
+    - hex: '#d2c2a8'
+      share: 0.212
+    - hex: '#b7a993'
+      share: 0.131
+    - hex: '#958b7a'
+      share: 0.071
+    - hex: '#6b665a'
+      share: 0.033
+  brightness: 0.794
+  key: 0.928
+  shadows: 0.634
+  warmth: 0.541
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Figures rest in a pavilion by a stream below steep peaks, in ink and pale colour. Mei
+    Qing was known above all for his views of Mount Huang.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

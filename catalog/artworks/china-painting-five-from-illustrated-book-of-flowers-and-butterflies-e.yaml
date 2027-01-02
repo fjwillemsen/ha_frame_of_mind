@@ -1,0 +1,96 @@
+schema_version: 1
+id: china-painting-five-from-illustrated-book-of-flowers-and-butterflies-e
+title: Painting Five from Illustrated Book of Flowers and Butterflies
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: China
+date:
+  display: 1800s
+  year: 1899
+medium: painting on pith paper
+dimensions_cm:
+  height: 25.2
+  width: 36.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1921.915.e
+  url: https://clevelandart.org/art/1921.915.e
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1921.915.e
+  file_url: https://openaccess-cdn.clevelandart.org/1921.915.e/1921.915.e_full.tif
+  width: 6908
+  height: 4488
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1899; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Henry F. Lyman
+image:
+  file: china-painting-five-from-illustrated-book-of-flowers-and-butterflies-e.jpg
+  crop:
+    x: 325
+    y: 556
+    width: 6258
+    height: 3520
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2612145
+  sha256: 89081b7022f05876282a18b8e68bc606b0e053cd1b979e1faaa5f1f936930a6b
+image_full:
+  file: china-painting-five-from-illustrated-book-of-flowers-and-butterflies-e.jpg
+  width: 6023
+  height: 4031
+  bytes: 7636410
+  sha256: 8ce5da6d1792efc63fe733ebadd368666af247107c30c4a34a11ac9ad7b19999
+colors:
+  dominant:
+    - hex: '#eae0cf'
+      share: 0.461
+    - hex: '#456645'
+      share: 0.183
+    - hex: '#293d34'
+      share: 0.157
+    - hex: '#a1a191'
+      share: 0.11
+    - hex: '#9f383a'
+      share: 0.072
+  brightness: 0.633
+  key: 0.871
+  shadows: 0.246
+  warmth: 0.411
+tier: c
+tags:
+  seasons:
+    - spring
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Roses, red trumpet flowers and blue blossoms climb over broad leaves, with butterflies
+    on either side. The leaf is from an illustrated book of flowers and butterflies made in
+    19th-century China.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,96 @@
+schema_version: 1
+id: hiroshige-picture-of-light-rain-on-the-embankment-of-the-sumida-river
+title: >-
+  Picture of Light Rain on the Embankment of the Sumida River, from the series A New Selection
+  of Famous Places in Edo
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: late 1830s or early 1840s
+  year: 1845
+medium: color woodblock print
+dimensions_cm:
+  height: 20.7
+  width: 34.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1940.988'
+  url: https://clevelandart.org/art/1940.988
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1940.988
+  file_url: https://openaccess-cdn.clevelandart.org/1940.988/1940.988_full.tif
+  width: 7123
+  height: 4404
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of James Parmelee
+image:
+  file: hiroshige-picture-of-light-rain-on-the-embankment-of-the-sumida-river.jpg
+  crop:
+    x: 399
+    y: 259
+    width: 6632
+    height: 3730
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3314985
+  sha256: 4832d21cd165dba9ff9f25deb9ebea2ffcd4a7685b44c29a3156f1106ccb8a14
+image_full:
+  file: hiroshige-picture-of-light-rain-on-the-embankment-of-the-sumida-river.jpg
+  width: 6505
+  height: 3979
+  bytes: 9365059
+  sha256: 1143d5029a3960256120a3ccf274f02bfc10c27c9787e177a5eb516d56c28884
+colors:
+  dominant:
+    - hex: '#887d69'
+      share: 0.238
+    - hex: '#262a24'
+      share: 0.179
+    - hex: '#696252'
+      share: 0.165
+    - hex: '#435d5f'
+      share: 0.159
+    - hex: '#a6947a'
+      share: 0.144
+  brightness: 0.408
+  key: 0.567
+  shadows: 0.167
+  warmth: 0.297
+tier: b
+tags:
+  seasons: []
+  weather:
+    - rain
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Light rain falls on the embankment of the Sumida River, where people hurry past tall pines
+    and a shrine gate. Hiroshige loved to show Edo in every kind of weather.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

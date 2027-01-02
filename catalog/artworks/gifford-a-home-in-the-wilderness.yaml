@@ -1,0 +1,98 @@
+schema_version: 1
+id: gifford-a-home-in-the-wilderness
+title: A Home in the Wilderness
+artist:
+  name: Sanford Robinson Gifford
+  born: 1823
+  died: 1880
+  nationality: American
+date:
+  display: '1866'
+  year: 1866
+medium: oil on canvas
+dimensions_cm:
+  height: 114.9
+  width: 173.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1970.162'
+  url: https://clevelandart.org/art/1970.162
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1970.162
+  file_url: https://openaccess-cdn.clevelandart.org/1970.162/1970.162_full.tif
+  width: 13720
+  height: 7707
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1880; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund; The Butkin Foundation;
+    Dorothy Burnham Memorial Collection and various donors by exchange
+image:
+  file: gifford-a-home-in-the-wilderness.jpg
+  crop:
+    x: 11
+    y: 0
+    width: 13700
+    height: 7707
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2293384
+  sha256: ea133ca64fde9829d9944da4d52ea5fb16fba8288b816049163ea0f9a4aef688
+image_full:
+  file: gifford-a-home-in-the-wilderness.jpg
+  width: 7680
+  height: 4314
+  bytes: 9956478
+  sha256: 6a3ab94fb119a7c4db0ffd1c68fcc314d5e8a02d82ada877c3ad00e58de46f95
+colors:
+  dominant:
+    - hex: '#733818'
+      share: 0.273
+    - hex: '#b99471'
+      share: 0.179
+    - hex: '#a2927d'
+      share: 0.174
+    - hex: '#bf885a'
+      share: 0.166
+    - hex: '#541d06'
+      share: 0.104
+  brightness: 0.474
+  key: 0.711
+  shadows: 0.237
+  warmth: 0.789
+tier: a
+tags:
+  seasons:
+    - autumn
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A log cabin stands by a glassy lake below a mountain glowing in the evening light, in
+    the wilds of New Hampshire. Gifford was a Hudson River School painter known for his luminous,
+    golden atmospheres.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

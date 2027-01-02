@@ -1,0 +1,93 @@
+schema_version: 1
+id: zurbaran-christ-and-the-virgin-in-the-house-at-nazareth
+title: Christ and the Virgin in the House at Nazareth
+artist:
+  name: Francisco de Zurbarán
+  born: 1598
+  died: 1664
+  nationality: Spanish
+date:
+  display: c. 1640
+  year: 1645
+medium: oil on canvas
+dimensions_cm:
+  height: 201.0
+  width: 256.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1960.117'
+  url: https://clevelandart.org/art/1960.117
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1960.117
+  file_url: https://openaccess-cdn.clevelandart.org/1960.117/1960.117_full.tif
+  width: 11417
+  height: 8474
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1664; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: zurbaran-christ-and-the-virgin-in-the-house-at-nazareth.jpg
+  crop:
+    x: 0
+    y: 1830
+    width: 11417
+    height: 6423
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1577301
+  sha256: a9c642c2ef60b10d3d09c120fdce86df358db40bc4d214155b1734d1a9bf1725
+image_full:
+  file: zurbaran-christ-and-the-virgin-in-the-house-at-nazareth.jpg
+  width: 5820
+  height: 4320
+  bytes: 4253155
+  sha256: 184ed522da6beffa5a1b2ab9f6a8c404fcab7782641c11ad3482fead552b37fb
+colors:
+  dominant:
+    - hex: '#272423'
+      share: 0.377
+    - hex: '#443228'
+      share: 0.264
+    - hex: '#925648'
+      share: 0.103
+    - hex: '#5f3224'
+      share: 0.103
+    - hex: '#61717c'
+      share: 0.097
+  brightness: 0.274
+  key: 0.425
+  shadows: 0.127
+  warmth: 0.254
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The young Christ has pricked his finger making a crown of thorns, as his mother looks
+    on sadly in their home at Nazareth. Zurbarán worked in Seville.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: naonobu-summer-and-winter-landscapes-1
+title: Summer and Winter Landscapes (one of a pair)
+artist:
+  name: Kano Naonobu
+  born: 1607
+  died: 1650
+  nationality: Japanese
+date:
+  display: 1600s
+  year: 1650
+medium: six-panel folding screen; ink on gold- and silver-decorated paper
+dimensions_cm:
+  height: 170.0
+  width: 354.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2015.481.1
+  url: https://clevelandart.org/art/2015.481.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2015.481.1
+  file_url: https://openaccess-cdn.clevelandart.org/2015.481.1/2015.481.1_full.tif
+  width: 16102
+  height: 7908
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1650; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift from the Collection of George Gund III
+image:
+  file: naonobu-summer-and-winter-landscapes-1.jpg
+  crop:
+    x: 1589
+    y: 482
+    width: 12924
+    height: 7269
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2668401
+  sha256: 43b18a2c88c0366fb3b3f3bb4778d0a9aee1387c60bed17b76acf4671214fbc7
+image_full:
+  file: naonobu-summer-and-winter-landscapes-1.jpg
+  width: 7220
+  height: 3467
+  bytes: 7893266
+  sha256: 05e1761c60bd1cbaf6762b61c25db340636399ab9335a2923e2f8e03e8f6674f
+colors:
+  dominant:
+    - hex: '#c9b190'
+      share: 0.328
+    - hex: '#c6ac81'
+      share: 0.208
+    - hex: '#b39a79'
+      share: 0.181
+    - hex: '#d4b680'
+      share: 0.166
+    - hex: '#937f66'
+      share: 0.066
+  brightness: 0.69
+  key: 0.842
+  shadows: 0.575
+  warmth: 0.721
+tier: c
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A summer landscape of misty hills, temples and water spreads across a pale golden screen.
+    Kano Naonobu painted this pair with summer on one side and winter on the other.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

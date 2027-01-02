@@ -1,0 +1,94 @@
+schema_version: 1
+id: li-dwelling-in-the-longmian-mountains-2
+title: Dwelling in the Longmian ("Sleeping Dragon") Mountains
+artist:
+  name: Li Gonglin
+  born: 1049
+  died: 1106
+  nationality: Chinese
+date:
+  display: 1100s-1200s
+  year: 1299
+medium: handscroll mounted as an album leaf; ink and color on silk
+dimensions_cm:
+  height: 26.5
+  width: 43.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1981.57.2
+  url: https://clevelandart.org/art/1981.57.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1981.57.2
+  file_url: https://openaccess-cdn.clevelandart.org/1981.57.2/1981.57.2_full.tif
+  width: 6557
+  height: 4068
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1106; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund
+image:
+  file: li-dwelling-in-the-longmian-mountains-2.jpg
+  crop:
+    x: 52
+    y: 233
+    width: 6439
+    height: 3622
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3581817
+  sha256: fa1aa6a80de5f97fbb45b02491211491743ec5309d5f5371ffbec0a2775a9810
+image_full:
+  file: li-dwelling-in-the-longmian-mountains-2.jpg
+  width: 6439
+  height: 3958
+  bytes: 10589931
+  sha256: df14f95f499978b6ef6ab28e78ce6618d5c1991d87eeebaf217d9ded2acbcfa1
+colors:
+  dominant:
+    - hex: '#91744d'
+      share: 0.235
+    - hex: '#836c4a'
+      share: 0.183
+    - hex: '#ad8958'
+      share: 0.182
+    - hex: '#9f7d4e'
+      share: 0.162
+    - hex: '#9f7f55'
+      share: 0.149
+  brightness: 0.521
+  key: 0.678
+  shadows: 0.446
+  warmth: 0.787
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A tall waterfall pours down between rocky crags, with paths and buildings in the wooded
+    valley. The scroll records the home of Li Gonglin in the Longmian, or 'Sleeping Dragon',
+    mountains.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

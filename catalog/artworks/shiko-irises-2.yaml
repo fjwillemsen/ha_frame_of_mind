@@ -1,0 +1,94 @@
+schema_version: 1
+id: shiko-irises-2
+title: Irises
+artist:
+  name: Watanabe Shikō
+  born: 1683
+  died: 1755
+  nationality: Japanese
+date:
+  display: 1700s
+  year: 1755
+medium: One of a pair of six-panel folding screens, ink and color on gilded paper
+dimensions_cm:
+  height: 154.4
+  width: 360.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1954.603.2
+  url: https://clevelandart.org/art/1954.603.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1954.603.2
+  file_url: https://openaccess-cdn.clevelandart.org/1954.603.2/1954.603.2_full.tif
+  width: 25680
+  height: 11732
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1755; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of The Norweb Foundation
+image:
+  file: shiko-irises-2.jpg
+  crop:
+    x: 3457
+    y: 809
+    width: 17585
+    height: 9891
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2377251
+  sha256: d9419b35e717f97c147a3aaaf83745a2a2928877836b02f88419e3b8c1bb3aa4
+image_full:
+  file: shiko-irises-2.jpg
+  width: 7680
+  height: 2958
+  bytes: 6914795
+  sha256: b4f4bad9dd62c26c4e12fdde1d7224be5dad6a2e94939dfd86f9308a2bc94092
+colors:
+  dominant:
+    - hex: '#b28b5d'
+      share: 0.417
+    - hex: '#9f7d53'
+      share: 0.353
+    - hex: '#829069'
+      share: 0.066
+    - hex: '#455a60'
+      share: 0.066
+    - hex: '#5a7856'
+      share: 0.065
+  brightness: 0.554
+  key: 0.719
+  shadows: 0.463
+  warmth: 0.755
+tier: b
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    More irises spread across the second of Shikō's pair of gold screens. The design follows
+    Ogata Kōrin's famous iris screens.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

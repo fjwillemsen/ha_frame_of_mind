@@ -1,0 +1,94 @@
+schema_version: 1
+id: haseltine-capri
+title: Capri
+artist:
+  name: William Stanley Haseltine
+  born: 1835
+  died: 1900
+  nationality: American
+date:
+  display: '1869'
+  year: 1869
+medium: oil on canvas
+dimensions_cm:
+  height: 69.5
+  width: 99.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1975.4'
+  url: https://clevelandart.org/art/1975.4
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1975.4
+  file_url: https://openaccess-cdn.clevelandart.org/1975.4/1975.4_full.tif
+  width: 5000
+  height: 3124
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1900; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: haseltine-capri.jpg
+  crop:
+    x: 0
+    y: 196
+    width: 5000
+    height: 2812
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1693400
+  sha256: 0d2db0aa7b1a044fcb80d393476ec056a0a961d7251e308d1da11c0082937ead
+image_full:
+  file: haseltine-capri.jpg
+  width: 5000
+  height: 3124
+  bytes: 2981961
+  sha256: 2053ca6d4616d8a437440480d98cd968c019b47336861f6e00f7c80e73b6828e
+colors:
+  dominant:
+    - hex: '#b99e85'
+      share: 0.338
+    - hex: '#2d221d'
+      share: 0.194
+    - hex: '#a49e8f'
+      share: 0.166
+    - hex: '#3b332a'
+      share: 0.137
+    - hex: '#968978'
+      share: 0.121
+  brightness: 0.479
+  key: 0.711
+  shadows: 0.151
+  warmth: 0.412
+tier: b
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A great rock rises from the calm sea off Capri, glowing pink in the evening light. Haseltine,
+    born in Philadelphia, loved coastal rocks and painted them on both sides of the Atlantic.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

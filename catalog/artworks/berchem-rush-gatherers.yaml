@@ -1,0 +1,94 @@
+schema_version: 1
+id: berchem-rush-gatherers
+title: Rush Gatherers
+artist:
+  name: Nicolaes Berchem
+  born: 1620
+  died: 1683
+  nationality: Dutch
+date:
+  display: '1657'
+  year: 1657
+medium: oil on canvas
+dimensions_cm:
+  height: 101.6
+  width: 137.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1968.239'
+  url: https://clevelandart.org/art/1968.239
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1968.239
+  file_url: https://openaccess-cdn.clevelandart.org/1968.239/1968.239_full.tif
+  width: 5766
+  height: 4244
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1683; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Dr. and Mrs. Paul J. Vignos Jr.
+image:
+  file: berchem-rush-gatherers.jpg
+  crop:
+    x: 0
+    y: 724
+    width: 5766
+    height: 3243
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2438562
+  sha256: dda847452de8d6d89615772a6bee7f0874dff65ab11b8bd94ee572175e114bbe
+image_full:
+  file: berchem-rush-gatherers.jpg
+  width: 5766
+  height: 4244
+  bytes: 7460612
+  sha256: 42c67acd305594972111bf7d742062154486c871d9f4cdd98a911636d120907f
+colors:
+  dominant:
+    - hex: '#2a2419'
+      share: 0.436
+    - hex: '#3a2f20'
+      share: 0.266
+    - hex: '#c1b694'
+      share: 0.155
+    - hex: '#51422a'
+      share: 0.092
+    - hex: '#71705d'
+      share: 0.029
+  brightness: 0.282
+  key: 0.517
+  shadows: 0.13
+  warmth: 0.443
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Herdsmen and their animals pass through a deep, shadowy valley, with a sunlit mountain
+    beyond. Berchem, from Haarlem, was one of the Dutch painters who brought the golden light
+    of Italy into their landscapes.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

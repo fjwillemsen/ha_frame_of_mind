@@ -1,0 +1,93 @@
+schema_version: 1
+id: tanyu-chinese-sages
+title: Chinese Sages
+artist:
+  name: Kano Tan’yū
+  born: 1602
+  died: 1674
+  nationality: Japanese
+date:
+  display: mid- to late 1600s
+  year: 1699
+medium: hanging scroll; ink and color on silk
+dimensions_cm:
+  height: 48.0
+  width: 88.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1992.83'
+  url: https://clevelandart.org/art/1992.83
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1992.83
+  file_url: https://openaccess-cdn.clevelandart.org/1992.83/1992.83_full.tif
+  width: 7722
+  height: 4269
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1674; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Harley C. Lee and Elizabeth K. Lee
+image:
+  file: tanyu-chinese-sages.jpg
+  crop:
+    x: 183
+    y: 64
+    width: 7340
+    height: 4128
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1813628
+  sha256: 1f27831bb3acc5a89502bf6c4d2bf8f99a9ad104644604284efaac52d0af1527
+image_full:
+  file: tanyu-chinese-sages.jpg
+  width: 7588
+  height: 4106
+  bytes: 8034385
+  sha256: 9b82c4c8ccd9d86d87618b22cdd576f38f4fcd6ce7eb67686c93e846231824c1
+colors:
+  dominant:
+    - hex: '#897a5f'
+      share: 0.416
+    - hex: '#83745a'
+      share: 0.282
+    - hex: '#786b52'
+      share: 0.141
+    - hex: '#6a5f4a'
+      share: 0.083
+    - hex: '#595040'
+      share: 0.052
+  brightness: 0.479
+  key: 0.583
+  shadows: 0.393
+  warmth: 0.564
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A group of Chinese sages gathers by a waterfall under a pine, painted in quick strokes
+    of ink. Kano Tan'yū was official painter to the Tokugawa shoguns.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: hicks-the-peaceable-kingdom
+title: The Peaceable Kingdom
+artist:
+  name: Edward Hicks
+  born: 1780
+  died: 1849
+  nationality: American
+date:
+  display: c. 1816–18
+  year: 1818
+medium: oil on canvas
+dimensions_cm:
+  height: 47.6
+  width: 59.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1945.38'
+  url: https://clevelandart.org/art/1945.38
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1945.38
+  file_url: https://openaccess-cdn.clevelandart.org/1945.38/1945.38_full.tif
+  width: 5735
+  height: 4503
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1849; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of the Hanna Fund
+image:
+  file: hicks-the-peaceable-kingdom.jpg
+  crop:
+    x: 0
+    y: 1255
+    width: 5735
+    height: 3226
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2376935
+  sha256: 467ccb4a08d3f9b38789e46158e7dd6a9df3c1285adec7ecdb37b6e4a85ce1f6
+image_full:
+  file: hicks-the-peaceable-kingdom.jpg
+  width: 5502
+  height: 4320
+  bytes: 6570120
+  sha256: b31fde7fdeea48eba69344c09862d3cbcb76222d8fee601f36b6091662f36bef
+colors:
+  dominant:
+    - hex: '#282216'
+      share: 0.359
+    - hex: '#442c18'
+      share: 0.167
+    - hex: '#9d8b6a'
+      share: 0.166
+    - hex: '#3e3e1e'
+      share: 0.133
+    - hex: '#71674c'
+      share: 0.11
+  brightness: 0.284
+  key: 0.475
+  shadows: 0.119
+  warmth: 0.559
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - people
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A lion, a lamb, a wolf, a cow and a goat lie together with a child, as in Isaiah's prophecy
+    of peace. Hicks, a Quaker preacher from Pennsylvania, painted this subject more than sixty
+    times.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: japan-night-scene-street-of-theatres
+title: Night Scene, Street of Theatres
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: late 1700s-early 1800s
+  year: 1830
+medium: color woodblock print
+dimensions_cm:
+  height: 24.8
+  width: 37.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1940.1024'
+  url: https://clevelandart.org/art/1940.1024
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1940.1024
+  file_url: https://openaccess-cdn.clevelandart.org/1940.1024/1940.1024_full.tif
+  width: 7701
+  height: 5157
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1830; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of James Parmelee
+image:
+  file: japan-night-scene-street-of-theatres.jpg
+  crop:
+    x: 100
+    y: 469
+    width: 7500
+    height: 4219
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3345544
+  sha256: 45c46ecea1fd06783fbb9d8cce520a8a700091bd74b7b35fda982faa62c55b8f
+image_full:
+  file: japan-night-scene-street-of-theatres.jpg
+  width: 6283
+  height: 4130
+  bytes: 9788693
+  sha256: 6a899e570425ab55fa0526f6b2e46e3d00d410a258f0f84182059f366bb2f6bb
+colors:
+  dominant:
+    - hex: '#998971'
+      share: 0.234
+    - hex: '#827561'
+      share: 0.201
+    - hex: '#ae9e86'
+      share: 0.192
+    - hex: '#222420'
+      share: 0.188
+    - hex: '#665e4e'
+      share: 0.103
+  brightness: 0.445
+  key: 0.641
+  shadows: 0.14
+  warmth: 0.399
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - cityscape
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Crowds throng the lantern-lit street of theatres in Edo at night, under the banners of
+    the kabuki houses. The print uses Western-style perspective, which was then a novelty
+    in Japan.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

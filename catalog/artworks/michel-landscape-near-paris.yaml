@@ -1,0 +1,95 @@
+schema_version: 1
+id: michel-landscape-near-paris
+title: Landscape Near Paris
+artist:
+  name: Georges Michel
+  born: 1763
+  died: 1843
+  nationality: French
+date:
+  display: c. 1840
+  year: 1845
+medium: oil on fabric
+dimensions_cm:
+  height: 105.6
+  width: 146.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1975.78'
+  url: https://clevelandart.org/art/1975.78
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1975.78
+  file_url: https://openaccess-cdn.clevelandart.org/1975.78/1975.78_full.tif
+  width: 7589
+  height: 5151
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1843; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Noah L. Butkin
+image:
+  file: michel-landscape-near-paris.jpg
+  crop:
+    x: 0
+    y: 441
+    width: 7589
+    height: 4268
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2315163
+  sha256: ba3e36e96c1541da6206b62e323a355dc659accacac27d17eec59b8eae0f148d
+image_full:
+  file: michel-landscape-near-paris.jpg
+  width: 6365
+  height: 4320
+  bytes: 7372125
+  sha256: 2b28327ffe04ac82e269243f65cc660f87d5bf3a7369a7053ec57b77d8d73f3d
+colors:
+  dominant:
+    - hex: '#6e6f6e'
+      share: 0.235
+    - hex: '#afb0a9'
+      share: 0.232
+    - hex: '#292722'
+      share: 0.227
+    - hex: '#403524'
+      share: 0.151
+    - hex: '#5c4829'
+      share: 0.105
+  brightness: 0.402
+  key: 0.584
+  shadows: 0.152
+  warmth: 0.285
+tier: b
+tags:
+  seasons: []
+  weather:
+    - storm
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Storm clouds gather over a wide, open plain near Paris, where a road winds past a few
+    figures. Michel, unlike most painters of his day, never went to Italy and painted only
+    the French countryside.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

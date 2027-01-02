@@ -1,0 +1,93 @@
+schema_version: 1
+id: mei-landscapes-in-various-styles-after-old-masters-4
+title: Landscapes in Various Styles after Old Masters
+artist:
+  name: Mei Qing
+  born: 1623
+  died: 1697
+  nationality: Chinese
+date:
+  display: '1690'
+  year: 1690
+medium: 'album leaf: ink and color on paper'
+dimensions_cm:
+  height: 28.6
+  width: 44.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1962.157.4
+  url: https://clevelandart.org/art/1962.157.4
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1962.157.4
+  file_url: https://openaccess-cdn.clevelandart.org/1962.157.4/1962.157.4_full.tif
+  width: 6668
+  height: 4384
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1697; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: mei-landscapes-in-various-styles-after-old-masters-4.jpg
+  crop:
+    x: 133
+    y: 127
+    width: 6388
+    height: 3593
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2613800
+  sha256: d7697ff96d4cf4482eb4ae0d2757a7d8d0473a25fdc606b852849e2dbc4e37a8
+image_full:
+  file: mei-landscapes-in-various-styles-after-old-masters-4.jpg
+  width: 6295
+  height: 4104
+  bytes: 8296869
+  sha256: dfdd75f533cc68ec171d7c5f469e009c21fabf603a803e5cb306aa4fc81700b9
+colors:
+  dominant:
+    - hex: '#eddabb'
+      share: 0.817
+    - hex: '#cfbd9f'
+      share: 0.071
+    - hex: '#a69982'
+      share: 0.048
+    - hex: '#797161'
+      share: 0.035
+    - hex: '#4b473e'
+      share: 0.019
+  brightness: 0.833
+  key: 0.957
+  shadows: 0.687
+  warmth: 0.593
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Twisted pines rise from a rocky outcrop, drawn with bold, angular strokes beside a poem.
+    The leaf is from Mei Qing's album of landscapes in various styles.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

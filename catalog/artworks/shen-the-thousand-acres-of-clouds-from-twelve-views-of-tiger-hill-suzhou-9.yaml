@@ -1,0 +1,94 @@
+schema_version: 1
+id: shen-the-thousand-acres-of-clouds-from-twelve-views-of-tiger-hill-suzhou-9
+title: The Thousand Acres of Clouds, from Twelve Views of Tiger Hill, Suzhou
+artist:
+  name: Shen Zhou
+  born: 1427
+  died: 1509
+  nationality: Chinese
+date:
+  display: after 1490
+  year: 1509
+medium: Album leaf; ink on paper or ink and slight color on paper
+dimensions_cm:
+  height: 30.8
+  width: 42.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1964.371.9
+  url: https://clevelandart.org/art/1964.371.9
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.371.9
+  file_url: https://openaccess-cdn.clevelandart.org/1964.371.9/1964.371.9_full.tif
+  width: 4833
+  height: 3570
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1509; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: shen-the-thousand-acres-of-clouds-from-twelve-views-of-tiger-hill-suzhou-9.jpg
+  crop:
+    x: 106
+    y: 538
+    width: 4621
+    height: 2599
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2218844
+  sha256: efd842a6d66ca1443469cb00ca2c1acbed05bf885f3599dd8bd25c8d27698ffd
+image_full:
+  file: shen-the-thousand-acres-of-clouds-from-twelve-views-of-tiger-hill-suzhou-9.jpg
+  width: 4621
+  height: 3353
+  bytes: 4073333
+  sha256: 284aabe145b4af221d87350bab33ed0e2a9fbf71e542f98b4065df9cb25c374a
+colors:
+  dominant:
+    - hex: '#cfc5b8'
+      share: 0.319
+    - hex: '#bfb6aa'
+      share: 0.3
+    - hex: '#aba499'
+      share: 0.143
+    - hex: '#918c83'
+      share: 0.107
+    - hex: '#77736b'
+      share: 0.08
+  brightness: 0.696
+  key: 0.805
+  shadows: 0.497
+  warmth: 0.265
+tier: c
+tags:
+  seasons: []
+  weather:
+    - fog
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A temple pavilion stands on a cliff above a sea of clouds, the Thousand Acres of Clouds
+    on Tiger Hill. The leaf is one of Shen Zhou's twelve views.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

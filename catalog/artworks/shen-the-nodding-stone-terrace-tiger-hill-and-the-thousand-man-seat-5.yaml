@@ -1,0 +1,95 @@
+schema_version: 1
+id: shen-the-nodding-stone-terrace-tiger-hill-and-the-thousand-man-seat-5
+title: >-
+  The Nodding Stone Terrace, Tiger Hill, and the Thousand-Man Seat, from Twelve Views of Tiger
+  Hill, Suzhou
+artist:
+  name: Shen Zhou
+  born: 1427
+  died: 1509
+  nationality: Chinese
+date:
+  display: after 1490
+  year: 1509
+medium: Album leaf; ink on paper or ink and slight color on paper
+dimensions_cm:
+  height: 31.2
+  width: 42.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1964.371.5
+  url: https://clevelandart.org/art/1964.371.5
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.371.5
+  file_url: https://openaccess-cdn.clevelandart.org/1964.371.5/1964.371.5_full.tif
+  width: 4825
+  height: 3604
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1509; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: shen-the-nodding-stone-terrace-tiger-hill-and-the-thousand-man-seat-5.jpg
+  crop:
+    x: 82
+    y: 610
+    width: 4637
+    height: 2608
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2149093
+  sha256: 420c6f5b3ef9ad1550693691baa7ced3a98125428a6502ffa6dce9eeedd935bc
+image_full:
+  file: shen-the-nodding-stone-terrace-tiger-hill-and-the-thousand-man-seat-5.jpg
+  width: 4637
+  height: 3409
+  bytes: 4034858
+  sha256: 2b07911ff8541c0e0525ad4b7d785452a3f329f9b7141547a0a6d2485692a25d
+colors:
+  dominant:
+    - hex: '#cac1b4'
+      share: 0.394
+    - hex: '#b9b1a6'
+      share: 0.177
+    - hex: '#a59f96'
+      share: 0.16
+    - hex: '#908c84'
+      share: 0.142
+    - hex: '#78746e'
+      share: 0.079
+  brightness: 0.681
+  key: 0.786
+  shadows: 0.51
+  warmth: 0.241
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Visitors sit on the Thousand-Man Seat, a great flat rock on Tiger Hill, near the Nodding
+    Stone. The leaf is from Shen Zhou's album of the famous site.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

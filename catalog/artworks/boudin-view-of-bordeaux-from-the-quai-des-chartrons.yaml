@@ -1,0 +1,96 @@
+schema_version: 1
+id: boudin-view-of-bordeaux-from-the-quai-des-chartrons
+title: View of Bordeaux, from the Quai des Chartrons
+artist:
+  name: Eugène Boudin
+  born: 1824
+  died: 1898
+  nationality: French
+date:
+  display: '1874'
+  year: 1874
+medium: oil on fabric
+dimensions_cm:
+  height: 80.5
+  width: 115.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1986.73'
+  url: https://clevelandart.org/art/1986.73
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1986.73
+  file_url: https://openaccess-cdn.clevelandart.org/1986.73/1986.73_full.tif
+  width: 6090
+  height: 3670
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1898; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, John L. Severance Fund and Gift of Mrs. Dudley S. Blossom
+    Jr.
+image:
+  file: boudin-view-of-bordeaux-from-the-quai-des-chartrons.jpg
+  crop:
+    x: 0
+    y: 122
+    width: 6090
+    height: 3426
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2484274
+  sha256: 6c9423d97d64a2182a4b6259572084ce8ce96c111023412411c2529c207b86cd
+image_full:
+  file: boudin-view-of-bordeaux-from-the-quai-des-chartrons.jpg
+  width: 6090
+  height: 3670
+  bytes: 6772962
+  sha256: 5cef5767638bf56969fd523218974da627cbe7dbf9675f83228a9cb7e74710b7
+colors:
+  dominant:
+    - hex: '#c4c1b6'
+      share: 0.369
+    - hex: '#b5b8b2'
+      share: 0.302
+    - hex: '#74726b'
+      share: 0.094
+    - hex: '#55524d'
+      share: 0.088
+    - hex: '#989790'
+      share: 0.079
+  brightness: 0.652
+  key: 0.787
+  shadows: 0.333
+  warmth: 0.156
+tier: a
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - cityscape
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Tall sailing ships lie at anchor in the port of Bordeaux, under a soft, silvery sky. Boudin
+    painted the busy harbour and its quays during visits in the 1870s.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

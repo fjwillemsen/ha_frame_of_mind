@@ -1,0 +1,94 @@
+schema_version: 1
+id: rousseau-still-life-with-asparagus
+title: Still Life with Asparagus
+artist:
+  name: Philippe Rousseau
+  born: 1816
+  died: 1887
+  nationality: French
+date:
+  display: c. 1880
+  year: 1890
+medium: oil on fabric
+dimensions_cm:
+  height: 36.0
+  width: 65.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1980.284'
+  url: https://clevelandart.org/art/1980.284
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.284
+  file_url: https://openaccess-cdn.clevelandart.org/1980.284/1980.284_full.tif
+  width: 6000
+  height: 3291
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1887; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Noah L. Butkin
+image:
+  file: rousseau-still-life-with-asparagus.jpg
+  crop:
+    x: 74
+    y: 0
+    width: 5851
+    height: 3291
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1867744
+  sha256: bd974346ee6f6c68be0db4180fed7dca52c4d3b7d07534af58bd01a5434be589
+image_full:
+  file: rousseau-still-life-with-asparagus.jpg
+  width: 6000
+  height: 3291
+  bytes: 4069861
+  sha256: 41a4c65738dd94e686d7393b7f4885263bab97a54133767259eb3e744e6f07d0
+colors:
+  dominant:
+    - hex: '#1a1205'
+      share: 0.363
+    - hex: '#231907'
+      share: 0.25
+    - hex: '#32240c'
+      share: 0.186
+    - hex: '#40361c'
+      share: 0.096
+    - hex: '#5c522f'
+      share: 0.066
+  brightness: 0.139
+  key: 0.263
+  shadows: 0.053
+  warmth: 0.471
+tier: b
+tags:
+  seasons:
+    - spring
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A bundle of asparagus sits with a dark jug on a plain table. Philippe Rousseau admired
+    the quiet still lifes of Chardin.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

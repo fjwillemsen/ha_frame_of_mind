@@ -1,0 +1,96 @@
+schema_version: 1
+id: bruce-the-appian-way
+title: The Appian Way
+artist:
+  name: Edward Bruce
+  born: 1879
+  died: 1943
+  nationality: American
+date:
+  display: c. 1929
+  year: 1934
+medium: oil on canvas on panel
+dimensions_cm:
+  height: 62.0
+  width: 92.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1958.128'
+  url: https://clevelandart.org/art/1958.128
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1958.128
+  file_url: https://openaccess-cdn.clevelandart.org/1958.128/1958.128_full.tif
+  width: 6340
+  height: 4230
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1943; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. Edward Bruce
+image:
+  file: bruce-the-appian-way.jpg
+  crop:
+    x: 0
+    y: 332
+    width: 6340
+    height: 3566
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1750229
+  sha256: 67881ea54562c440107ab752b6d9b6a00812e6c08db7de2f0883702f96105c23
+image_full:
+  file: bruce-the-appian-way.jpg
+  width: 6340
+  height: 4230
+  bytes: 5601683
+  sha256: 89abd543e02f1fb8acd3d6a7a04747ba598b60e9bc6b1f7336feddd62f5c697e
+colors:
+  dominant:
+    - hex: '#bcc4b1'
+      share: 0.222
+    - hex: '#555c46'
+      share: 0.216
+    - hex: '#333d33'
+      share: 0.19
+    - hex: '#a0b2aa'
+      share: 0.147
+    - hex: '#a0845f'
+      share: 0.121
+  brightness: 0.527
+  key: 0.733
+  shadows: 0.254
+  warmth: 0.434
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Umbrella pines and cypresses line the ancient Appian Way outside Rome, beside the ruins
+    of old tombs. Bruce turned to painting after a career in law and business, and later led
+    the government's art programmes in the Depression.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

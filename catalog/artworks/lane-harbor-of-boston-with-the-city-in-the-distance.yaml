@@ -1,0 +1,98 @@
+schema_version: 1
+id: lane-harbor-of-boston-with-the-city-in-the-distance
+title: Harbor of Boston, with the City in the Distance
+artist:
+  name: Fitz Henry Lane
+  born: 1804
+  died: 1865
+  nationality: American
+date:
+  display: c. 1846–47
+  year: 1847
+medium: oil on canvas
+dimensions_cm:
+  height: 66.0
+  width: 104.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2004.35'
+  url: https://clevelandart.org/art/2004.35
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2004.35
+  file_url: https://openaccess-cdn.clevelandart.org/2004.35/2004.35_full.tif
+  width: 13155
+  height: 8115
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1865; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund and partial gift of Travers Newton,
+    Joanna Newton Riccardi and Georgia Newton Pulos
+image:
+  file: lane-harbor-of-boston-with-the-city-in-the-distance.jpg
+  crop:
+    x: 0
+    y: 269
+    width: 13155
+    height: 7399
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2071352
+  sha256: a6f1789f9207083732b0b8d4913bf768f073b241f0fc762bdf614b92fe8000ab
+image_full:
+  file: lane-harbor-of-boston-with-the-city-in-the-distance.jpg
+  width: 7003
+  height: 4225
+  bytes: 7772105
+  sha256: 790ab4eed33ed3c9b9a68c084d7fa4715a1f65d71c75b04322811c25e5722b10
+colors:
+  dominant:
+    - hex: '#d8bb9c'
+      share: 0.292
+    - hex: '#c2b8a8'
+      share: 0.276
+    - hex: '#aeb4b5'
+      share: 0.211
+    - hex: '#726d65'
+      share: 0.099
+    - hex: '#a29380'
+      share: 0.077
+  brightness: 0.694
+  key: 0.826
+  shadows: 0.47
+  warmth: 0.382
+tier: a
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+    - cityscape
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Tall ships lie at anchor in Boston Harbor in the late afternoon light, with the city on
+    the horizon. Lane, who grew up in the port of Gloucester, painted ships and calm water
+    with great precision.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

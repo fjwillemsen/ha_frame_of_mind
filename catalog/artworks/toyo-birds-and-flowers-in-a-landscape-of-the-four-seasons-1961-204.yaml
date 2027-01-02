@@ -1,0 +1,94 @@
+schema_version: 1
+id: toyo-birds-and-flowers-in-a-landscape-of-the-four-seasons-1961-204
+title: Birds and Flowers in a Landscape of the Four Seasons
+artist:
+  name: Sesshū Tōyō
+  born: 1420
+  died: 1506
+  nationality: Japanese
+date:
+  display: 1550–99
+  year: 1599
+medium: Six-panel folding screen, ink and color on paper
+dimensions_cm:
+  height: 158.5
+  width: 359.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1961.204'
+  url: https://clevelandart.org/art/1961.204
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1961.204
+  file_url: https://openaccess-cdn.clevelandart.org/1961.204/1961.204_full.tif
+  width: 34289
+  height: 16032
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1506; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Purchase from the J. H. Wade Fund
+image:
+  file: toyo-birds-and-flowers-in-a-landscape-of-the-four-seasons-1961-204.jpg
+  crop:
+    x: 2406
+    y: 1027
+    width: 25052
+    height: 14091
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1927388
+  sha256: d8fb7860442c48f61efe12b5af577fb0f7847c291d5109855863f137fdbf1ee0
+image_full:
+  file: toyo-birds-and-flowers-in-a-landscape-of-the-four-seasons-1961-204.jpg
+  width: 7503
+  height: 3156
+  bytes: 5625630
+  sha256: 302182ca0c5b191677bb118675fce4ddc8c3d32bd4867e96866bc7c97bf1e99a
+colors:
+  dominant:
+    - hex: '#b1977a'
+      share: 0.293
+    - hex: '#a0876c'
+      share: 0.248
+    - hex: '#c4a98c'
+      share: 0.225
+    - hex: '#8d765e'
+      share: 0.17
+    - hex: '#72604c'
+      share: 0.051
+  brightness: 0.603
+  key: 0.739
+  shadows: 0.493
+  warmth: 0.612
+tier: a
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A pheasant and small birds rest by the water among reeds and rocks, on the second screen
+    of the four seasons. Later painters long copied Sesshū's style.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

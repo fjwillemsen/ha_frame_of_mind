@@ -1,0 +1,96 @@
+schema_version: 1
+id: hiroshige-the-fifty-three-stations-of-the-tokaido-chiryu
+title: 'The Fifty-Three Stations of the Tokaido: Chiryu'
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: 1833–1834
+  year: 1834
+medium: color woodblock print
+dimensions_cm:
+  height: 22.6
+  width: 35.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.239'
+  url: https://clevelandart.org/art/1985.239
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.239
+  file_url: https://openaccess-cdn.clevelandart.org/1985.239/1985.239_full.tif
+  width: 7406
+  height: 4941
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Jeptha H. Wade in honor of Emily V. Wade
+image:
+  file: hiroshige-the-fifty-three-stations-of-the-tokaido-chiryu.jpg
+  crop:
+    x: 200
+    y: 525
+    width: 6961
+    height: 3915
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3103314
+  sha256: 205bbbe9ca3e21e665cf317bb67d2fb089b8626de89fcb760b8d75cf7829ac9c
+image_full:
+  file: hiroshige-the-fifty-three-stations-of-the-tokaido-chiryu.jpg
+  width: 6086
+  height: 3927
+  bytes: 8433489
+  sha256: e20fbde137579cfd055b8df285ad73e3c464ee6ebec3675324edd28193fd13a7
+colors:
+  dominant:
+    - hex: '#b7a58f'
+      share: 0.311
+    - hex: '#96947f'
+      share: 0.266
+    - hex: '#73705f'
+      share: 0.15
+    - hex: '#4b493f'
+      share: 0.124
+    - hex: '#70817d'
+      share: 0.1
+  brightness: 0.553
+  key: 0.695
+  shadows: 0.329
+  warmth: 0.356
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - wind
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Horses gather in a field for the summer horse fair at Chiryū, with a large tree and wind-blown
+    grass. The print is from Hiroshige's Fifty-three Stations of the Tōkaidō.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

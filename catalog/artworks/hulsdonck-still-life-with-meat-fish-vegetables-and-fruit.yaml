@@ -1,0 +1,94 @@
+schema_version: 1
+id: hulsdonck-still-life-with-meat-fish-vegetables-and-fruit
+title: Still Life with Meat, Fish, Vegetables, and Fruit
+artist:
+  name: Jacob van Hulsdonck
+  born: 1582
+  died: 1647
+  nationality: Flemish
+date:
+  display: c. 1615–20
+  year: 1620
+medium: Oil on panel, the reverse prepared with gesso
+dimensions_cm:
+  height: 71.5
+  width: 104.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2018.258'
+  url: https://clevelandart.org/art/2018.258
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2018.258
+  file_url: https://openaccess-cdn.clevelandart.org/2018.258/2018.258_full.tif
+  width: 14644
+  height: 10096
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1647; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Janice Hammond and Edward Hemmelgarn
+image:
+  file: hulsdonck-still-life-with-meat-fish-vegetables-and-fruit.jpg
+  crop:
+    x: 0
+    y: 1627
+    width: 14644
+    height: 8238
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2180880
+  sha256: a539e4bd492c1f8fd529b8487e04d2e2952e4fc0cfef0dcf12076b397e84e4a9
+image_full:
+  file: hulsdonck-still-life-with-meat-fish-vegetables-and-fruit.jpg
+  width: 6266
+  height: 4320
+  bytes: 6259553
+  sha256: 723b2bc80525fdf506fb06bf0ad161c54a8adf7adf3b621f0ece24c31522fc78
+colors:
+  dominant:
+    - hex: '#27211d'
+      share: 0.356
+    - hex: '#616466'
+      share: 0.181
+    - hex: '#5a5636'
+      share: 0.17
+    - hex: '#a09786'
+      share: 0.15
+    - hex: '#7f513b'
+      share: 0.112
+  brightness: 0.333
+  key: 0.523
+  shadows: 0.098
+  warmth: 0.357
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A laden table of ham, fish, bread, butter, cherries and fruit, with fine Chinese porcelain,
+    is seen from above. Hulsdonck worked in Antwerp, where still lifes of plenty were much
+    in demand.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,96 @@
+schema_version: 1
+id: monet-low-tide-at-pourville-near-dieppe-1882
+title: Low Tide at Pourville, near Dieppe, 1882
+artist:
+  name: Claude Monet
+  born: 1840
+  died: 1926
+  nationality: French
+date:
+  display: '1882'
+  year: 1882
+medium: oil on fabric
+dimensions_cm:
+  height: 65.4
+  width: 106.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1947.196'
+  url: https://clevelandart.org/art/1947.196
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1947.196
+  file_url: https://openaccess-cdn.clevelandart.org/1947.196/1947.196_full.tif
+  width: 15254
+  height: 11254
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1926; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. Henry White Cannon
+image:
+  file: monet-low-tide-at-pourville-near-dieppe-1882.jpg
+  crop:
+    x: 0
+    y: 1610
+    width: 15254
+    height: 8579
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3395100
+  sha256: 0713ffa801893051717966c8e648ce2a85c68db4ce3839b5cc420b72848d739a
+image_full:
+  file: monet-low-tide-at-pourville-near-dieppe-1882.jpg
+  width: 5855
+  height: 4281
+  bytes: 10408179
+  sha256: 4cb26f45f18d622100c44f13cd5e893eedd24112765036b6ea06fad3dec5afc9
+colors:
+  dominant:
+    - hex: '#5e889b'
+      share: 0.447
+    - hex: '#647a7e'
+      share: 0.194
+    - hex: '#4b7385'
+      share: 0.135
+    - hex: '#88897d'
+      share: 0.096
+    - hex: '#a89574'
+      share: 0.081
+  brightness: 0.529
+  key: 0.62
+  shadows: 0.464
+  warmth: -0.252
+tier: a
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The sun shimmers on the calm sea at low tide, below the cliffs of Pourville near Dieppe.
+    Monet painted the Normandy fishing village many times in 1882.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

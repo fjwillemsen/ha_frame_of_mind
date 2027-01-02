@@ -1,0 +1,95 @@
+schema_version: 1
+id: castiglione-the-oath-of-abrahams-servant
+title: The Oath of Abraham’s Servant
+artist:
+  name: Giovanni Benedetto Castiglione
+  born: 1609
+  died: 1664
+  nationality: Italian
+date:
+  display: c. 1650–59
+  year: 1659
+medium: oil on canvas
+dimensions_cm:
+  height: 71.2
+  width: 94.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1969.1'
+  url: https://clevelandart.org/art/1969.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1969.1
+  file_url: https://openaccess-cdn.clevelandart.org/1969.1/1969.1_full.tif
+  width: 5500
+  height: 3887
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1664; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: castiglione-the-oath-of-abrahams-servant.jpg
+  crop:
+    x: 0
+    y: 179
+    width: 5500
+    height: 3094
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2147427
+  sha256: eb3f43c44a534ecc29aa8a17338219752adbb8fd408b04bb7904c379914fd439
+image_full:
+  file: castiglione-the-oath-of-abrahams-servant.jpg
+  width: 5500
+  height: 3887
+  bytes: 4973296
+  sha256: cd229047157d26488edd15042795924cfdf59400a04046c541f4045d04a30a5a
+colors:
+  dominant:
+    - hex: '#382921'
+      share: 0.322
+    - hex: '#846349'
+      share: 0.203
+    - hex: '#615745'
+      share: 0.189
+    - hex: '#5c3b2c'
+      share: 0.144
+    - hex: '#a38d70'
+      share: 0.086
+  brightness: 0.332
+  key: 0.498
+  shadows: 0.158
+  warmth: 0.434
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - animals
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A turbaned old man rides at the head of a caravan of animals, as Abraham's servant sets
+    off to find a wife for his master's son, as told in Genesis. Castiglione, from Genoa,
+    was known for his crowded scenes of animals.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

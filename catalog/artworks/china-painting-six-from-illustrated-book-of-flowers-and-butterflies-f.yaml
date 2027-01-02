@@ -1,0 +1,95 @@
+schema_version: 1
+id: china-painting-six-from-illustrated-book-of-flowers-and-butterflies-f
+title: Painting Six from Illustrated Book of Flowers and Butterflies
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: China
+date:
+  display: 1800s
+  year: 1899
+medium: painting on pith paper
+dimensions_cm:
+  height: 25.2
+  width: 36.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1921.915.f
+  url: https://clevelandart.org/art/1921.915.f
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1921.915.f
+  file_url: https://openaccess-cdn.clevelandart.org/1921.915.f/1921.915.f_full.tif
+  width: 6875
+  height: 4584
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1899; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Henry F. Lyman
+image:
+  file: china-painting-six-from-illustrated-book-of-flowers-and-butterflies-f.jpg
+  crop:
+    x: 124
+    y: 503
+    width: 6359
+    height: 3577
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2495966
+  sha256: 224286e52096aa829b50bb716aa98369ed48f1a13521425c7397286ab2beac1a
+image_full:
+  file: china-painting-six-from-illustrated-book-of-flowers-and-butterflies-f.jpg
+  width: 5993
+  height: 4320
+  bytes: 7742255
+  sha256: af17edc61b053e1e1a10d43803e90f64ce0c575503706312ab82dbd3ccfa2523
+colors:
+  dominant:
+    - hex: '#ebe0ca'
+      share: 0.45
+    - hex: '#4f7548'
+      share: 0.173
+    - hex: '#32493c'
+      share: 0.162
+    - hex: '#b39b85'
+      share: 0.098
+    - hex: '#993942'
+      share: 0.067
+  brightness: 0.642
+  key: 0.879
+  shadows: 0.291
+  warmth: 0.529
+tier: c
+tags:
+  seasons:
+    - spring
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Pink camellias and orange blossoms fill the page, with a butterfly above and a small beetle
+    on a leaf below. The leaf is one of a set from a Chinese album of flowers and butterflies.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,93 @@
+schema_version: 1
+id: monticelli-the-kitchen-of-the-rotisserie-des-deux-paons
+title: The Kitchen of the Rôtisserie des Deux Paons
+artist:
+  name: Adolphe Monticelli
+  born: 1824
+  died: 1886
+  nationality: French
+date:
+  display: c. 1875–1881
+  year: 1881
+medium: oil on wood panel
+dimensions_cm:
+  height: 44.3
+  width: 61.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1958.40'
+  url: https://clevelandart.org/art/1958.40
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1958.40
+  file_url: https://openaccess-cdn.clevelandart.org/1958.40/1958.40_full.tif
+  width: 5000
+  height: 3631
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1886; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr.
+image:
+  file: monticelli-the-kitchen-of-the-rotisserie-des-deux-paons.jpg
+  crop:
+    x: 0
+    y: 384
+    width: 5000
+    height: 2812
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3097974
+  sha256: 4c1f8d606fe99db381f9821be7bd7b48c0efc60c48866e9a49cb5e0c72672ea2
+image_full:
+  file: monticelli-the-kitchen-of-the-rotisserie-des-deux-paons.jpg
+  width: 5000
+  height: 3580
+  bytes: 6076299
+  sha256: 6fe69cb0a88e25d2a59318dd56e102219daef0b83c585fd651d8c351e1fac216
+colors:
+  dominant:
+    - hex: '#432e25'
+      share: 0.314
+    - hex: '#613c2a'
+      share: 0.246
+    - hex: '#66513b'
+      share: 0.164
+    - hex: '#8a6f4f'
+      share: 0.148
+    - hex: '#b2a083'
+      share: 0.084
+  brightness: 0.354
+  key: 0.541
+  shadows: 0.196
+  warmth: 0.574
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Cooks in white bustle about the great fireplace of a Marseilles rôtisserie, in flickering
+    colour and thick paint. Monticelli spent his last years in Marseilles.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

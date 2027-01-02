@@ -1,0 +1,94 @@
+schema_version: 1
+id: li-dwelling-in-the-longmian-mountains-3
+title: Dwelling in the Longmian ("Sleeping Dragon") Mountains
+artist:
+  name: Li Gonglin
+  born: 1049
+  died: 1106
+  nationality: Chinese
+date:
+  display: 1100s-1200s
+  year: 1299
+medium: handscroll mounted as an album leaf; ink and color on silk
+dimensions_cm:
+  height: 26.5
+  width: 39.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1981.57.3
+  url: https://clevelandart.org/art/1981.57.3
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1981.57.3
+  file_url: https://openaccess-cdn.clevelandart.org/1981.57.3/1981.57.3_full.tif
+  width: 6065
+  height: 4052
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1106; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund
+image:
+  file: li-dwelling-in-the-longmian-mountains-3.jpg
+  crop:
+    x: 49
+    y: 126
+    width: 5967
+    height: 3356
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3448338
+  sha256: 4c5e89e21af98134e64bf57c4be4cf88ae0c681d6b2246bfea560718af4d180c
+image_full:
+  file: li-dwelling-in-the-longmian-mountains-3.jpg
+  width: 5967
+  height: 3954
+  bytes: 9097151
+  sha256: d72f11c8f3fa6c7c2f68ac6982937f8157d48f309f42e06206ad89977f2d54d6
+colors:
+  dominant:
+    - hex: '#9e7a4c'
+      share: 0.239
+    - hex: '#94734a'
+      share: 0.186
+    - hex: '#a88353'
+      share: 0.18
+    - hex: '#886c48'
+      share: 0.169
+    - hex: '#7a6345'
+      share: 0.143
+  brightness: 0.5
+  key: 0.66
+  shadows: 0.416
+  warmth: 0.784
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Towering cliffs and waterfalls frame small figures walking along mountain paths, in fine
+    ink lines on silk. It is another section of the scroll of the Longmian mountains attributed
+    to Li Gonglin.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

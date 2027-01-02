@@ -1,0 +1,94 @@
+schema_version: 1
+id: cuyp-travelers-in-hilly-countryside
+title: Travelers in Hilly Countryside
+artist:
+  name: Aelbert Cuyp
+  born: 1620
+  died: 1691
+  nationality: Dutch
+date:
+  display: c. 1650
+  year: 1655
+medium: oil on wood
+dimensions_cm:
+  height: 70.8
+  width: 96.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1942.637'
+  url: https://clevelandart.org/art/1942.637
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1942.637
+  file_url: https://openaccess-cdn.clevelandart.org/1942.637/1942.637_full.tif
+  width: 5122
+  height: 3308
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1691; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of John L. Severance
+image:
+  file: cuyp-travelers-in-hilly-countryside.jpg
+  crop:
+    x: 67
+    y: 264
+    width: 4942
+    height: 2780
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1384245
+  sha256: 837d52a2238302efe6b2dc9eb22a68190a4a9127097db849b722d025eacd4bec
+image_full:
+  file: cuyp-travelers-in-hilly-countryside.jpg
+  width: 4942
+  height: 3208
+  bytes: 2441731
+  sha256: 86f3b39d98d50add0752ec0d7f60be2d713942e5dcf6c75b2219e7769a916548
+colors:
+  dominant:
+    - hex: '#aea99a'
+      share: 0.261
+    - hex: '#2b2117'
+      share: 0.248
+    - hex: '#908b80'
+      share: 0.217
+    - hex: '#73797a'
+      share: 0.109
+    - hex: '#4d3e26'
+      share: 0.088
+  brightness: 0.459
+  key: 0.652
+  shadows: 0.13
+  warmth: 0.33
+tier: a
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Travellers with a laden horse pass through golden, hilly countryside, with the towers
+    of a town in the haze beyond. Cuyp never went to Italy, yet his landscapes are bathed
+    in a warm southern light.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

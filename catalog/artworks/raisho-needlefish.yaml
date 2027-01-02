@@ -1,0 +1,95 @@
+schema_version: 1
+id: raisho-needlefish
+title: Needlefish (Yagara)
+artist:
+  name: Nakajima Raishō
+  born: 1796
+  died: 1871
+  nationality: Japanese
+date:
+  display: '1870'
+  year: 1870
+medium: hanging scroll; ink and color on paper
+dimensions_cm:
+  height: 42.2
+  width: 62.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1991.56'
+  url: https://clevelandart.org/art/1991.56
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1991.56
+  file_url: https://openaccess-cdn.clevelandart.org/1991.56/1991.56_full.tif
+  width: 7911
+  height: 5423
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1871; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Seventy-fifth anniversary gift of David and Paula Newman
+    and in honor of Ruth and Sherman Lee
+image:
+  file: raisho-needlefish.jpg
+  crop:
+    x: 55
+    y: 513
+    width: 7801
+    height: 4387
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1496034
+  sha256: a0d6af58fc6a1874f79119a3efb3c3a4bbef358fb874f8ff09fdebd73f3d3e89
+image_full:
+  file: raisho-needlefish.jpg
+  width: 6214
+  height: 4182
+  bytes: 4740306
+  sha256: 441e2913762e08bcd4aae0483a6aa3129be427a30e93007b20f51cd103d3b396
+colors:
+  dominant:
+    - hex: '#dac6aa'
+      share: 0.695
+    - hex: '#d3bea3'
+      share: 0.168
+    - hex: '#bb9c82'
+      share: 0.059
+    - hex: '#d0ab8c'
+      share: 0.043
+    - hex: '#a48c77'
+      share: 0.029
+  brightness: 0.783
+  key: 0.879
+  shadows: 0.7
+  warmth: 0.588
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A long, thin needlefish curls across a plain page, painted with great care. Nakajima Raishō
+    was a Kyoto painter of the Maruyama-Shijō school.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

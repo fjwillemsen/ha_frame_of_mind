@@ -1,0 +1,94 @@
+schema_version: 1
+id: ruysdael-castle-on-a-river
+title: Castle on a River
+artist:
+  name: Salomon van Ruysdael
+  born: 1602
+  died: 1670
+  nationality: Dutch
+date:
+  display: '1644'
+  year: 1644
+medium: oil on wood
+dimensions_cm:
+  height: 57.0
+  width: 79.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1973.2'
+  url: https://clevelandart.org/art/1973.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1973.2
+  file_url: https://openaccess-cdn.clevelandart.org/1973.2/1973.2_full.tif
+  width: 6152
+  height: 4011
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1670; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: ruysdael-castle-on-a-river.jpg
+  crop:
+    x: 0
+    y: 276
+    width: 6152
+    height: 3460
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2002727
+  sha256: 54721fc22fdfbf326a0633054257ee9e2632d2227dc3b225f218dcb6c567d748
+image_full:
+  file: ruysdael-castle-on-a-river.jpg
+  width: 6152
+  height: 4011
+  bytes: 6398612
+  sha256: d7ff8f281b3b6e11d76a63dd2888e5f75e990f5897dc4c6c1985183d80e72c96
+colors:
+  dominant:
+    - hex: '#a59d87'
+      share: 0.448
+    - hex: '#c3af87'
+      share: 0.219
+    - hex: '#777462'
+      share: 0.167
+    - hex: '#6a461b'
+      share: 0.074
+    - hex: '#877046'
+      share: 0.068
+  brightness: 0.593
+  key: 0.754
+  shadows: 0.395
+  warmth: 0.591
+tier: b
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A castle rises on the bank of a wide, calm river, with sailing boats and a ferry. Salomon
+    van Ruysdael, uncle of Jacob van Ruisdael, painted a free version of Loevestein Castle.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

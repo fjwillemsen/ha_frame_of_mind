@@ -1,0 +1,95 @@
+schema_version: 1
+id: zha-landscape-album-in-various-styles-the-stream-of-wuling-4
+title: 'Landscape Album in Various Styles: The Stream of Wuling'
+artist:
+  name: Zha Shibiao
+  born: 1615
+  died: 1698
+  nationality: Chinese
+date:
+  display: '1684'
+  year: 1684
+medium: album leaf, ink and light color on paper
+dimensions_cm:
+  height: 29.9
+  width: 39.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1955.37.4
+  url: https://clevelandart.org/art/1955.37.4
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1955.37.4
+  file_url: https://openaccess-cdn.clevelandart.org/1955.37.4/1955.37.4_full.tif
+  width: 5368
+  height: 4230
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1698; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Severance A. Millikin
+image:
+  file: zha-landscape-album-in-various-styles-the-stream-of-wuling-4.jpg
+  crop:
+    x: 247
+    y: 228
+    width: 4976
+    height: 2799
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2438612
+  sha256: 79a206ffa80db55488e9a683af71081a1dbac9e04603ae70a6f04e42a84a61b2
+image_full:
+  file: zha-landscape-album-in-various-styles-the-stream-of-wuling-4.jpg
+  width: 4976
+  height: 3951
+  bytes: 6090326
+  sha256: 67b4f40f7dee276eb1e671eb1da7ff985139fe501d83b1daa51d825f686f8088
+colors:
+  dominant:
+    - hex: '#dbd0bc'
+      share: 0.551
+    - hex: '#cec3af'
+      share: 0.165
+    - hex: '#b9b09e'
+      share: 0.111
+    - hex: '#a39b8b'
+      share: 0.088
+    - hex: '#888375'
+      share: 0.057
+  brightness: 0.773
+  key: 0.883
+  shadows: 0.615
+  warmth: 0.41
+tier: b
+tags:
+  seasons:
+    - spring
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A fisherman rows past willows on the Wuling stream, which leads to the Peach Blossom Spring,
+    a hidden paradise of Chinese legend. Zha Shibiao painted scenes of the lush Jiangnan region.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

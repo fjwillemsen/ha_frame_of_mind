@@ -1,0 +1,94 @@
+schema_version: 1
+id: vuillard-cafe-wepler
+title: Café Wepler
+artist:
+  name: Édouard Vuillard
+  born: 1868
+  died: 1940
+  nationality: French
+date:
+  display: c. 1908–10, reworked in 1912
+  year: 1912
+medium: oil on fabric
+dimensions_cm:
+  height: 91.8
+  width: 132.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1950.90'
+  url: https://clevelandart.org/art/1950.90
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1950.90
+  file_url: https://openaccess-cdn.clevelandart.org/1950.90/1950.90_full.tif
+  width: 7832
+  height: 4728
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1940; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of the Hanna Fund
+image:
+  file: vuillard-cafe-wepler.jpg
+  crop:
+    x: 0
+    y: 162
+    width: 7832
+    height: 4405
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3423537
+  sha256: d6a8e251a6b6c18d3025e76a952b47cd7ae31949219dcd62e8d2b4ef3eed1c1f
+image_full:
+  file: vuillard-cafe-wepler.jpg
+  width: 7156
+  height: 4320
+  bytes: 10952290
+  sha256: 28bc1eccd6e0df4668745abc36e335ec974b377059b38aef5e05b8ccfb06364b
+colors:
+  dominant:
+    - hex: '#bd9f72'
+      share: 0.274
+    - hex: '#a39a8c'
+      share: 0.202
+    - hex: '#7d6b5e'
+      share: 0.201
+    - hex: '#b59042'
+      share: 0.121
+    - hex: '#3b2f2d'
+      share: 0.107
+  brightness: 0.54
+  key: 0.752
+  shadows: 0.295
+  warmth: 0.634
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - cityscape
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Diners fill the grand rooms of the Café Wepler in Paris, painted in shimmering patches
+    of colour. Vuillard was one of the Nabis, known for his intimate interiors.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

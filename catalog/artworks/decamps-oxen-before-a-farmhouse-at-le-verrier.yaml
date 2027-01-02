@@ -1,0 +1,94 @@
+schema_version: 1
+id: decamps-oxen-before-a-farmhouse-at-le-verrier
+title: Oxen before a Farmhouse at Le Verrier
+artist:
+  name: Alexandre-Gabriel Decamps
+  born: 1803
+  died: 1860
+  nationality: French
+date:
+  display: c. 1853
+  year: 1858
+medium: oil on wood panel
+dimensions_cm:
+  height: 49.0
+  width: 64.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1980.252'
+  url: https://clevelandart.org/art/1980.252
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.252
+  file_url: https://openaccess-cdn.clevelandart.org/1980.252/1980.252_full.tif
+  width: 7488
+  height: 5272
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1860; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Noah L. Butkin
+image:
+  file: decamps-oxen-before-a-farmhouse-at-le-verrier.jpg
+  crop:
+    x: 74
+    y: 650
+    width: 7354
+    height: 4137
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2767661
+  sha256: cab41906aaf1f009235eed11baf9095037351307b01e79d34408d7d40c83722a
+image_full:
+  file: decamps-oxen-before-a-farmhouse-at-le-verrier.jpg
+  width: 6026
+  height: 4281
+  bytes: 8024327
+  sha256: 421fee5bd4a0aca6dc19cdfc4c690dcba979cc4a263a4c2c437ea2a7abcf13ad
+colors:
+  dominant:
+    - hex: '#3d2b1f'
+      share: 0.293
+    - hex: '#614329'
+      share: 0.284
+    - hex: '#966a3c'
+      share: 0.207
+    - hex: '#9b978f'
+      share: 0.091
+    - hex: '#d5ba8f'
+      share: 0.072
+  brightness: 0.381
+  key: 0.579
+  shadows: 0.172
+  warmth: 0.614
+tier: b
+tags:
+  seasons: []
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - animals
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Two oxen stand harnessed to a cart before a whitewashed farmhouse in the bright sun. Decamps
+    was a French painter best known for his scenes of the Near East.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

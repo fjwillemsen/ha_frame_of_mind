@@ -1,0 +1,95 @@
+schema_version: 1
+id: hiroshige-scattered-pine-trees-by-the-tone-river
+title: >-
+  Scattered Pine Trees by the Tone River, from the series The Road to Narita in Shimosa Province
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: published in 1919
+  year: 1919
+medium: color woodblock print
+dimensions_cm:
+  height: 26.4
+  width: 38.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1921.338'
+  url: https://clevelandart.org/art/1921.338
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1921.338
+  file_url: https://openaccess-cdn.clevelandart.org/1921.338/1921.338_full.tif
+  width: 7744
+  height: 5293
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift from J. H. Wade
+image:
+  file: hiroshige-scattered-pine-trees-by-the-tone-river.jpg
+  crop:
+    x: 511
+    y: 844
+    width: 6706
+    height: 3773
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2976776
+  sha256: d2a193894fb1df6890a74c1fcd9a7aebf72b9766d46c55e26eb70031153a3d67
+image_full:
+  file: hiroshige-scattered-pine-trees-by-the-tone-river.jpg
+  width: 5473
+  height: 3287
+  bytes: 6314039
+  sha256: 1bc353f6a64c28deca6bb4cf8dc44b82473dc757e5d57278e2727860bb780389
+colors:
+  dominant:
+    - hex: '#c8b698'
+      share: 0.423
+    - hex: '#557c8f'
+      share: 0.263
+    - hex: '#343a34'
+      share: 0.1
+    - hex: '#ac8e7a'
+      share: 0.084
+    - hex: '#656353'
+      share: 0.075
+  brightness: 0.569
+  key: 0.722
+  shadows: 0.282
+  warmth: 0.179
+tier: b
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Sailing boats glide along the Tone River, past a bank of scattered pine trees under a
+    pink evening sky. The print comes from Hiroshige's series The Road to Narita.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

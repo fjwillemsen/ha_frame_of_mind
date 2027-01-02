@@ -1,0 +1,94 @@
+schema_version: 1
+id: toyo-birds-and-flowers-in-a-landscape-of-the-four-seasons-1960-173
+title: Birds and Flowers in a Landscape of the Four Seasons
+artist:
+  name: Sesshū Tōyō
+  born: 1420
+  died: 1506
+  nationality: Japanese
+date:
+  display: second half of the 1500s
+  year: 1599
+medium: Six-panel folding screen, ink and color on paper
+dimensions_cm:
+  height: 158.5
+  width: 359.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1960.173'
+  url: https://clevelandart.org/art/1960.173
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1960.173
+  file_url: https://openaccess-cdn.clevelandart.org/1960.173/1960.173_full.tif
+  width: 33986
+  height: 15863
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1506; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. A. Dean Perry
+image:
+  file: toyo-birds-and-flowers-in-a-landscape-of-the-four-seasons-1960-173.jpg
+  crop:
+    x: 6058
+    y: 903
+    width: 24994
+    height: 14059
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1868017
+  sha256: 409ee50760d647e7ddd25cac250549dc940885d6a1c1f7072907280f07d62d1c
+image_full:
+  file: toyo-birds-and-flowers-in-a-landscape-of-the-four-seasons-1960-173.jpg
+  width: 7549
+  height: 3177
+  bytes: 5555217
+  sha256: f914a514d92a15be812db1fac2de664127a04a93a87b9c6d1ce3d03f3063efc1
+colors:
+  dominant:
+    - hex: '#aa8e70'
+      share: 0.288
+    - hex: '#9b8165'
+      share: 0.286
+    - hex: '#8a725a'
+      share: 0.175
+    - hex: '#ba9c7e'
+      share: 0.137
+    - hex: '#6f604b'
+      share: 0.082
+  brightness: 0.555
+  key: 0.69
+  shadows: 0.444
+  warmth: 0.622
+tier: a
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Birds fly over reeds and peonies in a spacious landscape of the four seasons. The screens
+    are in the style of Sesshū, the revered monk-painter who studied in China.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

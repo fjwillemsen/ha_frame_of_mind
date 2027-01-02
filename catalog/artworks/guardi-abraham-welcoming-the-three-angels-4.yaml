@@ -1,0 +1,94 @@
+schema_version: 1
+id: guardi-abraham-welcoming-the-three-angels-4
+title: Abraham Welcoming the Three Angels
+artist:
+  name: Francesco Guardi
+  born: 1712
+  died: 1793
+  nationality: Italian
+date:
+  display: 1750s
+  year: 1759
+medium: oil on canvas
+dimensions_cm:
+  height: 70.5
+  width: 90.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1952.235.4
+  url: https://clevelandart.org/art/1952.235.4
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1952.235.4
+  file_url: https://openaccess-cdn.clevelandart.org/1952.235.4/1952.235.4_full.tif
+  width: 5285
+  height: 3912
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1793; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: guardi-abraham-welcoming-the-three-angels-4.jpg
+  crop:
+    x: 0
+    y: 470
+    width: 5285
+    height: 2973
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2608394
+  sha256: 2f2e6e6496118b20e6fadf25bb132af9a74ea9ecde008eb9a0f52be24e849c7d
+image_full:
+  file: guardi-abraham-welcoming-the-three-angels-4.jpg
+  width: 5285
+  height: 3912
+  bytes: 6092435
+  sha256: 6e5e787b6ec4e7fe8e6b1b098ee4c4ec2ebbd814159760ced2e064c4f8d7dc83
+colors:
+  dominant:
+    - hex: '#372e28'
+      share: 0.357
+    - hex: '#564033'
+      share: 0.176
+    - hex: '#55686c'
+      share: 0.135
+    - hex: '#978e77'
+      share: 0.133
+    - hex: '#75634f'
+      share: 0.101
+  brightness: 0.377
+  key: 0.56
+  shadows: 0.175
+  warmth: 0.316
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Abraham welcomes three travellers, not knowing they are angels, and prepares a meal for
+    them, as told in Genesis. The painting belongs to a series by Francesco Guardi about meetings
+    between humans and angels.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

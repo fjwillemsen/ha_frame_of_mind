@@ -1,0 +1,96 @@
+schema_version: 1
+id: vedder-the-music-party
+title: The Music Party
+artist:
+  name: Elihu Vedder
+  born: 1836
+  died: 1923
+  nationality: American
+date:
+  display: c. 1875
+  year: 1880
+medium: oil on panel
+dimensions_cm:
+  height: 9.2
+  width: 17.9
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1994.286'
+  url: https://clevelandart.org/art/1994.286
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1994.286
+  file_url: https://openaccess-cdn.clevelandart.org/1994.286/1994.286_full.tif
+  width: 6101
+  height: 3102
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1923; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Betty Dunbar Brien in memory of her grandmother,
+    Nancy McLeish Dunbar
+image:
+  file: vedder-the-music-party.jpg
+  crop:
+    x: 320
+    y: 31
+    width: 5460
+    height: 3071
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2090679
+  sha256: 1028280f9d55856095527f980884b61255229c9d367f24362dfb215f567e02d1
+image_full:
+  file: vedder-the-music-party.jpg
+  width: 6101
+  height: 3071
+  bytes: 4635986
+  sha256: e13d474cbcd5ffa5b75b8823442154c430c979d2c44b58bd9401115561e29c17
+colors:
+  dominant:
+    - hex: '#554332'
+      share: 0.293
+    - hex: '#9f8968'
+      share: 0.209
+    - hex: '#5c5a49'
+      share: 0.152
+    - hex: '#744730'
+      share: 0.148
+    - hex: '#7f6a51'
+      share: 0.114
+  brightness: 0.408
+  key: 0.566
+  shadows: 0.284
+  warmth: 0.598
+tier: b
+tags:
+  seasons: []
+  weather:
+    - wind
+  occasions: []
+  subjects:
+    - people
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Figures in flowing robes make music by the sea in a soft, glowing light. Vedder was an
+    American painter of visionary subjects who settled in Rome.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

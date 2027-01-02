@@ -1,0 +1,94 @@
+schema_version: 1
+id: japan-chinese-landscape-1
+title: Chinese Landscape
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: 1500s
+  year: 1599
+medium: One of a pair of six-fold screens; ink and slight color on paper
+dimensions_cm:
+  height: 155.5
+  width: 357.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1964.279.1
+  url: https://clevelandart.org/art/1964.279.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.279.1
+  file_url: https://openaccess-cdn.clevelandart.org/1964.279.1/1964.279.1_full.tif
+  width: 16833
+  height: 7827
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1599; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Severance and Greta Millikin Collection
+image:
+  file: japan-chinese-landscape-1.jpg
+  crop:
+    x: 2979
+    y: 447
+    width: 12324
+    height: 6933
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1625956
+  sha256: 184647e345e3faa4e72a6776ff825fc7986018066c68843e49a2cd5ad35687c0
+image_full:
+  file: japan-chinese-landscape-1.jpg
+  width: 7266
+  height: 3163
+  bytes: 3993517
+  sha256: 925f1d1a1626f4d7f91f7104783b2390d56365cc0fdb791fa053bd0a3ec50f8c
+colors:
+  dominant:
+    - hex: '#c1aa8c'
+      share: 0.291
+    - hex: '#bca481'
+      share: 0.265
+    - hex: '#ceb698'
+      share: 0.156
+    - hex: '#ab967b'
+      share: 0.152
+    - hex: '#938068'
+      share: 0.096
+  brightness: 0.67
+  key: 0.797
+  shadows: 0.56
+  warmth: 0.629
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Mountains and lakes spread across a pair of ink screens in the Chinese manner, with a
+    village and boats on the water. Japanese painters learned this style from Chinese paintings
+    brought over by Zen monks.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

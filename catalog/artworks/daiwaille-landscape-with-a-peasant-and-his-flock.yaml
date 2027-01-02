@@ -1,0 +1,95 @@
+schema_version: 1
+id: daiwaille-landscape-with-a-peasant-and-his-flock
+title: Landscape with a Peasant and His Flock
+artist:
+  name: Alexander Joseph Daiwaille
+  born: 1818
+  died: 1888
+  nationality: Dutch
+date:
+  display: c. 1850–59
+  year: 1859
+medium: oil on fabric
+dimensions_cm:
+  height: 55.2
+  width: 78.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1966.384'
+  url: https://clevelandart.org/art/1966.384
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1966.384
+  file_url: https://openaccess-cdn.clevelandart.org/1966.384/1966.384_full.tif
+  width: 7564
+  height: 5260
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1888; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of William Nash
+image:
+  file: daiwaille-landscape-with-a-peasant-and-his-flock.jpg
+  crop:
+    x: 0
+    y: 616
+    width: 7564
+    height: 4254
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2196684
+  sha256: f3727942b207c237c5ff6cf7473fed4bca4a6bf15ff847f8de8bbc765f0d77c9
+image_full:
+  file: daiwaille-landscape-with-a-peasant-and-his-flock.jpg
+  width: 6212
+  height: 4320
+  bytes: 6723836
+  sha256: 7270df6d75148052c88e6c13b6b4e043120ad72619d75be9daa59945cfc7adcf
+colors:
+  dominant:
+    - hex: '#2a2718'
+      share: 0.359
+    - hex: '#3d361d'
+      share: 0.235
+    - hex: '#7d917f'
+      share: 0.132
+    - hex: '#a4a37c'
+      share: 0.111
+    - hex: '#5c4a21'
+      share: 0.098
+  brightness: 0.316
+  key: 0.5
+  shadows: 0.139
+  warmth: 0.522
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - animals
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A shepherd drives his sheep and cattle along a wooded hillside, with mountains in the
+    distance. Daiwaille was a Dutch landscape painter working in the Romantic tradition of
+    the early 19th century.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

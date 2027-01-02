@@ -1,0 +1,93 @@
+schema_version: 1
+id: shen-the-fool-s-spring-from-twelve-views-of-tiger-hill-suzhou-2
+title: The Fool's Spring, from Twelve Views of Tiger Hill, Suzhou
+artist:
+  name: Shen Zhou
+  born: 1427
+  died: 1509
+  nationality: Chinese
+date:
+  display: after 1490
+  year: 1509
+medium: Album leaf; ink on paper or ink and slight color on paper
+dimensions_cm:
+  height: 31.7
+  width: 41.1
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1964.371.2
+  url: https://clevelandart.org/art/1964.371.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.371.2
+  file_url: https://openaccess-cdn.clevelandart.org/1964.371.2/1964.371.2_full.tif
+  width: 4663
+  height: 3647
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1509; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: shen-the-fool-s-spring-from-twelve-views-of-tiger-hill-suzhou-2.jpg
+  crop:
+    x: 84
+    y: 1022
+    width: 4486
+    height: 2523
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2301664
+  sha256: b92caacd26cf89c97ab4c54a9f6e0eb8d124df0f101caa53eb08d4d31408b665
+image_full:
+  file: shen-the-fool-s-spring-from-twelve-views-of-tiger-hill-suzhou-2.jpg
+  width: 4486
+  height: 3235
+  bytes: 4026919
+  sha256: fea0c974e3af0f5d8a2f8db4e8789a522002635ce25178631bfc798c45409909
+colors:
+  dominant:
+    - hex: '#c2b7a6'
+      share: 0.266
+    - hex: '#aea497'
+      share: 0.181
+    - hex: '#968f85'
+      share: 0.179
+    - hex: '#7f7a71'
+      share: 0.174
+    - hex: '#65625b'
+      share: 0.105
+  brightness: 0.59
+  key: 0.719
+  shadows: 0.362
+  warmth: 0.272
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Scholars pause by the Fool's Spring, a well on Tiger Hill, beneath a great tree. The album
+    leaf is by Shen Zhou.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

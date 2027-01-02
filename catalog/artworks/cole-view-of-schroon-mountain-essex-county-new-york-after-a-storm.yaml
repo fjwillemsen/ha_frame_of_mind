@@ -1,0 +1,95 @@
+schema_version: 1
+id: cole-view-of-schroon-mountain-essex-county-new-york-after-a-storm
+title: View of Schroon Mountain, Essex County, New York, After a Storm
+artist:
+  name: Thomas Cole
+  born: 1801
+  died: 1848
+  nationality: American
+date:
+  display: '1838'
+  year: 1838
+medium: oil on canvas
+dimensions_cm:
+  height: 132.5
+  width: 193.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1917.1335'
+  url: https://clevelandart.org/art/1917.1335
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1917.1335
+  file_url: https://openaccess-cdn.clevelandart.org/1917.1335/1917.1335_full.tif
+  width: 6280
+  height: 3853
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1848; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Hinman B. Hurlbut Collection
+image:
+  file: cole-view-of-schroon-mountain-essex-county-new-york-after-a-storm.jpg
+  crop:
+    x: 0
+    y: 103
+    width: 6280
+    height: 3532
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2070117
+  sha256: cf6f81422b4f904f17bffb6d951bb124ce3a47d11bbbda75998dd3e0dba8cbe9
+image_full:
+  file: cole-view-of-schroon-mountain-essex-county-new-york-after-a-storm.jpg
+  width: 6280
+  height: 3853
+  bytes: 5960488
+  sha256: 98a0bc9653760feb642721fce227d7d9aeac1cdacdaa6e90d7155d1903ccceb8
+colors:
+  dominant:
+    - hex: '#382b1e'
+      share: 0.286
+    - hex: '#452b19'
+      share: 0.211
+    - hex: '#8b6c60'
+      share: 0.211
+    - hex: '#c4b5ae'
+      share: 0.139
+    - hex: '#582f12'
+      share: 0.107
+  brightness: 0.346
+  key: 0.54
+  shadows: 0.154
+  warmth: 0.51
+tier: a
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Storm clouds clear from the peak of Schroon Mountain in the Adirondacks, above a forest
+    blazing with autumn colour. Cole, founder of the Hudson River School, sketched it in summer
+    but painted it in autumn hues.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

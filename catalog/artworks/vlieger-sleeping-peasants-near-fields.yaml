@@ -1,0 +1,94 @@
+schema_version: 1
+id: vlieger-sleeping-peasants-near-fields
+title: Sleeping Peasants near Fields (Parable of the Weeds)
+artist:
+  name: Simon de Vlieger
+  born: 1601
+  died: 1653
+  nationality: Dutch
+date:
+  display: 1650–53
+  year: 1653
+medium: oil on canvas
+dimensions_cm:
+  height: 122.0
+  width: 161.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1975.76'
+  url: https://clevelandart.org/art/1975.76
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1975.76
+  file_url: https://openaccess-cdn.clevelandart.org/1975.76/1975.76_full.tif
+  width: 6106
+  height: 4221
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1653; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: vlieger-sleeping-peasants-near-fields.jpg
+  crop:
+    x: 0
+    y: 771
+    width: 6106
+    height: 3435
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2704357
+  sha256: 45b482b2fba076731856221851502a53d9e5b58f0ecbc75f04a3586fec292951
+image_full:
+  file: vlieger-sleeping-peasants-near-fields.jpg
+  width: 6106
+  height: 4221
+  bytes: 8236699
+  sha256: 0eed0082dc31f244126098abc86d48bae6fc86dee021095501ef5e279d404014
+colors:
+  dominant:
+    - hex: '#3b3224'
+      share: 0.362
+    - hex: '#5e492c'
+      share: 0.234
+    - hex: '#907948'
+      share: 0.131
+    - hex: '#d7cdab'
+      share: 0.106
+    - hex: '#9aa091'
+      share: 0.085
+  brightness: 0.426
+  key: 0.638
+  shadows: 0.189
+  warmth: 0.567
+tier: b
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Peasants sleep under tall trees near the fields, while an enemy sows weeds among the wheat,
+    as told in a parable of Jesus. De Vlieger was a Dutch painter best known for seascapes.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

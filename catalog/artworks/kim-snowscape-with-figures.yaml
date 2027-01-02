@@ -1,0 +1,95 @@
+schema_version: 1
+id: kim-snowscape-with-figures
+title: Snowscape with Figures
+artist:
+  name: Kim Si
+  born: 1524
+  died: 1593
+  nationality: Korean
+date:
+  display: '1584'
+  year: 1584
+medium: hanging scroll; ink on silk
+dimensions_cm:
+  height: 53.0
+  width: 67.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1987.187'
+  url: https://clevelandart.org/art/1987.187
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1987.187
+  file_url: https://openaccess-cdn.clevelandart.org/1987.187/1987.187_full.tif
+  width: 10191
+  height: 8113
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1593; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: kim-snowscape-with-figures.jpg
+  crop:
+    x: 133
+    y: 1645
+    width: 9936
+    height: 5589
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3169123
+  sha256: a7981969762f7bb14fab7da6328354b669ea7f840b94f32d8fc32e0c3cbb0eb2
+image_full:
+  file: kim-snowscape-with-figures.jpg
+  width: 5290
+  height: 4139
+  bytes: 9248853
+  sha256: 6f180ae16e6038b86f92ea8ffe211a9e4dba705f096454a7531dc8712e669363
+colors:
+  dominant:
+    - hex: '#5e4d3a'
+      share: 0.284
+    - hex: '#574736'
+      share: 0.219
+    - hex: '#65533e'
+      share: 0.177
+    - hex: '#6a533b'
+      share: 0.121
+    - hex: '#735b40'
+      share: 0.116
+  brightness: 0.344
+  key: 0.435
+  shadows: 0.3
+  warmth: 0.52
+tier: b
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Figures make their way through a snowy mountain landscape, painted in ink on dark silk.
+    It is a rare surviving work from the early Joseon period in Korea.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

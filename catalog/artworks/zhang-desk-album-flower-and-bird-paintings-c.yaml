@@ -1,0 +1,95 @@
+schema_version: 1
+id: zhang-desk-album-flower-and-bird-paintings-c
+title: 'Desk Album: Flower and Bird Paintings (mallow flowers)'
+artist:
+  name: Zhang Ruoai
+  born: 1713
+  died: 1746
+  nationality: Chinese
+date:
+  display: 1700s
+  year: 1799
+medium: album leaf, ink and color on paper
+dimensions_cm:
+  height: 14.4
+  width: 20.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1967.193.c
+  url: https://clevelandart.org/art/1967.193.c
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1967.193.c
+  file_url: https://openaccess-cdn.clevelandart.org/1967.193.c/1967.193.c_full.tif
+  width: 6800
+  height: 4921
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1746; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Anonymous Gift
+image:
+  file: zhang-desk-album-flower-and-bird-paintings-c.jpg
+  crop:
+    x: 149
+    y: 413
+    width: 6502
+    height: 3657
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2296566
+  sha256: 16031f4677d6d791c5eedbbacd69f8b412ed8e1447036f20b9fcc1ef9ef754a5
+image_full:
+  file: zhang-desk-album-flower-and-bird-paintings-c.jpg
+  width: 5708
+  height: 4190
+  bytes: 6240917
+  sha256: 92793e77b19ba750fdfb4a3a9ffa56153a84d4d9ae8730d7d93411f338a3625d
+colors:
+  dominant:
+    - hex: '#d3bd9a'
+      share: 0.675
+    - hex: '#778a3f'
+      share: 0.1
+    - hex: '#b0a785'
+      share: 0.087
+    - hex: '#58733e'
+      share: 0.065
+    - hex: '#c08a89'
+      share: 0.038
+  brightness: 0.702
+  key: 0.863
+  shadows: 0.492
+  warmth: 0.696
+tier: c
+tags:
+  seasons:
+    - spring
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Pink mallow flowers bloom among large green leaves. The painting is from Zhang Ruoai's
+    desk album of flowers and birds.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

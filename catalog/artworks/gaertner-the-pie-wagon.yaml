@@ -1,0 +1,96 @@
+schema_version: 1
+id: gaertner-the-pie-wagon
+title: The Pie Wagon
+artist:
+  name: Carl Gaertner
+  born: 1898
+  died: 1952
+  nationality: American
+date:
+  display: c. 1926
+  year: 1931
+medium: oil on canvas
+dimensions_cm:
+  height: 105.8
+  width: 153.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1953.371'
+  url: https://clevelandart.org/art/1953.371
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1953.371
+  file_url: https://openaccess-cdn.clevelandart.org/1953.371/1953.371_full.tif
+  width: 6000
+  height: 4177
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1952; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. Carl Gaertner
+image:
+  file: gaertner-the-pie-wagon.jpg
+  crop:
+    x: 0
+    y: 342
+    width: 6000
+    height: 3375
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1573294
+  sha256: f4344d6360c92a9bacd9ecafcb8ade223761b2ba465b13915a7dc35cbe7c5dae
+image_full:
+  file: gaertner-the-pie-wagon.jpg
+  width: 6000
+  height: 4177
+  bytes: 4853404
+  sha256: 813b9b848f3fe247c80ccae95f398a16abc88e174919c974d7a430cbf5ef9017
+colors:
+  dominant:
+    - hex: '#140d13'
+      share: 0.309
+    - hex: '#3e393a'
+      share: 0.266
+    - hex: '#63554e'
+      share: 0.173
+    - hex: '#4a3021'
+      share: 0.163
+    - hex: '#4e6482'
+      share: 0.046
+  brightness: 0.231
+  key: 0.369
+  shadows: 0.014
+  warmth: 0.083
+tier: b
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - cityscape
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A horse-drawn lunch wagon waits in the snow beside the steel mills of Cleveland, surrounded
+    by workers. Gaertner was one of Cleveland's best-known painters, often showing its industrial
+    heyday.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: church-the-monastery-of-san-pedro
+title: The Monastery of San Pedro (Our Lady of the Snows)
+artist:
+  name: Frederic Edwin Church
+  born: 1826
+  died: 1900
+  nationality: American
+date:
+  display: '1879'
+  year: 1879
+medium: oil on canvas
+dimensions_cm:
+  height: 118.8
+  width: 183.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1915.684'
+  url: https://clevelandart.org/art/1915.684
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1915.684
+  file_url: https://openaccess-cdn.clevelandart.org/1915.684/1915.684_full.tif
+  width: 6400
+  height: 4115
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1900; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Hinman B. Hurlbut Collection
+image:
+  file: church-the-monastery-of-san-pedro.jpg
+  crop:
+    x: 0
+    y: 126
+    width: 6400
+    height: 3600
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2273209
+  sha256: cea735c288de153dadaff91d53a7241314d1d754d85ee14fa282d80786ca7d0a
+image_full:
+  file: church-the-monastery-of-san-pedro.jpg
+  width: 6400
+  height: 4115
+  bytes: 7234934
+  sha256: 16f0495c6694e935f96989399821dd2a09ed1b73f614643b8a9939eb9ed1fea1
+colors:
+  dominant:
+    - hex: '#262118'
+      share: 0.303
+    - hex: '#3b2f22'
+      share: 0.242
+    - hex: '#7f746c'
+      share: 0.191
+    - hex: '#5b4434'
+      share: 0.129
+    - hex: '#d1a179'
+      share: 0.084
+  brightness: 0.307
+  key: 0.475
+  shadows: 0.119
+  warmth: 0.424
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A monastery perches on a cliff high in the mountains, lit up against the peaks while the
+    valley below lies in shadow. Church probably drew on memories of his travels through the
+    Andes of Ecuador decades earlier.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

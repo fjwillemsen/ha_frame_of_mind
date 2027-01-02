@@ -1,0 +1,95 @@
+schema_version: 1
+id: bles-landscape-with-saint-john-the-baptist
+title: Landscape with Saint John the Baptist
+artist:
+  name: Herri met de Bles
+  born: 1510
+  died: 1572
+  nationality: Flemish
+date:
+  display: c. 1540
+  year: 1545
+medium: oil on wood
+dimensions_cm:
+  height: 43.2
+  width: 54.9
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1967.20'
+  url: https://clevelandart.org/art/1967.20
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1967.20
+  file_url: https://openaccess-cdn.clevelandart.org/1967.20/1967.20_full.tif
+  width: 10185
+  height: 7294
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1572; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund
+image:
+  file: bles-landscape-with-saint-john-the-baptist.jpg
+  crop:
+    x: 0
+    y: 1307
+    width: 10185
+    height: 5729
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2879471
+  sha256: 3d8c160c7341d53c22d4799b8b7d6cdc4d67be1e2dc3f35ed252bab958e9b619
+image_full:
+  file: bles-landscape-with-saint-john-the-baptist.jpg
+  width: 6032
+  height: 4320
+  bytes: 8241281
+  sha256: 661821fbaf490bcd976ca782be1bc31c3aafb5d771836af9c0cc97ca87dfc166
+colors:
+  dominant:
+    - hex: '#496e61'
+      share: 0.241
+    - hex: '#1c1a10'
+      share: 0.231
+    - hex: '#374432'
+      share: 0.164
+    - hex: '#819383'
+      share: 0.147
+    - hex: '#4b331d'
+      share: 0.113
+  brightness: 0.329
+  key: 0.518
+  shadows: 0.078
+  warmth: 0.343
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A vast landscape of rocky cliffs, rivers and harbours unfolds behind Saint John the Baptist,
+    preaching to a crowd in the foreground. Herri met de Bles was a master of this Flemish
+    kind of panoramic 'world landscape'.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

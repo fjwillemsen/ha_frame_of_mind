@@ -1,0 +1,93 @@
+schema_version: 1
+id: japan-landscape-2
+title: Landscape
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: 1550–99
+  year: 1599
+medium: One of a pair of six-panel folding screens; ink and color on paper
+dimensions_cm:
+  height: 168.8
+  width: 258.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2015.484.2
+  url: https://clevelandart.org/art/2015.484.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2015.484.2
+  file_url: https://openaccess-cdn.clevelandart.org/2015.484.2/2015.484.2_full.tif
+  width: 32800
+  height: 15567
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1599; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift from the Collection of George Gund III
+image:
+  file: japan-landscape-2.jpg
+  crop:
+    x: 4557
+    y: 1153
+    width: 23690
+    height: 13325
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2224338
+  sha256: b8d919c9e202cc8f9e577a50e4974de97c584f97552ec1ac018d26df08236d2c
+image_full:
+  file: japan-landscape-2.jpg
+  width: 7142
+  height: 3120
+  bytes: 5500739
+  sha256: 86af98ee0e3804e66429dcce398aca1b2138a38f8177806f6ba1c8c7b4949ce2
+colors:
+  dominant:
+    - hex: '#8f755a'
+      share: 0.276
+    - hex: '#826a53'
+      share: 0.22
+    - hex: '#9d8267'
+      share: 0.178
+    - hex: '#725d4b'
+      share: 0.159
+    - hex: '#604f41'
+      share: 0.116
+  brightness: 0.462
+  key: 0.592
+  shadows: 0.345
+  warmth: 0.56
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Rocky peaks and waterfalls tower over a river valley with small buildings and travellers,
+    painted in ink. It is the companion to a screen of the same landscape.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

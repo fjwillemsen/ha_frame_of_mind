@@ -1,0 +1,94 @@
+schema_version: 1
+id: hiroshige-picture-of-the-lake-at-hakone
+title: Picture of the Lake at Hakone, from the series 53 Stations of the Tokaido
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: '1833'
+  year: 1833
+medium: color woodblock print
+dimensions_cm:
+  height: 22.6
+  width: 35.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1940.982'
+  url: https://clevelandart.org/art/1940.982
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1940.982
+  file_url: https://openaccess-cdn.clevelandart.org/1940.982/1940.982_full.tif
+  width: 7842
+  height: 5224
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of James Parmelee
+image:
+  file: hiroshige-picture-of-the-lake-at-hakone.jpg
+  crop:
+    x: 353
+    y: 658
+    width: 7113
+    height: 4001
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3289908
+  sha256: 0c7ccfba074fdc8199251b74bf0a5fa08c353bdabe091f2c8722f92e4195fd6e
+image_full:
+  file: hiroshige-picture-of-the-lake-at-hakone.jpg
+  width: 5882
+  height: 3706
+  bytes: 8361777
+  sha256: 2f43e6439a83a62982a027e7a34b33eaf7a94ea7590b219dc955b6ed22d13a3f
+colors:
+  dominant:
+    - hex: '#b7aa98'
+      share: 0.358
+    - hex: '#868175'
+      share: 0.244
+    - hex: '#4c4942'
+      share: 0.185
+    - hex: '#5f747d'
+      share: 0.126
+    - hex: '#2b455d'
+      share: 0.047
+  brightness: 0.529
+  key: 0.675
+  shadows: 0.288
+  warmth: 0.208
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Steep, brightly coloured cliffs rise above the lake at Hakone, as a procession winds through
+    the pass. The print is from Hiroshige's Fifty-three Stations of the Tōkaidō, the series
+    that made him famous.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

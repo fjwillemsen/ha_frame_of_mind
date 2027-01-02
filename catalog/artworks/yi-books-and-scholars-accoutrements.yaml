@@ -1,0 +1,93 @@
+schema_version: 1
+id: yi-books-and-scholars-accoutrements
+title: Books and Scholars’ Accoutrements
+artist:
+  name: Yi Taek-gyun
+  born: null
+  died: null
+  nationality: Korean
+date:
+  display: late 1800s
+  year: 1899
+medium: ten-panel folding screen; ink and color on silk
+dimensions_cm:
+  height: 197.5
+  width: 395.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2011.37'
+  url: https://clevelandart.org/art/2011.37
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2011.37
+  file_url: https://openaccess-cdn.clevelandart.org/2011.37/2011.37_full.tif
+  width: 11838
+  height: 6670
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1899; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: yi-books-and-scholars-accoutrements.jpg
+  crop:
+    x: 2213
+    y: 673
+    width: 7543
+    height: 4243
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2044764
+  sha256: a3f6331f35abd27203bc312277d9f22634a617bba28339701545fff0416ba912
+image_full:
+  file: yi-books-and-scholars-accoutrements.jpg
+  width: 7015
+  height: 2748
+  bytes: 4749765
+  sha256: 3330c4f9d340d9836abe92c67ec4fb16628e3357dbf048f892278f746043c8ca
+colors:
+  dominant:
+    - hex: '#483931'
+      share: 0.284
+    - hex: '#5e4d3b'
+      share: 0.205
+    - hex: '#2d2c38'
+      share: 0.158
+    - hex: '#a36b37'
+      share: 0.152
+    - hex: '#2f2826'
+      share: 0.106
+  brightness: 0.304
+  key: 0.484
+  shadows: 0.175
+  warmth: 0.455
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Shelves of books, vases and scholar's objects fill a Korean screen, painted in bright
+    colours. Yi Taek-gyun was a court painter, and such book paintings began as a royal emblem.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

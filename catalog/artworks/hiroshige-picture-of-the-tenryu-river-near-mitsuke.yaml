@@ -1,0 +1,97 @@
+schema_version: 1
+id: hiroshige-picture-of-the-tenryu-river-near-mitsuke
+title: >-
+  Picture of the Tenryu River near Mitsuke (Station 29), from the series Fifty-Three Stations
+  of the Tokaido
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: '1833'
+  year: 1833
+medium: color woodblock print
+dimensions_cm:
+  height: 22.3
+  width: 34.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1940.985'
+  url: https://clevelandart.org/art/1940.985
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1940.985
+  file_url: https://openaccess-cdn.clevelandart.org/1940.985/1940.985_full.tif
+  width: 7448
+  height: 4848
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of James Parmelee
+image:
+  file: hiroshige-picture-of-the-tenryu-river-near-mitsuke.jpg
+  crop:
+    x: 112
+    y: 388
+    width: 7239
+    height: 4072
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3241463
+  sha256: 16a3f0cc7952e232a9b9bcf979b5a3b2c23f46fc1c38b53f9a62f817c692a5f6
+image_full:
+  file: hiroshige-picture-of-the-tenryu-river-near-mitsuke.jpg
+  width: 6451
+  height: 4164
+  bytes: 10373339
+  sha256: 48af0e43addb5aa4fb02e2a191a53cb72d1256b7bebdd8efb6bd8cc9f6dd356e
+colors:
+  dominant:
+    - hex: '#a49783'
+      share: 0.392
+    - hex: '#8d8677'
+      share: 0.249
+    - hex: '#7d6f5a'
+      share: 0.132
+    - hex: '#605f55'
+      share: 0.098
+    - hex: '#3d3c34'
+      share: 0.079
+  brightness: 0.526
+  key: 0.654
+  shadows: 0.328
+  warmth: 0.361
+tier: b
+tags:
+  seasons: []
+  weather:
+    - fog
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Ferrymen wait with their boats on the bank of the Tenryū River near Mitsuke, as mist hangs
+    over the far shore. The print is from Hiroshige's Fifty-three Stations of the Tōkaidō.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

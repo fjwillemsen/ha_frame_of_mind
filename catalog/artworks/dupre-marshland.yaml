@@ -1,0 +1,93 @@
+schema_version: 1
+id: dupre-marshland
+title: Marshland
+artist:
+  name: Jules Dupré
+  born: 1811
+  died: 1889
+  nationality: French
+date:
+  display: 1860s-1870s
+  year: 1879
+medium: oil on fabric
+dimensions_cm:
+  height: 60.4
+  width: 88.9
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1964.291'
+  url: https://clevelandart.org/art/1964.291
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.291
+  file_url: https://openaccess-cdn.clevelandart.org/1964.291/1964.291_full.tif
+  width: 7592
+  height: 4672
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1889; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Severance and Greta Millikin Collection
+image:
+  file: dupre-marshland.jpg
+  crop:
+    x: 0
+    y: 201
+    width: 7592
+    height: 4271
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2774562
+  sha256: 363d683d7d003be65680e593971f8bf406a738d242dc2248963f9ff5c52e50c2
+image_full:
+  file: dupre-marshland.jpg
+  width: 7020
+  height: 4320
+  bytes: 9551028
+  sha256: 9252735e0bb588f6f8adebf348f8bde112965bfd1eb0f4326c2d3655e52fcdf4
+colors:
+  dominant:
+    - hex: '#9e8155'
+      share: 0.292
+    - hex: '#c8ad84'
+      share: 0.276
+    - hex: '#b99461'
+      share: 0.196
+    - hex: '#4e3117'
+      share: 0.09
+    - hex: '#2d1f15'
+      share: 0.078
+  brightness: 0.541
+  key: 0.776
+  shadows: 0.21
+  warmth: 0.785
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A marshy plain stretches under a vast sky of golden, windblown clouds, with cattle in
+    the distance. Dupré was one of the Barbizon painters, known for his dramatic skies.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

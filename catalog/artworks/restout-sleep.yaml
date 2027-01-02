@@ -1,0 +1,93 @@
+schema_version: 1
+id: restout-sleep
+title: Sleep
+artist:
+  name: Jean Bernard Restout
+  born: 1732
+  died: 1797
+  nationality: French
+date:
+  display: c. 1771
+  year: 1776
+medium: oil on canvas
+dimensions_cm:
+  height: 127.5
+  width: 160.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1963.502'
+  url: https://clevelandart.org/art/1963.502
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1963.502
+  file_url: https://openaccess-cdn.clevelandart.org/1963.502/1963.502_full.tif
+  width: 5500
+  height: 4127
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1797; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: restout-sleep.jpg
+  crop:
+    x: 0
+    y: 812
+    width: 5500
+    height: 3094
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1867203
+  sha256: c3c39e4b1a33c9745939edd2aef6b00bd071f28c59304c81291a35c8b85146a5
+image_full:
+  file: restout-sleep.jpg
+  width: 5500
+  height: 4127
+  bytes: 4688192
+  sha256: e9639d560ffc3c03bde234ed6d097f04434212a0562524340ed46e1827456b80
+colors:
+  dominant:
+    - hex: '#3c3229'
+      share: 0.375
+    - hex: '#5f5448'
+      share: 0.225
+    - hex: '#6e4c37'
+      share: 0.145
+    - hex: '#ceb7a6'
+      share: 0.133
+    - hex: '#a37c60'
+      share: 0.072
+  brightness: 0.381
+  key: 0.584
+  shadows: 0.188
+  warmth: 0.412
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: true
+  violence: false
+  religious: false
+  mythology: true
+  notes: null
+description:
+  en: >-
+    A sleeping male nude lies stretched out on a cloth, with poppies and the wings of Sleep.
+    Restout painted it as a study of the body, the basis of academic training.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

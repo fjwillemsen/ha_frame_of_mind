@@ -1,0 +1,95 @@
+schema_version: 1
+id: toyokuni-viewing-cherry-blossoms-at-gotenyama
+title: Viewing Cherry Blossoms at Gotenyama
+artist:
+  name: Utagawa Toyokuni
+  born: 1769
+  died: 1825
+  nationality: Japanese
+date:
+  display: late 1700s–early 1800s
+  year: 1825
+medium: Hanging scroll; ink, color, and gold on silk
+dimensions_cm:
+  height: 56.6
+  width: 87.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2026.46'
+  url: https://clevelandart.org/art/2026.46
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2026.46
+  file_url: https://openaccess-cdn.clevelandart.org/2026.46/2026.46_full.tif
+  width: 12668
+  height: 8130
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1825; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Ellen and Bruce Mavec
+image:
+  file: toyokuni-viewing-cherry-blossoms-at-gotenyama.jpg
+  crop:
+    x: 0
+    y: 802
+    width: 12668
+    height: 7125
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2449401
+  sha256: ed552d118eb0fb8c15da3ba52eb9a1de5c248e2ab3da934c50655bcd1a67bf21
+image_full:
+  file: toyokuni-viewing-cherry-blossoms-at-gotenyama.jpg
+  width: 6731
+  height: 4320
+  bytes: 10664676
+  sha256: 10d4ad60ea72d3415f2890b984a8e9301d810865fc357b97a1659935277f4166
+colors:
+  dominant:
+    - hex: '#a58963'
+      share: 0.527
+    - hex: '#7b6c51'
+      share: 0.199
+    - hex: '#b7a38e'
+      share: 0.092
+    - hex: '#926350'
+      share: 0.066
+    - hex: '#45403a'
+      share: 0.062
+  brightness: 0.539
+  key: 0.697
+  shadows: 0.406
+  warmth: 0.647
+tier: b
+tags:
+  seasons:
+    - spring
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Elegant women and a child enjoy the cherry blossoms on Gotenyama hill in Edo, with ships
+    in the bay behind. Utagawa Toyokuni was a leading designer of prints of actors and beauties.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

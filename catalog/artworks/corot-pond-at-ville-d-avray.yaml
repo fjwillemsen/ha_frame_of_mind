@@ -1,0 +1,95 @@
+schema_version: 1
+id: corot-pond-at-ville-d-avray
+title: Pond at Ville-d'Avray
+artist:
+  name: Jean Baptiste Camille Corot
+  born: 1796
+  died: 1875
+  nationality: French
+date:
+  display: late 1860s
+  year: 1869
+medium: oil on fabric
+dimensions_cm:
+  height: 87.0
+  width: 127.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1944.80'
+  url: https://clevelandart.org/art/1944.80
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1944.80
+  file_url: https://openaccess-cdn.clevelandart.org/1944.80/1944.80_full.tif
+  width: 5493
+  height: 3241
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1875; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Elisabeth Severance Prentiss Collection
+image:
+  file: corot-pond-at-ville-d-avray.jpg
+  crop:
+    x: 0
+    y: 76
+    width: 5493
+    height: 3090
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2333155
+  sha256: f6a16223081acfa3399347a66f7b32787326ccae4d2de0b1124447108bb64d99
+image_full:
+  file: corot-pond-at-ville-d-avray.jpg
+  width: 5493
+  height: 3241
+  bytes: 4468500
+  sha256: 475afc38abe1b9850908dd5f4c1095f4e4b771b70db75c5c6302d1cbec6c2fd5
+colors:
+  dominant:
+    - hex: '#959b96'
+      share: 0.231
+    - hex: '#3b372d'
+      share: 0.22
+    - hex: '#27251f'
+      share: 0.196
+    - hex: '#545043'
+      share: 0.135
+    - hex: '#c0c8c4'
+      share: 0.133
+  brightness: 0.42
+  key: 0.586
+  shadows: 0.153
+  warmth: 0.186
+tier: b
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A cow wades into a still pond under feathery trees, while a figure works at the water's
+    edge, near Corot's home at Ville-d'Avray. The soft, silvery light is typical of his late
+    style.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

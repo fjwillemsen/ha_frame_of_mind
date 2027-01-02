@@ -1,0 +1,95 @@
+schema_version: 1
+id: shen-the-thousand-buddha-hall-and-the-pagoda-of-the-cloudy-cliff-7
+title: >-
+  The Thousand Buddha Hall and the Pagoda of the "Cloudy Cliff" Monastery, from Twelve Views
+  of Tiger Hill, Suzhou
+artist:
+  name: Shen Zhou
+  born: 1427
+  died: 1509
+  nationality: Chinese
+date:
+  display: after 1490
+  year: 1509
+medium: Album leaf; ink on paper or ink and slight color on paper
+dimensions_cm:
+  height: 31.1
+  width: 41.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1964.371.7
+  url: https://clevelandart.org/art/1964.371.7
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.371.7
+  file_url: https://openaccess-cdn.clevelandart.org/1964.371.7/1964.371.7_full.tif
+  width: 4662
+  height: 3585
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1509; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: shen-the-thousand-buddha-hall-and-the-pagoda-of-the-cloudy-cliff-7.jpg
+  crop:
+    x: 84
+    y: 219
+    width: 4485
+    height: 2523
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2294709
+  sha256: 944b4452bfbb6f6c968e5969ab93747e3a497786d4cb2de310e2b44141af490f
+image_full:
+  file: shen-the-thousand-buddha-hall-and-the-pagoda-of-the-cloudy-cliff-7.jpg
+  width: 4485
+  height: 3377
+  bytes: 4369728
+  sha256: abd3b7b3a702ccc7ca9a58c01286e1ee79459b937dd2f9c7add0499297d584d8
+colors:
+  dominant:
+    - hex: '#d1c4b1'
+      share: 0.337
+    - hex: '#b7ad9f'
+      share: 0.234
+    - hex: '#9d9589'
+      share: 0.199
+    - hex: '#857c70'
+      share: 0.128
+    - hex: '#686258'
+      share: 0.07
+  brightness: 0.678
+  key: 0.798
+  shadows: 0.498
+  warmth: 0.35
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The Cloudy Cliff Monastery and its tall pagoda crown Tiger Hill, the end of the visit
+    in Shen Zhou's album. The pagoda still stands today.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

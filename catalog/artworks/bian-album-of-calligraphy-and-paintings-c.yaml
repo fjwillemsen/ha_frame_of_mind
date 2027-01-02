@@ -1,0 +1,98 @@
+schema_version: 1
+id: bian-album-of-calligraphy-and-paintings-c
+title: Album of Calligraphy and Paintings
+artist:
+  name: Bian Shoumin
+  born: 1684
+  died: 1752
+  nationality: Chinese
+date:
+  display: first half of the 1700s
+  year: 1752
+medium: album leaf; ink and color on paper
+dimensions_cm:
+  height: 18.5
+  width: 27.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1999.260.c
+  url: https://clevelandart.org/art/1999.260.c
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1999.260.c
+  file_url: https://openaccess-cdn.clevelandart.org/1999.260.c/1999.260.c_full.tif
+  width: 6049
+  height: 4556
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1752; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Dr. and Mrs. Roger Y. K. Hsu, Dr. Daphne T. Hsu,
+    and Dr. Jeffrey T. Hsu in memory of Robert P. Bergman
+image:
+  file: bian-album-of-calligraphy-and-paintings-c.jpg
+  crop:
+    x: 309
+    y: 815
+    width: 5661
+    height: 3185
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1829512
+  sha256: a106aae345a29a7343b136b0253d38282d818771e50278db756403756878d75c
+image_full:
+  file: bian-album-of-calligraphy-and-paintings-c.jpg
+  width: 5368
+  height: 3145
+  bytes: 3704464
+  sha256: 8be81427d1d8f58c6afa3a89b7d80dcf77bed731b34a387c1f61aef3fae0222c
+colors:
+  dominant:
+    - hex: '#efe4d9'
+      share: 0.598
+    - hex: '#ecdfd0'
+      share: 0.271
+    - hex: '#e3d3c3'
+      share: 0.073
+    - hex: '#d2bdad'
+      share: 0.031
+    - hex: '#b3a79c'
+      share: 0.021
+  brightness: 0.892
+  key: 0.942
+  shadows: 0.861
+  warmth: 0.303
+tier: c
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Geese rest at the edge of the water below reeds that bend in the wind, on a leaf from
+    an album. Bian Shoumin was famous for his geese, which Chinese scholars linked with autumn
+    and with parting.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

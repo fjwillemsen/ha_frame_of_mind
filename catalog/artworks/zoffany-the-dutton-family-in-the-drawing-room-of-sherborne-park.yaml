@@ -1,0 +1,93 @@
+schema_version: 1
+id: zoffany-the-dutton-family-in-the-drawing-room-of-sherborne-park
+title: The Dutton Family in the Drawing Room of Sherborne Park, Gloucestershire
+artist:
+  name: Johann Zoffany
+  born: 1733
+  died: 1810
+  nationality: German
+date:
+  display: c. 1772
+  year: 1772
+medium: oil on canvas
+dimensions_cm:
+  height: 101.5
+  width: 127.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2023.122'
+  url: https://clevelandart.org/art/2023.122
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2023.122
+  file_url: https://openaccess-cdn.clevelandart.org/2023.122/2023.122_full.tif
+  width: 10252
+  height: 8161
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1810; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: zoffany-the-dutton-family-in-the-drawing-room-of-sherborne-park.jpg
+  crop:
+    x: 0
+    y: 1963
+    width: 10171
+    height: 5720
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2365684
+  sha256: 4edb9d225e13157af235c362d287e43ba26b3401e6adfe3e2abc2c94ac9493f0
+image_full:
+  file: zoffany-the-dutton-family-in-the-drawing-room-of-sherborne-park.jpg
+  width: 5384
+  height: 4320
+  bytes: 6758374
+  sha256: bde64b3946dda6602714b74e718fbf3d494de69cac9f05b3549febc9c1dd2a4b
+colors:
+  dominant:
+    - hex: '#564c36'
+      share: 0.215
+    - hex: '#34302a'
+      share: 0.195
+    - hex: '#445f56'
+      share: 0.166
+    - hex: '#7f7860'
+      share: 0.147
+    - hex: '#795734'
+      share: 0.143
+  brightness: 0.397
+  key: 0.576
+  shadows: 0.198
+  warmth: 0.444
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The Dutton family play cards by the fire in their drawing room at Sherborne Park. Zoffany,
+    German-born, painted many such 'conversation pieces' of English families.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

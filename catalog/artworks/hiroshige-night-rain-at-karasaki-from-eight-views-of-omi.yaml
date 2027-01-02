@@ -1,0 +1,95 @@
+schema_version: 1
+id: hiroshige-night-rain-at-karasaki-from-eight-views-of-omi
+title: Night Rain at Karasaki, from Eight Views of Ōmi
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: c. 1835
+  year: 1837
+medium: color woodblock print
+dimensions_cm:
+  height: 24.4
+  width: 36.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.312'
+  url: https://clevelandart.org/art/1985.312
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.312
+  file_url: https://openaccess-cdn.clevelandart.org/1985.312/1985.312_full.tif
+  width: 12033
+  height: 8098
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: hiroshige-night-rain-at-karasaki-from-eight-views-of-omi.jpg
+  crop:
+    x: 566
+    y: 557
+    width: 11021
+    height: 6199
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3370565
+  sha256: 63e4c085cae3f1a9a68a7363c361ec9ff2a50992e0db635789cf69ba74976109
+image_full:
+  file: hiroshige-night-rain-at-karasaki-from-eight-views-of-omi.jpg
+  width: 5879
+  height: 3935
+  bytes: 9042845
+  sha256: a9cd6b8f28e7e6f7c6d36bb0baa04b99524e9b11afbc9c5af2d56985bb36c035
+colors:
+  dominant:
+    - hex: '#a2978a'
+      share: 0.321
+    - hex: '#c7b7a5'
+      share: 0.287
+    - hex: '#6c6660'
+      share: 0.173
+    - hex: '#45403e'
+      share: 0.157
+    - hex: '#354157'
+      share: 0.049
+  brightness: 0.559
+  key: 0.736
+  shadows: 0.266
+  warmth: 0.253
+tier: a
+tags:
+  seasons: []
+  weather:
+    - rain
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Heavy rain pours down on the famous old pine at Karasaki on Lake Biwa, its branches held
+    up by poles. It is one of the best-known prints from Hiroshige's Eight Views of Ōmi.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

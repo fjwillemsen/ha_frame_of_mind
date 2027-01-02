@@ -1,0 +1,94 @@
+schema_version: 1
+id: platzer-the-artist-s-studio
+title: The Artist's Studio
+artist:
+  name: Johann Georg Platzer
+  born: 1704
+  died: 1761
+  nationality: Austrian
+date:
+  display: 1740s–50s
+  year: 1759
+medium: oil on copper
+dimensions_cm:
+  height: 55.6
+  width: 73.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2012.41'
+  url: https://clevelandart.org/art/2012.41
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2012.41
+  file_url: https://openaccess-cdn.clevelandart.org/2012.41/2012.41_full.tif
+  width: 6277
+  height: 4410
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1761; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund by exchange
+image:
+  file: platzer-the-artist-s-studio.jpg
+  crop:
+    x: 0
+    y: 461
+    width: 6277
+    height: 3531
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2447990
+  sha256: fbb2210734d81070c692001ffde617617b011f8d955318fae1d9266da479b0f4
+image_full:
+  file: platzer-the-artist-s-studio.jpg
+  width: 6149
+  height: 4320
+  bytes: 7534499
+  sha256: 9a759e8556c0e753f39f4dfd9e0b9b5127758383a727040168a18bfee730560d
+colors:
+  dominant:
+    - hex: '#453729'
+      share: 0.305
+    - hex: '#64553d'
+      share: 0.227
+    - hex: '#251b18'
+      share: 0.21
+    - hex: '#8d6f46'
+      share: 0.109
+    - hex: '#734020'
+      share: 0.094
+  brightness: 0.298
+  key: 0.471
+  shadows: 0.104
+  warmth: 0.518
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    An artist sits at his easel in a studio crowded with paintings, sculptures and visitors.
+    Platzer, from Vienna, specialised in small, highly detailed paintings for collectors'
+    cabinets.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

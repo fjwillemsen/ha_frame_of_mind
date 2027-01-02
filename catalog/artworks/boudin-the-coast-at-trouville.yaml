@@ -1,0 +1,98 @@
+schema_version: 1
+id: boudin-the-coast-at-trouville
+title: The Coast at Trouville
+artist:
+  name: Eugène Boudin
+  born: 1824
+  died: 1898
+  nationality: French
+date:
+  display: c. 1865–1900
+  year: 1900
+medium: oil on fabric
+dimensions_cm:
+  height: 46.2
+  width: 61.1
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1966.208'
+  url: https://clevelandart.org/art/1966.208
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1966.208
+  file_url: https://openaccess-cdn.clevelandart.org/1966.208/1966.208_full.tif
+  width: 7338
+  height: 5504
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1898; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Mrs. Abraham Strauss and S. Portland Halle II in
+    memory of Mr. and Mrs. Salmon P. Halle
+image:
+  file: boudin-the-coast-at-trouville.jpg
+  crop:
+    x: 0
+    y: 622
+    width: 7338
+    height: 4127
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2899217
+  sha256: c07ca66e89b79cadcef818d480464263515828b24750e9ec14912634b01c32b7
+image_full:
+  file: boudin-the-coast-at-trouville.jpg
+  width: 5759
+  height: 4216
+  bytes: 7956759
+  sha256: 950e95f88b7da140179b3c2609e12b6089fb78843e71a6798a845da2fb5353ba
+colors:
+  dominant:
+    - hex: '#887e66'
+      share: 0.321
+    - hex: '#9e9274'
+      share: 0.249
+    - hex: '#9ca589'
+      share: 0.134
+    - hex: '#c0b695'
+      share: 0.132
+    - hex: '#7b9076'
+      share: 0.095
+  brightness: 0.593
+  key: 0.72
+  shadows: 0.493
+  warmth: 0.541
+tier: b
+tags:
+  seasons: []
+  weather:
+    - storm
+    - wind
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Storm clouds break over a choppy green sea, with a few sails on the horizon. Boudin, born
+    in Honfleur, spent his life painting the skies of the Normandy coast; Corot called him
+    'the king of skies'.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

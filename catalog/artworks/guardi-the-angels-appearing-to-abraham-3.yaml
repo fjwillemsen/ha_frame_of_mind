@@ -1,0 +1,93 @@
+schema_version: 1
+id: guardi-the-angels-appearing-to-abraham-3
+title: The Angels Appearing to Abraham
+artist:
+  name: Francesco Guardi
+  born: 1712
+  died: 1793
+  nationality: Italian
+date:
+  display: 1750s
+  year: 1759
+medium: oil on canvas
+dimensions_cm:
+  height: 71.0
+  width: 90.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1952.235.3
+  url: https://clevelandart.org/art/1952.235.3
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1952.235.3
+  file_url: https://openaccess-cdn.clevelandart.org/1952.235.3/1952.235.3_full.tif
+  width: 5341
+  height: 3927
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1793; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: guardi-the-angels-appearing-to-abraham-3.jpg
+  crop:
+    x: 0
+    y: 297
+    width: 5341
+    height: 3004
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2534553
+  sha256: ab93e76a860a32f37c260f4ed7431395347a1f5f9afaf182b1c823bd7e5d67c9
+image_full:
+  file: guardi-the-angels-appearing-to-abraham-3.jpg
+  width: 5341
+  height: 3927
+  bytes: 6160645
+  sha256: dd4011301e8b641dfdebd098e287e6ac3e8b03f934583f41171658c6e0bba4a4
+colors:
+  dominant:
+    - hex: '#382b25'
+      share: 0.265
+    - hex: '#54636c'
+      share: 0.218
+    - hex: '#856a55'
+      share: 0.17
+    - hex: '#514439'
+      share: 0.126
+    - hex: '#623d2f'
+      share: 0.117
+  brightness: 0.358
+  key: 0.525
+  shadows: 0.179
+  warmth: 0.307
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Angels swoop down from the clouds as Abraham bows low before them. The painting is from
+    Guardi's series about the life of Abraham and the angels.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

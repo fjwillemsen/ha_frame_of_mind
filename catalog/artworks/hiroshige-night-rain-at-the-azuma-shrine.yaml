@@ -1,0 +1,96 @@
+schema_version: 1
+id: hiroshige-night-rain-at-the-azuma-shrine
+title: >-
+  Night Rain at the Azuma Shrine (from the series Eight Views of the Environs of Edo)
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: mid-1830s
+  year: 1839
+medium: color woodblock print
+dimensions_cm:
+  height: 21.6
+  width: 34.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1942.145'
+  url: https://clevelandart.org/art/1942.145
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1942.145
+  file_url: https://openaccess-cdn.clevelandart.org/1942.145/1942.145_full.tif
+  width: 7846
+  height: 5071
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. Henry S. Upson
+image:
+  file: hiroshige-night-rain-at-the-azuma-shrine.jpg
+  crop:
+    x: 102
+    y: 284
+    width: 7642
+    height: 4299
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3442698
+  sha256: 1cd6b555e339940c155dce2d0858aedb6a6feb73b9d0c7226ddca9520d2d993d
+image_full:
+  file: hiroshige-night-rain-at-the-azuma-shrine.jpg
+  width: 6510
+  height: 4100
+  bytes: 10811852
+  sha256: 1360899da5be54bb2dea226393bfdf5223f49cbcc9850f94d3d10fc0ea9046d1
+colors:
+  dominant:
+    - hex: '#9b9286'
+      share: 0.361
+    - hex: '#31322f'
+      share: 0.214
+    - hex: '#474743'
+      share: 0.154
+    - hex: '#817b72'
+      share: 0.13
+    - hex: '#615e59'
+      share: 0.123
+  brightness: 0.433
+  key: 0.564
+  shadows: 0.203
+  warmth: 0.17
+tier: a
+tags:
+  seasons: []
+  weather:
+    - rain
+    - wind
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Slanting rain falls on travellers near the Azuma Shrine, under trees bent by the wind.
+    Hiroshige based the series on the classic Chinese theme of the Eight Views of Xiao-Xiang.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

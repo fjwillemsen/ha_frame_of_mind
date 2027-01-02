@@ -1,0 +1,95 @@
+schema_version: 1
+id: tanyu-four-elders-of-mt-shang-2
+title: Four Elders of Mt. Shang
+artist:
+  name: Kano Tan’yū
+  born: 1602
+  died: 1674
+  nationality: Japanese
+date:
+  display: 1600s
+  year: 1674
+medium: One of a pair of six-panel folding screens; ink on paper
+dimensions_cm:
+  height: 161.0
+  width: 339.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1979.78.2
+  url: https://clevelandart.org/art/1979.78.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1979.78.2
+  file_url: https://openaccess-cdn.clevelandart.org/1979.78.2/1979.78.2_full.tif
+  width: 9694
+  height: 5000
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1674; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Osborne and Gratia Hauge and Victor and Takako Hauge
+image:
+  file: tanyu-four-elders-of-mt-shang-2.jpg
+  crop:
+    x: 222
+    y: 405
+    width: 7724
+    height: 4345
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1591622
+  sha256: 92c7344778275399f599d1114b96b9395969df604690e37010744f4e246088c2
+image_full:
+  file: tanyu-four-elders-of-mt-shang-2.jpg
+  width: 7365
+  height: 3442
+  bytes: 4031291
+  sha256: 70ccd79ba439e4f4e36d7040f7c5caa5c3a32b0f3a9831553a5387fe1b0ecd4d
+colors:
+  dominant:
+    - hex: '#dacaad'
+      share: 0.288
+    - hex: '#cbba9e'
+      share: 0.275
+    - hex: '#bcaa8b'
+      share: 0.188
+    - hex: '#a49275'
+      share: 0.112
+    - hex: '#eee0c3'
+      share: 0.092
+  brightness: 0.752
+  key: 0.877
+  shadows: 0.618
+  warmth: 0.587
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Four old hermits, the Elders of Mount Shang who retreated from the world, stand among
+    pines on a pale screen. The Kano school painted such themes of retreat for their noble
+    patrons.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

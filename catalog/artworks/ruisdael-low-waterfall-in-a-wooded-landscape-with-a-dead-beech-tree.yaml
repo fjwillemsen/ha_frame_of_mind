@@ -1,0 +1,94 @@
+schema_version: 1
+id: ruisdael-low-waterfall-in-a-wooded-landscape-with-a-dead-beech-tree
+title: Low Waterfall in a Wooded Landscape with a Dead Beech Tree
+artist:
+  name: Jacob van Ruisdael
+  born: null
+  died: null
+  nationality: Dutch
+date:
+  display: c. 1660–70
+  year: 1670
+medium: oil on canvas
+dimensions_cm:
+  height: 123.0
+  width: 157.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1967.63'
+  url: https://clevelandart.org/art/1967.63
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1967.63
+  file_url: https://openaccess-cdn.clevelandart.org/1967.63/1967.63_full.tif
+  width: 5500
+  height: 4149
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1670; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: ruisdael-low-waterfall-in-a-wooded-landscape-with-a-dead-beech-tree.jpg
+  crop:
+    x: 0
+    y: 783
+    width: 5500
+    height: 3094
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2184173
+  sha256: 7547b9d196f194f85e3816bab3f595a37329e4f91485983d69939000906ecd84
+image_full:
+  file: ruisdael-low-waterfall-in-a-wooded-landscape-with-a-dead-beech-tree.jpg
+  width: 5500
+  height: 4149
+  bytes: 5515968
+  sha256: 60a59a896b05e14112fe7547c8948efc4c3b1439620a752f943c087c75e45bdc
+colors:
+  dominant:
+    - hex: '#2d241d'
+      share: 0.234
+    - hex: '#3d3124'
+      share: 0.211
+    - hex: '#a9a59e'
+      share: 0.21
+    - hex: '#908c87'
+      share: 0.157
+    - hex: '#554735'
+      share: 0.118
+  brightness: 0.382
+  key: 0.524
+  shadows: 0.149
+  warmth: 0.29
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A dead silvery beech lies across a low waterfall in a wooded landscape, with a sunlit
+    field and travellers beyond. Jacob van Ruisdael was the greatest Dutch landscape painter
+    of his time.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

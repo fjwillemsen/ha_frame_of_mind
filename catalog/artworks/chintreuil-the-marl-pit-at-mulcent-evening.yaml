@@ -1,0 +1,95 @@
+schema_version: 1
+id: chintreuil-the-marl-pit-at-mulcent-evening
+title: 'The Marl Pit at Mulcent: Evening'
+artist:
+  name: Antoine Chintreuil
+  born: 1814
+  died: 1873
+  nationality: French
+date:
+  display: after 1857
+  year: 1867
+medium: oil on paper, mounted to cardboard, mounted to plywood
+dimensions_cm:
+  height: 64.2
+  width: 115.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1980.245'
+  url: https://clevelandart.org/art/1980.245
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.245
+  file_url: https://openaccess-cdn.clevelandart.org/1980.245/1980.245_full.tif
+  width: 7652
+  height: 3648
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1873; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Noah L. Butkin
+image:
+  file: chintreuil-the-marl-pit-at-mulcent-evening.jpg
+  crop:
+    x: 584
+    y: 0
+    width: 6485
+    height: 3648
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2513284
+  sha256: a089c332d8046f6451e5c964645576c63be29bc276dd2d0c25a7ca9b4266dddc
+image_full:
+  file: chintreuil-the-marl-pit-at-mulcent-evening.jpg
+  width: 7652
+  height: 3648
+  bytes: 8298547
+  sha256: cacded9d21af71bb1c18938799ecca35da2aaf5f448165ef111ab7ac14a4013e
+colors:
+  dominant:
+    - hex: '#978158'
+      share: 0.263
+    - hex: '#ada787'
+      share: 0.237
+    - hex: '#7d6841'
+      share: 0.17
+    - hex: '#564728'
+      share: 0.117
+    - hex: '#c9b78d'
+      share: 0.108
+  brightness: 0.542
+  key: 0.725
+  shadows: 0.351
+  warmth: 0.731
+tier: b
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The last light of evening glows over a flat, open landscape around a marl pit, a quarry
+    for the clay farmers spread on their fields. Chintreuil, a friend of Corot's, loved the
+    changing light of dawn and dusk.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

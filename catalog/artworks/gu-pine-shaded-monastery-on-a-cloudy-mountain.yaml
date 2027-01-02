@@ -1,0 +1,93 @@
+schema_version: 1
+id: gu-pine-shaded-monastery-on-a-cloudy-mountain
+title: Pine-shaded Monastery on a Cloudy Mountain
+artist:
+  name: Gu Chao
+  born: null
+  died: null
+  nationality: Chinese
+date:
+  display: late 1700s
+  year: 1799
+medium: handscroll; ink and slight color on paper
+dimensions_cm:
+  height: 45.1
+  width: 82.9
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1966.375'
+  url: https://clevelandart.org/art/1966.375
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1966.375
+  file_url: https://openaccess-cdn.clevelandart.org/1966.375/1966.375_full.tif
+  width: 9545
+  height: 5206
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1799; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Sundry Purchase Fund
+image:
+  file: gu-pine-shaded-monastery-on-a-cloudy-mountain.jpg
+  crop:
+    x: 372
+    y: 109
+    width: 8803
+    height: 4951
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2209271
+  sha256: 6c37f5cfa5cdc9ae0b400c92a8e39e1c09666e46d5b0691fa8214db1f87c023a
+image_full:
+  file: gu-pine-shaded-monastery-on-a-cloudy-mountain.jpg
+  width: 7450
+  height: 3984
+  bytes: 6975177
+  sha256: 5e4c5ac6671d96872658bb76f1756d8f9b7239db388ed238ee8dd50822c2e870
+colors:
+  dominant:
+    - hex: '#ae8c67'
+      share: 0.322
+    - hex: '#a58560'
+      share: 0.22
+    - hex: '#887358'
+      share: 0.14
+    - hex: '#997f5f'
+      share: 0.133
+    - hex: '#766550'
+      share: 0.124
+  brightness: 0.54
+  key: 0.691
+  shadows: 0.426
+  warmth: 0.689
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A monastery lies hidden among pines on a mountain wrapped in cloud, painted in fine lines
+    of ink. Gu Chao was a Chinese painter of the 1700s.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

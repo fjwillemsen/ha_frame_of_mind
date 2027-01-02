@@ -1,0 +1,96 @@
+schema_version: 1
+id: daubigny-the-hillsides-of-mery-sur-oise-opposite-auvers
+title: The Hillsides of Méry-sur-Oise, Opposite Auvers
+artist:
+  name: Charles François Daubigny
+  born: 1817
+  died: 1878
+  nationality: French
+date:
+  display: '1873'
+  year: 1873
+medium: oil on wood panel
+dimensions_cm:
+  height: 64.0
+  width: 86.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1048'
+  url: https://clevelandart.org/art/1916.1048
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1048
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1048/1916.1048_full.tif
+  width: 7491
+  height: 4491
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1878; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: daubigny-the-hillsides-of-mery-sur-oise-opposite-auvers.jpg
+  crop:
+    x: 0
+    y: 139
+    width: 7491
+    height: 4213
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2240350
+  sha256: db03da30768811bb279027002fde7e17031d4973b5b7a46d8af054f2a44a2608
+image_full:
+  file: daubigny-the-hillsides-of-mery-sur-oise-opposite-auvers.jpg
+  width: 7206
+  height: 4320
+  bytes: 7789992
+  sha256: cbbfba7b4648c32d0561c4a44b0cb6db124f6346c3cf58373ff678c844adce27
+colors:
+  dominant:
+    - hex: '#b1a989'
+      share: 0.286
+    - hex: '#252c1e'
+      share: 0.171
+    - hex: '#beac7f'
+      share: 0.16
+    - hex: '#393f27'
+      share: 0.159
+    - hex: '#958b69'
+      share: 0.131
+  brightness: 0.491
+  key: 0.737
+  shadows: 0.176
+  warmth: 0.59
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Tall trees and green hillsides line the Oise at Méry, across the river from Auvers, under
+    a soft, pale sky. Daubigny was a pioneer of painting outdoors and a great influence on
+    Monet and the Impressionists.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

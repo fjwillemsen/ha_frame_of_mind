@@ -1,0 +1,95 @@
+schema_version: 1
+id: sanraku-wild-geese-2
+title: Wild Geese
+artist:
+  name: Kano Sanraku
+  born: 1559
+  died: 1635
+  nationality: Japanese
+date:
+  display: late 1500s-early 1600s
+  year: 1635
+medium: pair of six-fold screens; ink on paper
+dimensions_cm:
+  height: 170.2
+  width: 371.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1987.9.2
+  url: https://clevelandart.org/art/1987.9.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1987.9.2
+  file_url: https://openaccess-cdn.clevelandart.org/1987.9.2/1987.9.2_full.tif
+  width: 16595
+  height: 7523
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1635; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: sanraku-wild-geese-2.jpg
+  crop:
+    x: 4242
+    y: 527
+    width: 11489
+    height: 6463
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1777508
+  sha256: 88b2e2214d473d5736504b60f4ad3a803bbefcd848893f23dc8b6f65652fb8ff
+image_full:
+  file: sanraku-wild-geese-2.jpg
+  width: 7373
+  height: 2991
+  bytes: 4915930
+  sha256: 1a9973a3ad78fb8440bc3316e60750426b76de5cd868813a80a6bd6a0b02b2e6
+colors:
+  dominant:
+    - hex: '#b29979'
+      share: 0.287
+    - hex: '#c2a989'
+      share: 0.233
+    - hex: '#a48c6e'
+      share: 0.202
+    - hex: '#907b61'
+      share: 0.15
+    - hex: '#766550'
+      share: 0.086
+  brightness: 0.602
+  key: 0.751
+  shadows: 0.458
+  warmth: 0.635
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Geese fly in over a willow and settle on the river, on the second of Sanraku's pair of
+    screens. In Japan, wild geese are a sign of autumn.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

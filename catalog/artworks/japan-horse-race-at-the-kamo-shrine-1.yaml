@@ -1,0 +1,95 @@
+schema_version: 1
+id: japan-horse-race-at-the-kamo-shrine-1
+title: Horse Race at the Kamo Shrine
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: early to mid-1600s
+  year: 1650
+medium: One of a pair of six-panel folding screens; ink and color on gilded paper
+dimensions_cm:
+  height: 161.0
+  width: 362.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1976.95.1
+  url: https://clevelandart.org/art/1976.95.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1976.95.1
+  file_url: https://openaccess-cdn.clevelandart.org/1976.95.1/1976.95.1_full.tif
+  width: 19252
+  height: 8928
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1650; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Purchase from the J. H. Wade Fund
+image:
+  file: japan-horse-race-at-the-kamo-shrine-1.jpg
+  crop:
+    x: 3422
+    y: 429
+    width: 14429
+    height: 8117
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3306743
+  sha256: 38a242e5977a07fdcd5c1c8e27cb7e6b846e7c72bf8b450fe2f7235de1670826
+image_full:
+  file: japan-horse-race-at-the-kamo-shrine-1.jpg
+  width: 7503
+  height: 3238
+  bytes: 9487671
+  sha256: 6017cbeee01587de560fb3641eee9cceca8837783dde33dae5a8ba6ea28ea310
+colors:
+  dominant:
+    - hex: '#c39548'
+      share: 0.257
+    - hex: '#404231'
+      share: 0.206
+    - hex: '#705e44'
+      share: 0.161
+    - hex: '#977043'
+      share: 0.137
+    - hex: '#e9bb61'
+      share: 0.132
+  brightness: 0.526
+  key: 0.809
+  shadows: 0.273
+  warmth: 0.837
+tier: b
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Hundreds of people crowd around the track for the annual horse race at the Kamo Shrine
+    in Kyoto, held every year in May since the 800s. Gold clouds float over the scene.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,93 @@
+schema_version: 1
+id: guardi-tobias-and-the-angel-2
+title: Tobias and the Angel
+artist:
+  name: Francesco Guardi
+  born: 1712
+  died: 1793
+  nationality: Italian
+date:
+  display: 1750s
+  year: 1759
+medium: oil on canvas
+dimensions_cm:
+  height: 70.5
+  width: 90.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1952.235.2
+  url: https://clevelandart.org/art/1952.235.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1952.235.2
+  file_url: https://openaccess-cdn.clevelandart.org/1952.235.2/1952.235.2_full.tif
+  width: 5316
+  height: 3941
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1793; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: guardi-tobias-and-the-angel-2.jpg
+  crop:
+    x: 0
+    y: 437
+    width: 5316
+    height: 2990
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2264291
+  sha256: 99e945ac1f0dcf522b68d37155914d6f49750d3ee32b924fde373d958a2e39ba
+image_full:
+  file: guardi-tobias-and-the-angel-2.jpg
+  width: 5316
+  height: 3941
+  bytes: 5193527
+  sha256: 8981bef35ee68f8b274ee6dac7be5b114d08e609c684d26cb7bf34fce62087fd
+colors:
+  dominant:
+    - hex: '#292721'
+      share: 0.514
+    - hex: '#382e25'
+      share: 0.174
+    - hex: '#393a33'
+      share: 0.154
+    - hex: '#5d5645'
+      share: 0.069
+    - hex: '#907c5b'
+      share: 0.061
+  brightness: 0.229
+  key: 0.339
+  shadows: 0.138
+  warmth: 0.255
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The young Tobias catches a fish on the river bank, guided by the angel Raphael, with his
+    dog at his side. It is the one painting in Guardi's series that does not tell of Abraham.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

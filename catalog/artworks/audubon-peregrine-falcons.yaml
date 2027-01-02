@@ -1,0 +1,96 @@
+schema_version: 1
+id: audubon-peregrine-falcons
+title: Peregrine Falcons (Duck Hawks)
+artist:
+  name: John James Audubon
+  born: 1785
+  died: 1851
+  nationality: American
+date:
+  display: c. 1827
+  year: 1832
+medium: oil on canvas
+dimensions_cm:
+  height: 74.9
+  width: 101.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1964.351'
+  url: https://clevelandart.org/art/1964.351
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.351
+  file_url: https://openaccess-cdn.clevelandart.org/1964.351/1964.351_full.tif
+  width: 5000
+  height: 3529
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1851; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of the American Foundation for the Maud E. and Warren
+    H. Corning Botanical Collection
+image:
+  file: audubon-peregrine-falcons.jpg
+  crop:
+    x: 0
+    y: 358
+    width: 5000
+    height: 2812
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2676862
+  sha256: 655bed8ecb56e6abaad34511ac5a5c22d837a5eab97c7a23a19c8fe06bb2682b
+image_full:
+  file: audubon-peregrine-falcons.jpg
+  width: 5000
+  height: 3529
+  bytes: 5056916
+  sha256: ae0a0aa917e3fd2696dc18102df13f3434c0a69af4d1f5bca4c6181c35fa4ac5
+colors:
+  dominant:
+    - hex: '#d8d9d8'
+      share: 0.285
+    - hex: '#221a15'
+      share: 0.203
+    - hex: '#3f2d21'
+      share: 0.196
+    - hex: '#654c34'
+      share: 0.14
+    - hex: '#bdbdbb'
+      share: 0.115
+  brightness: 0.479
+  key: 0.669
+  shadows: 0.098
+  warmth: 0.277
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Two peregrine falcons stand over the duck they have just caught, wings raised, against
+    a wide and distant landscape. Audubon made the painting for his Birds of America, which
+    set out to show every American bird in action.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

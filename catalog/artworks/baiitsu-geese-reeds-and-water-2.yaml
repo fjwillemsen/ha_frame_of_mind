@@ -1,0 +1,97 @@
+schema_version: 1
+id: baiitsu-geese-reeds-and-water-2
+title: Geese, Reeds and Water
+artist:
+  name: Yamamoto Baiitsu
+  born: 1783
+  died: 1856
+  nationality: Japanese
+date:
+  display: 1800s
+  year: 1856
+medium: >-
+  One of a pair of four-panel folding screens; ink, color, and cut gold foil on paper
+dimensions_cm:
+  height: 169.0
+  width: 350.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1997.109.2
+  url: https://clevelandart.org/art/1997.109.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1997.109.2
+  file_url: https://openaccess-cdn.clevelandart.org/1997.109.2/1997.109.2_full.tif
+  width: 15674
+  height: 7703
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1856; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Mrs. A. Dean Perry
+image:
+  file: baiitsu-geese-reeds-and-water-2.jpg
+  crop:
+    x: 1243
+    y: 208
+    width: 12953
+    height: 7286
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1574325
+  sha256: 05bf017ac82c5740824ea0131f9f920f6a0ffc3ab6e2b852185b5e177adf55ed
+image_full:
+  file: baiitsu-geese-reeds-and-water-2.jpg
+  width: 7565
+  height: 3570
+  bytes: 5121504
+  sha256: b459771210aa27b7eee5d412406229cac4d2c0a0ba6f752ee6d383c203c46321
+colors:
+  dominant:
+    - hex: '#e1cbb2'
+      share: 0.347
+    - hex: '#d7c0a4'
+      share: 0.301
+    - hex: '#ccb595'
+      share: 0.165
+    - hex: '#bba483'
+      share: 0.09
+    - hex: '#c4ad94'
+      share: 0.074
+  brightness: 0.777
+  key: 0.879
+  shadows: 0.701
+  warmth: 0.588
+tier: c
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A skein of geese flies in over the water on the second of Baiitsu's pair of screens, with
+    little more than reeds and ripples below. In Japanese painting, wild geese are a sign
+    of autumn.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

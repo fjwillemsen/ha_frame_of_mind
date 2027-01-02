@@ -1,0 +1,94 @@
+schema_version: 1
+id: goshun-scenes-from-essays-in-idleness-2
+title: Scenes from Essays in Idleness
+artist:
+  name: Matsumura Goshun
+  born: 1752
+  died: 1811
+  nationality: Japanese
+date:
+  display: late 1700s–early 1800s
+  year: 1811
+medium: One of a pair of six-panel folding screens; ink and color on paper
+dimensions_cm:
+  height: 146.5
+  width: 330.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1971.43.2
+  url: https://clevelandart.org/art/1971.43.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1971.43.2
+  file_url: https://openaccess-cdn.clevelandart.org/1971.43.2/1971.43.2_full.tif
+  width: 27595
+  height: 12979
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1811; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund
+image:
+  file: goshun-scenes-from-essays-in-idleness-2.jpg
+  crop:
+    x: 4437
+    y: 1362
+    width: 18461
+    height: 10384
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1649247
+  sha256: 5e235470984bc54fefdab8464c6c7e1f57db24379280b3791ed77f59a2fab16d
+image_full:
+  file: goshun-scenes-from-essays-in-idleness-2.jpg
+  width: 7680
+  height: 2890
+  bytes: 4567380
+  sha256: 7d23f131a862522d337c72a67a130112d113e21ac8e40400444276da2eff4eb5
+colors:
+  dominant:
+    - hex: '#bfa284'
+      share: 0.45
+    - hex: '#caac8d'
+      share: 0.314
+    - hex: '#aa947c'
+      share: 0.086
+    - hex: '#b58f64'
+      share: 0.059
+    - hex: '#877564'
+      share: 0.051
+  brightness: 0.681
+  key: 0.796
+  shadows: 0.614
+  warmth: 0.667
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    More scenes from Kenkō's Essays in Idleness on the second of Goshun's screens, with monks,
+    courtiers and children below the text. The lightly sketched figures are full of gentle
+    humour.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: durand-trees-on-a-rocky-hillside
+title: Trees on a Rocky Hillside
+artist:
+  name: Asher B. Durand
+  born: 1796
+  died: 1886
+  nationality: American
+date:
+  display: c. 1849
+  year: 1854
+medium: oil on canvas
+dimensions_cm:
+  height: 64.8
+  width: 83.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1968.21'
+  url: https://clevelandart.org/art/1968.21
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1968.21
+  file_url: https://openaccess-cdn.clevelandart.org/1968.21/1968.21_full.tif
+  width: 6972
+  height: 4777
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1886; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: durand-trees-on-a-rocky-hillside.jpg
+  crop:
+    x: 0
+    y: 693
+    width: 6972
+    height: 3922
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2280833
+  sha256: 40750d1e0ed75ffe563392fee8d6c4bb85adc09b3ab7601f6ab26761b63fe647
+image_full:
+  file: durand-trees-on-a-rocky-hillside.jpg
+  width: 6305
+  height: 4320
+  bytes: 6442126
+  sha256: 5344420304d9ecd928e7ec3329a9424aa49a248281be001b387f7ff1e255b10d
+colors:
+  dominant:
+    - hex: '#4a3b30'
+      share: 0.277
+    - hex: '#5d4a38'
+      share: 0.238
+    - hex: '#362e28'
+      share: 0.208
+    - hex: '#765d46'
+      share: 0.143
+    - hex: '#987f65'
+      share: 0.069
+  brightness: 0.336
+  key: 0.486
+  shadows: 0.197
+  warmth: 0.433
+tier: b
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Trees grow from a rocky hillside in a quiet corner of the woods, with sunlight filtering
+    through. Durand, of the Hudson River School, was among the first American painters to
+    paint outdoors.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,96 @@
+schema_version: 1
+id: kuniyoshi-omori
+title: Ōmori, from the series Famous Places in the Eastern Capital
+artist:
+  name: Utagawa Kuniyoshi
+  born: 1797
+  died: 1861
+  nationality: Japanese
+date:
+  display: early 1830s
+  year: 1835
+medium: Color woodblock print
+dimensions_cm:
+  height: 23.9
+  width: 34.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.335'
+  url: https://clevelandart.org/art/1985.335
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.335
+  file_url: https://openaccess-cdn.clevelandart.org/1985.335/1985.335_full.tif
+  width: 7840
+  height: 5554
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1861; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: kuniyoshi-omori.jpg
+  crop:
+    x: 117
+    y: 993
+    width: 6759
+    height: 3802
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3278616
+  sha256: 86c75dccb29d5107babec3de761d29b9094145fd7f0f4aece3af7cfc5bfd312e
+image_full:
+  file: kuniyoshi-omori.jpg
+  width: 5257
+  height: 4147
+  bytes: 8790031
+  sha256: 0561a5f63645e176d4ac2030c66427bab83bd586bc7a3313578846ecfecba7ba
+colors:
+  dominant:
+    - hex: '#bbb09f'
+      share: 0.353
+    - hex: '#9ba199'
+      share: 0.164
+    - hex: '#5a473f'
+      share: 0.144
+    - hex: '#71888c'
+      share: 0.141
+    - hex: '#817569'
+      share: 0.115
+  brightness: 0.572
+  key: 0.716
+  shadows: 0.325
+  warmth: 0.223
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Two women in a small boat gather reeds by the shore at Ōmori, near Edo. The print is from
+    Kuniyoshi's series Famous Places in the Eastern Capital.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

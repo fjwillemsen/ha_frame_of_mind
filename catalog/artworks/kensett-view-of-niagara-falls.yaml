@@ -1,0 +1,93 @@
+schema_version: 1
+id: kensett-view-of-niagara-falls
+title: View of Niagara Falls
+artist:
+  name: John Frederick Kensett
+  born: 1816
+  died: 1872
+  nationality: American
+date:
+  display: c. 1851–52
+  year: 1857
+medium: oil on canvas
+dimensions_cm:
+  height: 35.9
+  width: 51.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1999.210'
+  url: https://clevelandart.org/art/1999.210
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1999.210
+  file_url: https://openaccess-cdn.clevelandart.org/1999.210/1999.210_full.tif
+  width: 4251
+  height: 2970
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1872; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift in memory of John M. Henderson
+image:
+  file: kensett-view-of-niagara-falls.jpg
+  crop:
+    x: 0
+    y: 332
+    width: 4251
+    height: 2391
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1506659
+  sha256: 2b9b4599daf31fe2fad9e281a84ea095aedeac01b2b5d66574540be1ab00a7fd
+image_full:
+  file: kensett-view-of-niagara-falls.jpg
+  width: 4251
+  height: 2884
+  bytes: 2146560
+  sha256: 1dc2f8589dfafe8db8b267990fbd3580a86a951343d9d6c1b4cd801f81d9c84f
+colors:
+  dominant:
+    - hex: '#dbd0a7'
+      share: 0.394
+    - hex: '#b2a26b'
+      share: 0.16
+    - hex: '#826a3c'
+      share: 0.135
+    - hex: '#604e2d'
+      share: 0.125
+    - hex: '#9c884e'
+      share: 0.112
+  brightness: 0.622
+  key: 0.861
+  shadows: 0.311
+  warmth: 0.762
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Niagara Falls is seen from below, with its spray rising into a warm, hazy light. Kensett,
+    who preferred calm scenes, chose an unusually peaceful view of the falls.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

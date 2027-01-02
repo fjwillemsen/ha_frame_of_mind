@@ -1,0 +1,94 @@
+schema_version: 1
+id: japan-ducks-and-reeds
+title: Ducks and Reeds
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: early 1600s
+  year: 1630
+medium: hanging scroll; ink on paper
+dimensions_cm:
+  height: 19.2
+  width: 39.1
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1917.104'
+  url: https://clevelandart.org/art/1917.104
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1917.104
+  file_url: https://openaccess-cdn.clevelandart.org/1917.104/1917.104_full.tif
+  width: 7717
+  height: 4082
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1630; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Worcester R. Warner Collection
+image:
+  file: japan-ducks-and-reeds.jpg
+  crop:
+    x: 265
+    y: 89
+    width: 6365
+    height: 3580
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2221688
+  sha256: b4b67ec641a04657415a4205c21ade38d2c665ce08b0cbf4ac802f83438e360a
+image_full:
+  file: japan-ducks-and-reeds.jpg
+  width: 7511
+  height: 3563
+  bytes: 6386478
+  sha256: 31ce957a59eb4b06cdea8c58bc8d0d25451da257ed7251f30a75454ecec5f69b
+colors:
+  dominant:
+    - hex: '#998364'
+      share: 0.333
+    - hex: '#8e785c'
+      share: 0.281
+    - hex: '#7d6951'
+      share: 0.168
+    - hex: '#6a5944'
+      share: 0.114
+    - hex: '#534637'
+      share: 0.065
+  brightness: 0.481
+  key: 0.618
+  shadows: 0.343
+  warmth: 0.596
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A pair of ducks swims among reeds and grasses, painted in soft grey ink. The painter,
+    working in Japan in the early 1600s, is not known.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

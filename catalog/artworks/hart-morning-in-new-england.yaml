@@ -1,0 +1,96 @@
+schema_version: 1
+id: hart-morning-in-new-england
+title: Morning in New England
+artist:
+  name: James M. Hart
+  born: 1828
+  died: 1901
+  nationality: American
+date:
+  display: '1873'
+  year: 1873
+medium: oil on canvas
+dimensions_cm:
+  height: 51.5
+  width: 86.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1915.694'
+  url: https://clevelandart.org/art/1915.694
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1915.694
+  file_url: https://openaccess-cdn.clevelandart.org/1915.694/1915.694_full.tif
+  width: 5000
+  height: 2927
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1901; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Hinman B. Hurlbut Collection
+image:
+  file: hart-morning-in-new-england.jpg
+  crop:
+    x: 0
+    y: 58
+    width: 5000
+    height: 2812
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2125391
+  sha256: 9a5d5291cb9e547648a778415ef8689239d6be9552a7d7d05d3bc0bf459d94f2
+image_full:
+  file: hart-morning-in-new-england.jpg
+  width: 5000
+  height: 2927
+  bytes: 3452972
+  sha256: 177ed47564bf4047d552034a2e45904dfe92ce0f595b7232d25f511907e4a6ce
+colors:
+  dominant:
+    - hex: '#483e26'
+      share: 0.258
+    - hex: '#312618'
+      share: 0.228
+    - hex: '#afaa9b'
+      share: 0.157
+    - hex: '#d3c4ad'
+      share: 0.153
+    - hex: '#6c593a'
+      share: 0.138
+  brightness: 0.424
+  key: 0.621
+  shadows: 0.157
+  warmth: 0.498
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+    - animals
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Cows rest and drink by a stream in a green New England meadow in the morning light, with
+    a village beyond. Hart began painting cattle when he saw how popular they were with buyers.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

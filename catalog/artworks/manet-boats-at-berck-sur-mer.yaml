@@ -1,0 +1,94 @@
+schema_version: 1
+id: manet-boats-at-berck-sur-mer
+title: Boats at Berck-sur-Mer
+artist:
+  name: Édouard Manet
+  born: 1832
+  died: 1883
+  nationality: French
+date:
+  display: '1873'
+  year: 1873
+medium: oil on fabric
+dimensions_cm:
+  height: 52.5
+  width: 74.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1940.534'
+  url: https://clevelandart.org/art/1940.534
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1940.534
+  file_url: https://openaccess-cdn.clevelandart.org/1940.534/1940.534_full.tif
+  width: 6000
+  height: 3609
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1883; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Purchase from the J. H. Wade Fund
+image:
+  file: manet-boats-at-berck-sur-mer.jpg
+  crop:
+    x: 204
+    y: 108
+    width: 5634
+    height: 3169
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2609350
+  sha256: 929cc6c43d8cf9d941ece14e5c9f0c3e8f67e82daa41cafc55fd98b836372bab
+image_full:
+  file: manet-boats-at-berck-sur-mer.jpg
+  width: 5634
+  height: 3609
+  bytes: 5938782
+  sha256: 88809a149c76df4e2e128db674ace4dd996da6a8cbbd7aec6b627545e47d4f3e
+colors:
+  dominant:
+    - hex: '#4a6151'
+      share: 0.309
+    - hex: '#929189'
+      share: 0.193
+    - hex: '#5a6f5d'
+      share: 0.191
+    - hex: '#7f7f7a'
+      share: 0.183
+    - hex: '#3b4f47'
+      share: 0.078
+  brightness: 0.453
+  key: 0.549
+  shadows: 0.335
+  warmth: 0.213
+tier: a
+tags:
+  seasons: []
+  weather:
+    - wind
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Fishing boats lean in the wind on a choppy green sea at Berck-sur-Mer. Manet spent almost
+    every summer at the seaside and once sailed to Rio de Janeiro as a cadet.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

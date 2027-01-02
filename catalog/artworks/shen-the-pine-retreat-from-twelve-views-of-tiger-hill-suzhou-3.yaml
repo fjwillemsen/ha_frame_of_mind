@@ -1,0 +1,93 @@
+schema_version: 1
+id: shen-the-pine-retreat-from-twelve-views-of-tiger-hill-suzhou-3
+title: The Pine Retreat, from Twelve Views of Tiger Hill, Suzhou
+artist:
+  name: Shen Zhou
+  born: 1427
+  died: 1509
+  nationality: Chinese
+date:
+  display: after 1490
+  year: 1509
+medium: Album leaf; ink on paper or ink and slight color on paper
+dimensions_cm:
+  height: 31.3
+  width: 40.9
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1964.371.3
+  url: https://clevelandart.org/art/1964.371.3
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.371.3
+  file_url: https://openaccess-cdn.clevelandart.org/1964.371.3/1964.371.3_full.tif
+  width: 4656
+  height: 3620
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1509; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: shen-the-pine-retreat-from-twelve-views-of-tiger-hill-suzhou-3.jpg
+  crop:
+    x: 93
+    y: 559
+    width: 4461
+    height: 2509
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2477020
+  sha256: 114ecc9e6ac496b11b271e515d58b20ddcd5866119a0a770a85f3e9e867710b0
+image_full:
+  file: shen-the-pine-retreat-from-twelve-views-of-tiger-hill-suzhou-3.jpg
+  width: 4461
+  height: 3395
+  bytes: 4473714
+  sha256: a77057e8ba52d6c5be1fcbde58978f89fb55b7ba32e2aceb69a854e01cf68df1
+colors:
+  dominant:
+    - hex: '#bdb4a8'
+      share: 0.205
+    - hex: '#a69f94'
+      share: 0.185
+    - hex: '#908a81'
+      share: 0.184
+    - hex: '#7a766d'
+      share: 0.181
+    - hex: '#636059'
+      share: 0.142
+  brightness: 0.557
+  key: 0.68
+  shadows: 0.349
+  warmth: 0.216
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Stairs and buildings of the Pine Retreat climb a rocky slope on Tiger Hill. Shen Zhou
+    drew them in lively strokes of ink.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

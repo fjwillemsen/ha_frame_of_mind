@@ -1,0 +1,94 @@
+schema_version: 1
+id: li-dwelling-in-the-longmian-mountains-1
+title: Dwelling in the Longmian ("Sleeping Dragon") Mountains
+artist:
+  name: Li Gonglin
+  born: 1049
+  died: 1106
+  nationality: Chinese
+date:
+  display: 1100s-1200s
+  year: 1299
+medium: handscroll mounted as an album leaf; ink and color on silk
+dimensions_cm:
+  height: 26.3
+  width: 43.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1981.57.1
+  url: https://clevelandart.org/art/1981.57.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1981.57.1
+  file_url: https://openaccess-cdn.clevelandart.org/1981.57.1/1981.57.1_full.tif
+  width: 6152
+  height: 4064
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1106; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund
+image:
+  file: li-dwelling-in-the-longmian-mountains-1.jpg
+  crop:
+    x: 49
+    y: 110
+    width: 6054
+    height: 3405
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3330420
+  sha256: df3ac18787c508cc6984786268159b5d41211a4694bc9aefc5fe4ee961ca6df1
+image_full:
+  file: li-dwelling-in-the-longmian-mountains-1.jpg
+  width: 6054
+  height: 3950
+  bytes: 9171817
+  sha256: f0c60958406e736c12890d0b29480b7eda3cd2aa60c004e455d09c8a8b814c24
+colors:
+  dominant:
+    - hex: '#ab8653'
+      share: 0.252
+    - hex: '#a48152'
+      share: 0.25
+    - hex: '#9a7a4f'
+      share: 0.174
+    - hex: '#8e724c'
+      share: 0.155
+    - hex: '#816a48'
+      share: 0.117
+  brightness: 0.533
+  key: 0.694
+  shadows: 0.458
+  warmth: 0.81
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Houses and temples nestle among cliffs and trees in the Longmian mountains, drawn in fine
+    ink lines. The scroll is attributed to Li Gonglin, the great Song dynasty painter, who
+    retired to these mountains.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

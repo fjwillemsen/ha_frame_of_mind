@@ -1,0 +1,94 @@
+schema_version: 1
+id: mei-landscapes-in-various-styles-after-old-masters-8
+title: Landscapes in Various Styles after Old Masters
+artist:
+  name: Mei Qing
+  born: 1623
+  died: 1697
+  nationality: Chinese
+date:
+  display: '1690'
+  year: 1690
+medium: 'album leaf: ink and color on paper'
+dimensions_cm:
+  height: 28.6
+  width: 44.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1962.157.8
+  url: https://clevelandart.org/art/1962.157.8
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1962.157.8
+  file_url: https://openaccess-cdn.clevelandart.org/1962.157.8/1962.157.8_full.tif
+  width: 6668
+  height: 4424
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1697; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: mei-landscapes-in-various-styles-after-old-masters-8.jpg
+  crop:
+    x: 146
+    y: 272
+    width: 6375
+    height: 3586
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2905045
+  sha256: dd2590de9b041366967ea8c06c998c4db12a8e33efecee084437fe8b69b69952
+image_full:
+  file: mei-landscapes-in-various-styles-after-old-masters-8.jpg
+  width: 6225
+  height: 4026
+  bytes: 8865525
+  sha256: 2b5a8b12695e1863520f8268458048e34d7272c61e79ecf961ede4ac9bdec921
+colors:
+  dominant:
+    - hex: '#e6cca5'
+      share: 0.348
+    - hex: '#e3c79d'
+      share: 0.34
+    - hex: '#cab28e'
+      share: 0.123
+    - hex: '#b09c7d'
+      share: 0.095
+    - hex: '#91826a'
+      share: 0.062
+  brightness: 0.768
+  key: 0.927
+  shadows: 0.609
+  warmth: 0.711
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A rocky promontory with two trees rises above a grove of bare autumn trees, overlooking
+    a wide lake. It is the last leaf of Mei Qing's album of 1690.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

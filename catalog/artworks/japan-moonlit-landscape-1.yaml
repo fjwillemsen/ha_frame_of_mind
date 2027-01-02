@@ -1,0 +1,95 @@
+schema_version: 1
+id: japan-moonlit-landscape-1
+title: Moonlit Landscape (one of a pair)
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: late 1500s
+  year: 1599
+medium: six-panel folding screen, ink on paper
+dimensions_cm:
+  height: 155.0
+  width: 364.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2015.482.1
+  url: https://clevelandart.org/art/2015.482.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2015.482.1
+  file_url: https://openaccess-cdn.clevelandart.org/2015.482.1/2015.482.1_full.tif
+  width: 17166
+  height: 7462
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1599; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift from the Collection of George Gund III
+image:
+  file: japan-moonlit-landscape-1.jpg
+  crop:
+    x: 4115
+    y: 447
+    width: 11714
+    height: 6589
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1765677
+  sha256: 98f9a06efa768e4293b88a5f8bdf106f58763cf49814608aa68641fd35b90763
+image_full:
+  file: japan-moonlit-landscape-1.jpg
+  width: 7266
+  height: 2948
+  bytes: 4373233
+  sha256: f23bcfc574cefc3c23446acea71bc0309e78aa833afd65506c5377f53fb763a9
+colors:
+  dominant:
+    - hex: '#b29f80'
+      share: 0.235
+    - hex: '#a99471'
+      share: 0.219
+    - hex: '#9d8b6f'
+      share: 0.209
+    - hex: '#8d7b63'
+      share: 0.169
+    - hex: '#7d6d58'
+      share: 0.119
+  brightness: 0.58
+  key: 0.71
+  shadows: 0.466
+  warmth: 0.609
+tier: b
+tags:
+  seasons: []
+  weather:
+    - clear_night
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Soft, misty mountains and villages along a river lie under the moon, with scenes taken
+    from the Eight Views of Xiao-Xiang. The painter of this pair of ink screens is not known.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

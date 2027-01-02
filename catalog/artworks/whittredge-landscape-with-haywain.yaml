@@ -1,0 +1,95 @@
+schema_version: 1
+id: whittredge-landscape-with-haywain
+title: Landscape with Haywain
+artist:
+  name: Worthington Whittredge
+  born: 1820
+  died: 1910
+  nationality: American
+date:
+  display: '1861'
+  year: 1861
+medium: oil on canvas
+dimensions_cm:
+  height: 65.5
+  width: 103.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1975.20'
+  url: https://clevelandart.org/art/1975.20
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1975.20
+  file_url: https://openaccess-cdn.clevelandart.org/1975.20/1975.20_full.tif
+  width: 5000
+  height: 2576
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1910; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: whittredge-landscape-with-haywain.jpg
+  crop:
+    x: 210
+    y: 0
+    width: 4580
+    height: 2576
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1786978
+  sha256: ab6986bb997fa125b55131d7fd14cbd729ec1c0e14cdb91260efee764dcbe058
+image_full:
+  file: whittredge-landscape-with-haywain.jpg
+  width: 5000
+  height: 2576
+  bytes: 2610277
+  sha256: 1f0cf4d1aabc3652c699b2dbf56fc814cc8d830e0a24e49c62e9d5fd5e0dad5e
+colors:
+  dominant:
+    - hex: '#86827d'
+      share: 0.284
+    - hex: '#3f341b'
+      share: 0.22
+    - hex: '#7b5832'
+      share: 0.171
+    - hex: '#575047'
+      share: 0.117
+    - hex: '#aca59c'
+      share: 0.11
+  brightness: 0.467
+  key: 0.656
+  shadows: 0.219
+  warmth: 0.446
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - rain
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Harvesters load a haywain in a field high above the Hudson River at Dobbs Ferry, under
+    a rainy sky. Whittredge returned to America in 1859 after ten years in Europe.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

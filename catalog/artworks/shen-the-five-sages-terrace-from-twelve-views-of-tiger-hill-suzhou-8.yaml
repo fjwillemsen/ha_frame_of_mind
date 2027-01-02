@@ -1,0 +1,93 @@
+schema_version: 1
+id: shen-the-five-sages-terrace-from-twelve-views-of-tiger-hill-suzhou-8
+title: The Five Sages Terrace, from Twelve Views of Tiger Hill, Suzhou
+artist:
+  name: Shen Zhou
+  born: 1427
+  died: 1509
+  nationality: Chinese
+date:
+  display: after 1490
+  year: 1509
+medium: Album leaf; ink on paper or ink and slight color on paper
+dimensions_cm:
+  height: 31.5
+  width: 41.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1964.371.8
+  url: https://clevelandart.org/art/1964.371.8
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.371.8
+  file_url: https://openaccess-cdn.clevelandart.org/1964.371.8/1964.371.8_full.tif
+  width: 4713
+  height: 3627
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1509; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: shen-the-five-sages-terrace-from-twelve-views-of-tiger-hill-suzhou-8.jpg
+  crop:
+    x: 94
+    y: 248
+    width: 4515
+    height: 2540
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2450494
+  sha256: 23cc7ed9d496183e37f15298071c30a4550c790dfeb3c1cfdd312b936b13b90c
+image_full:
+  file: shen-the-five-sages-terrace-from-twelve-views-of-tiger-hill-suzhou-8.jpg
+  width: 4515
+  height: 3417
+  bytes: 4518230
+  sha256: f1191ac764a53bdb0bafeb169fe2675027bb6638d2ba1aafe6cf3cb6f27f1a51
+colors:
+  dominant:
+    - hex: '#c9bfb1'
+      share: 0.256
+    - hex: '#b6ada0'
+      share: 0.199
+    - hex: '#a19a8f'
+      share: 0.18
+    - hex: '#8b857b'
+      share: 0.166
+    - hex: '#746f67'
+      share: 0.133
+  brightness: 0.634
+  key: 0.752
+  shadows: 0.448
+  warmth: 0.266
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Visitors stand on the Five Sages Terrace above the mist, among the temple buildings of
+    Tiger Hill. Shen Zhou painted the twelve leaves in the 1490s.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: tanyu-the-four-seasons-2
+title: The Four Seasons
+artist:
+  name: Kano Tan’yū
+  born: 1602
+  died: 1674
+  nationality: Japanese
+date:
+  display: '1668'
+  year: 1668
+medium: Six-panel folding screen, ink and slight color on paper
+dimensions_cm:
+  height: 174.0
+  width: 381.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1992.394.2
+  url: https://clevelandart.org/art/1992.394.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1992.394.2
+  file_url: https://openaccess-cdn.clevelandart.org/1992.394.2/1992.394.2_full.tif
+  width: 16524
+  height: 7829
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1674; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Maud Eells Corning
+image:
+  file: tanyu-the-four-seasons-2.jpg
+  crop:
+    x: 617
+    y: 469
+    width: 12348
+    height: 6945
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1481993
+  sha256: 21b152ddf66e3122b19bd7ed5b4d8c407bfbc90414bc48b7ae25ac0d0c00b2a4
+image_full:
+  file: tanyu-the-four-seasons-2.jpg
+  width: 7680
+  height: 3228
+  bytes: 4335388
+  sha256: eff0018174bb364307f8dd57aed3835d436e8391d55b624d73e2954326344f77
+colors:
+  dominant:
+    - hex: '#c0a381'
+      share: 0.291
+    - hex: '#cfb28f'
+      share: 0.269
+    - hex: '#ae9475'
+      share: 0.202
+    - hex: '#a88b67'
+      share: 0.125
+    - hex: '#947f64'
+      share: 0.081
+  brightness: 0.658
+  key: 0.797
+  shadows: 0.565
+  warmth: 0.687
+tier: b
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Snow lies on the mountains and pines on the winter screen of Tan'yū's Four Seasons. He
+    used wide empty spaces to suggest mist and distance.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

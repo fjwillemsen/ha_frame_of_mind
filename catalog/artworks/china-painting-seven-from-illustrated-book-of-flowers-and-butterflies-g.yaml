@@ -1,0 +1,96 @@
+schema_version: 1
+id: china-painting-seven-from-illustrated-book-of-flowers-and-butterflies-g
+title: Painting Seven from Illustrated Book of Flowers and Butterflies
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: China
+date:
+  display: 1800s
+  year: 1899
+medium: painting on pith paper
+dimensions_cm:
+  height: 25.2
+  width: 36.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1921.915.g
+  url: https://clevelandart.org/art/1921.915.g
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1921.915.g
+  file_url: https://openaccess-cdn.clevelandart.org/1921.915.g/1921.915.g_full.tif
+  width: 6925
+  height: 4568
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1899; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Henry F. Lyman
+image:
+  file: china-painting-seven-from-illustrated-book-of-flowers-and-butterflies-g.jpg
+  crop:
+    x: 361
+    y: 554
+    width: 6149
+    height: 3459
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2525443
+  sha256: ea0367d1d7ca5f0a0c5cb8bd424ada6817e39bb2341eeb94443d4dbb47a3c260
+image_full:
+  file: china-painting-seven-from-illustrated-book-of-flowers-and-butterflies-g.jpg
+  width: 5815
+  height: 4320
+  bytes: 7701349
+  sha256: 926a4e52bac358aa8ffb7bee26dac3a0f7d40ed98d46ab1c3edf668e6f79bdde
+colors:
+  dominant:
+    - hex: '#e7ddc5'
+      share: 0.442
+    - hex: '#274430'
+      share: 0.304
+    - hex: '#617e55'
+      share: 0.126
+    - hex: '#9a2e32'
+      share: 0.064
+    - hex: '#bf8c84'
+      share: 0.046
+  brightness: 0.595
+  key: 0.851
+  shadows: 0.223
+  warmth: 0.504
+tier: c
+tags:
+  seasons:
+    - spring
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Pink, white and red camellias spread among glossy leaves, with a large butterfly alighting
+    above. It comes from a 19th-century Chinese album of flowers and butterflies, painted
+    in bright colours on paper.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

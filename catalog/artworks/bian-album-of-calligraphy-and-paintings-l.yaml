@@ -1,0 +1,97 @@
+schema_version: 1
+id: bian-album-of-calligraphy-and-paintings-l
+title: Album of Calligraphy and Paintings
+artist:
+  name: Bian Shoumin
+  born: 1684
+  died: 1752
+  nationality: Chinese
+date:
+  display: first half of the 1700s
+  year: 1752
+medium: album leaf; ink and color on paper
+dimensions_cm:
+  height: 18.5
+  width: 27.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1999.260.l
+  url: https://clevelandart.org/art/1999.260.l
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1999.260.l
+  file_url: https://openaccess-cdn.clevelandart.org/1999.260.l/1999.260.l_full.tif
+  width: 6049
+  height: 4547
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1752; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Dr. and Mrs. Roger Y. K. Hsu, Dr. Daphne T. Hsu,
+    and Dr. Jeffrey T. Hsu in memory of Robert P. Bergman
+image:
+  file: bian-album-of-calligraphy-and-paintings-l.jpg
+  crop:
+    x: 678
+    y: 789
+    width: 4712
+    height: 2650
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2180125
+  sha256: d121a1817700aee15d6cdcc91210a426dd343717fa72799e3d53e36be3a6c732
+image_full:
+  file: bian-album-of-calligraphy-and-paintings-l.jpg
+  width: 4477
+  height: 4065
+  bytes: 4882252
+  sha256: cb372259aca3477f6f9132d1ad5dd1e7c05c9370251c175beca12d92da1a59e0
+colors:
+  dominant:
+    - hex: '#e2d8ce'
+      share: 0.634
+    - hex: '#eee2d6'
+      share: 0.291
+    - hex: '#c7baaf'
+      share: 0.034
+    - hex: '#e5c4ae'
+      share: 0.017
+    - hex: '#979086'
+      share: 0.016
+  brightness: 0.866
+  key: 0.922
+  shadows: 0.845
+  warmth: 0.267
+tier: c
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A flock of geese huddles in the reeds as a lone bird flies up into the pale sky. In Chinese
+    poetry, migrating geese stand for news from far away and for the approach of winter.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: duncanson-vale-of-kashmir
+title: Vale of Kashmir
+artist:
+  name: Robert S. Duncanson
+  born: 1821
+  died: 1872
+  nationality: American
+date:
+  display: '1867'
+  year: 1867
+medium: oil on canvas
+dimensions_cm:
+  height: 94.9
+  width: 154.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2014.12'
+  url: https://clevelandart.org/art/2014.12
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2014.12
+  file_url: https://openaccess-cdn.clevelandart.org/2014.12/2014.12_full.tif
+  width: 7795
+  height: 4258
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1872; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Sundry Purchase Fund
+image:
+  file: duncanson-vale-of-kashmir.jpg
+  crop:
+    x: 113
+    y: 0
+    width: 7570
+    height: 4258
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2314037
+  sha256: 9eb0ce924bfbc5e03e25fc9139cd01ed6e75bd812f4765a288e8e7a549f95a05
+image_full:
+  file: duncanson-vale-of-kashmir.jpg
+  width: 7680
+  height: 4195
+  bytes: 10008403
+  sha256: 94a7b88e372ab05260d75b3b7f6cd2700ca4ad8ce202c300d91f0b724ad7cc85
+colors:
+  dominant:
+    - hex: '#231c16'
+      share: 0.243
+    - hex: '#bfbbac'
+      share: 0.241
+    - hex: '#403220'
+      share: 0.164
+    - hex: '#92a6a5'
+      share: 0.133
+    - hex: '#634c2e'
+      share: 0.123
+  brightness: 0.427
+  key: 0.63
+  shadows: 0.099
+  warmth: 0.343
+tier: b
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A lake surrounded by palms and forests lies beneath high mountains in the Vale of Kashmir,
+    inspired by Thomas Moore's poem Lalla Rookh. Duncanson was the first African American
+    painter to win recognition at home and abroad.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

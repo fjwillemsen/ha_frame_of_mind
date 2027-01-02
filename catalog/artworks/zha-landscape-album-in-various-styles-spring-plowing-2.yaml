@@ -1,0 +1,94 @@
+schema_version: 1
+id: zha-landscape-album-in-various-styles-spring-plowing-2
+title: 'Landscape Album in Various Styles: Spring Plowing'
+artist:
+  name: Zha Shibiao
+  born: 1615
+  died: 1698
+  nationality: Chinese
+date:
+  display: '1684'
+  year: 1684
+medium: Album leaf; ink and light color on paper
+dimensions_cm:
+  height: 29.9
+  width: 39.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1955.37.2
+  url: https://clevelandart.org/art/1955.37.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1955.37.2
+  file_url: https://openaccess-cdn.clevelandart.org/1955.37.2/1955.37.2_full.tif
+  width: 5512
+  height: 4314
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1698; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Severance A. Millikin
+image:
+  file: zha-landscape-album-in-various-styles-spring-plowing-2.jpg
+  crop:
+    x: 176
+    y: 147
+    width: 5132
+    height: 2887
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2487758
+  sha256: 20eebc79695b3653c0942548ee59f3311ec539c034e378c0fc147aa441533e40
+image_full:
+  file: zha-landscape-album-in-various-styles-spring-plowing-2.jpg
+  width: 5132
+  height: 3939
+  bytes: 6189966
+  sha256: 8536936a900e62df2356d821c8870f60749a55fb9bcdf37689a2ff43e4609c9a
+colors:
+  dominant:
+    - hex: '#d9cfbb'
+      share: 0.43
+    - hex: '#c6bead'
+      share: 0.177
+    - hex: '#ada797'
+      share: 0.12
+    - hex: '#949183'
+      share: 0.116
+    - hex: '#79766b'
+      share: 0.098
+  brightness: 0.718
+  key: 0.855
+  shadows: 0.49
+  warmth: 0.357
+tier: b
+tags:
+  seasons:
+    - spring
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Farmers plough the fields in spring around a village among trees and blue hills. The leaf
+    is from Zha Shibiao's album of seasonal landscapes.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: shukei-dragon-and-tiger-1
+title: Dragon and Tiger
+artist:
+  name: Sesson Shūkei
+  born: 1492
+  died: 1577
+  nationality: Japanese
+date:
+  display: c. 1546–56
+  year: 1556
+medium: One of a pair of six-panel folding screens; ink on paper
+dimensions_cm:
+  height: 157.3
+  width: 339.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1959.136.1
+  url: https://clevelandart.org/art/1959.136.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1959.136.1
+  file_url: https://openaccess-cdn.clevelandart.org/1959.136.1/1959.136.1_full.tif
+  width: 6660
+  height: 3391
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1577; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Purchase from the J. H. Wade Fund
+image:
+  file: shukei-dragon-and-tiger-1.jpg
+  crop:
+    x: 929
+    y: 285
+    width: 5022
+    height: 2825
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1913076
+  sha256: 51d3e9f5dd0180608240d2ba860c4bf8c61bf91ef2f45a63e4ae41c952b571db
+image_full:
+  file: shukei-dragon-and-tiger-1.jpg
+  width: 6440
+  height: 2825
+  bytes: 3824602
+  sha256: 9a9b2df192065fa4aff9e1a7375e847ff86e6fe2b956126bfb5070ddb8bd5858
+colors:
+  dominant:
+    - hex: '#c5b29a'
+      share: 0.237
+    - hex: '#998a72'
+      share: 0.201
+    - hex: '#ad9d85'
+      share: 0.194
+    - hex: '#857761'
+      share: 0.173
+    - hex: '#706551'
+      share: 0.135
+  brightness: 0.585
+  key: 0.726
+  shadows: 0.419
+  warmth: 0.509
+tier: a
+tags:
+  seasons: []
+  weather:
+    - storm
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A dragon swirls through the clouds above rough waves, painted in bold ink. In Chinese
+    cosmology, the dragon brings rain clouds; Sesson Shūkei was a Zen monk-painter from eastern
+    Japan.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

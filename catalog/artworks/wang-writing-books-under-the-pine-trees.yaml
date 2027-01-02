@@ -1,0 +1,94 @@
+schema_version: 1
+id: wang-writing-books-under-the-pine-trees
+title: Writing Books under the Pine Trees
+artist:
+  name: Wang Meng
+  born: 1308
+  died: 1385
+  nationality: Chinese
+date:
+  display: c. 1308–85
+  year: 1385
+medium: Album leaf; ink and color on paper
+dimensions_cm:
+  height: 39.8
+  width: 56.9
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1997.94'
+  url: https://clevelandart.org/art/1997.94
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1997.94
+  file_url: https://openaccess-cdn.clevelandart.org/1997.94/1997.94_full.tif
+  width: 6638
+  height: 4667
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1385; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Mrs. A. Dean Perry
+image:
+  file: wang-writing-books-under-the-pine-trees.jpg
+  crop:
+    x: 66
+    y: 516
+    width: 6526
+    height: 3671
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3250809
+  sha256: dee8e43f9237f92b248d9b71600572678b0aae1db1851e9f51c06f7e8e3551bf
+image_full:
+  file: wang-writing-books-under-the-pine-trees.jpg
+  width: 6040
+  height: 4208
+  bytes: 9020722
+  sha256: 77638bae8ae0b11b8b721975e1a667f8a8fcdf1b46ff3e938ac281ea2439effb
+colors:
+  dominant:
+    - hex: '#988975'
+      share: 0.264
+    - hex: '#6f685a'
+      share: 0.183
+    - hex: '#837868'
+      share: 0.178
+    - hex: '#5d594e'
+      share: 0.165
+    - hex: '#4d4a42'
+      share: 0.126
+  brightness: 0.447
+  key: 0.563
+  shadows: 0.29
+  warmth: 0.337
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A scholar's house lies hidden among tall pines on a steep mountain, painted in dense ink.
+    Wang Meng, grandson of the great Zhao Mengfu, was one of the Four Masters of the Yuan
+    dynasty.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

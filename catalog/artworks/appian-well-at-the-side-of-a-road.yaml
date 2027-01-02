@@ -1,0 +1,96 @@
+schema_version: 1
+id: appian-well-at-the-side-of-a-road
+title: Well at the Side of a Road
+artist:
+  name: Adolphe Appian
+  born: 1818
+  died: 1898
+  nationality: French
+date:
+  display: 1860s
+  year: 1869
+medium: oil on fabric
+dimensions_cm:
+  height: 28.2
+  width: 45.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1980.227'
+  url: https://clevelandart.org/art/1980.227
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.227
+  file_url: https://openaccess-cdn.clevelandart.org/1980.227/1980.227_full.tif
+  width: 7544
+  height: 4606
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1898; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Noah L. Butkin
+image:
+  file: appian-well-at-the-side-of-a-road.jpg
+  crop:
+    x: 0
+    y: 181
+    width: 7544
+    height: 4243
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2462257
+  sha256: e2df49a7fe47928b877cc44007511e39c344f3a3c791f849f705acfd8feffcc5
+image_full:
+  file: appian-well-at-the-side-of-a-road.jpg
+  width: 7076
+  height: 4320
+  bytes: 7920699
+  sha256: 9f8c019aa920752f70b3e3ce48c38ce0f6b293e3e7466a6c2635f36974241894
+colors:
+  dominant:
+    - hex: '#2c2312'
+      share: 0.308
+    - hex: '#1a120c'
+      share: 0.284
+    - hex: '#463016'
+      share: 0.15
+    - hex: '#785529'
+      share: 0.141
+    - hex: '#3d3c14'
+      share: 0.093
+  brightness: 0.187
+  key: 0.368
+  shadows: 0.049
+  warmth: 0.548
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A sunlit country road runs under tall trees past a stone well, where a horse drinks in
+    the shade. Appian, from Lyon, painted quiet corners of the French countryside in the manner
+    of the Barbizon painters.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

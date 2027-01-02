@@ -1,0 +1,93 @@
+schema_version: 1
+id: steuben-battle-of-poitiers-25-october-732
+title: Battle of Poitiers, 25 October 732
+artist:
+  name: Baron Charles de Steuben
+  born: null
+  died: null
+  nationality: French
+date:
+  display: 1830s
+  year: 1839
+medium: oil on pulp board
+dimensions_cm:
+  height: 12.5
+  width: 16.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.957'
+  url: https://clevelandart.org/art/1916.957
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.957
+  file_url: https://openaccess-cdn.clevelandart.org/1916.957/1916.957_full.tif
+  width: 6176
+  height: 4528
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1839; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Holden Collection
+image:
+  file: steuben-battle-of-poitiers-25-october-732.jpg
+  crop:
+    x: 0
+    y: 779
+    width: 6176
+    height: 3474
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2574579
+  sha256: cc2c5ed1b79b5200c562a2763a605282d5f87ef40f4fa1f9b1ec5fd010e63153
+image_full:
+  file: steuben-battle-of-poitiers-25-october-732.jpg
+  width: 5892
+  height: 4320
+  bytes: 7108509
+  sha256: 601b876b55851b82947869749a24a97783da345e86f7a286bc1f23456c9db3d5
+colors:
+  dominant:
+    - hex: '#89877e'
+      share: 0.275
+    - hex: '#1f1711'
+      share: 0.182
+    - hex: '#ae9e82'
+      share: 0.177
+    - hex: '#67492e'
+      share: 0.127
+    - hex: '#3f291b'
+      share: 0.125
+  brightness: 0.409
+  key: 0.623
+  shadows: 0.089
+  warmth: 0.46
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: true
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Charles Martel's Frankish knights clash with the Umayyad army at the Battle of Poitiers
+    in 732. Steuben painted large battle scenes for the galleries of Versailles.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

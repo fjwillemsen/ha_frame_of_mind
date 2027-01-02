@@ -1,0 +1,95 @@
+schema_version: 1
+id: masayoshi-chushingura-act-x-10
+title: >-
+  Chushingura: Act X (from the series Perspective Pictures for The Treasure House of Loyalty)
+artist:
+  name: Kitao Masayoshi
+  born: 1761
+  died: 1824
+  nationality: Japanese
+date:
+  display: c. 1790s
+  year: 1799
+medium: color woodblock print
+dimensions_cm:
+  height: 30.3
+  width: 42.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1985.338.10
+  url: https://clevelandart.org/art/1985.338.10
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.338.10
+  file_url: https://openaccess-cdn.clevelandart.org/1985.338.10/1985.338.10_full.tif
+  width: 7389
+  height: 5454
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1824; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: masayoshi-chushingura-act-x-10.jpg
+  crop:
+    x: 170
+    y: 1533
+    width: 6361
+    height: 3578
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3177529
+  sha256: 300a7bd991a482b5a6ff0fe43fd3157fb4c0cc89e1bede706544a8b12aaeed2c
+image_full:
+  file: masayoshi-chushingura-act-x-10.jpg
+  width: 5039
+  height: 3659
+  bytes: 6451005
+  sha256: 4e78521270ce667f1b68b793b0501e14dc2516629fd09e82beebddc29eaef084
+colors:
+  dominant:
+    - hex: '#b7a691'
+      share: 0.296
+    - hex: '#a3917e'
+      share: 0.229
+    - hex: '#8c7b6b'
+      share: 0.167
+    - hex: '#6b6c5f'
+      share: 0.137
+    - hex: '#504c43'
+      share: 0.094
+  brightness: 0.537
+  key: 0.695
+  shadows: 0.292
+  warmth: 0.393
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: true
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Act X of the Chūshingura, at night, as the retainers test the loyalty of a merchant at
+    his shop. The print is from Kitao Masayoshi's perspective series.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

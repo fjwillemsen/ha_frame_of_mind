@@ -1,0 +1,93 @@
+schema_version: 1
+id: zha-landscape-album-in-various-styles-landscape-after-ni-zan-1
+title: 'Landscape Album in Various Styles: Landscape after Ni Zan'
+artist:
+  name: Zha Shibiao
+  born: 1615
+  died: 1698
+  nationality: Chinese
+date:
+  display: '1684'
+  year: 1684
+medium: Album leaf, ink on paper
+dimensions_cm:
+  height: 29.9
+  width: 39.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1955.37.1
+  url: https://clevelandart.org/art/1955.37.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1955.37.1
+  file_url: https://openaccess-cdn.clevelandart.org/1955.37.1/1955.37.1_full.tif
+  width: 5371
+  height: 3414
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1698; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Severance A. Millikin
+image:
+  file: zha-landscape-album-in-various-styles-landscape-after-ni-zan-1.jpg
+  crop:
+    x: 124
+    y: 167
+    width: 5113
+    height: 2876
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2541637
+  sha256: 910cfe8c919c538875ea51697e34ff1730526a3eee209d6c24fad566c467aa80
+image_full:
+  file: zha-landscape-album-in-various-styles-landscape-after-ni-zan-1.jpg
+  width: 5113
+  height: 2923
+  bytes: 4627626
+  sha256: 0ed49beb487863b2711cfcfcd3b81d61df60da28a3360544833ba43dd19d7969
+colors:
+  dominant:
+    - hex: '#d6cab3'
+      share: 0.568
+    - hex: '#c4b7a2'
+      share: 0.152
+    - hex: '#aca18f'
+      share: 0.103
+    - hex: '#938b7c'
+      share: 0.083
+    - hex: '#787366'
+      share: 0.062
+  brightness: 0.737
+  key: 0.866
+  shadows: 0.544
+  warmth: 0.44
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A simple pavilion stands among sparse trees by a lake, in the spare manner of the Yuan
+    master Ni Zan. It is a leaf from Zha Shibiao's album of 1684.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

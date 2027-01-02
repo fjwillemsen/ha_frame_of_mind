@@ -1,0 +1,95 @@
+schema_version: 1
+id: martin-wild-coast-newport
+title: Wild Coast, Newport
+artist:
+  name: Homer Dodge Martin
+  born: 1836
+  died: 1897
+  nationality: American
+date:
+  display: '1889'
+  year: 1889
+medium: oil on canvas
+dimensions_cm:
+  height: 59.0
+  width: 91.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1923.1118'
+  url: https://clevelandart.org/art/1923.1118
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1923.1118
+  file_url: https://openaccess-cdn.clevelandart.org/1923.1118/1923.1118_full.tif
+  width: 5000
+  height: 3221
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1897; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Leonard C. Hanna Jr.
+image:
+  file: martin-wild-coast-newport.jpg
+  crop:
+    x: 0
+    y: 204
+    width: 5000
+    height: 2812
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2173571
+  sha256: 3e01d2cbe77b859596e04cc3df22407a6bad27ad0d2170a63a35fbe76649d8b6
+image_full:
+  file: martin-wild-coast-newport.jpg
+  width: 5000
+  height: 3221
+  bytes: 3924608
+  sha256: a6065bfe797a3b751daf09ad086770e74ccb31f8bf0089f8488c61b2956f8bfd
+colors:
+  dominant:
+    - hex: '#5e5338'
+      share: 0.277
+    - hex: '#c1c2af'
+      share: 0.228
+    - hex: '#e2dcbf'
+      share: 0.208
+    - hex: '#7f6d4d'
+      share: 0.128
+    - hex: '#999887'
+      share: 0.092
+  brightness: 0.592
+  key: 0.792
+  shadows: 0.318
+  warmth: 0.514
+tier: b
+tags:
+  seasons: []
+  weather:
+    - wind
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A grassy headland near Newport, Rhode Island, runs out towards the sea under a sky full
+    of clouds. Homer Dodge Martin was an American landscape painter influenced by the Barbizon
+    school.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

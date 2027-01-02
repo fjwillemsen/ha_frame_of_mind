@@ -1,0 +1,96 @@
+schema_version: 1
+id: gerome-alpine-landscape-the-handegg-switzerland
+title: 'Alpine Landscape: The Handegg, Switzerland'
+artist:
+  name: Jean-Léon Gérôme
+  born: 1824
+  died: 1904
+  nationality: French
+date:
+  display: 1850s
+  year: 1859
+medium: oil on fabric
+dimensions_cm:
+  height: 36.0
+  width: 47.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1980.262'
+  url: https://clevelandart.org/art/1980.262
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.262
+  file_url: https://openaccess-cdn.clevelandart.org/1980.262/1980.262_full.tif
+  width: 12226
+  height: 8821
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1904; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Noah L. Butkin
+image:
+  file: gerome-alpine-landscape-the-handegg-switzerland.jpg
+  crop:
+    x: 0
+    y: 992
+    width: 12226
+    height: 6877
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2809040
+  sha256: 04eabaa66be50fe56c8e5a3c1c2e387111351b0230789d7d7ae635501b20141e
+image_full:
+  file: gerome-alpine-landscape-the-handegg-switzerland.jpg
+  width: 5988
+  height: 4320
+  bytes: 8269701
+  sha256: 921424ddb39452b41827dff4538fcf8f1a70960dd4ee91d438a3a78976b32bd8
+colors:
+  dominant:
+    - hex: '#8ba5b8'
+      share: 0.298
+    - hex: '#6a605d'
+      share: 0.204
+    - hex: '#1e1a13'
+      share: 0.195
+    - hex: '#2f291c'
+      share: 0.154
+    - hex: '#4d4639'
+      share: 0.093
+  brightness: 0.389
+  key: 0.574
+  shadows: 0.1
+  warmth: 0.024
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Tall fir trees rise from a dark valley towards snowy peaks near the Handegg in the Swiss
+    Alps. Gérôme, better known for his scenes of history and the Near East, painted it from
+    nature.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

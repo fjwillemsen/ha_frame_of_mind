@@ -1,0 +1,94 @@
+schema_version: 1
+id: togan-pan-lang-2
+title: Pan Lang (Han Rō)
+artist:
+  name: Unkoku Tōgan
+  born: 1547
+  died: 1618
+  nationality: Japanese
+date:
+  display: early 1600s
+  year: 1620
+medium: one of a pair of six-panel folding screens; ink, light color, and gold on paper
+dimensions_cm:
+  height: 155.5
+  width: 360.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2006.135.2
+  url: https://clevelandart.org/art/2006.135.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2006.135.2
+  file_url: https://openaccess-cdn.clevelandart.org/2006.135.2/2006.135.2_full.tif
+  width: 7000
+  height: 3018
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1618; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: togan-pan-lang-2.jpg
+  crop:
+    x: 270
+    y: 0
+    width: 5365
+    height: 3018
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1484904
+  sha256: a05ccf9ff0ac6e1de475cdadbda62573d570470b84098c1c53d66c5567bdd1a2
+image_full:
+  file: togan-pan-lang-2.jpg
+  width: 7000
+  height: 3018
+  bytes: 3227815
+  sha256: 1f13d936b2366ec328d9a98c4df61301221a168c34f670a23a7529bd2888d340
+colors:
+  dominant:
+    - hex: '#d3bea7'
+      share: 0.412
+    - hex: '#cab195'
+      share: 0.362
+    - hex: '#baa48c'
+      share: 0.12
+    - hex: '#a08c78'
+      share: 0.059
+    - hex: '#827160'
+      share: 0.033
+  brightness: 0.727
+  key: 0.835
+  shadows: 0.633
+  warmth: 0.551
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The Chinese official Pan Lang rides backwards on his donkey to admire the mountains, with
+    a servant following. Unkoku Tōgan claimed to be the artistic heir of the great Sesshū.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

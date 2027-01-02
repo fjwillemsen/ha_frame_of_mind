@@ -1,0 +1,95 @@
+schema_version: 1
+id: japan-horse-stable-1
+title: Horse Stable
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: early 1500s
+  year: 1525
+medium: One of a pair of six-panel folding screens; ink, color, and gold on paper
+dimensions_cm:
+  height: 146.1
+  width: 346.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1934.373.1
+  url: https://clevelandart.org/art/1934.373.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1934.373.1
+  file_url: https://openaccess-cdn.clevelandart.org/1934.373.1/1934.373.1_full.tif
+  width: 16961
+  height: 7616
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1525; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Edward L. Whittemore Fund
+image:
+  file: japan-horse-stable-1.jpg
+  crop:
+    x: 3434
+    y: 1471
+    width: 10130
+    height: 5698
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2405883
+  sha256: d2a0b3dc9c0e0845f295fc71d88171ba7c21aad11e5bb778ef56b4b559962811
+image_full:
+  file: japan-horse-stable-1.jpg
+  width: 7158
+  height: 2580
+  bytes: 5367479
+  sha256: 391d9ef8e0cd6182a065df44a345c6fce36e8ecae290bb3983769bbfd791a0e6
+colors:
+  dominant:
+    - hex: '#3d352b'
+      share: 0.237
+    - hex: '#755e46'
+      share: 0.196
+    - hex: '#9a744a'
+      share: 0.177
+    - hex: '#866443'
+      share: 0.161
+    - hex: '#594635'
+      share: 0.131
+  brightness: 0.395
+  key: 0.572
+  shadows: 0.225
+  warmth: 0.603
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Prized horses stand tethered in their stalls, while on the veranda below people play go
+    and backgammon and a monk looks on. It is one of a pair of screens from the early 1500s,
+    among the oldest of their kind.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

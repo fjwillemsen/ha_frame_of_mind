@@ -1,0 +1,94 @@
+schema_version: 1
+id: chase-gray-day-on-the-bay
+title: Gray Day on the Bay
+artist:
+  name: William Merritt Chase
+  born: 1849
+  died: 1916
+  nationality: American
+date:
+  display: c. 1886
+  year: 1891
+medium: oil on wood
+dimensions_cm:
+  height: 23.7
+  width: 34.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1957.423'
+  url: https://clevelandart.org/art/1957.423
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1957.423
+  file_url: https://openaccess-cdn.clevelandart.org/1957.423/1957.423_full.tif
+  width: 6435
+  height: 4380
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1916; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. John B. Dempsey
+image:
+  file: chase-gray-day-on-the-bay.jpg
+  crop:
+    x: 84
+    y: 404
+    width: 6351
+    height: 3573
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2513394
+  sha256: a935bb4a5657f163903c34acd9a411609784d7d355ebe29ea11172af5db22fe9
+image_full:
+  file: chase-gray-day-on-the-bay.jpg
+  width: 6264
+  height: 4320
+  bytes: 7763067
+  sha256: fc68168801f2b64372324492a8ec259443d9a89b3b4069bcfbc80c1ae69cc85d
+colors:
+  dominant:
+    - hex: '#a39d83'
+      share: 0.329
+    - hex: '#a5a18e'
+      share: 0.266
+    - hex: '#98927b'
+      share: 0.251
+    - hex: '#6e5e4a'
+      share: 0.057
+    - hex: '#857a63'
+      share: 0.051
+  brightness: 0.604
+  key: 0.703
+  shadows: 0.456
+  warmth: 0.466
+tier: b
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Boats drift on the grey water of a New York bay, with a low line of wharves and smokestacks
+    in the haze. Chase painted a series of small harbour views in the 1880s.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

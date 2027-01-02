@@ -1,0 +1,95 @@
+schema_version: 1
+id: nanteuil-in-the-forest
+title: In the Forest
+artist:
+  name: Célestin François Nanteuil
+  born: 1813
+  died: 1873
+  nationality: French
+date:
+  display: '1841'
+  year: 1841
+medium: oil on fabric
+dimensions_cm:
+  height: 123.2
+  width: 155.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1977.125'
+  url: https://clevelandart.org/art/1977.125
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1977.125
+  file_url: https://openaccess-cdn.clevelandart.org/1977.125/1977.125_full.tif
+  width: 7621
+  height: 5693
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1873; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Noah L. Butkin
+image:
+  file: nanteuil-in-the-forest.jpg
+  crop:
+    x: 0
+    y: 704
+    width: 7621
+    height: 4287
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2218423
+  sha256: 22b1dd95a1e597cc48d591335b46285336f9e37249af0edb54acf7b8dadde5fc
+image_full:
+  file: nanteuil-in-the-forest.jpg
+  width: 5783
+  height: 4320
+  bytes: 6153931
+  sha256: 6a3354a2aa21f0ca28f83e429472c648cb365640956ca813b0753b79bd2cd21d
+colors:
+  dominant:
+    - hex: '#18160e'
+      share: 0.381
+    - hex: '#2a2614'
+      share: 0.258
+    - hex: '#473914'
+      share: 0.171
+    - hex: '#705e27'
+      share: 0.116
+    - hex: '#b2af90'
+      share: 0.045
+  brightness: 0.206
+  key: 0.395
+  shadows: 0.054
+  warmth: 0.505
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A forest clearing glows in the late afternoon sun, with a figure in red resting by a stream.
+    Nanteuil, better known as a book illustrator, loved to spend whole days in the woods.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

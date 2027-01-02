@@ -1,0 +1,94 @@
+schema_version: 1
+id: hiroshige-the-sixty-nine-stations-of-the-kiso-highway-shionata
+title: 'The Sixty-Nine Stations of the Kiso Highway: Shionata'
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: 1797–1858
+  year: 1858
+medium: color woodblock print
+dimensions_cm:
+  height: 22.8
+  width: 35.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.240'
+  url: https://clevelandart.org/art/1985.240
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.240
+  file_url: https://openaccess-cdn.clevelandart.org/1985.240/1985.240_full.tif
+  width: 7536
+  height: 5208
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Jeptha H. Wade in honor of Emily V. Wade
+image:
+  file: hiroshige-the-sixty-nine-stations-of-the-kiso-highway-shionata.jpg
+  crop:
+    x: 332
+    y: 649
+    width: 6978
+    height: 3925
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3119166
+  sha256: 9e099ce50402f3d964452737be746352136881a09ab27be78318dbbfd369c2a8
+image_full:
+  file: hiroshige-the-sixty-nine-stations-of-the-kiso-highway-shionata.jpg
+  width: 5788
+  height: 3729
+  bytes: 7688040
+  sha256: 751628b893d39ea40ce6fe2d083d16a24e097d7b2f4d8bd8ad9d1a91ce3ecf18
+colors:
+  dominant:
+    - hex: '#a49786'
+      share: 0.283
+    - hex: '#444139'
+      share: 0.217
+    - hex: '#ba9a74'
+      share: 0.2
+    - hex: '#766757'
+      share: 0.173
+    - hex: '#77898a'
+      share: 0.106
+  brightness: 0.513
+  key: 0.692
+  shadows: 0.267
+  warmth: 0.4
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: true
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Travellers rest at a roadside teahouse by the river at Shionata, while porters carry goods
+    along the bank. The print is from Hiroshige's Sixty-nine Stations of the Kisokaidō.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

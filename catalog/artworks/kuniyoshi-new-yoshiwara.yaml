@@ -1,0 +1,95 @@
+schema_version: 1
+id: kuniyoshi-new-yoshiwara
+title: >-
+  New Yoshiwara (Shin Yoshiwara), from the series Famous Places in the Eastern Capital
+artist:
+  name: Utagawa Kuniyoshi
+  born: 1797
+  died: 1861
+  nationality: Japanese
+date:
+  display: early 1830s
+  year: 1834
+medium: color woodblock print
+dimensions_cm:
+  height: 24.5
+  width: 36.9
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1930.202'
+  url: https://clevelandart.org/art/1930.202
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1930.202
+  file_url: https://openaccess-cdn.clevelandart.org/1930.202/1930.202_full.tif
+  width: 7416
+  height: 4960
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1861; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Edward L. Whittemore
+image:
+  file: kuniyoshi-new-yoshiwara.jpg
+  crop:
+    x: 363
+    y: 1001
+    width: 6594
+    height: 3709
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3342164
+  sha256: 4fd75854a255ed785e99008feb44ef560c3cb2ea92c1730a1063ae97ef9c062c
+image_full:
+  file: kuniyoshi-new-yoshiwara.jpg
+  width: 5743
+  height: 4225
+  bytes: 9623560
+  sha256: 22edfd3f27b299a6f9db4e4a728cc0162400c1153187c57c588625177d6b3d83
+colors:
+  dominant:
+    - hex: '#758a8c'
+      share: 0.422
+    - hex: '#b6a483'
+      share: 0.173
+    - hex: '#7f7763'
+      share: 0.152
+    - hex: '#989f96'
+      share: 0.15
+    - hex: '#3e4847'
+      share: 0.094
+  brightness: 0.56
+  key: 0.689
+  shadows: 0.403
+  warmth: 0.179
+tier: b
+tags:
+  seasons: []
+  weather:
+    - clear_night
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Travellers and a palanquin pass the entrance to the Yoshiwara pleasure quarter beneath
+    a huge, glowing full moon. Kuniyoshi added Western-style shadows beneath the figures.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

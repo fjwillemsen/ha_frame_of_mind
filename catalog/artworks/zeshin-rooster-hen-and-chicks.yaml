@@ -1,0 +1,94 @@
+schema_version: 1
+id: zeshin-rooster-hen-and-chicks
+title: Rooster, Hen, and Chicks
+artist:
+  name: Shibata Zeshin
+  born: 1807
+  died: 1891
+  nationality: Japanese
+date:
+  display: c. 1880s
+  year: 1889
+medium: color woodblock print
+dimensions_cm:
+  height: 28.9
+  width: 43.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.362'
+  url: https://clevelandart.org/art/1985.362
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.362
+  file_url: https://openaccess-cdn.clevelandart.org/1985.362/1985.362_full.tif
+  width: 7716
+  height: 5178
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1891; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: zeshin-rooster-hen-and-chicks.jpg
+  crop:
+    x: 155
+    y: 495
+    width: 7445
+    height: 4188
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2466757
+  sha256: 6ad20f384a33a23cae2a58e12062fb5341cf4e6f78d3494ed8e4cca015b17ec7
+image_full:
+  file: zeshin-rooster-hen-and-chicks.jpg
+  width: 6211
+  height: 4130
+  bytes: 8041702
+  sha256: 85a0eaabd30026f8ab10445f7d52de5f5b8b2c6301bfc628509fa9e1489f6520
+colors:
+  dominant:
+    - hex: '#ccbba6'
+      share: 0.795
+    - hex: '#26251f'
+      share: 0.066
+    - hex: '#4a453c'
+      share: 0.052
+    - hex: '#a69481'
+      share: 0.039
+    - hex: '#736a5c'
+      share: 0.033
+  brightness: 0.68
+  key: 0.824
+  shadows: 0.318
+  warmth: 0.445
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A proud rooster and a hen stand guard over their fluffy chicks. Shibata Zeshin was a master
+    of both lacquer and painting in the Meiji era.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: shiko-flowers-and-trees-of-the-four-seasons-1
+title: Flowers and Trees of the Four Seasons (right screen)
+artist:
+  name: Watanabe Shikō
+  born: 1683
+  died: 1755
+  nationality: Japanese
+date:
+  display: early to mid-1700s
+  year: 1725
+medium: Six-panel folding screen; ink, color, gold, silver, and gilding on paper
+dimensions_cm:
+  height: 155.0
+  width: 368.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2021.132.1
+  url: https://clevelandart.org/art/2021.132.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2021.132.1
+  file_url: https://openaccess-cdn.clevelandart.org/2021.132.1/2021.132.1_full.tif
+  width: 29736
+  height: 13785
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1755; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Severance and Greta Millikin Purchase Fund
+image:
+  file: shiko-flowers-and-trees-of-the-four-seasons-1.jpg
+  crop:
+    x: 7690
+    y: 952
+    width: 21144
+    height: 11894
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2676472
+  sha256: 439a4f5a72a00fcf70b37987609e7b2da47ade0dcabf7edea8c70e8567acf955
+image_full:
+  file: shiko-flowers-and-trees-of-the-four-seasons-1.jpg
+  width: 7680
+  height: 3072
+  bytes: 7749169
+  sha256: 2ea9c478069e3dbc8b8bdfe9508d51ea6d81c8ef889cc32efb6ae7df7156c61b
+colors:
+  dominant:
+    - hex: '#c3a377'
+      share: 0.429
+    - hex: '#efc87f'
+      share: 0.216
+    - hex: '#9c8763'
+      share: 0.133
+    - hex: '#dab274'
+      share: 0.119
+    - hex: '#5c6d48'
+      share: 0.065
+  brightness: 0.682
+  key: 0.901
+  shadows: 0.489
+  warmth: 0.831
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Plantain leaves, flowering shrubs and a tree rise from golden clouds, in flowers of the
+    four seasons. Watanabe Shikō took a keen interest in the accurate depiction of plants.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

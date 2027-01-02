@@ -1,0 +1,93 @@
+schema_version: 1
+id: sukenobu-woman-looking-at-a-hanging-scroll
+title: Woman Looking at a Hanging Scroll
+artist:
+  name: Nishikawa Sukenobu
+  born: 1671
+  died: 1754
+  nationality: Japanese
+date:
+  display: c. 1740s
+  year: 1749
+medium: color woodblock print
+dimensions_cm:
+  height: 25.2
+  width: 36.9
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1921.329'
+  url: https://clevelandart.org/art/1921.329
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1921.329
+  file_url: https://openaccess-cdn.clevelandart.org/1921.329/1921.329_full.tif
+  width: 7431
+  height: 5155
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1754; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift from J. H. Wade
+image:
+  file: sukenobu-woman-looking-at-a-hanging-scroll.jpg
+  crop:
+    x: 461
+    y: 968
+    width: 6540
+    height: 3678
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2541284
+  sha256: 510d8bb189a61c5187edc00b502737a97e6c8f15d1b33ec3ab2427b399a29773
+image_full:
+  file: sukenobu-woman-looking-at-a-hanging-scroll.jpg
+  width: 5480
+  height: 3771
+  bytes: 5589355
+  sha256: 190bf7b1acbec2367e6f149b19bda652b299c11d4d82f1b587716d27a43453df
+colors:
+  dominant:
+    - hex: '#c9c0af'
+      share: 0.525
+    - hex: '#b9b0a1'
+      share: 0.171
+    - hex: '#9e978a'
+      share: 0.124
+    - hex: '#837d71'
+      share: 0.091
+    - hex: '#625e54'
+      share: 0.054
+  brightness: 0.688
+  key: 0.813
+  shadows: 0.481
+  warmth: 0.338
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A woman in an elegant kimono looks at a hanging scroll in a room by the garden. Sukenobu's
+    book illustrations and prints influenced the later Edo printmakers.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

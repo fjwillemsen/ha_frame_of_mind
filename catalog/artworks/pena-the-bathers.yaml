@@ -1,0 +1,94 @@
+schema_version: 1
+id: pena-the-bathers
+title: The Bathers
+artist:
+  name: Narcisse Diaz de la Peña
+  born: 1807
+  died: 1876
+  nationality: French
+date:
+  display: after 1847
+  year: 1857
+medium: oil on wood
+dimensions_cm:
+  height: 21.8
+  width: 32.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1051'
+  url: https://clevelandart.org/art/1916.1051
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1051
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1051/1916.1051_full.tif
+  width: 6000
+  height: 3958
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1876; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: pena-the-bathers.jpg
+  crop:
+    x: 0
+    y: 292
+    width: 6000
+    height: 3375
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1791568
+  sha256: 1adeb990929615ff13f03524994a147fe38d73f7195506366c13383c91f7ab91
+image_full:
+  file: pena-the-bathers.jpg
+  width: 6000
+  height: 3958
+  bytes: 4519723
+  sha256: 047e55a95c8ca46a2eb53ff2af4d7c961515047263271eab447382cad6700187
+colors:
+  dominant:
+    - hex: '#2d1e0d'
+      share: 0.241
+    - hex: '#422d11'
+      share: 0.193
+    - hex: '#1a1006'
+      share: 0.172
+    - hex: '#73765c'
+      share: 0.162
+    - hex: '#a4895c'
+      share: 0.138
+  brightness: 0.272
+  key: 0.475
+  shadows: 0.06
+  warmth: 0.593
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: true
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Women bathe and rest by a pool in a glowing woodland. Diaz painted such dreamy scenes
+    of nymphs and bathers as well as his forest landscapes.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

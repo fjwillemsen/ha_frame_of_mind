@@ -1,0 +1,98 @@
+schema_version: 1
+id: eisen-a-distant-view-of-snow-on-the-sumida-river-in-edo
+title: A Distant View of Snow on the Sumida River in Edo
+artist:
+  name: Ikeda Eisen
+  born: 1790
+  died: 1848
+  nationality: Japanese
+date:
+  display: early 1830s
+  year: 1834
+medium: color woodblock print
+dimensions_cm:
+  height: 21.6
+  width: 34.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.300'
+  url: https://clevelandart.org/art/1985.300
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.300
+  file_url: https://openaccess-cdn.clevelandart.org/1985.300/1985.300_full.tif
+  width: 7673
+  height: 4890
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1848; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: eisen-a-distant-view-of-snow-on-the-sumida-river-in-edo.jpg
+  crop:
+    x: 276
+    y: 341
+    width: 7151
+    height: 4023
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3514311
+  sha256: 0952e94d2a6b5b4cc8d775568db31efed06c5184927ee210ed8b180cbd72edaf
+image_full:
+  file: eisen-a-distant-view-of-snow-on-the-sumida-river-in-edo.jpg
+  width: 6318
+  height: 3923
+  bytes: 10232268
+  sha256: aab47f51add4d387eb3309b58e6982823f0038e3cd5c17b53aff49da28603385
+colors:
+  dominant:
+    - hex: '#b7a998'
+      share: 0.38
+    - hex: '#2f6178'
+      share: 0.217
+    - hex: '#2d3331'
+      share: 0.137
+    - hex: '#8c8376'
+      share: 0.098
+    - hex: '#5e594e'
+      share: 0.095
+  brightness: 0.51
+  key: 0.677
+  shadows: 0.229
+  warmth: 0.14
+tier: a
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Passengers with snow-covered umbrellas sit in a ferry crossing the Sumida River in Edo,
+    past snowy banks and pine trees. Keisai Eisen was an Edo print designer known for his
+    landscapes and beauties.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

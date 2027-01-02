@@ -1,0 +1,95 @@
+schema_version: 1
+id: murillo-laban-searching-for-his-stolen-household-gods
+title: Laban Searching for His Stolen Household Gods
+artist:
+  name: Bartolomé Esteban Murillo
+  born: 1617
+  died: 1682
+  nationality: Spanish
+date:
+  display: c. 1665–70
+  year: 1670
+medium: oil on canvas
+dimensions_cm:
+  height: 278.0
+  width: 398.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1965.469'
+  url: https://clevelandart.org/art/1965.469
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1965.469
+  file_url: https://openaccess-cdn.clevelandart.org/1965.469/1965.469_full.tif
+  width: 15083
+  height: 10023
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1682; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust
+image:
+  file: murillo-laban-searching-for-his-stolen-household-gods.jpg
+  crop:
+    x: 0
+    y: 1188
+    width: 15083
+    height: 8485
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1965417
+  sha256: 94e9cb56cd64f9d2dcee72a516fcd4856e7db7ab4a1278f599f7cf73cad96471
+image_full:
+  file: murillo-laban-searching-for-his-stolen-household-gods.jpg
+  width: 6501
+  height: 4320
+  bytes: 6436783
+  sha256: e66476f30b151f661d42416e661222dc0d4c2be19fe5b0c7fe99760b6c1739be
+colors:
+  dominant:
+    - hex: '#382d26'
+      share: 0.311
+    - hex: '#5d4e3f'
+      share: 0.212
+    - hex: '#897e6d'
+      share: 0.151
+    - hex: '#d5d8dc'
+      share: 0.139
+    - hex: '#a3a8ab'
+      share: 0.125
+  brightness: 0.444
+  key: 0.647
+  shadows: 0.174
+  warmth: 0.267
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Laban confronts Jacob in his tent, searching for the household gods his daughter Rachel
+    has hidden, as told in Genesis. Murillo, from Seville, set the scene in a wide, sunlit
+    landscape.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

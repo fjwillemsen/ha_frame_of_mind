@@ -1,0 +1,96 @@
+schema_version: 1
+id: elten-landscape-near-granby-connecticut
+title: Landscape near Granby, Connecticut
+artist:
+  name: Hendrik Dirk Kruseman van Elten
+  born: 1829
+  died: 1904
+  nationality: American
+date:
+  display: 1870s
+  year: 1879
+medium: oil on canvas
+dimensions_cm:
+  height: 32.0
+  width: 54.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1915.690'
+  url: https://clevelandart.org/art/1915.690
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1915.690
+  file_url: https://openaccess-cdn.clevelandart.org/1915.690/1915.690_full.tif
+  width: 6356
+  height: 3688
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1904; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Hinman B. Hurlbut Collection
+image:
+  file: elten-landscape-near-granby-connecticut.jpg
+  crop:
+    x: 0
+    y: 77
+    width: 6356
+    height: 3575
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2407555
+  sha256: 3af39b5d07bfc0dde38a8798ebe348c05ba4f1ebd57ddc6b16e8e12eb0696283
+image_full:
+  file: elten-landscape-near-granby-connecticut.jpg
+  width: 6356
+  height: 3647
+  bytes: 6437008
+  sha256: ef50e969101cf0ba2623402490a6cb8685e9b2a4c6428fa35daf328ea043fdce
+colors:
+  dominant:
+    - hex: '#2c231a'
+      share: 0.269
+    - hex: '#767165'
+      share: 0.186
+    - hex: '#4e3d27'
+      share: 0.169
+    - hex: '#a69473'
+      share: 0.138
+    - hex: '#dfbf8b'
+      share: 0.126
+  brightness: 0.424
+  key: 0.679
+  shadows: 0.128
+  warmth: 0.478
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A calm river in autumn near Granby, Connecticut, with a boat, trees turning red and a
+    wide sky full of clouds. Kruseman van Elten, born in the Netherlands, settled in the United
+    States in 1865.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

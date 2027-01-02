@@ -1,0 +1,96 @@
+schema_version: 1
+id: bonheur-the-farm-at-the-entrance-of-the-wood
+title: The Farm at the Entrance of the Wood
+artist:
+  name: Rosa Bonheur
+  born: 1822
+  died: 1899
+  nationality: French
+date:
+  display: 1860–80
+  year: 1880
+medium: oil on fabric
+dimensions_cm:
+  height: 28.4
+  width: 40.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1978.73'
+  url: https://clevelandart.org/art/1978.73
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1978.73
+  file_url: https://openaccess-cdn.clevelandart.org/1978.73/1978.73_full.tif
+  width: 6000
+  height: 4146
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1899; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. John B. Dempsey
+image:
+  file: bonheur-the-farm-at-the-entrance-of-the-wood.jpg
+  crop:
+    x: 0
+    y: 258
+    width: 6000
+    height: 3375
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2509157
+  sha256: 2e04c9bbf7b2818750990dddcf3960158d841d1a50958a06274a21df0084c589
+image_full:
+  file: bonheur-the-farm-at-the-entrance-of-the-wood.jpg
+  width: 6000
+  height: 4146
+  bytes: 6661326
+  sha256: f077ec4c50fe1ed406624b58d34787663381b7f406fb754fc449352f41791347
+colors:
+  dominant:
+    - hex: '#1a2212'
+      share: 0.245
+    - hex: '#574429'
+      share: 0.197
+    - hex: '#2e3614'
+      share: 0.18
+    - hex: '#382a19'
+      share: 0.172
+    - hex: '#766447'
+      share: 0.149
+  brightness: 0.258
+  key: 0.415
+  shadows: 0.109
+  warmth: 0.547
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A thatched farmhouse stands at the edge of a sunlit wood, with a path winding towards
+    it through the grass. Rosa Bonheur was one of the most celebrated women artists of the
+    19th century, best known for her animals.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,97 @@
+schema_version: 1
+id: hokusai-poem-by-kakinomoto-no-hitomaro-from-one-hundred-poems-by-one
+title: >-
+  Poem by Kakinomoto no Hitomaro, from One Hundred Poems by One Hundred Poets Explained by
+  an Old Nurse
+artist:
+  name: Katsushika Hokusai
+  born: 1760
+  died: 1849
+  nationality: Japanese
+date:
+  display: 1835–36
+  year: 1836
+medium: color woodblock print
+dimensions_cm:
+  height: 25.8
+  width: 37.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1930.190'
+  url: https://clevelandart.org/art/1930.190
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1930.190
+  file_url: https://openaccess-cdn.clevelandart.org/1930.190/1930.190_full.tif
+  width: 11831
+  height: 8114
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1849; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Edward L. Whittemore
+image:
+  file: hokusai-poem-by-kakinomoto-no-hitomaro-from-one-hundred-poems-by-one.jpg
+  crop:
+    x: 94
+    y: 507
+    width: 11536
+    height: 6489
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3404224
+  sha256: 1ec9ea1efd203fcdccb22bb43cbd2d495bd9ced7ed98815ad8d4254ff48dbbe1
+image_full:
+  file: hokusai-poem-by-kakinomoto-no-hitomaro-from-one-hundred-poems-by-one.jpg
+  width: 6142
+  height: 4138
+  bytes: 10065818
+  sha256: 4ecef9e23f629bb0ad2e510a1b3797d03a7eed7d8899ea6450c2a3ddb3affc9d
+colors:
+  dominant:
+    - hex: '#a89c8a'
+      share: 0.248
+    - hex: '#66817a'
+      share: 0.23
+    - hex: '#384148'
+      share: 0.179
+    - hex: '#ddcbaa'
+      share: 0.159
+    - hex: '#5e625b'
+      share: 0.114
+  brightness: 0.535
+  key: 0.74
+  shadows: 0.291
+  warmth: 0.262
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Villagers haul nets by a stream as smoke billows from a fire in the hills, illustrating
+    a poem by Kakinomoto no Hitomaro. Hokusai told the poems through the eyes of a nurse who
+    misses their subtle meaning.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,93 @@
+schema_version: 1
+id: mei-landscapes-in-various-styles-after-old-masters-2
+title: Landscapes in Various Styles after Old Masters
+artist:
+  name: Mei Qing
+  born: 1623
+  died: 1697
+  nationality: Chinese
+date:
+  display: '1690'
+  year: 1690
+medium: 'album leaf: ink and color on paper'
+dimensions_cm:
+  height: 28.6
+  width: 44.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1962.157.2
+  url: https://clevelandart.org/art/1962.157.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1962.157.2
+  file_url: https://openaccess-cdn.clevelandart.org/1962.157.2/1962.157.2_full.tif
+  width: 6616
+  height: 4400
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1697; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: mei-landscapes-in-various-styles-after-old-masters-2.jpg
+  crop:
+    x: 119
+    y: 183
+    width: 6378
+    height: 3587
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3136583
+  sha256: 9fee83fc9bbd204950727b75258f390977cf19470e5f87b96175aefbb99ec5b2
+image_full:
+  file: mei-landscapes-in-various-styles-after-old-masters-2.jpg
+  width: 6262
+  height: 4061
+  bytes: 9342714
+  sha256: 47b136589aee51c3fd1c6736c472bf94de187c88d2f8a0475c2dc1d6b1a5df63
+colors:
+  dominant:
+    - hex: '#e3c9a4'
+      share: 0.342
+    - hex: '#cdb694'
+      share: 0.217
+    - hex: '#b5a185'
+      share: 0.158
+    - hex: '#988974'
+      share: 0.123
+    - hex: '#756c5c'
+      share: 0.093
+  brightness: 0.686
+  key: 0.869
+  shadows: 0.444
+  warmth: 0.608
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Dense trees crowd around a house at the foot of a cliff, painted in dots and washes of
+    ink. It is a leaf from Mei Qing's album after old masters.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

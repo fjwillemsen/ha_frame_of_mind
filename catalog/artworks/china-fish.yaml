@@ -1,0 +1,96 @@
+schema_version: 1
+id: china-fish
+title: Fish
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: China
+date:
+  display: c. 1400
+  year: 1405
+medium: hanging scroll, ink and slight color on silk
+dimensions_cm:
+  height: 35.1
+  width: 53.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1977.201'
+  url: https://clevelandart.org/art/1977.201
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1977.201
+  file_url: https://openaccess-cdn.clevelandart.org/1977.201/1977.201_full.tif
+  width: 5000
+  height: 3514
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1405; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Herbert F. Leisy in memory of his wife, Helen Stamp
+    Leisy
+image:
+  file: china-fish.jpg
+  crop:
+    x: 0
+    y: 513
+    width: 4835
+    height: 2720
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2011207
+  sha256: bf82a640a43e1a2c1d65e4a9891ae55f144bcc963b751e505ec6a4b4106c9ecd
+image_full:
+  file: china-fish.jpg
+  width: 4835
+  height: 3149
+  bytes: 3360623
+  sha256: 578bef3391302e45c6bd36adbdd3cd4304083897ae6225e5f343753c1d17c4d2
+colors:
+  dominant:
+    - hex: '#826d4b'
+      share: 0.435
+    - hex: '#7a6647'
+      share: 0.359
+    - hex: '#69593f'
+      share: 0.083
+    - hex: '#574b37'
+      share: 0.067
+    - hex: '#403c32'
+      share: 0.035
+  brightness: 0.443
+  key: 0.556
+  shadows: 0.354
+  warmth: 0.665
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Four carp swim among water plants, with nothing but their movement to suggest the water
+    around them. In Chinese, the word for fish sounds like the word for abundance, so fish
+    make a lucky picture.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

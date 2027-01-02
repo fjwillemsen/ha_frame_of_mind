@@ -1,0 +1,93 @@
+schema_version: 1
+id: wyant-arkville-landscape
+title: Arkville Landscape
+artist:
+  name: Alexander H. Wyant
+  born: 1836
+  died: 1892
+  nationality: American
+date:
+  display: c. 1890
+  year: 1892
+medium: oil on canvas
+dimensions_cm:
+  height: 41.4
+  width: 62.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1927.389'
+  url: https://clevelandart.org/art/1927.389
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1927.389
+  file_url: https://openaccess-cdn.clevelandart.org/1927.389/1927.389_full.tif
+  width: 5636
+  height: 3712
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1892; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, The Charles W. Harkness Gift
+image:
+  file: wyant-arkville-landscape.jpg
+  crop:
+    x: 39
+    y: 183
+    width: 5597
+    height: 3148
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2895401
+  sha256: 409f0aa971fbe60644a99a38be8a12921986328b5e286b636cf88c2440724225
+image_full:
+  file: wyant-arkville-landscape.jpg
+  width: 5597
+  height: 3712
+  bytes: 7196655
+  sha256: 4988f1ff7cb81319cc5f7e112910e05a4d0de95900d55dbe6df11657b9978397
+colors:
+  dominant:
+    - hex: '#888f78'
+      share: 0.231
+    - hex: '#423e2b'
+      share: 0.205
+    - hex: '#2f2d1e'
+      share: 0.156
+    - hex: '#59533b'
+      share: 0.149
+    - hex: '#71694a'
+      share: 0.142
+  brightness: 0.416
+  key: 0.597
+  shadows: 0.199
+  warmth: 0.496
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A stream winds through open country towards a farmhouse near Arkville in the Catskills.
+    Wyant spent his last years there, where a small artists' colony was forming.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

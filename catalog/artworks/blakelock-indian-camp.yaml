@@ -1,0 +1,95 @@
+schema_version: 1
+id: blakelock-indian-camp
+title: Indian Camp
+artist:
+  name: Ralph A. Blakelock
+  born: 1847
+  died: 1919
+  nationality: American
+date:
+  display: c. 1890
+  year: 1895
+medium: oil on canvas
+dimensions_cm:
+  height: 41.3
+  width: 61.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1972.280'
+  url: https://clevelandart.org/art/1972.280
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1972.280
+  file_url: https://openaccess-cdn.clevelandart.org/1972.280/1972.280_full.tif
+  width: 5000
+  height: 3303
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1919; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Edgar A. Hahn
+image:
+  file: blakelock-indian-camp.jpg
+  crop:
+    x: 0
+    y: 246
+    width: 5000
+    height: 2812
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3559253
+  sha256: bae2adbe6687ecd17a2b48a06b80bb7e191e0525b7db61d84e4709639c9b1dcd
+image_full:
+  file: blakelock-indian-camp.jpg
+  width: 5000
+  height: 3303
+  bytes: 6236280
+  sha256: 5016c12aa42a642dc4dd0ae968f773e1055b4d3134e01f2dd794d8fe661b298e
+colors:
+  dominant:
+    - hex: '#292019'
+      share: 0.251
+    - hex: '#8e7e65'
+      share: 0.178
+    - hex: '#a9977b'
+      share: 0.158
+    - hex: '#594b3a'
+      share: 0.142
+    - hex: '#73634e'
+      share: 0.14
+  brightness: 0.363
+  key: 0.551
+  shadows: 0.124
+  warmth: 0.457
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather:
+    - wind
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Dark trees stand against a glowing, restless sky above a small camp at dusk. Blakelock
+    built up his moody landscapes in thick layers of paint and varnish.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

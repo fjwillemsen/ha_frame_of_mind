@@ -1,0 +1,94 @@
+schema_version: 1
+id: daubigny-villerville-seen-from-le-ratier
+title: Villerville Seen from Le Ratier
+artist:
+  name: Charles François Daubigny
+  born: 1817
+  died: 1878
+  nationality: French
+date:
+  display: '1855'
+  year: 1855
+medium: oil on fabric
+dimensions_cm:
+  height: 80.0
+  width: 141.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1951.323'
+  url: https://clevelandart.org/art/1951.323
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1951.323
+  file_url: https://openaccess-cdn.clevelandart.org/1951.323/1951.323_full.tif
+  width: 6105
+  height: 2841
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1878; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of William G. Mather
+image:
+  file: daubigny-villerville-seen-from-le-ratier.jpg
+  crop:
+    x: 527
+    y: 0
+    width: 5051
+    height: 2841
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1873570
+  sha256: 32fcc5bc65bda016343f5c273b203c02d4b8fd33b5337b60684e7f30f411d6fe
+image_full:
+  file: daubigny-villerville-seen-from-le-ratier.jpg
+  width: 6105
+  height: 2841
+  bytes: 3949404
+  sha256: abd65906f0b8c110a4bb86e2eff6e2eba761ddc71863cdf803c94ed6a07ce6c4
+colors:
+  dominant:
+    - hex: '#cbc7b6'
+      share: 0.367
+    - hex: '#b0ac9e'
+      share: 0.205
+    - hex: '#2d2a24'
+      share: 0.205
+    - hex: '#444034'
+      share: 0.115
+    - hex: '#828179'
+      share: 0.079
+  brightness: 0.562
+  key: 0.79
+  shadows: 0.174
+  warmth: 0.294
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A wide, flat shore stretches towards the Normandy village of Villerville under a vast
+    sky full of clouds. Daubigny gave most of the canvas to the sky, a new approach that the
+    Impressionists took up.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

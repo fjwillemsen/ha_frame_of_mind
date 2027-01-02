@@ -1,0 +1,95 @@
+schema_version: 1
+id: guillaumin-valley-of-the-sedelle-at-pont-charraud-white-frost
+title: 'Valley of the Sédelle at Pont Charraud: White Frost'
+artist:
+  name: Armand Guillaumin
+  born: 1841
+  died: 1927
+  nationality: French
+date:
+  display: c.1903–1911
+  year: 1911
+medium: oil on fabric
+dimensions_cm:
+  height: 94.0
+  width: 128.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1964.282'
+  url: https://clevelandart.org/art/1964.282
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.282
+  file_url: https://openaccess-cdn.clevelandart.org/1964.282/1964.282_full.tif
+  width: 7608
+  height: 5183
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1927; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Severance and Greta Millikin Collection
+image:
+  file: guillaumin-valley-of-the-sedelle-at-pont-charraud-white-frost.jpg
+  crop:
+    x: 0
+    y: 269
+    width: 7608
+    height: 4280
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3744176
+  sha256: d69978f95a92aab9fe9eae13cef728ae6cc451b11a61afd7cc0af572b0f6e684
+image_full:
+  file: guillaumin-valley-of-the-sedelle-at-pont-charraud-white-frost.jpg
+  width: 6341
+  height: 4268
+  bytes: 11449142
+  sha256: 7cfcf93de128ed4ef48a9576e1585eb49a03271a03fb02f79795f6de1a61e87f
+colors:
+  dominant:
+    - hex: '#8a9592'
+      share: 0.297
+    - hex: '#b39c7e'
+      share: 0.221
+    - hex: '#d6cbad'
+      share: 0.174
+    - hex: '#84886f'
+      share: 0.118
+    - hex: '#8d6755'
+      share: 0.101
+  brightness: 0.613
+  key: 0.78
+  shadows: 0.427
+  warmth: 0.388
+tier: b
+tags:
+  seasons:
+    - winter
+  weather:
+    - freezing
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    White frost covers the valley of the Sédelle in the Creuse, with trees in pink, orange
+    and blue. Guillaumin, a friend of Pissarro and Cézanne, exhibited with the Impressionists.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

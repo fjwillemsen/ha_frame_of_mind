@@ -1,0 +1,95 @@
+schema_version: 1
+id: preyer-still-life-with-fruit
+title: Still Life with Fruit
+artist:
+  name: Emilie Preyer
+  born: 1849
+  died: 1930
+  nationality: German
+date:
+  display: '1873'
+  year: 1873
+medium: oil on fabric
+dimensions_cm:
+  height: 35.0
+  width: 46.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1915.723'
+  url: https://clevelandart.org/art/1915.723
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1915.723
+  file_url: https://openaccess-cdn.clevelandart.org/1915.723/1915.723_full.tif
+  width: 7395
+  height: 5485
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1930; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Hinman B. Hurlbut Collection
+image:
+  file: preyer-still-life-with-fruit.jpg
+  crop:
+    x: 0
+    y: 570
+    width: 7395
+    height: 4160
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1715416
+  sha256: 28e4b23058247291b3ba95b72ba25a4faa67ea98df09e781e745f3d379a7775b
+image_full:
+  file: preyer-still-life-with-fruit.jpg
+  width: 5824
+  height: 4320
+  bytes: 5058084
+  sha256: ba49690e0202d4b4aae00d3927966576d8eb1fa0be660ac2bdd22cabe59d870c
+colors:
+  dominant:
+    - hex: '#413324'
+      share: 0.372
+    - hex: '#211d18'
+      share: 0.344
+    - hex: '#404828'
+      share: 0.087
+    - hex: '#7a4d24'
+      share: 0.085
+    - hex: '#7e735c'
+      share: 0.067
+  brightness: 0.239
+  key: 0.411
+  shadows: 0.089
+  warmth: 0.467
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Grapes, a peach, plums and a cut apple are set out with a glass and a carafe of wine,
+    under a grape leaf. Emilie Preyer, from Düsseldorf, was known for her finely painted fruit
+    still lifes.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: hokusai-risshi-by-the-sea-watching-birds
+title: Risshi by the Sea Watching Birds
+artist:
+  name: Katsushika Hokusai
+  born: 1760
+  died: 1849
+  nationality: Japanese
+date:
+  display: late 1700s–1849
+  year: 1849
+medium: fan painting; color on paper
+dimensions_cm:
+  height: 40.7
+  width: 63.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.263'
+  url: https://clevelandart.org/art/1985.263
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.263
+  file_url: https://openaccess-cdn.clevelandart.org/1985.263/1985.263_full.tif
+  width: 7791
+  height: 3948
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1849; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: hokusai-risshi-by-the-sea-watching-birds.jpg
+  crop:
+    x: 385
+    y: 0
+    width: 7019
+    height: 3948
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1096942
+  sha256: df80aacab71daadad0d079bc7a7ed50af855f1202489c013bc5f0b651fd72539
+image_full:
+  file: hokusai-risshi-by-the-sea-watching-birds.jpg
+  width: 7680
+  height: 3892
+  bytes: 3468927
+  sha256: d2f45f4db94a6a6cb2101f9fdc3ff29c21ec96da28ed36d56309da86c34ec8c3
+colors:
+  dominant:
+    - hex: '#e2d8bc'
+      share: 0.367
+    - hex: '#c5ac83'
+      share: 0.3
+    - hex: '#c3aa87'
+      share: 0.26
+    - hex: '#a79171'
+      share: 0.037
+    - hex: '#7f6f56'
+      share: 0.023
+  brightness: 0.754
+  key: 0.877
+  shadows: 0.684
+  warmth: 0.657
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A Daoist sage sits on the shore watching two small birds fly over the sea, painted on
+    a fan. Hokusai painted as well as designed prints, and was active for seventy years.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: zha-landscape-album-in-various-styles-boating-in-spring-water-3
+title: 'Landscape Album in Various Styles: Boating in Spring Water'
+artist:
+  name: Zha Shibiao
+  born: 1615
+  died: 1698
+  nationality: Chinese
+date:
+  display: '1684'
+  year: 1684
+medium: album leaf, ink and light color on paper
+dimensions_cm:
+  height: 29.9
+  width: 39.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1955.37.3
+  url: https://clevelandart.org/art/1955.37.3
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1955.37.3
+  file_url: https://openaccess-cdn.clevelandart.org/1955.37.3/1955.37.3_full.tif
+  width: 5380
+  height: 4260
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1698; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Severance A. Millikin
+image:
+  file: zha-landscape-album-in-various-styles-boating-in-spring-water-3.jpg
+  crop:
+    x: 134
+    y: 647
+    width: 5246
+    height: 2951
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2450624
+  sha256: ff7b146f67cab912cebdc2676ddf85ce79c879c15d25c4231122fa9f1a117e70
+image_full:
+  file: zha-landscape-album-in-various-styles-boating-in-spring-water-3.jpg
+  width: 5246
+  height: 3877
+  bytes: 6136478
+  sha256: 5e607390221907cacf84b5c16bf57edcedb0692b6be9ba615f0845da592285ed
+colors:
+  dominant:
+    - hex: '#dbd1be'
+      share: 0.449
+    - hex: '#cec3b0'
+      share: 0.242
+    - hex: '#b7ad9b'
+      share: 0.124
+    - hex: '#9d9586'
+      share: 0.095
+    - hex: '#817c6f'
+      share: 0.062
+  brightness: 0.76
+  key: 0.875
+  shadows: 0.583
+  warmth: 0.39
+tier: c
+tags:
+  seasons:
+    - spring
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A boat drifts on spring water below snowy cliffs and willows, in fresh, light colour.
+    Zha Shibiao, from Anhui, painted the album at the age of 68.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

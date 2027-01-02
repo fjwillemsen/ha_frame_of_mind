@@ -1,0 +1,94 @@
+schema_version: 1
+id: marko-diana-and-her-nymphs
+title: Diana and Her Nymphs
+artist:
+  name: Károly Markó
+  born: 1791
+  died: 1860
+  nationality: Hungarian
+date:
+  display: '1853'
+  year: 1853
+medium: oil on fabric
+dimensions_cm:
+  height: 25.0
+  width: 35.1
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1024'
+  url: https://clevelandart.org/art/1916.1024
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1024
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1024/1916.1024_full.tif
+  width: 7439
+  height: 5285
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1860; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: marko-diana-and-her-nymphs.jpg
+  crop:
+    x: 0
+    y: 550
+    width: 7439
+    height: 4185
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1942793
+  sha256: 3287746055f21eaaa75b6fc7c7c23896468459999d5b3552bdeffcd777856a75
+image_full:
+  file: marko-diana-and-her-nymphs.jpg
+  width: 6081
+  height: 4320
+  bytes: 5864763
+  sha256: 11920dd7d01f64991cd9c86301ec8634ebeeb9e4291dbb8e584b4fa3f9433576
+colors:
+  dominant:
+    - hex: '#232018'
+      share: 0.284
+    - hex: '#342b1a'
+      share: 0.278
+    - hex: '#4b371b'
+      share: 0.175
+    - hex: '#807a5c'
+      share: 0.103
+    - hex: '#684a1e'
+      share: 0.096
+  brightness: 0.249
+  key: 0.428
+  shadows: 0.116
+  warmth: 0.561
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: true
+  notes: null
+description:
+  en: >-
+    Diana and her nymphs gather by a pool in a wooded landscape at sunset, with a temple on
+    the hill. Markó was a Hungarian painter who spent most of his life in Italy.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,96 @@
+schema_version: 1
+id: korin-chrysanthemums-by-a-stream-1
+title: Chrysanthemums by a Stream
+artist:
+  name: Ogata Kōrin
+  born: 1658
+  died: 1716
+  nationality: Japanese
+date:
+  display: c. 1715–30 or later
+  year: 1930
+medium: One of a pair of six-panel folding screens; ink and color on gilded paper
+dimensions_cm:
+  height: 163.2
+  width: 369.9
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1958.206.1
+  url: https://clevelandart.org/art/1958.206.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1958.206.1
+  file_url: https://openaccess-cdn.clevelandart.org/1958.206.1/1958.206.1_full.tif
+  width: 33832
+  height: 15256
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1716; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of the Hanna Fund
+image:
+  file: korin-chrysanthemums-by-a-stream-1.jpg
+  crop:
+    x: 7062
+    y: 581
+    width: 25603
+    height: 14401
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2337948
+  sha256: 886f0814ebe8e9e1c2d584eea7ca60d16b32a4d2e6147df4574d563b7b690391
+image_full:
+  file: korin-chrysanthemums-by-a-stream-1.jpg
+  width: 7480
+  height: 3269
+  bytes: 6855149
+  sha256: 4d9f3dc53b7a1e29f9fc6c7c776084da2909b3fb8aed525a1662e2fbce8f70cf
+colors:
+  dominant:
+    - hex: '#bf9f63'
+      share: 0.287
+    - hex: '#ad8e59'
+      share: 0.271
+    - hex: '#2d3233'
+      share: 0.239
+    - hex: '#406847'
+      share: 0.099
+    - hex: '#d6d2c2'
+      share: 0.059
+  brightness: 0.519
+  key: 0.792
+  shadows: 0.187
+  warmth: 0.7
+tier: a
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    White chrysanthemums bloom along a dark, curving stream on a gold ground. The screens
+    are in the style of Ogata Kōrin, so closely linked with him that it is called Rinpa, after
+    his name.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

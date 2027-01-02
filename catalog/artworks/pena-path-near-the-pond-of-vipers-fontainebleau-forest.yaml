@@ -1,0 +1,94 @@
+schema_version: 1
+id: pena-path-near-the-pond-of-vipers-fontainebleau-forest
+title: Path Near the Pond of Vipers, Fontainebleau Forest
+artist:
+  name: Narcisse Diaz de la Peña
+  born: 1807
+  died: 1876
+  nationality: French
+date:
+  display: c. 1860s
+  year: 1869
+medium: oil on wood panel
+dimensions_cm:
+  height: 26.7
+  width: 36.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1053'
+  url: https://clevelandart.org/art/1916.1053
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1053
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1053/1916.1053_full.tif
+  width: 7075
+  height: 5220
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1876; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: pena-path-near-the-pond-of-vipers-fontainebleau-forest.jpg
+  crop:
+    x: 0
+    y: 684
+    width: 7075
+    height: 3979
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2855688
+  sha256: 64f162d36ccb28889ffb2881eb83bd3b17c462269953eff59723ff9863ddb6d5
+image_full:
+  file: pena-path-near-the-pond-of-vipers-fontainebleau-forest.jpg
+  width: 5855
+  height: 4320
+  bytes: 7748477
+  sha256: 5ec60d088f3868f11e9bc2b9598145f98effa5bcbe2190d5cd946749a461dc96
+colors:
+  dominant:
+    - hex: '#23180e'
+      share: 0.203
+    - hex: '#958a6a'
+      share: 0.182
+    - hex: '#746c55'
+      share: 0.178
+    - hex: '#432b0d'
+      share: 0.174
+    - hex: '#b39f74'
+      share: 0.158
+  brightness: 0.382
+  key: 0.622
+  shadows: 0.092
+  warmth: 0.646
+tier: b
+tags:
+  seasons: []
+  weather:
+    - wind
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A sandy path winds among rocks and wind-bent trees in the forest of Fontainebleau, under
+    a stormy sky. Diaz, of Spanish descent, was one of the Barbizon painters.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

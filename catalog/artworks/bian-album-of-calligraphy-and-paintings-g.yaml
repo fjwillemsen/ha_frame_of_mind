@@ -1,0 +1,97 @@
+schema_version: 1
+id: bian-album-of-calligraphy-and-paintings-g
+title: Album of Calligraphy and Paintings
+artist:
+  name: Bian Shoumin
+  born: 1684
+  died: 1752
+  nationality: Chinese
+date:
+  display: first half of the 1700s
+  year: 1752
+medium: album leaf; ink and color on paper
+dimensions_cm:
+  height: 18.5
+  width: 27.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1999.260.g
+  url: https://clevelandart.org/art/1999.260.g
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1999.260.g
+  file_url: https://openaccess-cdn.clevelandart.org/1999.260.g/1999.260.g_full.tif
+  width: 6049
+  height: 4547
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1752; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Dr. and Mrs. Roger Y. K. Hsu, Dr. Daphne T. Hsu,
+    and Dr. Jeffrey T. Hsu in memory of Robert P. Bergman
+image:
+  file: bian-album-of-calligraphy-and-paintings-g.jpg
+  crop:
+    x: 641
+    y: 685
+    width: 4827
+    height: 2716
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1837030
+  sha256: 2f5c727c8f504cde0ea5d0483f5f9cab1ebc0bc0acb0713cb7c89c01f2263f85
+image_full:
+  file: bian-album-of-calligraphy-and-paintings-g.jpg
+  width: 4586
+  height: 4216
+  bytes: 4577961
+  sha256: 5c854f925864daffd2ecb673c0ace6a6ceab2ac2a60104c0375345f505e8b08c
+colors:
+  dominant:
+    - hex: '#eee3d5'
+      share: 0.548
+    - hex: '#eddfcf'
+      share: 0.324
+    - hex: '#e3cfbd'
+      share: 0.065
+    - hex: '#cbb6a5'
+      share: 0.037
+    - hex: '#a3978b'
+      share: 0.019
+  brightness: 0.885
+  key: 0.941
+  shadows: 0.851
+  warmth: 0.345
+tier: c
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Geese fly and settle beneath a curtain of reeds, in a spare composition with a long inscription
+    at the side. Bian Shoumin's album pairs leaves like this with pages of calligraphy.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

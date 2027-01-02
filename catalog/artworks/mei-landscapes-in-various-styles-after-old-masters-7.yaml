@@ -1,0 +1,93 @@
+schema_version: 1
+id: mei-landscapes-in-various-styles-after-old-masters-7
+title: Landscapes in Various Styles after Old Masters
+artist:
+  name: Mei Qing
+  born: 1623
+  died: 1697
+  nationality: Chinese
+date:
+  display: '1690'
+  year: 1690
+medium: 'album leaf: ink and color on paper'
+dimensions_cm:
+  height: 28.6
+  width: 44.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1962.157.7
+  url: https://clevelandart.org/art/1962.157.7
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1962.157.7
+  file_url: https://openaccess-cdn.clevelandart.org/1962.157.7/1962.157.7_full.tif
+  width: 6668
+  height: 4444
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1697; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: mei-landscapes-in-various-styles-after-old-masters-7.jpg
+  crop:
+    x: 134
+    y: 382
+    width: 6401
+    height: 3600
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3134197
+  sha256: ea99a9fce6d9a0b5d75731f8a3457bc819ac063e2a363321f6c3841ebd4fa8bd
+image_full:
+  file: mei-landscapes-in-various-styles-after-old-masters-7.jpg
+  width: 6222
+  height: 4052
+  bytes: 9362225
+  sha256: cc5e8b2729f5557d1acbf4619f5b063e974eaa225215dc7441d092c6b4f4eebf
+colors:
+  dominant:
+    - hex: '#e2caa6'
+      share: 0.447
+    - hex: '#cdb793'
+      share: 0.191
+    - hex: '#b7a485'
+      share: 0.15
+    - hex: '#9e8f75'
+      share: 0.105
+    - hex: '#817864'
+      share: 0.068
+  brightness: 0.727
+  key: 0.889
+  shadows: 0.545
+  warmth: 0.645
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Long ridges of pine-covered hills sweep down towards a misty lake, painted in soft, flowing
+    strokes. The leaf is from Mei Qing's album of landscapes after old masters.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

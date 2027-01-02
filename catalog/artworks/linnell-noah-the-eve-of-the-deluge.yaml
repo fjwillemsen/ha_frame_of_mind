@@ -1,0 +1,96 @@
+schema_version: 1
+id: linnell-noah-the-eve-of-the-deluge
+title: 'Noah: The Eve of the Deluge'
+artist:
+  name: John Linnell
+  born: 1792
+  died: 1882
+  nationality: British
+date:
+  display: '1848'
+  year: 1848
+medium: oil on canvas
+dimensions_cm:
+  height: 168.5
+  width: 242.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1972.119'
+  url: https://clevelandart.org/art/1972.119
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1972.119
+  file_url: https://openaccess-cdn.clevelandart.org/1972.119/1972.119_full.tif
+  width: 6000
+  height: 3948
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1882; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: linnell-noah-the-eve-of-the-deluge.jpg
+  crop:
+    x: 42
+    y: 444
+    width: 5958
+    height: 3351
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1762281
+  sha256: db1d8dfac0dc963239f66aca68739fd0d6474ab0ef27af175e6f2a1e836d18e9
+image_full:
+  file: linnell-noah-the-eve-of-the-deluge.jpg
+  width: 5958
+  height: 3948
+  bytes: 4621105
+  sha256: 75a860703ed39ec6fee60f63168d060732c6ce2d9649621eb09c74a0a296888a
+colors:
+  dominant:
+    - hex: '#2b2320'
+      share: 0.324
+    - hex: '#3a251e'
+      share: 0.228
+    - hex: '#504540'
+      share: 0.168
+    - hex: '#8a6451'
+      share: 0.112
+    - hex: '#593927'
+      share: 0.108
+  brightness: 0.258
+  key: 0.407
+  shadows: 0.121
+  warmth: 0.336
+tier: b
+tags:
+  seasons: []
+  weather:
+    - storm
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Noah and his family look out over a dark, doomed world as a lurid sky glows on the eve
+    of the Flood. Linnell, an English painter, sold it for a large sum before it was even
+    finished.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

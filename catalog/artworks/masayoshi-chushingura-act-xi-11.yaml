@@ -1,0 +1,96 @@
+schema_version: 1
+id: masayoshi-chushingura-act-xi-11
+title: >-
+  Chushingura: Act XI (from the series Perspective Pictures for The Treasure House of Loyalty)
+artist:
+  name: Kitao Masayoshi
+  born: 1761
+  died: 1824
+  nationality: Japanese
+date:
+  display: c. 1790s
+  year: 1799
+medium: color woodblock print
+dimensions_cm:
+  height: 29.2
+  width: 40.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1985.338.11
+  url: https://clevelandart.org/art/1985.338.11
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.338.11
+  file_url: https://openaccess-cdn.clevelandart.org/1985.338.11/1985.338.11_full.tif
+  width: 7305
+  height: 5470
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1824; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: masayoshi-chushingura-act-xi-11.jpg
+  crop:
+    x: 256
+    y: 1476
+    width: 6274
+    height: 3529
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3042749
+  sha256: 5e81afe28fd8ae316e4676543aa4afc2946cbba2b0e252e68bf1ebc24563bde1
+image_full:
+  file: masayoshi-chushingura-act-xi-11.jpg
+  width: 4955
+  height: 3573
+  bytes: 6094523
+  sha256: 17e61633132e7b4273a84d3dee12c6dbb2b933be8f2e8b85827acacd3fa93fa2
+colors:
+  dominant:
+    - hex: '#727366'
+      share: 0.285
+    - hex: '#b0a28f'
+      share: 0.239
+    - hex: '#938878'
+      share: 0.167
+    - hex: '#232420'
+      share: 0.128
+    - hex: '#b58f7c'
+      share: 0.097
+  brightness: 0.5
+  key: 0.649
+  shadows: 0.156
+  warmth: 0.342
+tier: c
+tags:
+  seasons:
+    - winter
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: true
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Act XI of the Chūshingura, the night attack on Moronao's mansion in the snow, where the
+    47 retainers at last take their revenge. It is the climax of the famous play.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

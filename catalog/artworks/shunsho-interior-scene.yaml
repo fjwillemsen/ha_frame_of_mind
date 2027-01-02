@@ -1,0 +1,93 @@
+schema_version: 1
+id: shunsho-interior-scene
+title: Interior Scene
+artist:
+  name: Katsukawa Shunshō
+  born: 1726
+  died: 1792
+  nationality: Japanese
+date:
+  display: c. 1746–92
+  year: 1792
+medium: color woodblock print
+dimensions_cm:
+  height: 17.8
+  width: 25.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.945'
+  url: https://clevelandart.org/art/1916.945
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.945
+  file_url: https://openaccess-cdn.clevelandart.org/1916.945/1916.945_full.tif
+  width: 7397
+  height: 5256
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1792; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. Henry S. Upson
+image:
+  file: shunsho-interior-scene.jpg
+  crop:
+    x: 207
+    y: 864
+    width: 6969
+    height: 3920
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3463487
+  sha256: bac5c64f266f322f8427b5b814c403745add2f4b222d18bb83f10fb7fa237399
+image_full:
+  file: shunsho-interior-scene.jpg
+  width: 5728
+  height: 4057
+  bytes: 9253704
+  sha256: 2dcbe04be2f6b6fc8be6d527c5722d9c5b0101228b4a5c2a1689efd049142484
+colors:
+  dominant:
+    - hex: '#b19e82'
+      share: 0.46
+    - hex: '#8b7b61'
+      share: 0.149
+    - hex: '#ac9362'
+      share: 0.12
+    - hex: '#5d5240'
+      share: 0.115
+    - hex: '#956047'
+      share: 0.08
+  brightness: 0.546
+  key: 0.73
+  shadows: 0.303
+  warmth: 0.609
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Women and men gather in a room, one bringing in a tray, in a relaxed domestic scene. Katsukawa
+    Shunshō was an Edo print designer known for his actors and beauties.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

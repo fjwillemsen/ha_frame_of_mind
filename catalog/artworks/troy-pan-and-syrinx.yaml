@@ -1,0 +1,94 @@
+schema_version: 1
+id: troy-pan-and-syrinx
+title: Pan and Syrinx
+artist:
+  name: Jean François de Troy
+  born: 1679
+  died: 1752
+  nationality: French
+date:
+  display: '1720'
+  year: 1720
+medium: oil on canvas
+dimensions_cm:
+  height: 123.5
+  width: 159.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1973.212'
+  url: https://clevelandart.org/art/1973.212
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1973.212
+  file_url: https://openaccess-cdn.clevelandart.org/1973.212/1973.212_full.tif
+  width: 6000
+  height: 4568
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1752; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: troy-pan-and-syrinx.jpg
+  crop:
+    x: 42
+    y: 647
+    width: 5910
+    height: 3325
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1985828
+  sha256: a780500bc2685ba48d1ec5a13bcb9da74c6f826cd99259078cb7772ad5913618
+image_full:
+  file: troy-pan-and-syrinx.jpg
+  width: 5589
+  height: 4272
+  bytes: 5425842
+  sha256: 994651131b0c8e95ce469ef80a907a802bfa9ed2d2a00dc25e5c0b1a6163b565
+colors:
+  dominant:
+    - hex: '#221f19'
+      share: 0.311
+    - hex: '#494130'
+      share: 0.217
+    - hex: '#442a1e'
+      share: 0.139
+    - hex: '#7f583d'
+      share: 0.127
+    - hex: '#586b63'
+      share: 0.119
+  brightness: 0.286
+  key: 0.461
+  shadows: 0.095
+  warmth: 0.396
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: true
+  violence: false
+  religious: false
+  mythology: true
+  notes: null
+description:
+  en: >-
+    The god Pan reaches for the nymph Syrinx, who is turned into reeds to escape him, as her
+    companions look on. De Troy was a French painter of mythology and elegant social scenes.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

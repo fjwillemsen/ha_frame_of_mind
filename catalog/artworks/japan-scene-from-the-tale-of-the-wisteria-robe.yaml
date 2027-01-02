@@ -1,0 +1,94 @@
+schema_version: 1
+id: japan-scene-from-the-tale-of-the-wisteria-robe
+title: Scene from the Tale of the Wisteria Robe
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: 1400s
+  year: 1499
+medium: section of a handscroll mounted as a hanging scroll; ink on paper
+dimensions_cm:
+  height: 16.2
+  width: 33.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.132'
+  url: https://clevelandart.org/art/1985.132
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.132
+  file_url: https://openaccess-cdn.clevelandart.org/1985.132/1985.132_full.tif
+  width: 7853
+  height: 4348
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1499; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: japan-scene-from-the-tale-of-the-wisteria-robe.jpg
+  crop:
+    x: 607
+    y: 352
+    width: 6386
+    height: 3592
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2455728
+  sha256: 63826b31f81fbd4fe9c61719981872af4497cdf1e16a12829012504b9abd0efc
+image_full:
+  file: japan-scene-from-the-tale-of-the-wisteria-robe.jpg
+  width: 7434
+  height: 3513
+  bytes: 6824480
+  sha256: 878f04f6393fed78cc5363f886af7dddc1ddd79478e49a0cf232120f0de2ebd3
+colors:
+  dominant:
+    - hex: '#d3ba90'
+      share: 0.42
+    - hex: '#c9af84'
+      share: 0.34
+    - hex: '#b59e79'
+      share: 0.117
+    - hex: '#948366'
+      share: 0.064
+    - hex: '#6a5f4d'
+      share: 0.032
+  brightness: 0.701
+  key: 0.859
+  shadows: 0.574
+  warmth: 0.731
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Courtiers in flowing robes sit among screens and curtains, with passages of the story
+    written across the scene. The painting is a fragment of the 15th-century scrolls of the
+    Tale of the Wisteria Robe.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

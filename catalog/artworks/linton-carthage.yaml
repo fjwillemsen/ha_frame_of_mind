@@ -1,0 +1,95 @@
+schema_version: 1
+id: linton-carthage
+title: Carthage
+artist:
+  name: William Linton
+  born: 1791
+  died: 1876
+  nationality: British
+date:
+  display: c. 1830
+  year: 1835
+medium: oil on fabric
+dimensions_cm:
+  height: 113.3
+  width: 143.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1040'
+  url: https://clevelandart.org/art/1916.1040
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1040
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1040/1916.1040_full.tif
+  width: 7369
+  height: 5838
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1876; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: linton-carthage.jpg
+  crop:
+    x: 0
+    y: 846
+    width: 7369
+    height: 4145
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2395406
+  sha256: 7e85d9ca4b8f9d86af06f15a7f3397bbeff0a8389ae72db8d090beae4ce9f6b6
+image_full:
+  file: linton-carthage.jpg
+  width: 5453
+  height: 4320
+  bytes: 6569769
+  sha256: 7e5dbd2ba43b0f3c843815795e44e0ed26de54e797418ba0d90a5f546a0569b9
+colors:
+  dominant:
+    - hex: '#948c70'
+      share: 0.29
+    - hex: '#2c2015'
+      share: 0.222
+    - hex: '#4b3119'
+      share: 0.151
+    - hex: '#c1ac79'
+      share: 0.144
+    - hex: '#735125'
+      share: 0.104
+  brightness: 0.41
+  key: 0.65
+  shadows: 0.128
+  warmth: 0.628
+tier: b
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+    - cityscape
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The grand buildings of ancient Carthage line a river glowing in the setting sun, with
+    boats below. Linton was an English painter of imaginary classical landscapes.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

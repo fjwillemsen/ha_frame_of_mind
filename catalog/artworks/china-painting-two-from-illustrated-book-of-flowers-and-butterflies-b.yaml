@@ -1,0 +1,95 @@
+schema_version: 1
+id: china-painting-two-from-illustrated-book-of-flowers-and-butterflies-b
+title: Painting Two from Illustrated Book of Flowers and Butterflies
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: China
+date:
+  display: 1800s
+  year: 1899
+medium: painting on pith paper
+dimensions_cm:
+  height: 25.2
+  width: 36.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1921.915.b
+  url: https://clevelandart.org/art/1921.915.b
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1921.915.b
+  file_url: https://openaccess-cdn.clevelandart.org/1921.915.b/1921.915.b_full.tif
+  width: 6880
+  height: 4532
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1899; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Henry F. Lyman
+image:
+  file: china-painting-two-from-illustrated-book-of-flowers-and-butterflies-b.jpg
+  crop:
+    x: 296
+    y: 458
+    width: 6240
+    height: 3510
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2219127
+  sha256: 6115a6752aa4c40637eee04bd2665cb7c280172b7590c35c0cdc1f4e2ba4ada7
+image_full:
+  file: china-painting-two-from-illustrated-book-of-flowers-and-butterflies-b.jpg
+  width: 5948
+  height: 4026
+  bytes: 6254622
+  sha256: c2f582f82666f69957c041574e78ddb1ac52be2e898aac88eb1725dd0525a44e
+colors:
+  dominant:
+    - hex: '#eadfca'
+      share: 0.473
+    - hex: '#4b714c'
+      share: 0.2
+    - hex: '#2b453d'
+      share: 0.133
+    - hex: '#97a190'
+      share: 0.081
+    - hex: '#aa3030'
+      share: 0.063
+  brightness: 0.654
+  key: 0.888
+  shadows: 0.297
+  warmth: 0.476
+tier: c
+tags:
+  seasons:
+    - spring
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A pink blossom opens among long leaves and red and blue flowers, with a blue butterfly
+    above. The leaf comes from the same Chinese album of flowers and butterflies as its companions.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

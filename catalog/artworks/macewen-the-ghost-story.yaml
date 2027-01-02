@@ -1,0 +1,93 @@
+schema_version: 1
+id: macewen-the-ghost-story
+title: The Ghost Story
+artist:
+  name: Walter MacEwen
+  born: 1860
+  died: 1943
+  nationality: American
+date:
+  display: '1887'
+  year: 1887
+medium: oil on canvas
+dimensions_cm:
+  height: 121.0
+  width: 191.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1923.416'
+  url: https://clevelandart.org/art/1923.416
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1923.416
+  file_url: https://openaccess-cdn.clevelandart.org/1923.416/1923.416_full.tif
+  width: 9838
+  height: 6251
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1943; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. Edward S. Harkness
+image:
+  file: macewen-the-ghost-story.jpg
+  crop:
+    x: 0
+    y: 389
+    width: 9838
+    height: 5533
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2042756
+  sha256: 54898cb1759736a49f43a49ff084d903fd1468c8613b0af5a474d37c067e0b4e
+image_full:
+  file: macewen-the-ghost-story.jpg
+  width: 6799
+  height: 4277
+  bytes: 7326247
+  sha256: cc8ad2048332abf3770a2c9d825fb658d543a39a7cd87c638bbdd13ce253bcb4
+colors:
+  dominant:
+    - hex: '#635a4f'
+      share: 0.251
+    - hex: '#3d302a'
+      share: 0.211
+    - hex: '#8d8073'
+      share: 0.18
+    - hex: '#cabda8'
+      share: 0.167
+    - hex: '#835b4e'
+      share: 0.109
+  brightness: 0.43
+  key: 0.634
+  shadows: 0.176
+  warmth: 0.355
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Women and girls in Dutch caps gather round a spinning wheel to listen to a ghost story.
+    MacEwen, an American, was one of many painters drawn to the Netherlands in the 1880s.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

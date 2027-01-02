@@ -1,0 +1,94 @@
+schema_version: 1
+id: shen-bamboo-pavilion-tiger-hill-from-twelve-views-of-tiger-hill-suzhou-11
+title: Bamboo Pavilion, Tiger Hill, from Twelve Views of Tiger Hill, Suzhou
+artist:
+  name: Shen Zhou
+  born: 1427
+  died: 1509
+  nationality: Chinese
+date:
+  display: after 1490
+  year: 1509
+medium: Album leaf; ink on paper or ink and slight color on paper
+dimensions_cm:
+  height: 31.1
+  width: 41.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1964.371.11
+  url: https://clevelandart.org/art/1964.371.11
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.371.11
+  file_url: https://openaccess-cdn.clevelandart.org/1964.371.11/1964.371.11_full.tif
+  width: 4669
+  height: 3562
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1509; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: shen-bamboo-pavilion-tiger-hill-from-twelve-views-of-tiger-hill-suzhou-11.jpg
+  crop:
+    x: 84
+    y: 524
+    width: 4506
+    height: 2535
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2800619
+  sha256: d5932f54a74d88a7bea8b8c7b2cc76f3a92b4a0efdc285045a61b986d9fe89d0
+image_full:
+  file: shen-bamboo-pavilion-tiger-hill-from-twelve-views-of-tiger-hill-suzhou-11.jpg
+  width: 4506
+  height: 3384
+  bytes: 4817183
+  sha256: 90dcc540d03e691a4fa8a5e17bfaeed8718621333ffa03674cf2cfcb6318c03f
+colors:
+  dominant:
+    - hex: '#b2a899'
+      share: 0.213
+    - hex: '#9c9487'
+      share: 0.201
+    - hex: '#c7baa7'
+      share: 0.195
+    - hex: '#857f73'
+      share: 0.176
+    - hex: '#6c685f'
+      share: 0.138
+  brightness: 0.6
+  key: 0.728
+  shadows: 0.407
+  warmth: 0.315
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A bamboo pavilion stands among trees on Tiger Hill near Suzhou, with a visitor below.
+    The leaf is from Shen Zhou's Twelve Views of Tiger Hill, which follow a visit from the
+    canal to the monastery at the top.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

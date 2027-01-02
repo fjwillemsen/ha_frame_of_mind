@@ -1,0 +1,94 @@
+schema_version: 1
+id: cox-tradition
+title: Tradition
+artist:
+  name: Kenyon Cox
+  born: 1856
+  died: 1919
+  nationality: American
+date:
+  display: '1916'
+  year: 1916
+medium: oil on canvas
+dimensions_cm:
+  height: 106.0
+  width: 165.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1917.9'
+  url: https://clevelandart.org/art/1917.9
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1917.9
+  file_url: https://openaccess-cdn.clevelandart.org/1917.9/1917.9_full.tif
+  width: 5000
+  height: 3153
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1919; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of J. D. Cox
+image:
+  file: cox-tradition.jpg
+  crop:
+    x: 0
+    y: 170
+    width: 5000
+    height: 2812
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1844814
+  sha256: fa9989c4434700bbfd2bcdd1fd27a67d98b224b86950ef63f9ac9f58ab3d0bc5
+image_full:
+  file: cox-tradition.jpg
+  width: 5000
+  height: 3153
+  bytes: 3176144
+  sha256: d74b337c409864c426e06c7b00d7143b4d29fc5fe6efca04574e47451a1bc00d
+colors:
+  dominant:
+    - hex: '#4d3426'
+      share: 0.253
+    - hex: '#c4b086'
+      share: 0.249
+    - hex: '#896d48'
+      share: 0.192
+    - hex: '#34442b'
+      share: 0.112
+    - hex: '#768e65'
+      share: 0.106
+  brightness: 0.46
+  key: 0.702
+  shadows: 0.203
+  warmth: 0.661
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A woman in green carries the lamp of knowledge from a figure of the past to the painters
+    of today, watched by cupids and classical figures. Cox, an American muralist, was a champion
+    of the classical tradition.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: buncho-beauties-at-the-seashore
+title: Beauties at the Seashore
+artist:
+  name: Ippitsusai Bunchō
+  born: null
+  died: null
+  nationality: Japanese
+date:
+  display: c. 1765–92
+  year: 1792
+medium: hanging scroll; ink and color on paper
+dimensions_cm:
+  height: 41.3
+  width: 54.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1963.506'
+  url: https://clevelandart.org/art/1963.506
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1963.506
+  file_url: https://openaccess-cdn.clevelandart.org/1963.506/1963.506_full.tif
+  width: 7480
+  height: 5770
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1792; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: buncho-beauties-at-the-seashore.jpg
+  crop:
+    x: 60
+    y: 812
+    width: 7368
+    height: 4145
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1943978
+  sha256: 5492eb1fa489e3366455cfcec4ffbfef70fb983f64aeee168083fda9dd36d891
+image_full:
+  file: buncho-beauties-at-the-seashore.jpg
+  width: 5516
+  height: 4208
+  bytes: 4938785
+  sha256: d4983048fe76fc1e403306db69142795c13ee12e29a32a56222f3c0c03c95759
+colors:
+  dominant:
+    - hex: '#d2beab'
+      share: 0.572
+    - hex: '#c4b09a'
+      share: 0.277
+    - hex: '#b49e87'
+      share: 0.107
+    - hex: '#93896f'
+      share: 0.026
+    - hex: '#564f48'
+      share: 0.011
+  brightness: 0.742
+  key: 0.832
+  shadows: 0.673
+  warmth: 0.478
+tier: c
+tags:
+  seasons:
+    - spring
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Elegant women cool off by the water on an early summer evening, one smoking a pipe, beneath
+    a willow. Ippitsusai Bunchō was a print designer in Edo, known for his graceful figures.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

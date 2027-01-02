@@ -1,0 +1,95 @@
+schema_version: 1
+id: france-banks-of-the-seine
+title: Banks of the Seine
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: France
+date:
+  display: not dated
+  year: 1900
+medium: oil on fabric
+dimensions_cm:
+  height: 32.3
+  width: 55.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1940.540'
+  url: https://clevelandart.org/art/1940.540
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1940.540
+  file_url: https://openaccess-cdn.clevelandart.org/1940.540/1940.540_full.tif
+  width: 7628
+  height: 4402
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1900; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of James Parmelee
+image:
+  file: france-banks-of-the-seine.jpg
+  crop:
+    x: 0
+    y: 55
+    width: 7628
+    height: 4291
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3020748
+  sha256: 3d6d9fb98ffc87650df6b6811db5e62e1a5cef86b2763525b1011836bd04df15
+image_full:
+  file: france-banks-of-the-seine.jpg
+  width: 7486
+  height: 4320
+  bytes: 10313330
+  sha256: 028265383edca602b868011cdaf4cebeba22e74a3bed78f3d8c9c8389d47ff0d
+colors:
+  dominant:
+    - hex: '#aea88a'
+      share: 0.3
+    - hex: '#a6b197'
+      share: 0.254
+    - hex: '#6c755b'
+      share: 0.184
+    - hex: '#575421'
+      share: 0.129
+    - hex: '#a3854d'
+      share: 0.077
+  brightness: 0.576
+  key: 0.756
+  shadows: 0.333
+  warmth: 0.602
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A towpath runs along the Seine past a village, with barges on the river under a summer
+    sky. It was once thought to be by Boudin, but the painter is not known.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

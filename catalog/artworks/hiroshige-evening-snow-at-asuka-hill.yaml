@@ -1,0 +1,95 @@
+schema_version: 1
+id: hiroshige-evening-snow-at-asuka-hill
+title: Evening Snow at Asuka Hill, from the series Eight Views of the Environs of Edo
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: c. 1837–38
+  year: 1843
+medium: color woodblock print
+dimensions_cm:
+  height: 22.0
+  width: 34.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1940.983'
+  url: https://clevelandart.org/art/1940.983
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1940.983
+  file_url: https://openaccess-cdn.clevelandart.org/1940.983/1940.983_full.tif
+  width: 7207
+  height: 4664
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of James Parmelee
+image:
+  file: hiroshige-evening-snow-at-asuka-hill.jpg
+  crop:
+    x: 151
+    y: 376
+    width: 6912
+    height: 3888
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3089509
+  sha256: 87fccc7b1494070a49185db6ab0ea514b41652d8bc1795145f97f286ef134c8d
+image_full:
+  file: hiroshige-evening-snow-at-asuka-hill.jpg
+  width: 6402
+  height: 4208
+  bytes: 9555801
+  sha256: 65c0d1c0d09eca6045c1a1a3aa0b8547ffb981545a3cce699b79611f1b910ade
+colors:
+  dominant:
+    - hex: '#b2a38d'
+      share: 0.311
+    - hex: '#83796b'
+      share: 0.258
+    - hex: '#726a5d'
+      share: 0.152
+    - hex: '#9e917e'
+      share: 0.107
+    - hex: '#565147'
+      share: 0.099
+  brightness: 0.528
+  key: 0.652
+  shadows: 0.323
+  warmth: 0.381
+tier: a
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Travellers climb a snowy hill under falling snow, among trees bent with white. Hiroshige
+    made the series Eight Views of the Environs of Edo for a club of comic poets.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

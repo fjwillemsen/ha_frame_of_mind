@@ -1,0 +1,94 @@
+schema_version: 1
+id: bradford-labrador-coast
+title: Labrador Coast
+artist:
+  name: William Bradford
+  born: 1823
+  died: 1892
+  nationality: American
+date:
+  display: c. 1860
+  year: 1865
+medium: oil on canvas
+dimensions_cm:
+  height: 46.0
+  width: 76.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1965.234'
+  url: https://clevelandart.org/art/1965.234
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1965.234
+  file_url: https://openaccess-cdn.clevelandart.org/1965.234/1965.234_full.tif
+  width: 6378
+  height: 3792
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1892; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: bradford-labrador-coast.jpg
+  crop:
+    x: 0
+    y: 102
+    width: 6378
+    height: 3588
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1603739
+  sha256: fbe57c0eb95883f5a4cd1098fd8e57ae62a15a685631d31b158cb3b4b2b58c54
+image_full:
+  file: bradford-labrador-coast.jpg
+  width: 6378
+  height: 3792
+  bytes: 4306513
+  sha256: 145731cf10381225e184b871c8222be4bd94b52eeaaee39af06754d0a048e99a
+colors:
+  dominant:
+    - hex: '#37332a'
+      share: 0.418
+    - hex: '#4b4434'
+      share: 0.201
+    - hex: '#2b251e'
+      share: 0.181
+    - hex: '#615841'
+      share: 0.11
+    - hex: '#83704b'
+      share: 0.067
+  brightness: 0.262
+  key: 0.376
+  shadows: 0.16
+  warmth: 0.376
+tier: b
+tags:
+  seasons: []
+  weather:
+    - storm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A storm darkens the rugged coast of Labrador, while people and dogs gather on the beach.
+    Bradford sailed north many times to paint the Arctic coasts and icebergs.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

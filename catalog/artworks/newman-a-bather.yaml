@@ -1,0 +1,96 @@
+schema_version: 1
+id: newman-a-bather
+title: A Bather
+artist:
+  name: Robert Loftin Newman
+  born: 1827
+  died: 1912
+  nationality: American
+date:
+  display: 1800s
+  year: 1899
+medium: oil on canvas
+dimensions_cm:
+  height: 15.8
+  width: 21.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1938.47'
+  url: https://clevelandart.org/art/1938.47
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1938.47
+  file_url: https://openaccess-cdn.clevelandart.org/1938.47/1938.47_full.tif
+  width: 5701
+  height: 4259
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1912; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Bequest of Mrs. Henry A. Everett for the Dorothy Burnham
+    Everett Memorial Collection
+image:
+  file: newman-a-bather.jpg
+  crop:
+    x: 0
+    y: 526
+    width: 5701
+    height: 3207
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1774267
+  sha256: 6469a90048c01bfb6b24931996e99818b6d247c2241a03fe8b9b264c9d9e8cd6
+image_full:
+  file: newman-a-bather.jpg
+  width: 5701
+  height: 4259
+  bytes: 4777128
+  sha256: 4a2e1a242603212346e05372c93c4c94ad8d74c868b7dd9f5af5a100c62ce3dc
+colors:
+  dominant:
+    - hex: '#2a170d'
+      share: 0.342
+    - hex: '#381b0b'
+      share: 0.294
+    - hex: '#1a1f19'
+      share: 0.127
+    - hex: '#ad6607'
+      share: 0.087
+    - hex: '#7d3c0d'
+      share: 0.082
+  brightness: 0.172
+  key: 0.391
+  shadows: 0.084
+  warmth: 0.618
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: americas
+  medium: painting
+content:
+  nudity: true
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A nude bather sits on a red cloth in a dark landscape, painted in soft, glowing colour.
+    Newman was an American painter of dreamy figures, much influenced by the Barbizon painter
+    Millet.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

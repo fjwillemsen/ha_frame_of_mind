@@ -1,0 +1,95 @@
+schema_version: 1
+id: strozzi-the-healing-of-tobit
+title: The Healing of Tobit
+artist:
+  name: Bernardo Strozzi
+  born: 1581
+  died: 1644
+  nationality: Italian
+date:
+  display: c. 1625
+  year: 1630
+medium: oil on wood
+dimensions_cm:
+  height: 57.2
+  width: 80.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1993.5'
+  url: https://clevelandart.org/art/1993.5
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1993.5
+  file_url: https://openaccess-cdn.clevelandart.org/1993.5/1993.5_full.tif
+  width: 6000
+  height: 3876
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1644; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, John L. Severance Fund and Mr. and Mrs. William H. Marlatt
+    Fund
+image:
+  file: strozzi-the-healing-of-tobit.jpg
+  crop:
+    x: 0
+    y: 250
+    width: 6000
+    height: 3375
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1750130
+  sha256: ffdd5f9563c49e446f9cf70d8ef5fac3ae9edf331e8997a308e2f4d382ee225a
+image_full:
+  file: strozzi-the-healing-of-tobit.jpg
+  width: 6000
+  height: 3876
+  bytes: 4362271
+  sha256: 970aa1a3ddc67fa5c924655c943af2a52c094dcc6c534320adbff34b213fe3a8
+colors:
+  dominant:
+    - hex: '#241d18'
+      share: 0.325
+    - hex: '#605b48'
+      share: 0.214
+    - hex: '#3e372c'
+      share: 0.157
+    - hex: '#aa9786'
+      share: 0.153
+    - hex: '#582e22'
+      share: 0.105
+  brightness: 0.296
+  key: 0.492
+  shadows: 0.099
+  warmth: 0.378
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The young Tobias and the angel Raphael restore his old father's sight, at the end of the
+    story told in the Book of Tobit. Strozzi was a Genoese painter who later worked in Venice.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

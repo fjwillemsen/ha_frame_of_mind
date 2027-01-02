@@ -1,0 +1,96 @@
+schema_version: 1
+id: homer-early-morning-after-a-storm-at-sea
+title: Early Morning After a Storm at Sea
+artist:
+  name: Winslow Homer
+  born: 1836
+  died: 1910
+  nationality: American
+date:
+  display: 1900–1903
+  year: 1903
+medium: oil on canvas
+dimensions_cm:
+  height: 111.0
+  width: 160.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1924.195'
+  url: https://clevelandart.org/art/1924.195
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1924.195
+  file_url: https://openaccess-cdn.clevelandart.org/1924.195/1924.195_full.tif
+  width: 6000
+  height: 3618
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1910; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of J. H. Wade
+image:
+  file: homer-early-morning-after-a-storm-at-sea.jpg
+  crop:
+    x: 0
+    y: 122
+    width: 6000
+    height: 3375
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2082611
+  sha256: 71fe0dc3300f4e71197830bf587e420a15980e355c83236b907d1dbbcd2c5a77
+image_full:
+  file: homer-early-morning-after-a-storm-at-sea.jpg
+  width: 6000
+  height: 3618
+  bytes: 5197090
+  sha256: 5eff597a4ad0ee7660d068e2b4fd79be7330640fc0d7e00942bd163338436c12
+colors:
+  dominant:
+    - hex: '#817f7d'
+      share: 0.323
+    - hex: '#606766'
+      share: 0.185
+    - hex: '#1a1a1a'
+      share: 0.133
+    - hex: '#c4bfb9'
+      share: 0.13
+    - hex: '#a6a09b'
+      share: 0.123
+  brightness: 0.473
+  key: 0.639
+  shadows: 0.13
+  warmth: 0.053
+tier: a
+tags:
+  seasons: []
+  weather:
+    - storm
+    - wind
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The Atlantic surf pounds the rocky coast of Prouts Neck, Maine, in the grey light after
+    a storm. Homer lived there for the last decades of his life and painted the sea in all
+    its moods.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: teniers-landscape-with-peasants-dancing
+title: Landscape with Peasants Dancing
+artist:
+  name: David Teniers
+  born: 1610
+  died: 1690
+  nationality: Flemish
+date:
+  display: c. 1645–50
+  year: 1655
+medium: oil on wood
+dimensions_cm:
+  height: 69.0
+  width: 96.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1996.271'
+  url: https://clevelandart.org/art/1996.271
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1996.271
+  file_url: https://openaccess-cdn.clevelandart.org/1996.271/1996.271_full.tif
+  width: 6180
+  height: 3876
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1690; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of the Frances W. Ingalls Trust
+image:
+  file: teniers-landscape-with-peasants-dancing.jpg
+  crop:
+    x: 0
+    y: 349
+    width: 6180
+    height: 3476
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2211225
+  sha256: e8ae8a629c0c8a8bdbf87320efd9ac6639e8c4f6ef18467f67c57a0a316c549d
+image_full:
+  file: teniers-landscape-with-peasants-dancing.jpg
+  width: 6180
+  height: 3876
+  bytes: 6060732
+  sha256: 0c2ac52271d569924f16b91c23cdb197e76278f1cbd448af4bb9e53ed652e5cb
+colors:
+  dominant:
+    - hex: '#a9a9a3'
+      share: 0.314
+    - hex: '#8c8981'
+      share: 0.194
+    - hex: '#302518'
+      share: 0.19
+    - hex: '#543c23'
+      share: 0.154
+    - hex: '#736247'
+      share: 0.086
+  brightness: 0.466
+  key: 0.647
+  shadows: 0.158
+  warmth: 0.389
+tier: b
+tags:
+  seasons: []
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Villagers dance to a bagpipe in front of a country inn, in a wide landscape with a castle.
+    Teniers was one of the great Flemish painters of peasant life.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

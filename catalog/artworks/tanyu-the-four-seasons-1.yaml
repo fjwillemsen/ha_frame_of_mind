@@ -1,0 +1,93 @@
+schema_version: 1
+id: tanyu-the-four-seasons-1
+title: The Four Seasons
+artist:
+  name: Kano Tan’yū
+  born: 1602
+  died: 1674
+  nationality: Japanese
+date:
+  display: '1668'
+  year: 1668
+medium: Six-panel folding screen, ink and slight color on paper
+dimensions_cm:
+  height: 174.0
+  width: 381.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1992.394.1
+  url: https://clevelandart.org/art/1992.394.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1992.394.1
+  file_url: https://openaccess-cdn.clevelandart.org/1992.394.1/1992.394.1_full.tif
+  width: 16578
+  height: 7842
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1674; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Maud Eells Corning
+image:
+  file: tanyu-the-four-seasons-1.jpg
+  crop:
+    x: 2916
+    y: 471
+    width: 12326
+    height: 6933
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1613274
+  sha256: 363191b1ea2b0700c09325159ff4f5a46513398cc365b6de1f521fb294fa7d15
+image_full:
+  file: tanyu-the-four-seasons-1.jpg
+  width: 7680
+  height: 3212
+  bytes: 4612776
+  sha256: fec6cd20d3d0028c4ad34d7285d95a8d3d7b9c0ce3114c9bc5c643ad7198f42b
+colors:
+  dominant:
+    - hex: '#bea382'
+      share: 0.311
+    - hex: '#d0b492'
+      share: 0.25
+    - hex: '#ab9373'
+      share: 0.241
+    - hex: '#9f825e'
+      share: 0.08
+    - hex: '#8c7a61'
+      share: 0.078
+  brightness: 0.652
+  key: 0.798
+  shadows: 0.539
+  warmth: 0.67
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Pines, islands and a temple by the water make up a spacious landscape of spring and summer.
+    Kano Tan'yū, grandson of the great Eitoku, painted the Four Seasons in 1668.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

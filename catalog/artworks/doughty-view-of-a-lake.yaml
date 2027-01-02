@@ -1,0 +1,94 @@
+schema_version: 1
+id: doughty-view-of-a-lake
+title: View of a Lake
+artist:
+  name: Thomas Doughty
+  born: 1793
+  died: 1856
+  nationality: American
+date:
+  display: c. 1830s
+  year: 1839
+medium: oil on canvas
+dimensions_cm:
+  height: 53.3
+  width: 69.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1963.574'
+  url: https://clevelandart.org/art/1963.574
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1963.574
+  file_url: https://openaccess-cdn.clevelandart.org/1963.574/1963.574_full.tif
+  width: 5214
+  height: 3573
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1856; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: doughty-view-of-a-lake.jpg
+  crop:
+    x: 0
+    y: 320
+    width: 5214
+    height: 2933
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1939363
+  sha256: b4229aab778faa386496e68153eb99c1356b4f6a68a4ca9ab5401ae30e2a78e4
+image_full:
+  file: doughty-view-of-a-lake.jpg
+  width: 5214
+  height: 3573
+  bytes: 3743626
+  sha256: 8a43e1b1de6945f92c3c800270a5cf7ee2eb0a7f40c3fa63aa7ea26f4ec0a7a0
+colors:
+  dominant:
+    - hex: '#c3b79a'
+      share: 0.2
+    - hex: '#d7cfb5'
+      share: 0.172
+    - hex: '#25241b'
+      share: 0.171
+    - hex: '#615339'
+      share: 0.164
+    - hex: '#403827'
+      share: 0.158
+  brightness: 0.479
+  key: 0.692
+  shadows: 0.144
+  warmth: 0.515
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A still lake lies among wooded hills, with two hunters and a dog at the water's edge.
+    Doughty, largely self-taught, was one of the first American artists to work only as a
+    landscape painter.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

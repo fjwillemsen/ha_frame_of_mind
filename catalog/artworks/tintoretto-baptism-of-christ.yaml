@@ -1,0 +1,93 @@
+schema_version: 1
+id: tintoretto-baptism-of-christ
+title: Baptism of Christ
+artist:
+  name: Jacopo Tintoretto
+  born: 1518
+  died: 1594
+  nationality: Italian
+date:
+  display: 1580s
+  year: 1589
+medium: oil on canvas
+dimensions_cm:
+  height: 200.0
+  width: 286.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1950.400'
+  url: https://clevelandart.org/art/1950.400
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1950.400
+  file_url: https://openaccess-cdn.clevelandart.org/1950.400/1950.400_full.tif
+  width: 7000
+  height: 4638
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1594; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of the Hanna Fund
+image:
+  file: tintoretto-baptism-of-christ.jpg
+  crop:
+    x: 0
+    y: 110
+    width: 7000
+    height: 3938
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2836903
+  sha256: 037b24c44df797207abe4438710cbc848ca1478b7572c4bb05190bc8bff22c3f
+image_full:
+  file: tintoretto-baptism-of-christ.jpg
+  width: 6520
+  height: 4320
+  bytes: 8785313
+  sha256: eef706e8eb4da25f9af517374cb5215588b7caf4b10cfef2c9371247361d9095
+colors:
+  dominant:
+    - hex: '#594c3c'
+      share: 0.27
+    - hex: '#363026'
+      share: 0.21
+    - hex: '#7c8980'
+      share: 0.138
+    - hex: '#846e56'
+      share: 0.135
+    - hex: '#aba28c'
+      share: 0.13
+  brightness: 0.407
+  key: 0.563
+  shadows: 0.203
+  warmth: 0.355
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    John the Baptist baptises Christ in the river Jordan, as angels bring cloths and the heavens
+    open above. Tintoretto, with his dramatic light, was one of the great painters of Venice.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

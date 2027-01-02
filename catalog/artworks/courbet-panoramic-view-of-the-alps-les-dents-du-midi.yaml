@@ -1,0 +1,96 @@
+schema_version: 1
+id: courbet-panoramic-view-of-the-alps-les-dents-du-midi
+title: Panoramic View of the Alps, Les Dents du Midi
+artist:
+  name: Gustave Courbet
+  born: 1819
+  died: 1877
+  nationality: French
+date:
+  display: '1877'
+  year: 1877
+medium: oil on fabric
+dimensions_cm:
+  height: 172.0
+  width: 230.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1964.420'
+  url: https://clevelandart.org/art/1964.420
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.420
+  file_url: https://openaccess-cdn.clevelandart.org/1964.420/1964.420_full.tif
+  width: 5905
+  height: 4216
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1877; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, John L. Severance Fund and various donors by exchange
+image:
+  file: courbet-panoramic-view-of-the-alps-les-dents-du-midi.jpg
+  crop:
+    x: 0
+    y: 555
+    width: 5905
+    height: 3322
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2349225
+  sha256: 12c9966c75762fbfe5a16f463bcbcc17335eaadaaa7c67780239e0a326dbf55d
+image_full:
+  file: courbet-panoramic-view-of-the-alps-les-dents-du-midi.jpg
+  width: 5905
+  height: 4216
+  bytes: 6979895
+  sha256: 670b1f74fc063fa451021ca514a00332255f42837515baf9b3201d1ce460f5da
+colors:
+  dominant:
+    - hex: '#303633'
+      share: 0.325
+    - hex: '#3a4b4a'
+      share: 0.219
+    - hex: '#d0d9cf'
+      share: 0.139
+    - hex: '#a0bdbf'
+      share: 0.132
+    - hex: '#555e47'
+      share: 0.108
+  brightness: 0.438
+  key: 0.608
+  shadows: 0.207
+  warmth: 0.07
+tier: a
+tags:
+  seasons: []
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The snow-capped Dents du Midi rise above the valley of the Rhône, with cows grazing in
+    the foreground. Courbet was still working on it when he died in exile in Switzerland in
+    1877.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: ruisdael-landscape-with-a-windmill
+title: Landscape with a Windmill
+artist:
+  name: Jacob van Ruisdael
+  born: null
+  died: null
+  nationality: Dutch
+date:
+  display: '1646'
+  year: 1646
+medium: oil on wood
+dimensions_cm:
+  height: 69.0
+  width: 88.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1967.19'
+  url: https://clevelandart.org/art/1967.19
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1967.19
+  file_url: https://openaccess-cdn.clevelandart.org/1967.19/1967.19_full.tif
+  width: 6096
+  height: 4395
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1646; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: ruisdael-landscape-with-a-windmill.jpg
+  crop:
+    x: 0
+    y: 483
+    width: 6096
+    height: 3428
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2400334
+  sha256: a621b0561e66a0b312a6bd1c78e6543ec0c344800cc6469533d258255b1e8f8c
+image_full:
+  file: ruisdael-landscape-with-a-windmill.jpg
+  width: 5992
+  height: 4320
+  bytes: 7389655
+  sha256: cb659f980c60ef57fe64af60de75b41c1567971ca3df1d6ad339e0a8f42d7106
+colors:
+  dominant:
+    - hex: '#262217'
+      share: 0.299
+    - hex: '#bec0b4'
+      share: 0.223
+    - hex: '#82857a'
+      share: 0.161
+    - hex: '#a2a9a4'
+      share: 0.159
+    - hex: '#433822'
+      share: 0.106
+  brightness: 0.46
+  key: 0.684
+  shadows: 0.121
+  warmth: 0.302
+tier: a
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A windmill rises dark against a cloudy sky beside a wooded road, with a few figures below.
+    Jacob van Ruisdael painted it when he was still a teenager.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

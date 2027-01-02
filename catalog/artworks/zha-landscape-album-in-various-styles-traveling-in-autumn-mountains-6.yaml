@@ -1,0 +1,94 @@
+schema_version: 1
+id: zha-landscape-album-in-various-styles-traveling-in-autumn-mountains-6
+title: 'Landscape Album in Various Styles: Traveling in Autumn Mountains'
+artist:
+  name: Zha Shibiao
+  born: 1615
+  died: 1698
+  nationality: Chinese
+date:
+  display: '1684'
+  year: 1684
+medium: album leaf, ink and light color on paper
+dimensions_cm:
+  height: 29.9
+  width: 39.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1955.37.6
+  url: https://clevelandart.org/art/1955.37.6
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1955.37.6
+  file_url: https://openaccess-cdn.clevelandart.org/1955.37.6/1955.37.6_full.tif
+  width: 5368
+  height: 4020
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1698; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Severance A. Millikin
+image:
+  file: zha-landscape-album-in-various-styles-traveling-in-autumn-mountains-6.jpg
+  crop:
+    x: 0
+    y: 402
+    width: 5368
+    height: 3020
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2340592
+  sha256: 7793e930d5a6766a88b509e8bd7a7e537c3fe238d340d676e8a64f6c55a21567
+image_full:
+  file: zha-landscape-album-in-various-styles-traveling-in-autumn-mountains-6.jpg
+  width: 5368
+  height: 3581
+  bytes: 5553270
+  sha256: 5c516f835aa64fcae6d28f1852f10e8faa26f5a075e163e07344778aff0157b0
+colors:
+  dominant:
+    - hex: '#dcd2bf'
+      share: 0.584
+    - hex: '#ccbda9'
+      share: 0.178
+    - hex: '#b4a795'
+      share: 0.091
+    - hex: '#999182'
+      share: 0.074
+    - hex: '#7c776b'
+      share: 0.049
+  brightness: 0.772
+  key: 0.887
+  shadows: 0.592
+  warmth: 0.402
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Travellers with a donkey pass beneath trees turning red in the autumn mountains. It is
+    a leaf from Zha Shibiao's album of 1684.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

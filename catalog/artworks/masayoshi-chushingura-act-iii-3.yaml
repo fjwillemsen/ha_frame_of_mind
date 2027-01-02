@@ -1,0 +1,95 @@
+schema_version: 1
+id: masayoshi-chushingura-act-iii-3
+title: >-
+  Chushingura: Act III (from the series Perspective Pictures for The Treasure House of Loyalty)
+artist:
+  name: Kitao Masayoshi
+  born: 1761
+  died: 1824
+  nationality: Japanese
+date:
+  display: c. 1790s
+  year: 1799
+medium: color woodblock print
+dimensions_cm:
+  height: 30.1
+  width: 42.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1985.338.3
+  url: https://clevelandart.org/art/1985.338.3
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.338.3
+  file_url: https://openaccess-cdn.clevelandart.org/1985.338.3/1985.338.3_full.tif
+  width: 7419
+  height: 5441
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1824; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: masayoshi-chushingura-act-iii-3.jpg
+  crop:
+    x: 244
+    y: 1655
+    width: 6336
+    height: 3563
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3147106
+  sha256: ac6a2cb281d80052149e5abd8644bd7e78b0a2ccfcc057b4cc6e696780a8e1f9
+image_full:
+  file: masayoshi-chushingura-act-iii-3.jpg
+  width: 5030
+  height: 4143
+  bytes: 7026630
+  sha256: eab950ef58ed8c557d258a2c5d5247f07bc572cd3ea99914f75e5931559fe957
+colors:
+  dominant:
+    - hex: '#b9a993'
+      share: 0.361
+    - hex: '#9b8d7a'
+      share: 0.256
+    - hex: '#726e5f'
+      share: 0.147
+    - hex: '#514d42'
+      share: 0.097
+    - hex: '#bc7e6b'
+      share: 0.092
+  brightness: 0.582
+  key: 0.725
+  shadows: 0.396
+  warmth: 0.464
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: true
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Act III of the Chūshingura, in which Lord Enya draws his sword on the insulting Moronao
+    inside the palace. His attack sets off the whole story of revenge.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

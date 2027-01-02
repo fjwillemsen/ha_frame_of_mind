@@ -1,0 +1,95 @@
+schema_version: 1
+id: doan-cucumber-and-eggplants
+title: Cucumber and Eggplants
+artist:
+  name: Yamada Dōan
+  born: null
+  died: 1571
+  nationality: Japanese
+date:
+  display: 1500s
+  year: 1571
+medium: hanging scroll; ink on paper
+dimensions_cm:
+  height: 28.0
+  width: 44.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1982.11'
+  url: https://clevelandart.org/art/1982.11
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1982.11
+  file_url: https://openaccess-cdn.clevelandart.org/1982.11/1982.11_full.tif
+  width: 5000
+  height: 3288
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1571; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: doan-cucumber-and-eggplants.jpg
+  crop:
+    x: 115
+    y: 329
+    width: 4720
+    height: 2655
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1761580
+  sha256: 0ddd85fd35148949c9a32dcbb4f9c9c0ad7f3d3f280d019cdeb546c894a32806
+image_full:
+  file: doan-cucumber-and-eggplants.jpg
+  width: 4720
+  height: 3032
+  bytes: 2745909
+  sha256: 9c6522943ce8fc9dbc10513c35defde1e683cb38f9256cc89be419192e149cb8
+colors:
+  dominant:
+    - hex: '#b4a694'
+      share: 0.383
+    - hex: '#a59786'
+      share: 0.336
+    - hex: '#948777'
+      share: 0.162
+    - hex: '#71685c'
+      share: 0.043
+    - hex: '#514b42'
+      share: 0.042
+  brightness: 0.607
+  key: 0.716
+  shadows: 0.45
+  warmth: 0.391
+tier: c
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A cucumber and two eggplants hang on a vine, painted in a few strokes of ink. Still lifes
+    were rare in East Asian painting, but Zen monks appreciated the depth hidden in such simple
+    subjects.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

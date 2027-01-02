@@ -1,0 +1,95 @@
+schema_version: 1
+id: buncho-returning-sails-off-a-distant-shores-from-eight-views-of-xiao-3
+title: Returning Sails off a Distant Shores, from Eight Views of Xiao-Xiang
+artist:
+  name: Tani Bunchō
+  born: 1763
+  died: 1841
+  nationality: Japanese
+date:
+  display: '1788'
+  year: 1788
+medium: album leaf remounted as a hanging scroll; ink and color on paper
+dimensions_cm:
+  height: 29.5
+  width: 49.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1980.188.3
+  url: https://clevelandart.org/art/1980.188.3
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.188.3
+  file_url: https://openaccess-cdn.clevelandart.org/1980.188.3/1980.188.3_full.tif
+  width: 13132
+  height: 8165
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1841; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund
+image:
+  file: buncho-returning-sails-off-a-distant-shores-from-eight-views-of-xiao-3.jpg
+  crop:
+    x: 236
+    y: 552
+    width: 12633
+    height: 7107
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2248084
+  sha256: 10947c2c67a33f9b3ace9bd2256ff056049a48b98d27a57ef6f97cdd20b1997c
+image_full:
+  file: buncho-returning-sails-off-a-distant-shores-from-eight-views-of-xiao-3.jpg
+  width: 6684
+  height: 4017
+  bytes: 7189353
+  sha256: 97cb874cc3a1d80b1591ac0870bca5c0cbb30b0c4969d0b36687fb059c6336c1
+colors:
+  dominant:
+    - hex: '#dbcdbd'
+      share: 0.519
+    - hex: '#b7a79a'
+      share: 0.123
+    - hex: '#ccb9a8'
+      share: 0.12
+    - hex: '#a4978c'
+      share: 0.117
+    - hex: '#91857d'
+      share: 0.084
+  brightness: 0.748
+  key: 0.864
+  shadows: 0.584
+  warmth: 0.348
+tier: b
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Boats sail home across the water past rocky shores and a temple in the mountains. It is
+    one of Tani Bunchō's Eight Views of Xiao-Xiang, scenes of the lakes and rivers of southern
+    China.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,93 @@
+schema_version: 1
+id: italy-venus-discovering-the-dead-adonis
+title: Venus Discovering the Dead Adonis
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Italy
+date:
+  display: c. 1650
+  year: 1655
+medium: oil on canvas
+dimensions_cm:
+  height: 213.5
+  width: 268.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1965.19'
+  url: https://clevelandart.org/art/1965.19
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1965.19
+  file_url: https://openaccess-cdn.clevelandart.org/1965.19/1965.19_full.tif
+  width: 13132
+  height: 9902
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1655; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: italy-venus-discovering-the-dead-adonis.jpg
+  crop:
+    x: 0
+    y: 2058
+    width: 13132
+    height: 7388
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1895158
+  sha256: 470279bdae1e86814dfd09003f0fcc1785753b6a4c67e4066b6678122284f771
+image_full:
+  file: italy-venus-discovering-the-dead-adonis.jpg
+  width: 5729
+  height: 4320
+  bytes: 5480948
+  sha256: 59b8df130353d94aceff1523a4a7814b69924b74e732d9f813708600cd213047
+colors:
+  dominant:
+    - hex: '#211b17'
+      share: 0.425
+    - hex: '#372c20'
+      share: 0.194
+    - hex: '#5f5745'
+      share: 0.128
+    - hex: '#97866a'
+      share: 0.122
+    - hex: '#62492c'
+      share: 0.082
+  brightness: 0.235
+  key: 0.391
+  shadows: 0.082
+  warmth: 0.38
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: true
+  violence: true
+  religious: false
+  mythology: true
+  notes: null
+description:
+  en: >-
+    Venus finds her lover Adonis lying dead, killed by the boar he insisted on hunting, as
+    cupids look on. The painter, probably Italian, is not known.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

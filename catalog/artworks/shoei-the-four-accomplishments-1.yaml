@@ -1,0 +1,95 @@
+schema_version: 1
+id: shoei-the-four-accomplishments-1
+title: The Four Accomplishments
+artist:
+  name: Kano Shōei
+  born: 1519
+  died: 1592
+  nationality: Japanese
+date:
+  display: late 1500s–early 1600s
+  year: 1615
+medium: One of a pair of six-panel folding screens; ink and slight color on paper
+dimensions_cm:
+  height: 153.0
+  width: 358.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1979.46.1
+  url: https://clevelandart.org/art/1979.46.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1979.46.1
+  file_url: https://openaccess-cdn.clevelandart.org/1979.46.1/1979.46.1_full.tif
+  width: 17404
+  height: 8002
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1592; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: shoei-the-four-accomplishments-1.jpg
+  crop:
+    x: 4652
+    y: 576
+    width: 12178
+    height: 6851
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2580127
+  sha256: 255a66f100f8ac9b59027e901b2c2f92ba4bb1df141bc987a9786d4e48900a49
+image_full:
+  file: shoei-the-four-accomplishments-1.jpg
+  width: 7158
+  height: 3023
+  bytes: 6110566
+  sha256: aed69d5c359184df3fdef298438b9cb2712d002f3f6e9cc7ef43b2dcaec3ef28
+colors:
+  dominant:
+    - hex: '#b39f82'
+      share: 0.274
+    - hex: '#97846b'
+      share: 0.179
+    - hex: '#a68c6b'
+      share: 0.162
+    - hex: '#7f6d58'
+      share: 0.152
+    - hex: '#625647'
+      share: 0.141
+  brightness: 0.528
+  key: 0.691
+  shadows: 0.325
+  warmth: 0.55
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Chinese gentlemen play a board game beneath an old pine, in a screen of the Four Accomplishments:
+    music, board games, calligraphy and painting. Kano Shōei was a leading painter of the
+    Kano school.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

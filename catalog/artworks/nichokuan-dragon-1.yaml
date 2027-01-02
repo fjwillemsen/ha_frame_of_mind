@@ -1,0 +1,94 @@
+schema_version: 1
+id: nichokuan-dragon-1
+title: Dragon
+artist:
+  name: Soga Nichokuan
+  born: null
+  died: null
+  nationality: Japanese
+date:
+  display: early to mid-1600s
+  year: 1660
+medium: six-panel folding screen; ink, slight color, gold, and silver on paper
+dimensions_cm:
+  height: 158.1
+  width: 304.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1985.134.1
+  url: https://clevelandart.org/art/1985.134.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.134.1
+  file_url: https://openaccess-cdn.clevelandart.org/1985.134.1/1985.134.1_full.tif
+  width: 33654
+  height: 15546
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1660; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: nichokuan-dragon-1.jpg
+  crop:
+    x: 7787
+    y: 903
+    width: 24430
+    height: 13742
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1794588
+  sha256: 015aaa6ac8f5f13a758a234c2c5d9c51d32704c383cc5d2b88a99dee108b05bf
+image_full:
+  file: nichokuan-dragon-1.jpg
+  width: 7296
+  height: 3136
+  bytes: 4562491
+  sha256: 10d3291d17139e0dde69bb226a46ef453d301ca057d8fdab34c38dc1de1481d9
+colors:
+  dominant:
+    - hex: '#b19880'
+      share: 0.199
+    - hex: '#96816d'
+      share: 0.183
+    - hex: '#7e6b5a'
+      share: 0.182
+    - hex: '#655648'
+      share: 0.165
+    - hex: '#50443a'
+      share: 0.139
+  brightness: 0.492
+  key: 0.639
+  shadows: 0.317
+  warmth: 0.494
+tier: b
+tags:
+  seasons: []
+  weather:
+    - storm
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A dragon twists through swirling storm clouds in dark ink across a folding screen. Dragons
+    and tigers were paired in East Asian art as symbols of balancing forces of nature.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: hokusai-poem-by-emperor-sanjo
+title: >-
+  Poem by Emperor Sanjo, from the series One Hundred Poems by One Hundred Poets Explained
+  by an Old Nurse
+artist:
+  name: Katsushika Hokusai
+  born: 1760
+  died: 1849
+  nationality: Japanese
+date:
+  display: 1835–36
+  year: 1836
+medium: color woodblock print
+dimensions_cm:
+  height: 25.6
+  width: 37.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.326'
+  url: https://clevelandart.org/art/1985.326
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.326
+  file_url: https://openaccess-cdn.clevelandart.org/1985.326/1985.326_full.tif
+  width: 7599
+  height: 5174
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1849; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of J. H. Wade
+image:
+  file: hokusai-poem-by-emperor-sanjo.jpg
+  crop:
+    x: 137
+    y: 563
+    width: 7197
+    height: 4048
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3352429
+  sha256: 0b395fa6994993b1244e57ae8a19a8a076d3c565d89d780efbd3448f4d4833ff
+image_full:
+  file: hokusai-poem-by-emperor-sanjo.jpg
+  width: 6009
+  height: 4148
+  bytes: 9795571
+  sha256: 0202c2393c6ac6b26c6b0f1b91ac46b93a7d767c84782f4a2b53495091f9bfd2
+colors:
+  dominant:
+    - hex: '#a69174'
+      share: 0.268
+    - hex: '#717563'
+      share: 0.241
+    - hex: '#7b4b38'
+      share: 0.144
+    - hex: '#3f504e'
+      share: 0.138
+    - hex: '#243840'
+      share: 0.113
+  brightness: 0.425
+  key: 0.616
+  shadows: 0.221
+  warmth: 0.363
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Courtiers and priests bow at a moonlit ceremony honouring Emperor Sanjō, under a full
+    moon. The print is from Hokusai's late series One Hundred Poems by One Hundred Poets.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

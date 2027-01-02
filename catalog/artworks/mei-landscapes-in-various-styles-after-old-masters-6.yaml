@@ -1,0 +1,94 @@
+schema_version: 1
+id: mei-landscapes-in-various-styles-after-old-masters-6
+title: Landscapes in Various Styles after Old Masters
+artist:
+  name: Mei Qing
+  born: 1623
+  died: 1697
+  nationality: Chinese
+date:
+  display: '1690'
+  year: 1690
+medium: 'album leaf: ink and color on paper'
+dimensions_cm:
+  height: 28.6
+  width: 44.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1962.157.6
+  url: https://clevelandart.org/art/1962.157.6
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1962.157.6
+  file_url: https://openaccess-cdn.clevelandart.org/1962.157.6/1962.157.6_full.tif
+  width: 6588
+  height: 4344
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1697; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: mei-landscapes-in-various-styles-after-old-masters-6.jpg
+  crop:
+    x: 79
+    y: 434
+    width: 6423
+    height: 3613
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2601395
+  sha256: 7bcc4edca89a4d3ff430a9dcacf1f9cd6e7b86c8088f45cb82f29e111bcc2445
+image_full:
+  file: mei-landscapes-in-various-styles-after-old-masters-6.jpg
+  width: 6388
+  height: 4134
+  bytes: 8485479
+  sha256: af7e680d65d118f0dada9a21d14ef9356f9f93b84ce0c1b82309fc92ffb53356
+colors:
+  dominant:
+    - hex: '#e7d5b6'
+      share: 0.421
+    - hex: '#eddcc1'
+      share: 0.419
+    - hex: '#c4b49b'
+      share: 0.083
+    - hex: '#998e7b'
+      share: 0.05
+    - hex: '#645e52'
+      share: 0.021
+  brightness: 0.837
+  key: 0.946
+  shadows: 0.718
+  warmth: 0.567
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    An old, twisted tree leans over a quiet inlet, drawn with a few dry strokes beside the
+    painter's poem. Mei Qing made the album as homage to the great landscape painters before
+    him.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

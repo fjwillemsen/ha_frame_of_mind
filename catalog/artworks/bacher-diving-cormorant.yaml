@@ -1,0 +1,94 @@
+schema_version: 1
+id: bacher-diving-cormorant
+title: Diving Cormorant
+artist:
+  name: Otto H. Bacher
+  born: 1856
+  died: 1909
+  nationality: American
+date:
+  display: '1900'
+  year: 1900
+medium: oil on board
+dimensions_cm:
+  height: 23.0
+  width: 33.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1921.571'
+  url: https://clevelandart.org/art/1921.571
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1921.571
+  file_url: https://openaccess-cdn.clevelandart.org/1921.571/1921.571_full.tif
+  width: 5235
+  height: 3460
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1909; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. Kate H. Ireland
+image:
+  file: bacher-diving-cormorant.jpg
+  crop:
+    x: 283
+    y: 334
+    width: 4627
+    height: 2603
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1981304
+  sha256: e292fd887a20ccb5c75955e64d11206ee1b8f74116faddbeb6b685e021db51c1
+image_full:
+  file: bacher-diving-cormorant.jpg
+  width: 4627
+  height: 3328
+  bytes: 3690657
+  sha256: f75b3550d6530b994e0c30ae03186273457ae902b25ec7fe311167aafda9e767
+colors:
+  dominant:
+    - hex: '#4b5351'
+      share: 0.354
+    - hex: '#5a5c55'
+      share: 0.239
+    - hex: '#626865'
+      share: 0.181
+    - hex: '#373c3c'
+      share: 0.09
+    - hex: '#86857c'
+      share: 0.077
+  brightness: 0.396
+  key: 0.485
+  shadows: 0.301
+  warmth: 0.068
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A cormorant shoots through green water in pursuit of a fish, seen as if through the glass
+    of an aquarium tank. Bacher was an American painter and etcher, and a friend of Whistler's
+    in Venice.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,93 @@
+schema_version: 1
+id: rousseau-cottages-near-larchant
+title: Cottages Near Larchant
+artist:
+  name: Théodore Rousseau
+  born: 1812
+  died: 1867
+  nationality: French
+date:
+  display: not dated
+  year: 1867
+medium: oil on wood panel
+dimensions_cm:
+  height: 13.6
+  width: 17.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1915.728'
+  url: https://clevelandart.org/art/1915.728
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1915.728
+  file_url: https://openaccess-cdn.clevelandart.org/1915.728/1915.728_full.tif
+  width: 6394
+  height: 4959
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1867; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Hinman B. Hurlbut Collection
+image:
+  file: rousseau-cottages-near-larchant.jpg
+  crop:
+    x: 0
+    y: 549
+    width: 6394
+    height: 3596
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2784822
+  sha256: 03d10eb6bf27f4446265a433aee7567dcf5d86fc6e18dec20819616d88ba73d6
+image_full:
+  file: rousseau-cottages-near-larchant.jpg
+  width: 5570
+  height: 4320
+  bytes: 7295330
+  sha256: a52f42761d2854ff3b0d5700d57f7a3e00ddbd454b68ddf77f90b1287057100b
+colors:
+  dominant:
+    - hex: '#1b1814'
+      share: 0.309
+    - hex: '#28241a'
+      share: 0.275
+    - hex: '#8a9392'
+      share: 0.153
+    - hex: '#393221'
+      share: 0.141
+    - hex: '#878276'
+      share: 0.075
+  brightness: 0.244
+  key: 0.402
+  shadows: 0.075
+  warmth: 0.235
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Cottages stand among trees near Larchant, by the forest of Fontainebleau, with a pond
+    in front. Théodore Rousseau was the leading figure of the Barbizon school.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

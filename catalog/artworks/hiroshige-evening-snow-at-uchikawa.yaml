@@ -1,0 +1,95 @@
+schema_version: 1
+id: hiroshige-evening-snow-at-uchikawa
+title: Evening Snow at Uchikawa, from the series Eight Views of Kanazawa
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: 1835–36
+  year: 1836
+medium: color woodblock print
+dimensions_cm:
+  height: 22.0
+  width: 34.9
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1940.987'
+  url: https://clevelandart.org/art/1940.987
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1940.987
+  file_url: https://openaccess-cdn.clevelandart.org/1940.987/1940.987_full.tif
+  width: 7650
+  height: 5090
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of James Parmelee
+image:
+  file: hiroshige-evening-snow-at-uchikawa.jpg
+  crop:
+    x: 291
+    y: 378
+    width: 7092
+    height: 3989
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3234471
+  sha256: 2c83f67584d14d2f2b50810a5b8b1e1fb849c0af394e147bc20348334584e96f
+image_full:
+  file: hiroshige-evening-snow-at-uchikawa.jpg
+  width: 6019
+  height: 3767
+  bytes: 8173266
+  sha256: b9fe0173c8d50333c844fd48315db75adab2f83e79d72d6551ca942c7803a508
+colors:
+  dominant:
+    - hex: '#a39686'
+      share: 0.344
+    - hex: '#bbad99'
+      share: 0.258
+    - hex: '#897c6c'
+      share: 0.137
+    - hex: '#695d50'
+      share: 0.095
+    - hex: '#405f71'
+      share: 0.093
+  brightness: 0.566
+  key: 0.716
+  shadows: 0.354
+  warmth: 0.317
+tier: a
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Snow covers the roofs and trees by the bay at Uchikawa, as travellers carry their loads
+    along the shore. The print is from Hiroshige's Eight Views of Kanazawa.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: howard-evening
+title: Evening
+artist:
+  name: Hugh Huntington Howard
+  born: 1860
+  died: 1927
+  nationality: American
+date:
+  display: before 1919
+  year: 1919
+medium: oil on canvas
+dimensions_cm:
+  height: 55.9
+  width: 76.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1918.175'
+  url: https://clevelandart.org/art/1918.175
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1918.175
+  file_url: https://openaccess-cdn.clevelandart.org/1918.175/1918.175_full.tif
+  width: 5807
+  height: 4280
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1927; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of The Cleveland Art Association
+image:
+  file: howard-evening.jpg
+  crop:
+    x: 0
+    y: 92
+    width: 5807
+    height: 3266
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2025241
+  sha256: df4b880750250a5440dbfd3f330586540741722746af866d5cd3935bed6b96e8
+image_full:
+  file: howard-evening.jpg
+  width: 5807
+  height: 4280
+  bytes: 5775003
+  sha256: f2b237b5816944a6bdd36f33ae4f63ff920b545ec012cd1f9f2024d2e4838d20
+colors:
+  dominant:
+    - hex: '#372d29'
+      share: 0.243
+    - hex: '#4c413a'
+      share: 0.241
+    - hex: '#4f392f'
+      share: 0.198
+    - hex: '#675244'
+      share: 0.14
+    - hex: '#9b7860'
+      share: 0.092
+  brightness: 0.323
+  key: 0.498
+  shadows: 0.19
+  warmth: 0.401
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The sun sets behind the trees of a wood in autumn, filling the sky with orange light above
+    a dark pool. Howard was an American landscape painter in the Tonalist manner.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

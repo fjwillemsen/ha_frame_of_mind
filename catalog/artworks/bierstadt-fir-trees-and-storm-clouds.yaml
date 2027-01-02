@@ -1,0 +1,96 @@
+schema_version: 1
+id: bierstadt-fir-trees-and-storm-clouds
+title: Fir Trees and Storm Clouds
+artist:
+  name: Albert Bierstadt
+  born: 1830
+  died: 1902
+  nationality: American
+date:
+  display: c. 1870
+  year: 1875
+medium: oil on paper mounted on canvas
+dimensions_cm:
+  height: 35.0
+  width: 47.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1982.37'
+  url: https://clevelandart.org/art/1982.37
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1982.37
+  file_url: https://openaccess-cdn.clevelandart.org/1982.37/1982.37_full.tif
+  width: 5049
+  height: 3698
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1902; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: bierstadt-fir-trees-and-storm-clouds.jpg
+  crop:
+    x: 0
+    y: 603
+    width: 5049
+    height: 2840
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2312232
+  sha256: 76f2691f6aaa19295a6a2a67afda2795016197f82843ed1d0862c6e18934517d
+image_full:
+  file: bierstadt-fir-trees-and-storm-clouds.jpg
+  width: 5049
+  height: 3698
+  bytes: 4985932
+  sha256: 82f4103b53d29d3024a115e6a9cf8dc7f859376d712902a30ace287bcb7905ee
+colors:
+  dominant:
+    - hex: '#596469'
+      share: 0.425
+    - hex: '#767873'
+      share: 0.215
+    - hex: '#544c3e'
+      share: 0.107
+    - hex: '#3f3931'
+      share: 0.102
+    - hex: '#29536d'
+      share: 0.088
+  brightness: 0.402
+  key: 0.488
+  shadows: 0.283
+  warmth: 0.006
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - storm
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Dark storm clouds roll in over a valley of tall fir trees, with a shaft of sunlight breaking
+    through. Bierstadt, born in Germany and raised in Massachusetts, made his name with dramatic
+    views of the American West.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

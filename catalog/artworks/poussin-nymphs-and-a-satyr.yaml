@@ -1,0 +1,94 @@
+schema_version: 1
+id: poussin-nymphs-and-a-satyr
+title: Nymphs and a Satyr (Amor Vincit Omnia)
+artist:
+  name: Nicolas Poussin
+  born: 1594
+  died: 1665
+  nationality: French
+date:
+  display: c. 1625–27
+  year: 1627
+medium: oil on canvas
+dimensions_cm:
+  height: 121.0
+  width: 152.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1926.26'
+  url: https://clevelandart.org/art/1926.26
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1926.26
+  file_url: https://openaccess-cdn.clevelandart.org/1926.26/1926.26_full.tif
+  width: 4840
+  height: 3672
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1665; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of J. H. Wade
+image:
+  file: poussin-nymphs-and-a-satyr.jpg
+  crop:
+    x: 39
+    y: 822
+    width: 4801
+    height: 2701
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1873407
+  sha256: 877567373012655c77eaa78489c41e753017c305b7a2e69f93b52ff917840db1
+image_full:
+  file: poussin-nymphs-and-a-satyr.jpg
+  width: 4801
+  height: 3599
+  bytes: 3722113
+  sha256: db0edcadfb7c1360178e31759473c52978e70f2e203f00df3d27207eed0dd4b0
+colors:
+  dominant:
+    - hex: '#2b231a'
+      share: 0.295
+    - hex: '#372d21'
+      share: 0.215
+    - hex: '#453d2e'
+      share: 0.181
+    - hex: '#1e1a14'
+      share: 0.17
+    - hex: '#7d7c6f'
+      share: 0.081
+  brightness: 0.211
+  key: 0.326
+  shadows: 0.101
+  warmth: 0.316
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: true
+  violence: false
+  religious: false
+  mythology: true
+  notes: null
+description:
+  en: >-
+    A satyr and nymphs rest in a shadowy wood, as Cupid teases them, with the moral that love
+    conquers all. Poussin, like Claude, spent most of his life in Rome.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

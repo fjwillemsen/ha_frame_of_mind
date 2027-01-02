@@ -1,0 +1,97 @@
+schema_version: 1
+id: twachtman-storm-clouds
+title: Storm Clouds
+artist:
+  name: John Henry Twachtman
+  born: 1853
+  died: 1902
+  nationality: American
+date:
+  display: '1880'
+  year: 1880
+medium: oil on canvas
+dimensions_cm:
+  height: 32.0
+  width: 52.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1935.217'
+  url: https://clevelandart.org/art/1935.217
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1935.217
+  file_url: https://openaccess-cdn.clevelandart.org/1935.217/1935.217_full.tif
+  width: 6355
+  height: 3832
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1902; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Mrs. Henry A. Everett for the Dorothy Burnham Everett
+    Memorial Collection
+image:
+  file: twachtman-storm-clouds.jpg
+  crop:
+    x: 0
+    y: 128
+    width: 6355
+    height: 3575
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2268694
+  sha256: 96bdc93938477a76857f0f79b70de47c8a12b9a21b7616843cf1d3c6efd1c63b
+image_full:
+  file: twachtman-storm-clouds.jpg
+  width: 6355
+  height: 3832
+  bytes: 6394362
+  sha256: bad55bea468a17cf0f7938a46e49acaee3ccb78ae2d06057ba7779be4ac110aa
+colors:
+  dominant:
+    - hex: '#2f3b31'
+      share: 0.218
+    - hex: '#838973'
+      share: 0.19
+    - hex: '#656c58'
+      share: 0.187
+    - hex: '#797958'
+      share: 0.184
+    - hex: '#9b9775'
+      share: 0.125
+  brightness: 0.441
+  key: 0.602
+  shadows: 0.228
+  warmth: 0.458
+tier: a
+tags:
+  seasons: []
+  weather:
+    - storm
+    - wind
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Storm clouds race over a wild shoreline, with a small sail on the grey water. Twachtman,
+    an American Impressionist, painted it early in his career.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

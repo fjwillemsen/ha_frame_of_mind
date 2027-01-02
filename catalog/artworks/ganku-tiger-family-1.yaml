@@ -1,0 +1,94 @@
+schema_version: 1
+id: ganku-tiger-family-1
+title: Tiger Family
+artist:
+  name: Kishi Ganku
+  born: null
+  died: null
+  nationality: Japanese
+date:
+  display: early 1800s
+  year: 1838
+medium: One of a pair of six-panel folding screens; ink and color on paper
+dimensions_cm:
+  height: 164.8
+  width: 362.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1983.3.1
+  url: https://clevelandart.org/art/1983.3.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1983.3.1
+  file_url: https://openaccess-cdn.clevelandart.org/1983.3.1/1983.3.1_full.tif
+  width: 16322
+  height: 7815
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1838; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: ganku-tiger-family-1.jpg
+  crop:
+    x: 2100
+    y: 391
+    width: 12335
+    height: 6939
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2045259
+  sha256: 4a10904c36ff78002c6cea3d0b3a6413fe2ab9a22b6440f36cd87a510b2c42a9
+image_full:
+  file: ganku-tiger-family-1.jpg
+  width: 7580
+  height: 3265
+  bytes: 5337112
+  sha256: da1fd4eba849ef62404d57ee6be49a6046ae9d494de32aed1efffaa6ac8e48ed
+colors:
+  dominant:
+    - hex: '#cfbea4'
+      share: 0.338
+    - hex: '#bdad94'
+      share: 0.244
+    - hex: '#a69985'
+      share: 0.163
+    - hex: '#8a8270'
+      share: 0.125
+    - hex: '#6f6859'
+      share: 0.074
+  brightness: 0.674
+  key: 0.806
+  shadows: 0.513
+  warmth: 0.5
+tier: a
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A tigress and her cubs gather among the rocks, painted with fine, hair-like strokes. Kishi
+    Ganku, a self-taught Kyoto painter, was famous for his tigers; real ones were unknown
+    in Japan, so he studied skins and other paintings.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

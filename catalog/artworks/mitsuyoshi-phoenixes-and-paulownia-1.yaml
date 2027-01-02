@@ -1,0 +1,93 @@
+schema_version: 1
+id: mitsuyoshi-phoenixes-and-paulownia-1
+title: Phoenixes and Paulownia
+artist:
+  name: Tosa Mitsuyoshi
+  born: 1539
+  died: 1613
+  nationality: Japanese
+date:
+  display: late 1500s
+  year: 1599
+medium: One of a pair of six-panel screens; ink, color, and gold on gilded paper
+dimensions_cm:
+  height: 160.5
+  width: 362.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1986.2.1
+  url: https://clevelandart.org/art/1986.2.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1986.2.1
+  file_url: https://openaccess-cdn.clevelandart.org/1986.2.1/1986.2.1_full.tif
+  width: 13877
+  height: 6468
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1613; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: mitsuyoshi-phoenixes-and-paulownia-1.jpg
+  crop:
+    x: 3310
+    y: 361
+    width: 10180
+    height: 5726
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2555758
+  sha256: c067be542da14fc92f755fec464a56f4978d6dfe78af6ef78adad02a56d6084d
+image_full:
+  file: mitsuyoshi-phoenixes-and-paulownia-1.jpg
+  width: 7565
+  height: 3169
+  bytes: 7286160
+  sha256: 3145ef54b7935b89269f4f0160c283b8f2149fa18cb4e9a403c212016e618e20
+colors:
+  dominant:
+    - hex: '#4a4d3b'
+      share: 0.318
+    - hex: '#d5ad60'
+      share: 0.215
+    - hex: '#e9c16a'
+      share: 0.177
+    - hex: '#bc9655'
+      share: 0.112
+    - hex: '#827254'
+      share: 0.099
+  brightness: 0.565
+  key: 0.87
+  shadows: 0.298
+  warmth: 0.837
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A pair of phoenixes, mythical birds of good fortune, display their plumage beneath a paulownia
+    tree on gold. It is the companion to the screen of peacocks and bamboo.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: beers-a-mountain-stream
+title: A Mountain Stream
+artist:
+  name: Julie H. Beers
+  born: 1835
+  died: 1913
+  nationality: American
+date:
+  display: '1870'
+  year: 1870
+medium: oil on canvas
+dimensions_cm:
+  height: 29.5
+  width: 49.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2025.199'
+  url: https://clevelandart.org/art/2025.199
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2025.199
+  file_url: https://openaccess-cdn.clevelandart.org/2025.199/2025.199_full.tif
+  width: 7937
+  height: 4693
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1913; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Sundry Art - Miscellaneous Fund
+image:
+  file: beers-a-mountain-stream.jpg
+  crop:
+    x: 0
+    y: 114
+    width: 7937
+    height: 4465
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3696519
+  sha256: 8159834fbd305a4c0cf62a1fcc748b67e5fdd2d739de5ce67e21364447ec01dc
+image_full:
+  file: beers-a-mountain-stream.jpg
+  width: 7306
+  height: 4320
+  bytes: 12195350
+  sha256: 8f6ebc6d0e4bcf474fe17fe1448a9426eb5241bfdc546e2f15f58d7e288a65d7
+colors:
+  dominant:
+    - hex: '#1e120b'
+      share: 0.266
+    - hex: '#351c0f'
+      share: 0.243
+    - hex: '#592e17'
+      share: 0.201
+    - hex: '#875129'
+      share: 0.106
+    - hex: '#694f33'
+      share: 0.095
+  brightness: 0.226
+  key: 0.441
+  shadows: 0.056
+  warmth: 0.603
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A mountain stream tumbles between mossy boulders and tree roots, in the reds and browns
+    of early autumn. Julie Hart Beers was one of the first American women to make a career
+    as a landscape painter.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

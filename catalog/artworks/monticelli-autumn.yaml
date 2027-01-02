@@ -1,0 +1,94 @@
+schema_version: 1
+id: monticelli-autumn
+title: Autumn
+artist:
+  name: Adolphe Monticelli
+  born: 1824
+  died: 1886
+  nationality: French
+date:
+  display: c. 1867–1869
+  year: 1869
+medium: oil on wood panel
+dimensions_cm:
+  height: 39.9
+  width: 60.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1951.328'
+  url: https://clevelandart.org/art/1951.328
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1951.328
+  file_url: https://openaccess-cdn.clevelandart.org/1951.328/1951.328_full.tif
+  width: 7554
+  height: 4989
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1886; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of William G. Mather
+image:
+  file: monticelli-autumn.jpg
+  crop:
+    x: 0
+    y: 75
+    width: 7554
+    height: 4249
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3263187
+  sha256: 786635bdfd25ac7188dad93ad04e9373850aba7b31a28a8a226dbe82bd189350
+image_full:
+  file: monticelli-autumn.jpg
+  width: 6541
+  height: 4320
+  bytes: 9871179
+  sha256: 316eefb8991007fbef670a6dfaa8156e66e53c3d18f1fcddc78ae600f6fdea35
+colors:
+  dominant:
+    - hex: '#262014'
+      share: 0.303
+    - hex: '#373018'
+      share: 0.233
+    - hex: '#4f461e'
+      share: 0.151
+    - hex: '#a79d71'
+      share: 0.138
+    - hex: '#787556'
+      share: 0.113
+  brightness: 0.3
+  key: 0.509
+  shadows: 0.116
+  warmth: 0.623
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A lush, green bush fills the foreground of a landscape painted in thick, swirling paint,
+    with a small figure in the distance. Monticelli's vivid technique was much admired by
+    Van Gogh.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

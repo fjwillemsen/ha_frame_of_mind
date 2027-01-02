@@ -1,0 +1,94 @@
+schema_version: 1
+id: hokusai-fuji-from-the-pass-of-mishima-koshu-province
+title: Fuji from the Pass of Mishima, Koshu Province
+artist:
+  name: Katsushika Hokusai
+  born: 1760
+  died: 1849
+  nationality: Japanese
+date:
+  display: 1760–1849
+  year: 1849
+medium: color woodblock print
+dimensions_cm:
+  height: 25.2
+  width: 36.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1940.998'
+  url: https://clevelandart.org/art/1940.998
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1940.998
+  file_url: https://openaccess-cdn.clevelandart.org/1940.998/1940.998_full.tif
+  width: 7479
+  height: 5168
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1849; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of James Parmelee
+image:
+  file: hokusai-fuji-from-the-pass-of-mishima-koshu-province.jpg
+  crop:
+    x: 165
+    y: 317
+    width: 7142
+    height: 4017
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2338736
+  sha256: b658252317f736476694e62d2a6ce66341d9d437eb3539bed3fd9d5d2bff44b7
+image_full:
+  file: hokusai-fuji-from-the-pass-of-mishima-koshu-province.jpg
+  width: 5970
+  height: 4069
+  bytes: 6350338
+  sha256: afca6f466da31fc5e80233d1a389fb9585855d3be924990461e05e265f216e07
+colors:
+  dominant:
+    - hex: '#a57c50'
+      share: 0.421
+    - hex: '#947248'
+      share: 0.271
+    - hex: '#795f3e'
+      share: 0.112
+    - hex: '#3d3f2f'
+      share: 0.083
+    - hex: '#585035'
+      share: 0.073
+  brightness: 0.469
+  key: 0.663
+  shadows: 0.276
+  warmth: 0.761
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A giant tree grips the mountainside at Mishima Pass as travellers join hands to measure
+    its trunk, with Mount Fuji rising above the clouds. The print is from Hokusai's Thirty-six
+    Views of Mount Fuji.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

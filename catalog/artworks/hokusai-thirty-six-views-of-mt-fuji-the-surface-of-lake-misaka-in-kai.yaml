@@ -1,0 +1,95 @@
+schema_version: 1
+id: hokusai-thirty-six-views-of-mt-fuji-the-surface-of-lake-misaka-in-kai
+title: 'Thirty-Six Views of Mt. Fuji: The Surface of Lake Misaka in Kai Province'
+artist:
+  name: Katsushika Hokusai
+  born: 1760
+  died: 1849
+  nationality: Japanese
+date:
+  display: early 1830s
+  year: 1835
+medium: color woodblock print
+dimensions_cm:
+  height: 25.6
+  width: 37.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.325'
+  url: https://clevelandart.org/art/1985.325
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.325
+  file_url: https://openaccess-cdn.clevelandart.org/1985.325/1985.325_full.tif
+  width: 5836
+  height: 4260
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1849; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: hokusai-thirty-six-views-of-mt-fuji-the-surface-of-lake-misaka-in-kai.jpg
+  crop:
+    x: 321
+    y: 628
+    width: 5165
+    height: 2905
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2403085
+  sha256: b475aeea27da6880948e2473320b67e41783dbbf9988d8bd254e2d9a5553e450
+image_full:
+  file: hokusai-thirty-six-views-of-mt-fuji-the-surface-of-lake-misaka-in-kai.jpg
+  width: 5165
+  height: 3472
+  bytes: 4702008
+  sha256: 3fddf9fcb21eda3079eca0934320b7e5bc74224f05ebe1472e3206b13171f75f
+colors:
+  dominant:
+    - hex: '#c8c6b6'
+      share: 0.399
+    - hex: '#91a387'
+      share: 0.175
+    - hex: '#aaafa4'
+      share: 0.174
+    - hex: '#516d63'
+      share: 0.154
+    - hex: '#d4b482'
+      share: 0.062
+  brightness: 0.683
+  key: 0.813
+  shadows: 0.437
+  warmth: 0.301
+tier: a
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Mount Fuji is reflected in the still surface of Lake Misaka, with a village and a boat
+    on the shore. The print is from Hokusai's Thirty-six Views of Mount Fuji.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,97 @@
+schema_version: 1
+id: keller-the-road-to-the-sea
+title: The Road to the Sea
+artist:
+  name: Henry Keller
+  born: 1869
+  died: 1949
+  nationality: American
+date:
+  display: '1923'
+  year: 1923
+medium: oil on canvas
+dimensions_cm:
+  height: 84.1
+  width: 106.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1960.165'
+  url: https://clevelandart.org/art/1960.165
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1960.165
+  file_url: https://openaccess-cdn.clevelandart.org/1960.165/1960.165_full.tif
+  width: 5858
+  height: 4584
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1949; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of Mrs. A. Dean Perry in memory of Mr. and Mrs. Edward
+    Belden Greene
+image:
+  file: keller-the-road-to-the-sea.jpg
+  crop:
+    x: 0
+    y: 903
+    width: 5858
+    height: 3296
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2481360
+  sha256: c66db179b6c531e11bf31fb8b595fe68a3e9fc2877bda53278e1916ee26d59d0
+image_full:
+  file: keller-the-road-to-the-sea.jpg
+  width: 5521
+  height: 4320
+  bytes: 6842330
+  sha256: 6aa5d69c3715c6e1bf4299f75a7fa21f216a43aa4926995cfa8b27a3f42ca454
+colors:
+  dominant:
+    - hex: '#201b1a'
+      share: 0.363
+    - hex: '#7f6941'
+      share: 0.211
+    - hex: '#573d2c'
+      share: 0.184
+    - hex: '#956333'
+      share: 0.087
+    - hex: '#556049'
+      share: 0.084
+  brightness: 0.305
+  key: 0.535
+  shadows: 0.065
+  warmth: 0.566
+tier: b
+tags:
+  seasons: []
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - people
+    - animals
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Riders on mules and women with baskets of fruit pass along a sunlit road by the sea. Keller
+    was a leading champion of modern art in Cleveland, as painter and teacher.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

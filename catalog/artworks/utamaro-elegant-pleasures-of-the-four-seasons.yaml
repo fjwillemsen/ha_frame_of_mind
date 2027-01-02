@@ -1,0 +1,95 @@
+schema_version: 1
+id: utamaro-elegant-pleasures-of-the-four-seasons
+title: Elegant Pleasures of the Four Seasons
+artist:
+  name: Kitagawa Utamaro
+  born: 1753
+  died: 1806
+  nationality: Japanese
+date:
+  display: c. 1782
+  year: 1785
+medium: Woodblock print; ink and color on paper
+dimensions_cm:
+  height: 26.1
+  width: 39.1
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1930.196'
+  url: https://clevelandart.org/art/1930.196
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1930.196
+  file_url: https://openaccess-cdn.clevelandart.org/1930.196/1930.196_full.tif
+  width: 7508
+  height: 5131
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1806; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Edward L. Whittemore
+image:
+  file: utamaro-elegant-pleasures-of-the-four-seasons.jpg
+  crop:
+    x: 90
+    y: 247
+    width: 7223
+    height: 4063
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3044171
+  sha256: bf786a7dd8fcdba69c1448db3f25c7792a0cfc1a25dd404d038ecd98d7366e7f
+image_full:
+  file: utamaro-elegant-pleasures-of-the-four-seasons.jpg
+  width: 6081
+  height: 4121
+  bytes: 8804484
+  sha256: 75a6b173a19fb7ef0b22758d9d54e7c7ae5c5b2168c976fff1dffaff7d2ad673
+colors:
+  dominant:
+    - hex: '#d0bda4'
+      share: 0.333
+    - hex: '#b1a28c'
+      share: 0.279
+    - hex: '#847965'
+      share: 0.181
+    - hex: '#beaa7c'
+      share: 0.078
+    - hex: '#bb8462'
+      share: 0.075
+  brightness: 0.652
+  key: 0.81
+  shadows: 0.471
+  warmth: 0.554
+tier: b
+tags:
+  seasons:
+    - winter
+  weather:
+    - snow
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Women and a boy enjoy a winter day by a window, as snow falls outside. It is the only
+    known print of a planned series on the four seasons by Kitagawa Utamaro.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,96 @@
+schema_version: 1
+id: masayoshi-chushingura-act-i-1
+title: >-
+  Chushingura: Act I (from the series Perspective Pictures for The Treasure House of Loyalty)
+artist:
+  name: Kitao Masayoshi
+  born: 1761
+  died: 1824
+  nationality: Japanese
+date:
+  display: c. 1790s
+  year: 1799
+medium: color woodblock print
+dimensions_cm:
+  height: 30.5
+  width: 43.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1985.338.1
+  url: https://clevelandart.org/art/1985.338.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.338.1
+  file_url: https://openaccess-cdn.clevelandart.org/1985.338.1/1985.338.1_full.tif
+  width: 7350
+  height: 5439
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1824; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, The Kelvin Smith Collection, given by Mrs. Kelvin Smith
+image:
+  file: masayoshi-chushingura-act-i-1.jpg
+  crop:
+    x: 316
+    y: 1574
+    width: 6335
+    height: 3563
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3144641
+  sha256: 5e1b1cd50ea9921a3e63751789d800bc9b70bbd0c2485efbbf6d97df83390557
+image_full:
+  file: masayoshi-chushingura-act-i-1.jpg
+  width: 5032
+  height: 3737
+  bytes: 6386681
+  sha256: 15a1d88501654b3b700b581d02583ce7e7523871d941d8959b5ca15b85270a89
+colors:
+  dominant:
+    - hex: '#b8ab98'
+      share: 0.321
+    - hex: '#606153'
+      share: 0.164
+    - hex: '#9e9382'
+      share: 0.158
+    - hex: '#867969'
+      share: 0.15
+    - hex: '#494b41'
+      share: 0.121
+  brightness: 0.559
+  key: 0.705
+  shadows: 0.349
+  warmth: 0.391
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Act I of the Chūshingura, the story of the 47 loyal retainers, shown in deep perspective
+    before the Hachiman shrine in Kamakura. Kitao Masayoshi made the series of perspective
+    pictures of the play.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

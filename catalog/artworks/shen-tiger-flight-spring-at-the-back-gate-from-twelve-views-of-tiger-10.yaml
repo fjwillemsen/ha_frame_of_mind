@@ -1,0 +1,93 @@
+schema_version: 1
+id: shen-tiger-flight-spring-at-the-back-gate-from-twelve-views-of-tiger-10
+title: Tiger-Flight Spring at the Back Gate, from Twelve Views of Tiger Hill, Suzhou
+artist:
+  name: Shen Zhou
+  born: 1427
+  died: 1509
+  nationality: Chinese
+date:
+  display: after 1490
+  year: 1509
+medium: Album leaf; ink on paper or ink and slight color on paper
+dimensions_cm:
+  height: 30.8
+  width: 41.1
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1964.371.10
+  url: https://clevelandart.org/art/1964.371.10
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.371.10
+  file_url: https://openaccess-cdn.clevelandart.org/1964.371.10/1964.371.10_full.tif
+  width: 4665
+  height: 3547
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1509; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: shen-tiger-flight-spring-at-the-back-gate-from-twelve-views-of-tiger-10.jpg
+  crop:
+    x: 93
+    y: 880
+    width: 4493
+    height: 2527
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2705397
+  sha256: 52db9c2f6621d98402855f8e4724ca67c6cdfaae1605b920b70fddecb9d9203d
+image_full:
+  file: shen-tiger-flight-spring-at-the-back-gate-from-twelve-views-of-tiger-10.jpg
+  width: 4493
+  height: 3341
+  bytes: 4889330
+  sha256: 0a2bf38b20b125affec3f80907f08ede1cd41cee3837a1f9d0bf13cb74552a18
+colors:
+  dominant:
+    - hex: '#c0b4a5'
+      share: 0.339
+    - hex: '#a89f92'
+      share: 0.182
+    - hex: '#8d867c'
+      share: 0.16
+    - hex: '#757067'
+      share: 0.139
+    - hex: '#5c5952'
+      share: 0.103
+  brightness: 0.586
+  key: 0.722
+  shadows: 0.35
+  warmth: 0.271
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A temple gate stands below great trees at the back of Tiger Hill, by the Tiger-Flight
+    Spring. It is one of Shen Zhou's Twelve Views of Tiger Hill.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

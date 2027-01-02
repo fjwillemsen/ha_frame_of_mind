@@ -1,0 +1,94 @@
+schema_version: 1
+id: hiroshige-nagakubo
+title: Nagakubo (Station 28) from the series Sixty-Nine Stations of the Kisokaido
+artist:
+  name: Utagawa Hiroshige
+  born: 1797
+  died: 1858
+  nationality: Japanese
+date:
+  display: 1835 or 1836
+  year: 1836
+medium: color woodblock print
+dimensions_cm:
+  height: 22.8
+  width: 35.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1942.144'
+  url: https://clevelandart.org/art/1942.144
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1942.144
+  file_url: https://openaccess-cdn.clevelandart.org/1942.144/1942.144_full.tif
+  width: 7659
+  height: 4968
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1858; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. Henry S. Upson
+image:
+  file: hiroshige-nagakubo.jpg
+  crop:
+    x: 92
+    y: 392
+    width: 7467
+    height: 4200
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3416713
+  sha256: 76b41a58d99e3198f4a8b6e9d60674b3a1c453de1284b8a610a32197a7ea6b7c
+image_full:
+  file: hiroshige-nagakubo.jpg
+  width: 6493
+  height: 4151
+  bytes: 10858504
+  sha256: ab010ee085b4e1c9d5f87688500c811799ed903e49be0d1c622f8484c5d7212b
+colors:
+  dominant:
+    - hex: '#7a8c91'
+      share: 0.335
+    - hex: '#343734'
+      share: 0.244
+    - hex: '#546064'
+      share: 0.147
+    - hex: '#122643'
+      share: 0.126
+    - hex: '#948a78'
+      share: 0.108
+  brightness: 0.407
+  key: 0.562
+  shadows: 0.153
+  warmth: -0.109
+tier: b
+tags:
+  seasons: []
+  weather:
+    - clear_night
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Travellers cross a long wooden bridge under a full moon at Nagakubo, on the Kisokaidō.
+    Hiroshige made many of the 69 Kisokaidō prints, after the series was started by Eisen.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

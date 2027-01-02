@@ -1,0 +1,97 @@
+schema_version: 1
+id: arter-japanese-boy-building-a-man-of-war
+title: Japanese Boy Building a Man-of-War
+artist:
+  name: J. C. Arter
+  born: 1856
+  died: 1923
+  nationality: American
+date:
+  display: '1895'
+  year: 1895
+medium: oil on canvas
+dimensions_cm:
+  height: 56.0
+  width: 79.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1920.752'
+  url: https://clevelandart.org/art/1920.752
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1920.752
+  file_url: https://openaccess-cdn.clevelandart.org/1920.752/1920.752_full.tif
+  width: 7750
+  height: 5462
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1923; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Gift of J. C. Arter, in memory of his mother Mrs. Sarah Charity
+    Arter
+image:
+  file: arter-japanese-boy-building-a-man-of-war.jpg
+  crop:
+    x: 0
+    y: 300
+    width: 7696
+    height: 4329
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3100898
+  sha256: 9c27363a276d196775ca535289f39d5c464b69da9e674b33c0e28932ccea6ef5
+image_full:
+  file: arter-japanese-boy-building-a-man-of-war.jpg
+  width: 6087
+  height: 4320
+  bytes: 9212530
+  sha256: 67c757b1d107ddfd218a235aa0a3a8e1b515d74a39c78ed52b69678f15fea8c6
+colors:
+  dominant:
+    - hex: '#b19868'
+      share: 0.297
+    - hex: '#948055'
+      share: 0.238
+    - hex: '#977348'
+      share: 0.148
+    - hex: '#746041'
+      share: 0.146
+    - hex: '#4c382a'
+      share: 0.119
+  brightness: 0.507
+  key: 0.704
+  shadows: 0.306
+  warmth: 0.758
+tier: b
+tags:
+  seasons: []
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - people
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A Japanese boy, with a baby tied to his back, builds a toy warship of bamboo and paper
+    flags in a sunny garden. The American painter J. C. Arter made it in 1895, when Japan
+    was a popular subject with Western artists.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

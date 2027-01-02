@@ -1,0 +1,94 @@
+schema_version: 1
+id: david-cupid-and-psyche
+title: Cupid and Psyche
+artist:
+  name: Jacques-Louis David
+  born: 1748
+  died: 1825
+  nationality: French
+date:
+  display: '1817'
+  year: 1817
+medium: oil on canvas
+dimensions_cm:
+  height: 221.0
+  width: 282.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1962.37'
+  url: https://clevelandart.org/art/1962.37
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1962.37
+  file_url: https://openaccess-cdn.clevelandart.org/1962.37/1962.37_full.tif
+  width: 5000
+  height: 3785
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1825; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: david-cupid-and-psyche.jpg
+  crop:
+    x: 0
+    y: 486
+    width: 5000
+    height: 2812
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1570944
+  sha256: 7f28ff59981d234b90e9c3f71262a3eca8d1d5655dfe3fc0b19097dfa566a6aa
+image_full:
+  file: david-cupid-and-psyche.jpg
+  width: 5000
+  height: 3785
+  bytes: 3370209
+  sha256: 9d4ce40af2c1c6c37a1528e8b44b0cd6d9167e375c16ded797b0bb8b1f44ba81
+colors:
+  dominant:
+    - hex: '#201e1a'
+      share: 0.301
+    - hex: '#41241c'
+      share: 0.254
+    - hex: '#b29278'
+      share: 0.136
+    - hex: '#7b4c35'
+      share: 0.119
+    - hex: '#535144'
+      share: 0.099
+  brightness: 0.32
+  key: 0.541
+  shadows: 0.092
+  warmth: 0.397
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: true
+  violence: false
+  religious: false
+  mythology: true
+  notes: null
+description:
+  en: >-
+    Cupid, grinning, rises from the bed where Psyche still sleeps, before daylight can reveal
+    who he is. David painted it in exile in Brussels, showing the god of love as an impudent
+    young man.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,96 @@
+schema_version: 1
+id: eakins-the-biglin-brothers-turning-the-stake
+title: The Biglin Brothers Turning the Stake
+artist:
+  name: Thomas Eakins
+  born: 1844
+  died: 1916
+  nationality: American
+date:
+  display: '1873'
+  year: 1873
+medium: oil on canvas
+dimensions_cm:
+  height: 117.0
+  width: 167.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1927.1984'
+  url: https://clevelandart.org/art/1927.1984
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1927.1984
+  file_url: https://openaccess-cdn.clevelandart.org/1927.1984/1927.1984_full.tif
+  width: 7164
+  height: 4735
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1916; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Hinman B. Hurlbut Collection
+image:
+  file: eakins-the-biglin-brothers-turning-the-stake.jpg
+  crop:
+    x: 0
+    y: 353
+    width: 7164
+    height: 4029
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1875049
+  sha256: d34a83b559599ae5d67bb81b27ab93852bc5e40722e8e5870ff5732f6384eb8c
+image_full:
+  file: eakins-the-biglin-brothers-turning-the-stake.jpg
+  width: 6536
+  height: 4320
+  bytes: 5205117
+  sha256: 8ad5b98ec79bc64e21293c03f469b376142167ea90613d4e2725979c62e50ca7
+colors:
+  dominant:
+    - hex: '#ccc1a9'
+      share: 0.248
+    - hex: '#574d3f'
+      share: 0.223
+    - hex: '#8f9285'
+      share: 0.2
+    - hex: '#3d382f'
+      share: 0.173
+    - hex: '#3e2923'
+      share: 0.094
+  brightness: 0.478
+  key: 0.669
+  shadows: 0.21
+  warmth: 0.377
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - people
+  region: americas
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The Biglin brothers turn their boat around a flag during a famous rowing race on the Schuylkill
+    River in Philadelphia in 1872. Eakins, a keen rower himself, worked out every detail in
+    perspective drawings.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

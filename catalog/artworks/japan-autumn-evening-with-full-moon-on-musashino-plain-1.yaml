@@ -1,0 +1,96 @@
+schema_version: 1
+id: japan-autumn-evening-with-full-moon-on-musashino-plain-1
+title: Autumn Evening with Full Moon on Musashino Plain
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: early 1600s
+  year: 1625
+medium: >-
+  One of a pair of six-fold screens; ink, color, and gold and silver foil on gilded paper
+dimensions_cm:
+  height: 170.2
+  width: 346.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2000.4.1
+  url: https://clevelandart.org/art/2000.4.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2000.4.1
+  file_url: https://openaccess-cdn.clevelandart.org/2000.4.1/2000.4.1_full.tif
+  width: 15862
+  height: 7782
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1625; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: japan-autumn-evening-with-full-moon-on-musashino-plain-1.jpg
+  crop:
+    x: 729
+    y: 529
+    width: 12051
+    height: 6779
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2216483
+  sha256: 0da873c4d384d662c4a0ac034df04594b5c742a92e0f82d4c10e98f0d6d773ab
+image_full:
+  file: japan-autumn-evening-with-full-moon-on-musashino-plain-1.jpg
+  width: 7449
+  height: 3282
+  bytes: 6500442
+  sha256: 2aba1ae1a8299f66be96dcbbb5639b118e67ddd5618ce0bbf569f5cbdfbee1b6
+colors:
+  dominant:
+    - hex: '#c6a05f'
+      share: 0.28
+    - hex: '#b89357'
+      share: 0.251
+    - hex: '#5e4d2d'
+      share: 0.141
+    - hex: '#866e44'
+      share: 0.13
+    - hex: '#3a4626'
+      share: 0.113
+  brightness: 0.507
+  key: 0.792
+  shadows: 0.252
+  warmth: 0.831
+tier: a
+tags:
+  seasons:
+    - autumn
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Tall grasses and autumn flowers rise from thick undergrowth on the plain of Musashino,
+    famous in Japanese poetry. Gold leaf flecks the sky above.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

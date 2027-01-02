@@ -1,0 +1,95 @@
+schema_version: 1
+id: japan-tartars-hunting-in-a-mountain-landscape
+title: Tartars Hunting in a Mountain Landscape
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: first half of 1600s
+  year: 1650
+medium: six-panel folding screen; ink, color, and gold on paper
+dimensions_cm:
+  height: 143.2
+  width: 334.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2015.504'
+  url: https://clevelandart.org/art/2015.504
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2015.504
+  file_url: https://openaccess-cdn.clevelandart.org/2015.504/2015.504_full.tif
+  width: 33901
+  height: 15554
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1650; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift from the Collection of George Gund III
+image:
+  file: japan-tartars-hunting-in-a-mountain-landscape.jpg
+  crop:
+    x: 4957
+    y: 1011
+    width: 24062
+    height: 13534
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1970831
+  sha256: c6077795f349ae039d7b6b6dab9da4deaad699e8063717e012b78c1cef9cbf15
+image_full:
+  file: japan-tartars-hunting-in-a-mountain-landscape.jpg
+  width: 7542
+  height: 3066
+  bytes: 5348374
+  sha256: 1c7ff1a3fe96208b88946ba7a6a1641f548b153364805901745fdbd2ede1461a
+colors:
+  dominant:
+    - hex: '#7e5d32'
+      share: 0.222
+    - hex: '#6e4f2c'
+      share: 0.219
+    - hex: '#533c24'
+      share: 0.16
+    - hex: '#685036'
+      share: 0.158
+    - hex: '#846745'
+      share: 0.15
+  brightness: 0.361
+  key: 0.52
+  shadows: 0.241
+  warmth: 0.722
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+    - people
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Mounted hunters chase game through a landscape of mountains and pines, on a folding screen.
+    Hunting scenes of Central Asian horsemen were a favourite subject of Japanese screen painters.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

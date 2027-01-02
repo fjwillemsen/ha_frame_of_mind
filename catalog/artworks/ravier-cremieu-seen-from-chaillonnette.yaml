@@ -1,0 +1,94 @@
+schema_version: 1
+id: ravier-cremieu-seen-from-chaillonnette
+title: Crémieu, Seen from Chaillonnette
+artist:
+  name: François-Auguste Ravier
+  born: 1814
+  died: 1895
+  nationality: French
+date:
+  display: c. 1867–1872
+  year: 1877
+medium: oil on wood panel
+dimensions_cm:
+  height: 27.0
+  width: 34.8
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1920.724'
+  url: https://clevelandart.org/art/1920.724
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1920.724
+  file_url: https://openaccess-cdn.clevelandart.org/1920.724/1920.724_full.tif
+  width: 7007
+  height: 5392
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1895; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mme. Félix Thiollier
+image:
+  file: ravier-cremieu-seen-from-chaillonnette.jpg
+  crop:
+    x: 0
+    y: 233
+    width: 7007
+    height: 3942
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2507809
+  sha256: 3f50245090075fc25eb5c5c02ff91fdc4bc4c58fd1e952199a0c9898f214c0c8
+image_full:
+  file: ravier-cremieu-seen-from-chaillonnette.jpg
+  width: 5614
+  height: 4320
+  bytes: 6927116
+  sha256: b4270f855c9964fe713800c0c2d75e6b6409a405cbef4c01baacd5d7c1befabf
+colors:
+  dominant:
+    - hex: '#857054'
+      share: 0.221
+    - hex: '#1a130f'
+      share: 0.207
+    - hex: '#9a754b'
+      share: 0.195
+    - hex: '#392218'
+      share: 0.145
+    - hex: '#5f4125'
+      share: 0.128
+  brightness: 0.31
+  key: 0.524
+  shadows: 0.062
+  warmth: 0.603
+tier: b
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Trees flame red against the dark hillside at Crémieu near Lyon, in the evening light.
+    Ravier, a friend of Corot's, painted the country around his home.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: daubigny-sunset-on-the-river-oise
+title: Sunset on the River Oise
+artist:
+  name: Charles François Daubigny
+  born: 1817
+  died: 1878
+  nationality: French
+date:
+  display: '1866'
+  year: 1866
+medium: oil on wood panel
+dimensions_cm:
+  height: 56.2
+  width: 85.1
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1964.289'
+  url: https://clevelandart.org/art/1964.289
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.289
+  file_url: https://openaccess-cdn.clevelandart.org/1964.289/1964.289_full.tif
+  width: 7396
+  height: 4164
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1878; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Severance and Greta Millikin Collection
+image:
+  file: daubigny-sunset-on-the-river-oise.jpg
+  crop:
+    x: 0
+    y: 2
+    width: 7396
+    height: 4160
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2014963
+  sha256: 2687cf81eaee033d8cf170fac48950f0dacc4314e1616a5cf8f3466b9b7dc792
+image_full:
+  file: daubigny-sunset-on-the-river-oise.jpg
+  width: 7396
+  height: 4164
+  bytes: 6725411
+  sha256: 1c0ff8f7ded60732c39da184004c1c38ba4422db116ada9693245c5e0dcb4d7d
+colors:
+  dominant:
+    - hex: '#897958'
+      share: 0.257
+    - hex: '#9c8c67'
+      share: 0.249
+    - hex: '#211f19'
+      share: 0.214
+    - hex: '#5d4e2f'
+      share: 0.133
+    - hex: '#372e1d'
+      share: 0.096
+  brightness: 0.401
+  key: 0.638
+  shadows: 0.115
+  warmth: 0.6
+tier: a
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The sun sets behind dark trees along the river Oise, whose still water reflects the glowing
+    sky. Daubigny painted the river from his floating studio, a boat he called Le Botin.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

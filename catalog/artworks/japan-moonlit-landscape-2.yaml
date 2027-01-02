@@ -1,0 +1,95 @@
+schema_version: 1
+id: japan-moonlit-landscape-2
+title: Moonlit Landscape (one of a pair)
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: late 1500s
+  year: 1599
+medium: six-panel folding screen, ink on paper
+dimensions_cm:
+  height: 155.0
+  width: 364.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 2015.482.2
+  url: https://clevelandart.org/art/2015.482.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2015.482.2
+  file_url: https://openaccess-cdn.clevelandart.org/2015.482.2/2015.482.2_full.tif
+  width: 17154
+  height: 7437
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1599; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift from the Collection of George Gund III
+image:
+  file: japan-moonlit-landscape-2.jpg
+  crop:
+    x: 1447
+    y: 460
+    width: 11691
+    height: 6576
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1721018
+  sha256: 26edef4f53b9b84e9379d86904cebc11c2b2c0c164d670d3adcde073f2c06b16
+image_full:
+  file: japan-moonlit-landscape-2.jpg
+  width: 7296
+  height: 2944
+  bytes: 4372476
+  sha256: 08c587331bdab6c3a67994bfa2703bdebc593475351685affa45825c4c6e3071
+colors:
+  dominant:
+    - hex: '#a59274'
+      share: 0.253
+    - hex: '#af9b7b'
+      share: 0.241
+    - hex: '#9d8969'
+      share: 0.184
+    - hex: '#917f66'
+      share: 0.168
+    - hex: '#7c6c57'
+      share: 0.103
+  brightness: 0.577
+  key: 0.701
+  shadows: 0.465
+  warmth: 0.612
+tier: b
+tags:
+  seasons: []
+  weather:
+    - clear_night
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Moonlit hills and reeds along the water dissolve into mist, on the second of a pair of
+    ink screens. Such Eight Views scenes came from Chinese poetry and painting.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

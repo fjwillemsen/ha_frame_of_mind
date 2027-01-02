@@ -1,0 +1,93 @@
+schema_version: 1
+id: iii-women-on-a-veranda
+title: Women on a Veranda
+artist:
+  name: Hishikawa Sōri III
+  born: null
+  died: null
+  nationality: Japanese
+date:
+  display: c. 1800
+  year: 1805
+medium: color woodblock print
+dimensions_cm:
+  height: 26.8
+  width: 39.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1916.1139'
+  url: https://clevelandart.org/art/1916.1139
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1916.1139
+  file_url: https://openaccess-cdn.clevelandart.org/1916.1139/1916.1139_full.tif
+  width: 7789
+  height: 5365
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1805; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade
+image:
+  file: iii-women-on-a-veranda.jpg
+  crop:
+    x: 816
+    y: 1755
+    width: 6188
+    height: 3481
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2836779
+  sha256: a4afdcc890001061ec151f06322d4305829a3c39d42020f287769578f5388025
+image_full:
+  file: iii-women-on-a-veranda.jpg
+  width: 6083
+  height: 2803
+  bytes: 5539100
+  sha256: 18f868342bd86af43bd43fb7baafdfe644bf0f9c73cbce33ab26b0438cf16f52
+colors:
+  dominant:
+    - hex: '#ae9a77'
+      share: 0.319
+    - hex: '#877a63'
+      share: 0.209
+    - hex: '#b5a68e'
+      share: 0.174
+    - hex: '#5c4c3a'
+      share: 0.156
+    - hex: '#8d5a4a'
+      share: 0.109
+  brightness: 0.539
+  key: 0.707
+  shadows: 0.322
+  warmth: 0.58
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: print
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Elegant women in rich kimonos gather on a veranda, one reaching out towards the garden.
+    Hishikawa Sōri III worked in the style of Hokusai, who had used the name Sōri earlier.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

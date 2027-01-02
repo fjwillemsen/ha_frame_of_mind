@@ -1,0 +1,95 @@
+schema_version: 1
+id: buncho-mountain-market-in-clearing-mist-from-eight-views-of-xiao-xiang-1
+title: Mountain Market in Clearing Mist, from Eight Views of Xiao-Xiang
+artist:
+  name: Tani Bunchō
+  born: 1763
+  died: 1841
+  nationality: Japanese
+date:
+  display: '1788'
+  year: 1788
+medium: album leaf remounted as a hanging scroll; ink and color on paper
+dimensions_cm:
+  height: 29.6
+  width: 49.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1980.188.1
+  url: https://clevelandart.org/art/1980.188.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.188.1
+  file_url: https://openaccess-cdn.clevelandart.org/1980.188.1/1980.188.1_full.tif
+  width: 13030
+  height: 8186
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1841; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund
+image:
+  file: buncho-mountain-market-in-clearing-mist-from-eight-views-of-xiao-xiang-1.jpg
+  crop:
+    x: 222
+    y: 472
+    width: 12573
+    height: 7072
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2580702
+  sha256: 4a98598bab38ca6eb81bf90dc9e2d8df08fb65adc1e28c898d31d0f5273540fd
+image_full:
+  file: buncho-mountain-market-in-clearing-mist-from-eight-views-of-xiao-xiang-1.jpg
+  width: 6635
+  height: 3996
+  bytes: 8152424
+  sha256: c17170d852490628efc7717ed18d32e0bb4b9a96312fa0374336ff668d1e33a0
+colors:
+  dominant:
+    - hex: '#dcccb9'
+      share: 0.298
+    - hex: '#cebdac'
+      share: 0.184
+    - hex: '#beafa0'
+      share: 0.184
+    - hex: '#ac9e92'
+      share: 0.157
+    - hex: '#968b82'
+      share: 0.119
+  brightness: 0.724
+  key: 0.833
+  shadows: 0.575
+  warmth: 0.359
+tier: b
+tags:
+  seasons: []
+  weather:
+    - fog
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A mountain village with its market lies among peaks still wrapped in the last of the morning
+    mist. Tani Bunchō was one of the leading painters of Edo, working in both Chinese and
+    Japanese styles.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

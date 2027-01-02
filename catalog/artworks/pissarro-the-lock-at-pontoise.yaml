@@ -1,0 +1,96 @@
+schema_version: 1
+id: pissarro-the-lock-at-pontoise
+title: The Lock at Pontoise
+artist:
+  name: Camille Pissarro
+  born: 1830
+  died: 1903
+  nationality: French
+date:
+  display: '1872'
+  year: 1872
+medium: oil on fabric
+dimensions_cm:
+  height: 76.8
+  width: 105.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1990.7'
+  url: https://clevelandart.org/art/1990.7
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1990.7
+  file_url: https://openaccess-cdn.clevelandart.org/1990.7/1990.7_full.tif
+  width: 15083
+  height: 9577
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1903; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: pissarro-the-lock-at-pontoise.jpg
+  crop:
+    x: 0
+    y: 202
+    width: 15083
+    height: 8484
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2961062
+  sha256: 8f31c8d4d14fa2ddadc8c9a0a5fcf94dfd17f0222a6fe609e66000937080e10d
+image_full:
+  file: pissarro-the-lock-at-pontoise.jpg
+  width: 6804
+  height: 4320
+  bytes: 10559152
+  sha256: c4e2feba8e0fc8438f8b5194e2a0665847b8f0af4f7896d557e76347662d10d6
+colors:
+  dominant:
+    - hex: '#8a9caa'
+      share: 0.296
+    - hex: '#b0b6b9'
+      share: 0.238
+    - hex: '#888b87'
+      share: 0.139
+    - hex: '#3a3f37'
+      share: 0.128
+    - hex: '#615f59'
+      share: 0.115
+  brightness: 0.561
+  key: 0.702
+  shadows: 0.301
+  warmth: -0.024
+tier: a
+tags:
+  seasons:
+    - spring
+  weather:
+    - wind
+  occasions: []
+  subjects:
+    - nature
+    - cityscape
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The river Oise rushes through the lock at Pontoise, beside the houses of the town and
+    tall poplars under a cloudy sky. Pissarro was one of the founders of Impressionism.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

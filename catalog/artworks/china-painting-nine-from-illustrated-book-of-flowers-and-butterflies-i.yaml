@@ -1,0 +1,96 @@
+schema_version: 1
+id: china-painting-nine-from-illustrated-book-of-flowers-and-butterflies-i
+title: Painting Nine from Illustrated Book of Flowers and Butterflies
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: China
+date:
+  display: 1800s
+  year: 1899
+medium: painting on pith paper
+dimensions_cm:
+  height: 25.2
+  width: 36.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1921.915.i
+  url: https://clevelandart.org/art/1921.915.i
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1921.915.i
+  file_url: https://openaccess-cdn.clevelandart.org/1921.915.i/1921.915.i_full.tif
+  width: 6988
+  height: 4370
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1899; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mr. and Mrs. Henry F. Lyman
+image:
+  file: china-painting-nine-from-illustrated-book-of-flowers-and-butterflies-i.jpg
+  crop:
+    x: 406
+    y: 453
+    width: 6156
+    height: 3463
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2041734
+  sha256: d8c779ba3605188521518e3bd92d9c4d80b8d87995c6760d66f830729d1adc9d
+image_full:
+  file: china-painting-nine-from-illustrated-book-of-flowers-and-butterflies-i.jpg
+  width: 6086
+  height: 4320
+  bytes: 6810139
+  sha256: 464d11ba8ab1ec5cdb6cb5b19343ad1d73fe0d67f6a26b7db30e5f2a069e7c7f
+colors:
+  dominant:
+    - hex: '#ede2cc'
+      share: 0.642
+    - hex: '#326035'
+      share: 0.12
+    - hex: '#989b65'
+      share: 0.094
+    - hex: '#8d1c2a'
+      share: 0.057
+    - hex: '#706d6b'
+      share: 0.049
+  brightness: 0.747
+  key: 0.958
+  shadows: 0.35
+  warmth: 0.518
+tier: c
+tags:
+  seasons:
+    - spring
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A large pink peony and pale blue flowers fill the page, with a butterfly fluttering in
+    from the side. The painting belongs to a Chinese album of flowers and butterflies of the
+    1800s.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

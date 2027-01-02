@@ -1,0 +1,94 @@
+schema_version: 1
+id: trouillebert-construction-of-an-elevated-railway-bridge-over-the-cours
+title: 'Construction of an Elevated Railway: Bridge over the Cours de Vincennes'
+artist:
+  name: Paul Désiré Trouillebert
+  born: 1829
+  died: 1900
+  nationality: French
+date:
+  display: '1888'
+  year: 1888
+medium: oil on fabric
+dimensions_cm:
+  height: 38.2
+  width: 56.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1980.289'
+  url: https://clevelandart.org/art/1980.289
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.289
+  file_url: https://openaccess-cdn.clevelandart.org/1980.289/1980.289_full.tif
+  width: 7208
+  height: 4929
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1900; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Noah L. Butkin
+image:
+  file: trouillebert-construction-of-an-elevated-railway-bridge-over-the-cours.jpg
+  crop:
+    x: 0
+    y: 543
+    width: 7208
+    height: 4054
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2553353
+  sha256: b8220ccc515fd33fd9d9d1a93c291bacadf62da5e1f594104ff974b36f618f12
+image_full:
+  file: trouillebert-construction-of-an-elevated-railway-bridge-over-the-cours.jpg
+  width: 6317
+  height: 4320
+  bytes: 7404490
+  sha256: ab990bced20ab515db275e0f8386e654b9a45e7766c95a853c5d8ad3c1011031
+colors:
+  dominant:
+    - hex: '#52471f'
+      share: 0.212
+    - hex: '#392717'
+      share: 0.194
+    - hex: '#d8caa6'
+      share: 0.16
+    - hex: '#5c3e1e'
+      share: 0.157
+    - hex: '#826c43'
+      share: 0.14
+  brightness: 0.438
+  key: 0.668
+  shadows: 0.186
+  warmth: 0.675
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - cityscape
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Workers build an elevated railway bridge over the Cours de Vincennes in Paris, among trees
+    and wooden sheds. Trouillebert was a French painter best known for landscapes in the style
+    of Corot.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

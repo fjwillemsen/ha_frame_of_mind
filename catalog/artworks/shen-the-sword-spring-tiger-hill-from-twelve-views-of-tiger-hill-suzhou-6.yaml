@@ -1,0 +1,93 @@
+schema_version: 1
+id: shen-the-sword-spring-tiger-hill-from-twelve-views-of-tiger-hill-suzhou-6
+title: The Sword Spring, Tiger Hill, from Twelve Views of Tiger Hill, Suzhou
+artist:
+  name: Shen Zhou
+  born: 1427
+  died: 1509
+  nationality: Chinese
+date:
+  display: after 1490
+  year: 1509
+medium: Album leaf; ink on paper or ink and slight color on paper
+dimensions_cm:
+  height: 31.2
+  width: 40.6
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1964.371.6
+  url: https://clevelandart.org/art/1964.371.6
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1964.371.6
+  file_url: https://openaccess-cdn.clevelandart.org/1964.371.6/1964.371.6_full.tif
+  width: 6768
+  height: 5088
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1509; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: shen-the-sword-spring-tiger-hill-from-twelve-views-of-tiger-hill-suzhou-6.jpg
+  crop:
+    x: 217
+    y: 399
+    width: 6300
+    height: 3544
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2346048
+  sha256: d2c5ffaf14d239452363294c0a525af90e28a3e6cb0251f38c1a49d2aef87721
+image_full:
+  file: shen-the-sword-spring-tiger-hill-from-twelve-views-of-tiger-hill-suzhou-6.jpg
+  width: 5349
+  height: 4082
+  bytes: 5426161
+  sha256: ec443e1644287ac01ce5c112cda6eab97d859ed3dbfc4fa298fcdf0e99f4910d
+colors:
+  dominant:
+    - hex: '#b7ab9c'
+      share: 0.223
+    - hex: '#9e9386'
+      share: 0.195
+    - hex: '#d0c4b2'
+      share: 0.19
+    - hex: '#847a71'
+      share: 0.167
+    - hex: '#68605b'
+      share: 0.135
+  brightness: 0.598
+  key: 0.744
+  shadows: 0.363
+  warmth: 0.291
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Figures stand by the Sword Spring, a pool in a deep cleft of rock on Tiger Hill. Legend
+    says a king's swords were buried there.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

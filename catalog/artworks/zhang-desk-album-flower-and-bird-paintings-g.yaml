@@ -1,0 +1,94 @@
+schema_version: 1
+id: zhang-desk-album-flower-and-bird-paintings-g
+title: 'Desk Album: Flower and Bird Paintings (Climbing Blue Flowers)'
+artist:
+  name: Zhang Ruoai
+  born: 1713
+  died: 1746
+  nationality: Chinese
+date:
+  display: 1700s
+  year: 1799
+medium: album leaf, ink and color on paper
+dimensions_cm:
+  height: 14.4
+  width: 20.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1967.193.g
+  url: https://clevelandart.org/art/1967.193.g
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1967.193.g
+  file_url: https://openaccess-cdn.clevelandart.org/1967.193.g/1967.193.g_full.tif
+  width: 6775
+  height: 4874
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1746; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Anonymous Gift
+image:
+  file: zhang-desk-album-flower-and-bird-paintings-g.jpg
+  crop:
+    x: 169
+    y: 574
+    width: 6606
+    height: 3715
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2347164
+  sha256: 316756f36672f36978b20cd29605f8edfc776240c4257d7482f0a9915388cee1
+image_full:
+  file: zhang-desk-album-flower-and-bird-paintings-g.jpg
+  width: 5855
+  height: 4069
+  bytes: 6329756
+  sha256: 895bcca490ff88a5e2dd26c0faf6fa1044b2159c750d6a457df4287d718c77a6
+colors:
+  dominant:
+    - hex: '#d3bc96'
+      share: 0.511
+    - hex: '#bba880'
+      share: 0.172
+    - hex: '#6e8241'
+      share: 0.109
+    - hex: '#435c3c'
+      share: 0.084
+    - hex: '#887b64'
+      share: 0.065
+  brightness: 0.657
+  key: 0.854
+  shadows: 0.4
+  warmth: 0.668
+tier: c
+tags:
+  seasons:
+    - spring
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Blue flowers climb up a twisting vine. It is a leaf from Zhang Ruoai's desk album.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

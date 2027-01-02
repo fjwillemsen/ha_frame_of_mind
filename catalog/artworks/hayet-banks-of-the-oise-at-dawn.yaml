@@ -1,0 +1,96 @@
+schema_version: 1
+id: hayet-banks-of-the-oise-at-dawn
+title: Banks of the Oise at Dawn
+artist:
+  name: Louis Hayet
+  born: 1864
+  died: 1940
+  nationality: French
+date:
+  display: '1888'
+  year: 1888
+medium: Oil on canvas
+dimensions_cm:
+  height: 51.0
+  width: 71.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '2019.18'
+  url: https://clevelandart.org/art/2019.18
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/2019.18
+  file_url: https://openaccess-cdn.clevelandart.org/2019.18/2019.18_full.tif
+  width: 8923
+  height: 6378
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1940; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Sundry Art - Miscellaneous Fund
+image:
+  file: hayet-banks-of-the-oise-at-dawn.jpg
+  crop:
+    x: 0
+    y: 1249
+    width: 8923
+    height: 5020
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 5058151
+  sha256: 6ed9db5442fd435ede20a308d496757c31ba41dbb91ac994bd2d044d7a1bddcc
+image_full:
+  file: hayet-banks-of-the-oise-at-dawn.jpg
+  width: 6044
+  height: 4320
+  bytes: 14625506
+  sha256: 667e9cc60fa93b55388e8374fcd87928fa278f4d66be588857fa5785ba822b93
+colors:
+  dominant:
+    - hex: '#cbc5bd'
+      share: 0.504
+    - hex: '#99a3a8'
+      share: 0.124
+    - hex: '#a7948e'
+      share: 0.105
+    - hex: '#829482'
+      share: 0.092
+    - hex: '#727d8f'
+      share: 0.09
+  brightness: 0.711
+  key: 0.816
+  shadows: 0.561
+  warmth: 0.151
+tier: b
+tags:
+  seasons: []
+  weather:
+    - fog
+    - calm
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The banks of the Oise at dawn, painted in tiny dots of pastel colour that blend into a
+    soft, shimmering haze. Hayet was one of the first painters to take up Seurat's pointillist
+    technique.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

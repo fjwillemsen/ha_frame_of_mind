@@ -1,0 +1,94 @@
+schema_version: 1
+id: shiko-irises-1
+title: Irises
+artist:
+  name: Watanabe Shikō
+  born: 1683
+  died: 1755
+  nationality: Japanese
+date:
+  display: 1700s
+  year: 1755
+medium: One of a pair of six-panel folding screens, ink and color on gilded paper
+dimensions_cm:
+  height: 154.4
+  width: 360.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1954.603.1
+  url: https://clevelandart.org/art/1954.603.1
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1954.603.1
+  file_url: https://openaccess-cdn.clevelandart.org/1954.603.1/1954.603.1_full.tif
+  width: 25482
+  height: 11732
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1755; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of The Norweb Foundation
+image:
+  file: shiko-irises-1.jpg
+  crop:
+    x: 3102
+    y: 856
+    width: 17708
+    height: 9961
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2310846
+  sha256: 7ff0f2b3e94489646076e41849af17e4274c0f1f97fd24d45347c851117c5375
+image_full:
+  file: shiko-irises-1.jpg
+  width: 7680
+  height: 3002
+  bytes: 6639234
+  sha256: bc0e76ba107cbec366e1177cce420110f0b0f911c1513223fdd2b0f6115a01ef
+colors:
+  dominant:
+    - hex: '#9d7c51'
+      share: 0.437
+    - hex: '#b08b5d'
+      share: 0.291
+    - hex: '#4a595c'
+      share: 0.085
+    - hex: '#5a7957'
+      share: 0.077
+    - hex: '#837e5a'
+      share: 0.067
+  brightness: 0.541
+  key: 0.701
+  shadows: 0.457
+  warmth: 0.742
+tier: c
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Blue irises bloom in clusters across a gold screen. The subject comes from the Tales of
+    Ise, in which a young nobleman far from Kyoto comes upon a marsh full of irises.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

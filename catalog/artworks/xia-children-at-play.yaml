@@ -1,0 +1,93 @@
+schema_version: 1
+id: xia-children-at-play
+title: Children at Play
+artist:
+  name: Xia Kui
+  born: 1405
+  died: 1445
+  nationality: Chinese
+date:
+  display: '1508'
+  year: 1508
+medium: hanging scroll; ink and color on silk
+dimensions_cm:
+  height: 62.5
+  width: 113.7
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1915.110'
+  url: https://clevelandart.org/art/1915.110
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1915.110
+  file_url: https://openaccess-cdn.clevelandart.org/1915.110/1915.110_full.tif
+  width: 5000
+  height: 2739
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1445; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Charles L. Freer
+image:
+  file: xia-children-at-play.jpg
+  crop:
+    x: 66
+    y: 0
+    width: 4869
+    height: 2739
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1618348
+  sha256: d99b245f59155135d6c3f20a191af30eb43718aa9cd6590c96deb5bcb2b11fe0
+image_full:
+  file: xia-children-at-play.jpg
+  width: 5000
+  height: 2739
+  bytes: 2436149
+  sha256: 573537c3237bc7d8ccc468a081cd20042a1097fcb0fd7af674ab3d8f24dfac66
+colors:
+  dominant:
+    - hex: '#8c7958'
+      share: 0.499
+    - hex: '#7b684a'
+      share: 0.271
+    - hex: '#928b76'
+      share: 0.11
+    - hex: '#5c5747'
+      share: 0.081
+    - hex: '#8e6654'
+      share: 0.026
+  brightness: 0.492
+  key: 0.608
+  shadows: 0.415
+  warmth: 0.633
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Sixteen boys play at being scholars, monks and soldiers, expressing the wish for many
+    successful sons. Xia Kui painted the Chinese theme of the 'hundred boys' in 1508.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

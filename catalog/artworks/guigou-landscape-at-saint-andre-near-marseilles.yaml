@@ -1,0 +1,95 @@
+schema_version: 1
+id: guigou-landscape-at-saint-andre-near-marseilles
+title: Landscape at Saint-André, Near Marseilles
+artist:
+  name: Paul Guigou
+  born: 1834
+  died: 1871
+  nationality: French
+date:
+  display: c. 1865
+  year: 1870
+medium: oil on wood panel
+dimensions_cm:
+  height: 38.6
+  width: 58.4
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1980.265'
+  url: https://clevelandart.org/art/1980.265
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1980.265
+  file_url: https://openaccess-cdn.clevelandart.org/1980.265/1980.265_full.tif
+  width: 7754
+  height: 5086
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1871; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Bequest of Noah L. Butkin
+image:
+  file: guigou-landscape-at-saint-andre-near-marseilles.jpg
+  crop:
+    x: 0
+    y: 363
+    width: 7754
+    height: 4362
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2359347
+  sha256: 9702e662d91db10f4b627725a30092d7ea0febc749c420a98d2e716ad19b0a4e
+image_full:
+  file: guigou-landscape-at-saint-andre-near-marseilles.jpg
+  width: 6586
+  height: 4320
+  bytes: 7027276
+  sha256: 2f423d85e5ac7e5aeda5b99264cae7a88abfa6345fbc99596eb02810b0cd338c
+colors:
+  dominant:
+    - hex: '#b6c1a8'
+      share: 0.377
+    - hex: '#6a501f'
+      share: 0.146
+    - hex: '#4b351b'
+      share: 0.145
+    - hex: '#2e1f16'
+      share: 0.137
+    - hex: '#63573e'
+      share: 0.114
+  brightness: 0.484
+  key: 0.687
+  shadows: 0.162
+  warmth: 0.595
+tier: b
+tags:
+  seasons:
+    - summer
+  weather:
+    - sunny
+  occasions: []
+  subjects:
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Bright southern light floods a rocky landscape near Marseilles, where a road leads down
+    towards the sea. Guigou, from Provence, painted his native region from life.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

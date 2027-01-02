@@ -1,0 +1,94 @@
+schema_version: 1
+id: joto-festival-of-insects
+title: Festival of Insects
+artist:
+  name: Motsurin Jōtō
+  born: null
+  died: 1492
+  nationality: Japanese
+date:
+  display: c. 1615–1868
+  year: 1868
+medium: Hanging scroll; ink on paper
+dimensions_cm:
+  height: 30.7
+  width: 45.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1988.16'
+  url: https://clevelandart.org/art/1988.16
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1988.16
+  file_url: https://openaccess-cdn.clevelandart.org/1988.16/1988.16_full.tif
+  width: 7690
+  height: 5322
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1492; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: joto-festival-of-insects.jpg
+  crop:
+    x: 154
+    y: 254
+    width: 7405
+    height: 4165
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1813290
+  sha256: d90056c15fcf4e89666d8a3bf95c15676ee698f6785c5d376514030f88b205e0
+image_full:
+  file: joto-festival-of-insects.jpg
+  width: 6011
+  height: 4135
+  bytes: 4619043
+  sha256: 84dc4cf2a0b0e4571868a1aebedb68ca06da9700cc53e852afd7f42addc4cbe2
+colors:
+  dominant:
+    - hex: '#ccb389'
+      share: 0.518
+    - hex: '#c3a980'
+      share: 0.319
+    - hex: '#a99370'
+      share: 0.075
+    - hex: '#8a795f'
+      share: 0.04
+    - hex: '#3d3a34'
+      share: 0.026
+  brightness: 0.691
+  key: 0.837
+  shadows: 0.588
+  warmth: 0.731
+tier: c
+tags:
+  seasons:
+    - autumn
+  weather: []
+  occasions: []
+  subjects:
+    - animals
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Insects with human bodies pull a huge gourd like a festival float, in lively strokes of
+    ink beside a poem. The painting, by Motsurin Jōtō, is a witty Zen take on a town festival.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

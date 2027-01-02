@@ -1,0 +1,96 @@
+schema_version: 1
+id: goyen-view-of-emmerich
+title: View of Emmerich
+artist:
+  name: Jan van Goyen
+  born: 1596
+  died: 1656
+  nationality: Dutch
+date:
+  display: '1645'
+  year: 1645
+medium: oil on wood
+dimensions_cm:
+  height: 105.5
+  width: 136.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1959.351'
+  url: https://clevelandart.org/art/1959.351
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1959.351
+  file_url: https://openaccess-cdn.clevelandart.org/1959.351/1959.351_full.tif
+  width: 6000
+  height: 4047
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1656; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, John L. Severance Fund
+image:
+  file: goyen-view-of-emmerich.jpg
+  crop:
+    x: 0
+    y: 546
+    width: 6000
+    height: 3375
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1519381
+  sha256: 00a2726bc2d04f9f590f81bfac07f231f2fc83ce199014a5f481498f1eb68735
+image_full:
+  file: goyen-view-of-emmerich.jpg
+  width: 6000
+  height: 4047
+  bytes: 3892472
+  sha256: 9eb8b5df1c7ad93f9ef1a9cecb44e2f670a1b06b2d44a2df2910fb6cd2d7bb48
+colors:
+  dominant:
+    - hex: '#c6b399'
+      share: 0.33
+    - hex: '#b0a391'
+      share: 0.221
+    - hex: '#bdbaae'
+      share: 0.145
+    - hex: '#b79b7c'
+      share: 0.11
+    - hex: '#593f2a'
+      share: 0.098
+  brightness: 0.647
+  key: 0.79
+  shadows: 0.371
+  warmth: 0.52
+tier: a
+tags:
+  seasons: []
+  weather:
+    - calm
+  occasions: []
+  subjects:
+    - cityscape
+    - nature
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The churches and walls of Emmerich rise across the wide river Rhine, with ferries and
+    boats on the calm water. Van Goyen captured weather and light with swift brushwork and
+    a few soft colours.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

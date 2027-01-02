@@ -1,0 +1,94 @@
+schema_version: 1
+id: boucher-cupids-in-conspiracy-2
+title: Cupids in Conspiracy
+artist:
+  name: François Boucher
+  born: 1703
+  died: 1770
+  nationality: French
+date:
+  display: 1740s
+  year: 1749
+medium: oil on canvas
+dimensions_cm:
+  height: 77.5
+  width: 131.5
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1948.181.2
+  url: https://clevelandart.org/art/1948.181.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1948.181.2
+  file_url: https://openaccess-cdn.clevelandart.org/1948.181.2/1948.181.2_full.tif
+  width: 6600
+  height: 3642
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1770; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of the Louis Dudley Beaumont Foundation
+image:
+  file: boucher-cupids-in-conspiracy-2.jpg
+  crop:
+    x: 62
+    y: 0
+    width: 6475
+    height: 3642
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2012308
+  sha256: e7456ac2fcd37aa46250245eee2fe86675268de1ed5bc3866a9c4d97a1b97603
+image_full:
+  file: boucher-cupids-in-conspiracy-2.jpg
+  width: 6600
+  height: 3642
+  bytes: 5236863
+  sha256: 3dbd30ecfbd688f933fc9977ca520409a2c235a3bcc31fe660c83cea0a673a5c
+colors:
+  dominant:
+    - hex: '#554d3d'
+      share: 0.27
+    - hex: '#37352a'
+      share: 0.202
+    - hex: '#6e7060'
+      share: 0.16
+    - hex: '#99a69f'
+      share: 0.142
+    - hex: '#8a6a53'
+      share: 0.119
+  brightness: 0.428
+  key: 0.585
+  shadows: 0.222
+  warmth: 0.37
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: true
+  violence: false
+  religious: false
+  mythology: true
+  notes: null
+description:
+  en: >-
+    Plump cupids whisper and plot together beside a fountain, among soft clouds of drapery
+    and foliage. Boucher, court painter to Louis XV, made paintings like this to hang above
+    the doors of elegant Parisian rooms.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

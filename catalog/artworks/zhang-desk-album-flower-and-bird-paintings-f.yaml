@@ -1,0 +1,94 @@
+schema_version: 1
+id: zhang-desk-album-flower-and-bird-paintings-f
+title: 'Desk Album: Flower and Bird Paintings (Rose)'
+artist:
+  name: Zhang Ruoai
+  born: 1713
+  died: 1746
+  nationality: Chinese
+date:
+  display: 1700s
+  year: 1799
+medium: album leaf, ink and color on paper
+dimensions_cm:
+  height: 14.4
+  width: 20.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1967.193.f
+  url: https://clevelandart.org/art/1967.193.f
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1967.193.f
+  file_url: https://openaccess-cdn.clevelandart.org/1967.193.f/1967.193.f_full.tif
+  width: 6806
+  height: 4927
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1746; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Anonymous Gift
+image:
+  file: zhang-desk-album-flower-and-bird-paintings-f.jpg
+  crop:
+    x: 156
+    y: 622
+    width: 6514
+    height: 3664
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2361821
+  sha256: 417098a365a7470899ffb459c880f8fe738346967f02978d2087b8359edbd420
+image_full:
+  file: zhang-desk-album-flower-and-bird-paintings-f.jpg
+  width: 5712
+  height: 4001
+  bytes: 6054354
+  sha256: d757d83993c5ad9f6b782e85e8e7ccbe4b869b16b9d6d181036ea581dde70f2a
+colors:
+  dominant:
+    - hex: '#c8af8a'
+      share: 0.594
+    - hex: '#9c5f6a'
+      share: 0.126
+    - hex: '#546a39'
+      share: 0.089
+    - hex: '#3d4e38'
+      share: 0.07
+    - hex: '#79863f'
+      share: 0.065
+  brightness: 0.614
+  key: 0.821
+  shadows: 0.383
+  warmth: 0.67
+tier: c
+tags:
+  seasons:
+    - spring
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Pink roses bloom on a thorny branch. Zhang Ruoai painted the album for the Qing court.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

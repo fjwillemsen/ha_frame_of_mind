@@ -1,0 +1,95 @@
+schema_version: 1
+id: japan-arrival-of-the-southern-barbarians-2
+title: Arrival of the "Southern Barbarians"
+artist:
+  name: Unknown artist
+  born: null
+  died: null
+  nationality: Japan
+date:
+  display: c. 1600
+  year: 1605
+medium: One of a pair of six-panel folding screens; ink, color, and gold on paper
+dimensions_cm:
+  height: 146.7
+  width: 337.2
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1960.193.2
+  url: https://clevelandart.org/art/1960.193.2
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1960.193.2
+  file_url: https://openaccess-cdn.clevelandart.org/1960.193.2/1960.193.2_full.tif
+  width: 13907
+  height: 6336
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    Made by an unknown artist by 1605; out of copyright in the EU (70 years after it was made)
+    and released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund
+image:
+  file: japan-arrival-of-the-southern-barbarians-2.jpg
+  crop:
+    x: 1421
+    y: 360
+    width: 9916
+    height: 5577
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 3101399
+  sha256: b161a698cf96b57df4e451a4019c67860b3048d133d5d01d9c4ed2496bf65bd0
+image_full:
+  file: japan-arrival-of-the-southern-barbarians-2.jpg
+  width: 7511
+  height: 3080
+  bytes: 8364339
+  sha256: c8b6b1ac5b998695362c0d69eaccee0044f6f69fc1e6f36dd95a37c698429d8b
+colors:
+  dominant:
+    - hex: '#36312b'
+      share: 0.262
+    - hex: '#5e4e3c'
+      share: 0.206
+    - hex: '#886848'
+      share: 0.163
+    - hex: '#e9c46e'
+      share: 0.137
+    - hex: '#aa977c'
+      share: 0.133
+  brightness: 0.461
+  key: 0.736
+  shadows: 0.188
+  warmth: 0.672
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - people
+    - cityscape
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    A great Portuguese carrack lies at anchor while its crew unloads goods into small boats,
+    on the second of a pair of screens. Such screens were made in the decades when Portugal
+    traded with Japan.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

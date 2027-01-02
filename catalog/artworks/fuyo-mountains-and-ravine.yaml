@@ -1,0 +1,95 @@
+schema_version: 1
+id: fuyo-mountains-and-ravine
+title: Mountains and Ravine
+artist:
+  name: Suzuki Fuyō
+  born: 1749
+  died: 1816
+  nationality: Japanese
+date:
+  display: '1805'
+  year: 1805
+medium: hanging scroll; ink and color on silk
+dimensions_cm:
+  height: 50.0
+  width: 74.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1985.91'
+  url: https://clevelandart.org/art/1985.91
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1985.91
+  file_url: https://openaccess-cdn.clevelandart.org/1985.91/1985.91_full.tif
+  width: 6915
+  height: 4694
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1816; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: >-
+    The Cleveland Museum of Art, Cornelia Blakemore Warner Fund and Edward L. Wittemore Fund
+image:
+  file: fuyo-mountains-and-ravine.jpg
+  crop:
+    x: 125
+    y: 513
+    width: 6687
+    height: 3762
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 1887355
+  sha256: a257c1bd5dbc452e360901c73289dece5b0be33aac0c3ff258f01d2fcc0b70e1
+image_full:
+  file: fuyo-mountains-and-ravine.jpg
+  width: 6154
+  height: 4234
+  bytes: 5917071
+  sha256: 45f1379c15fa41e3dbd31e01e453309cf9724a4789a56ec7eb337ee16fcded95
+colors:
+  dominant:
+    - hex: '#846e52'
+      share: 0.203
+    - hex: '#927a5b'
+      share: 0.192
+    - hex: '#75614a'
+      share: 0.184
+    - hex: '#a28764'
+      share: 0.156
+    - hex: '#b2966f'
+      share: 0.146
+  brightness: 0.504
+  key: 0.654
+  shadows: 0.39
+  warmth: 0.651
+tier: c
+tags:
+  seasons: []
+  weather: []
+  occasions: []
+  subjects:
+    - nature
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Range upon range of jagged mountains and deep ravines fill the paper, drawn in fine lines
+    of ink with pale colour. Suzuki Fuyō was a Japanese painter who worked in the Chinese
+    literati style.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,94 @@
+schema_version: 1
+id: titian-adoration-of-the-magi
+title: Adoration of the Magi
+artist:
+  name: Titian
+  born: 1488
+  died: 1576
+  nationality: Italian
+date:
+  display: 1500s
+  year: 1599
+medium: oil on canvas
+dimensions_cm:
+  height: 168.0
+  width: 250.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1957.150'
+  url: https://clevelandart.org/art/1957.150
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1957.150
+  file_url: https://openaccess-cdn.clevelandart.org/1957.150/1957.150_full.tif
+  width: 5951
+  height: 3703
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1576; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund
+image:
+  file: titian-adoration-of-the-magi.jpg
+  crop:
+    x: 42
+    y: 190
+    width: 5909
+    height: 3324
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2436296
+  sha256: ee084875d058126d9733cc329b287f9e68502f299d1bc657af6797fcc1ba94b4
+image_full:
+  file: titian-adoration-of-the-magi.jpg
+  width: 5909
+  height: 3703
+  bytes: 6615264
+  sha256: 59f99e68d1f212fb0b1b149f3d2350fed5d228248b230c369daeea6b7b860aec
+colors:
+  dominant:
+    - hex: '#36322a'
+      share: 0.287
+    - hex: '#4b4235'
+      share: 0.238
+    - hex: '#654f37'
+      share: 0.159
+    - hex: '#90734c'
+      share: 0.123
+    - hex: '#b39665'
+      share: 0.101
+  brightness: 0.352
+  key: 0.526
+  shadows: 0.2
+  warmth: 0.524
+tier: b
+tags:
+  seasons: []
+  weather: []
+  occasions:
+    - christmas
+  subjects:
+    - people
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: true
+  mythology: false
+  notes: null
+description:
+  en: >-
+    The three kings and their retinue bring gifts to the infant Christ, held by Mary in a
+    humble stable. Titian and his workshop painted several versions of the subject.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

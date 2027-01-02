@@ -1,0 +1,94 @@
+schema_version: 1
+id: renoir-roses-in-a-vase
+title: Roses in a Vase
+artist:
+  name: Pierre-Auguste Renoir
+  born: 1841
+  died: 1919
+  nationality: French
+date:
+  display: c. 1890
+  year: 1910
+medium: oil on fabric
+dimensions_cm:
+  height: 25.5
+  width: 34.0
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: '1941.14'
+  url: https://clevelandart.org/art/1941.14
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1941.14
+  file_url: https://openaccess-cdn.clevelandart.org/1941.14/1941.14_full.tif
+  width: 14577
+  height: 10586
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1919; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Gift of Mrs. Henry White Cannon
+image:
+  file: renoir-roses-in-a-vase.jpg
+  crop:
+    x: 0
+    y: 135
+    width: 14577
+    height: 8199
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2822016
+  sha256: 3c7715f681e3e7308849c78f96f4b79b099dab7578caf76fb6bc199c7aa90efb
+image_full:
+  file: renoir-roses-in-a-vase.jpg
+  width: 5949
+  height: 4281
+  bytes: 8002175
+  sha256: 23136cc131c2d652ea722c14ecd4669f3528ca682d0a65fac58b0658a88f6cc2
+colors:
+  dominant:
+    - hex: '#504b2e'
+      share: 0.3
+    - hex: '#614d29'
+      share: 0.252
+    - hex: '#2c251f'
+      share: 0.155
+    - hex: '#303c29'
+      share: 0.108
+    - hex: '#8b7449'
+      share: 0.106
+  brightness: 0.305
+  key: 0.467
+  shadows: 0.16
+  warmth: 0.613
+tier: b
+tags:
+  seasons:
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: europe
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Seven roses in shades of red, pink and white fill a green vase. Renoir said that painting
+    flowers let his mind rest.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.

@@ -1,0 +1,95 @@
+schema_version: 1
+id: zhang-desk-album-flower-and-bird-paintings-e
+title: 'Desk Album: Flower and Bird Paintings (Peony)'
+artist:
+  name: Zhang Ruoai
+  born: 1713
+  died: 1746
+  nationality: Chinese
+date:
+  display: 1700s
+  year: 1799
+medium: album leaf, ink and color on paper
+dimensions_cm:
+  height: 14.4
+  width: 20.3
+collection:
+  institution: Cleveland Museum of Art
+  accession_number: 1967.193.e
+  url: https://clevelandart.org/art/1967.193.e
+source:
+  provider: cleveland
+  page_url: https://clevelandart.org/art/1967.193.e
+  file_url: https://openaccess-cdn.clevelandart.org/1967.193.e/1967.193.e_full.tif
+  width: 6817
+  height: 4919
+  retrieved: '2027-01-02'
+rights:
+  artwork: public_domain
+  artwork_basis: >-
+    The artist died in 1746; the work is out of copyright in the EU (life plus 70 years) and
+    was released as CC0 by the museum.
+  reproduction: cc0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  credit: The Cleveland Museum of Art, Anonymous Gift
+image:
+  file: zhang-desk-album-flower-and-bird-paintings-e.jpg
+  crop:
+    x: 171
+    y: 633
+    width: 6496
+    height: 3654
+  upscaled: false
+  width: 3840
+  height: 2160
+  bytes: 2313633
+  sha256: 2d39246731891d5f579ac5ce09f2007d19f217354e8fe2787e5cb5234f187ef4
+image_full:
+  file: zhang-desk-album-flower-and-bird-paintings-e.jpg
+  width: 5705
+  height: 4044
+  bytes: 5948512
+  sha256: 82d2017f395a9229f89b9d02bce02f6a0bb63e313569a5de2a2d6772de0fa454
+colors:
+  dominant:
+    - hex: '#ceb58d'
+      share: 0.586
+    - hex: '#59713d'
+      share: 0.125
+    - hex: '#8a8f53'
+      share: 0.098
+    - hex: '#3e5437'
+      share: 0.078
+    - hex: '#b47758'
+      share: 0.057
+  brightness: 0.634
+  key: 0.844
+  shadows: 0.397
+  warmth: 0.744
+tier: c
+tags:
+  seasons:
+    - spring
+    - summer
+  weather: []
+  occasions: []
+  subjects:
+    - still_life
+  region: east_asia
+  medium: painting
+content:
+  nudity: false
+  violence: false
+  religious: false
+  mythology: false
+  notes: null
+description:
+  en: >-
+    Orange blossoms open among feathery leaves. The leaf is from Zhang Ruoai's desk album
+    of flowers and birds.
+review:
+  identity: verified
+  source: verified
+  notes: >-
+    Added from the Cleveland Museum of Art's open data; tags checked against the image and
+    description written for the catalogue.
