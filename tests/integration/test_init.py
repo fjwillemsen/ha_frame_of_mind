@@ -458,6 +458,13 @@ async def test_failed_upload_is_retried(hass, catalog, tv, forecast):
     assert entry.runtime_data.state.pending
     assert "may not be answering" in sensor(hass, entry).attributes["error"]
 
+    async def refused(call: ServiceCall):
+        return {TV: {"error": "Upload failed - no content_id returned"}}
+
+    hass.services.async_register("samsungtv_smart", "art_upload", refused, supports_response=SupportsResponse.OPTIONAL)
+    await entry.runtime_data._retry(dt_util.utcnow())
+    assert "SamsungTV Smart says: Upload failed - no content_id returned" in sensor(hass, entry).attributes["error"]
+
     async def answer(call: ServiceCall):
         return {TV: {"content_id": "MY_F0042"}}
 

@@ -858,8 +858,11 @@ class FrameManager:
         response = await self._tv("art_upload", file_path=str(path), matte_id=matte, file_type="jpg", show=True)
         content_id = _find(response, "content_id")
         if not content_id:
+            # SamsungTV Smart answers a failed upload with its reason: pass it on, so the cause shows here.
+            reason = _find(response, "error")
+            why = f"SamsungTV Smart says: {reason}" if reason else "its Art Mode may not be answering"
             raise HomeAssistantError(
-                f"The TV did not accept {artwork.id}; its Art Mode may not be answering. "
+                f"The TV did not accept {artwork.id}; {why}. "
                 "Frame of Mind will try again when the TV comes back, and every 15 minutes."
             )
         self.state.uploads[key] = content_id

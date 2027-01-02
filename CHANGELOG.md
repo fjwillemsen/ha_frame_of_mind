@@ -10,6 +10,13 @@ new release.
 
 ## [Unreleased]
 
+### Changed
+
+- When the TV does not accept a work, the error now includes the reason
+  SamsungTV Smart gives, such as a matte the TV does not have, so the cause
+  shows without digging through its logs.
+- The *Show prints* switch has a stamp as its icon, in place of a printer.
+
 ## [0.5.0b1] - 2027-01-02
 
 ### New in the catalogue
