@@ -35,7 +35,8 @@ Samsung The Frame TV every day, chosen to suit the season and the weather.
 - **You stay in charge.** Skip today's work, pick one by hand, star your
   favourites so they come back more often, or pause the rotation.
   A *Candidates* sensor lists the works the next change would choose from, with
-  each one's chance, so you can see what your settings do.
+  each one's chance, so you can see what your settings do, and the *collection*
+  card shows how many works they leave for each season and weather type.
 - **Automate it your way.** Automations can choose a painting with a palette,
   subjects and matte of their own, without touching your settings: a work with
   a matte in the morning and a dark one without in the evening, for example.
@@ -123,11 +124,11 @@ date and medium, and the description. Tap the picture for the sensor's details,
 or the star to make the work a favourite: favourites are chosen twice as often.
 
 Frame of Mind also adds its own page to the sidebar, with the painting on
-screen and buttons to skip, hide or pick a work, the recently shown works, the works up next and all settings. It is
+screen and buttons to skip, hide or pick a work, the recently shown works, the works up next, all settings and the collection. It is
 also the page Settings → Devices & services opens for the integration. Each
 user can hide it from the sidebar in their profile.
 
-Three more cards come with it, also in the card picker:
+Four more cards come with it, also in the card picker:
 
 ```yaml
 # The works shown lately, newest first, as small pictures with the day each was shown.
@@ -146,6 +147,13 @@ show_rules: false       # the rules that shape the choice, such as the season
 type: custom:frame-of-mind-settings-card
 entity: sensor.frame_of_mind_artwork
 groups: [general, occasions, seasons, weather]  # leave out the groups you don't need
+
+# How many works your settings leave: on an ordinary day, in each season, with
+# each forecast and on each occasion, with a warning when works would come back
+# before the repeat window is over.
+type: custom:frame-of-mind-collection-card
+entity: sensor.frame_of_mind_artwork
+show_breakdown: true    # the works by tier, region, subject and kind
 ```
 
 The cards show small copies of the paintings, published with the catalogue

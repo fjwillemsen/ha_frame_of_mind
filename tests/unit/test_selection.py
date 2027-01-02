@@ -11,6 +11,7 @@ from frame_of_mind.selection import (
     Work,
     candidates,
     choose,
+    collection,
     easter_sunday,
     everyday_count,
     occasions_on,
@@ -436,6 +437,32 @@ def test_everyday_count_follows_the_filters():
     s.subjects["nature"] = False
     assert everyday_count(works, s) == 5
     assert too_few_works(5, s)
+
+
+def test_collection_counts_what_the_settings_leave():
+    s = Settings()
+    s.occasions["christmas"] = True
+    stats = collection(works() + [Work("nativity", occasions=frozenset({"christmas"}))], s, season="winter")
+    assert stats["everyday"] == 6
+    assert stats["seasons"] == {"spring": 2, "summer": 3, "autumn": 1, "winter": 3}  # the season's works and the rest
+    assert stats["no_weather"] == 3
+    assert stats["weather"]["snow"] == {"left": 3, "matching": 1}
+    assert stats["weather"]["hot"]["left"] == 1  # skaters and snow do not go with a hot day
+    assert stats["occasions"] == {"christmas": 1}
+    assert stats["minimum"] == max(s.repeat_days, 20)
+    s.weather_mode = False
+    assert collection(works(), s, season="winter")["weather"] is None
+
+
+def test_collection_breaks_down_the_everyday_works():
+    ws = [Work(f"m{i}", subjects=frozenset({"nature"}), tier="s", region="europe", medium="oil") for i in range(3)]
+    ws += [Work("p", subjects=frozenset({"people", "nature"}), region="east_asia", medium="print")]
+    stats = collection(ws, Settings(), season="summer", exclude=["m0"])
+    assert stats["everyday"] == 3
+    assert stats["tiers"] == {"s": 2, "a": 1}
+    assert stats["regions"] == {"europe": 2, "east_asia": 1}
+    assert stats["subjects"] == {"nature": 3, "people": 1}
+    assert stats["media"] == {"oil": 2, "print": 1}
 
 
 def test_too_few_works_uses_the_repeat_window():

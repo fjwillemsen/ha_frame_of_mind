@@ -76,6 +76,7 @@ from .selection import (
     Work,
     candidates,
     choose,
+    collection,
     everyday_count,
     season_for,
     too_few_works,
@@ -138,6 +139,7 @@ class FrameManager:
         self.pool: Pool | None = None  # what the next choice would be drawn from
         self.pool_day: dt.date | None = None  # the day of that choice: the next daily change
         self.everyday_count: int | None = None  # works the settings allow on ordinary days
+        self.collection: dict | None = None  # what the settings leave, per season, weather and occasion
         self._latest_forecast: frozenset[str] = frozenset()
         self._forecast_by_day: dict[dt.date, frozenset[str]] = {}  # the weather types of each forecast day
         self.thumbs: set[str] = set()  # ids of works with a small copy for the dashboard cards
@@ -482,6 +484,7 @@ class FrameManager:
     def _update_pool(self) -> None:
         if not self.works:
             self.pool = None
+            self.collection = None
             return
         # Up next is what the next daily change would choose from: its day's occasion, season and forecast.
         day = self.next_change_day()
@@ -490,6 +493,7 @@ class FrameManager:
         rules = self._rules(forecast, day=day)
         self.pool = candidates(**rules)
         self.everyday_count = everyday_count(rules["works"], self.settings, self.state.hidden)
+        self.collection = collection(rules["works"], self.settings, season=rules["season"], exclude=self.state.hidden)
         issue_id = f"few_works_{self.entry.entry_id}"
         if too_few_works(self.everyday_count, self.settings):
             ir.async_create_issue(

@@ -5,6 +5,7 @@ from __future__ import annotations
 from typing import Any
 
 from homeassistant.components.sensor import SensorEntity, SensorStateClass
+from homeassistant.const import EntityCategory
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
@@ -20,7 +21,13 @@ async def async_setup_entry(
 ) -> None:
     manager = entry.runtime_data
     async_add_entities(
-        [ArtworkSensor(manager), ArtistSensor(manager), DescriptionSensor(manager), CandidatesSensor(manager)]
+        [
+            ArtworkSensor(manager),
+            ArtistSensor(manager),
+            DescriptionSensor(manager),
+            CandidatesSensor(manager),
+            CollectionSensor(manager),
+        ]
     )
 
 
@@ -149,6 +156,34 @@ class CandidatesSensor(FrameOfMindEntity, SensorEntity):
             "everyday_works": self.manager.everyday_count,
             "works": works,
         }
+
+
+class CollectionSensor(FrameOfMindEntity, SensorEntity):
+    """How many works the settings allow on an ordinary day, with what that leaves per season,
+    weather type and occasion as attributes, for the collection card."""
+
+    _attr_native_unit_of_measurement = "works"
+    _attr_state_class = SensorStateClass.MEASUREMENT
+    _attr_entity_category = EntityCategory.DIAGNOSTIC
+    _unrecorded_attributes = frozenset(
+        {"tiers", "regions", "subjects", "media", "seasons", "weather", "occasions", "no_weather", "minimum"}
+    )
+
+    def __init__(self, manager) -> None:
+        super().__init__(manager, "collection")
+
+    @property
+    def native_value(self) -> int | None:
+        stats = self.manager.collection
+        return stats["everyday"] if stats else None
+
+    @property
+    def extra_state_attributes(self) -> dict[str, Any]:
+        stats = self.manager.collection
+        if not stats:
+            return {}
+        attrs = {key: value for key, value in stats.items() if key != "everyday"}
+        return attrs | {"catalogue_size": len(self.manager.works)}
 
 
 def _life(artist: dict[str, Any]) -> str | None:

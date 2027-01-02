@@ -87,6 +87,9 @@
       },
       "candidates": {
         "name": "Candidates"
+      },
+      "collection": {
+        "name": "Collection"
       }
     },
     "button": {

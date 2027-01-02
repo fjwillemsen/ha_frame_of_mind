@@ -12,6 +12,9 @@
       },
       "candidates": {
         "default": "mdi:cards-outline"
+      },
+      "collection": {
+        "default": "mdi:chart-bar"
       }
     },
     "button": {

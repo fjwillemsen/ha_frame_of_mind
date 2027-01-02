@@ -20,6 +20,11 @@ new release.
 - An *Animals* subject with its own switch, for works where animals carry the
   picture, such as horses, cattle and birds.
 - The artwork details now include the region and styles.
+- A *Collection* sensor and a *Frame of Mind: collection* card, also on the
+  Frame of Mind page, that show how many works your settings leave: on an
+  ordinary day, by tier, region, subject and kind, in each season, with each
+  forecast (and how many of those match it) and on each occasion. The card
+  warns when works would come back before the repeat window is over.
 
 ## [0.4.1] - 2026-12-31
 

@@ -495,6 +495,22 @@ async def test_candidates_sensor(hass, catalog, tv, forecast):
     assert hidden not in {w["id"] for w in hass.states.get(entity_id).attributes["works"]}
 
 
+async def test_collection_sensor(hass, catalog, tv, forecast):
+    entry = await setup(hass, catalog)
+    manager = entry.runtime_data
+    registry = er.async_get(hass)
+    entity_id = registry.async_get_entity_id("sensor", DOMAIN, f"{entry.entry_id}_collection")
+    state = hass.states.get(entity_id)
+    count = int(state.state)
+    assert count == manager.everyday_count >= 1
+    assert sum(state.attributes["tiers"].values()) == count
+    assert set(state.attributes["seasons"]) == {"spring", "summer", "autumn", "winter"}
+    assert state.attributes["catalogue_size"] == len(manager.works)
+
+    await manager.async_hide(next(iter(manager.pool.works)).id)
+    assert int(hass.states.get(entity_id).state) == count - 1  # a hidden work no longer counts
+
+
 async def test_nudity_switch(hass, catalog, tv, forecast):
     entry = await setup(hass, catalog)
     manager = entry.runtime_data

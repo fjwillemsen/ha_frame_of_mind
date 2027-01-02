@@ -4,7 +4,8 @@
  * - `custom:frame-of-mind-recent-card`: the works shown lately.
  * - `custom:frame-of-mind-up-next-card`: the works most likely to come next, with their chances.
  * - `custom:frame-of-mind-settings-card`: all settings, grouped as general, occasions, seasons and weather.
- * It also holds `frame-of-mind-panel`, the Frame of Mind page in the sidebar, which shows all four.
+ * - `custom:frame-of-mind-collection-card`: how many works the settings leave, per season, weather and occasion.
+ * It also holds `frame-of-mind-panel`, the Frame of Mind page in the sidebar, which shows all five.
  */
 const TAG = "frame-of-mind-card";
 const DOMAIN = "frame_of_mind";
@@ -416,6 +417,28 @@ const LIST_STYLE = `
   .toggle { all: unset; cursor: pointer; display: block; margin: 0 16px 14px; padding: 6px 0; font-size: 0.9em;
             color: var(--primary-color, #03a9f4); }
   .toggle:focus-visible { outline: 2px solid var(--primary-color, #03a9f4); border-radius: 4px; }
+
+  /* Collection: counts with bars, in sections. */
+  .summary { padding: 0 16px 6px; color: var(--primary-text-color); line-height: 1.45; }
+  .warn { margin: 4px 16px 8px; padding: 8px 10px; border-radius: 6px; font-size: 0.9em; line-height: 1.4;
+          background: rgba(var(--rgb-warning-color, 255, 166, 0), 0.14); color: var(--primary-text-color); }
+  .section { padding: 8px 16px 4px; }
+  .section h3 { margin: 0 0 6px; font-size: 0.8em; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em;
+                color: var(--secondary-text-color); }
+  .section .aside { margin: -2px 0 6px; font-size: 0.85em; color: var(--secondary-text-color); }
+  .counts { display: grid; grid-template-columns: 140px 1fr 62px; gap: 5px 10px; align-items: center; }
+  .counts .name { overflow: hidden; text-overflow: ellipsis; }
+  .counts .name { font-size: 0.92em; color: var(--primary-text-color); white-space: nowrap; }
+  .counts .name.current { font-weight: 600; }
+  .counts .value { font-size: 0.9em; font-variant-numeric: tabular-nums; color: var(--secondary-text-color); text-align: right; }
+  .counts .value.low { color: var(--warning-color, #ffa600); font-weight: 500; }
+  .meter { position: relative; height: 6px; border-radius: 3px; background: rgba(127, 127, 127, 0.18); overflow: hidden; }
+  .meter span { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: var(--primary-color, #03a9f4); }
+  .meter span.left { opacity: 0.35; }
+  .legend { display: flex; gap: 12px; margin-top: 6px; font-size: 0.8em; color: var(--secondary-text-color); }
+  .legend i { display: inline-block; width: 10px; height: 6px; border-radius: 3px; margin-right: 4px; background: var(--primary-color, #03a9f4); }
+  .legend i.left { opacity: 0.35; }
+  .collection-end { height: 10px; }
 `;
 
 const ENTITY_SCHEMA = { name: "entity", required: true, selector: { entity: { domain: "sensor", integration: DOMAIN } } };
@@ -832,6 +855,147 @@ function dayLabel(iso) {
   return iso === local(tomorrow) ? "Tomorrow" : undefined;
 }
 
+/* ----- collection ------------------------------------------------------------------------- */
+
+const COLLECTION_LABEL = {
+  tiers: { s: "S: top picks", a: "A: core", b: "B", c: "C" },
+  regions: { europe: "Europe", americas: "The Americas", east_asia: "East Asia", other: "Elsewhere" },
+  subjects: { nature: "Nature", cityscape: "Cityscapes", still_life: "Still lifes", people: "People", animals: "Animals" },
+  media: { painting: "Paintings", print: "Prints", drawing: "Drawings" },
+  seasons: { spring: "Spring", summer: "Summer", autumn: "Autumn", winter: "Winter" },
+  weather: {
+    sunny: "Sunny", calm: "Calm", wind: "Wind", storm: "Storm", rain: "Rain", fog: "Fog",
+    snow: "Snow", freezing: "Freezing", hot: "Hot", clear_night: "Clear night",
+  },
+};
+const TIER_ORDER = ["s", "a", "b", "c"];
+
+class FrameOfMindCollectionCard extends ListCard {
+  static getConfigForm() {
+    return {
+      schema: [ENTITY_SCHEMA, { name: "title", selector: { text: {} } }, { name: "show_breakdown", selector: { boolean: {} } }],
+      computeLabel: (s) => ({ entity: "Artwork sensor", title: "Title", show_breakdown: "What the works are (tier, region, subject, kind)" })[s.name],
+    };
+  }
+
+  setConfig(config) {
+    super.setConfig({ show_breakdown: true, ...config });
+  }
+
+  _collection() {
+    const entities = entryEntities(this._hass, this._artworkSensor());
+    return entities.find((e) => e.translation_key === "collection")?.entity_id;
+  }
+
+  _stateKey(hass) {
+    const state = hass.states[this._collection()];
+    return state ? state.last_updated : "none";
+  }
+
+  getCardSize() {
+    return 10;
+  }
+
+  _render(card) {
+    const state = this._hass.states[this._collection()];
+    const a = state?.attributes;
+    const total = Number(state?.state);
+    if (!a || !Number.isFinite(total)) {
+      card.append(header(this._config.title ?? "Collection"));
+      card.append(el("div", "empty", state ? "The collection is not loaded yet." : "Choose the Frame of Mind artwork sensor."));
+      return;
+    }
+    const minimum = a.minimum ?? 20;
+    card.append(header(this._config.title ?? "Collection", a.catalogue_size ? `of ${a.catalogue_size} in the catalogue` : undefined));
+    card.append(
+      el("div", "summary", `${total} ${total === 1 ? "work fits" : "works fit"} the settings on an ordinary day. ` +
+        `A work can come back after ${a.repeat_days} days.`),
+    );
+    if (total < minimum) {
+      card.append(el("div", "warn", `That is fewer than ${minimum}, so works come back sooner than ${a.repeat_days} days. ` +
+        "Allow more tiers, subjects or regions, or shorten the repeat window."));
+    }
+
+    if (this._config.show_breakdown) {
+      const order = { tiers: TIER_ORDER };
+      for (const [key, heading] of [["tiers", "Tiers"], ["regions", "Regions"], ["subjects", "Subjects"], ["media", "Kinds"]]) {
+        const counts = a[key] ?? {};
+        const keys = order[key] ? order[key].filter((k) => k in counts) : Object.keys(counts);
+        if (!keys.length) continue;
+        const rows = keys.map((k) => ({ name: COLLECTION_LABEL[key][k] ?? k, value: counts[k] }));
+        card.append(section(heading, key === "subjects" ? "A work can have several subjects." : undefined, rows, total));
+      }
+    }
+
+    // Seasons: how many works a day in each season draws from.
+    const seasons = a.seasons ?? {};
+    const seasonRows = Object.entries(COLLECTION_LABEL.seasons).map(([k, name]) => ({
+      name, value: seasons[k] ?? 0, current: k === a.season, low: (seasons[k] ?? 0) < minimum,
+    }));
+    const seasonNote = a.season_mode
+      ? "Works for the season and those without one, on an ordinary day in each season."
+      : "Season mode is off: every season draws from the same works.";
+    card.append(section("Per season", seasonNote, seasonRows, total, { current: "now" }));
+
+    // Weather: in the current season, how many works a forecast leaves, and how many of those match it.
+    if (a.weather_mode && a.weather) {
+      const rows = Object.entries(COLLECTION_LABEL.weather).map(([k, name]) => ({
+        name, value: a.weather[k]?.left ?? 0, matching: a.weather[k]?.matching ?? 0, low: (a.weather[k]?.left ?? 0) < minimum,
+      }));
+      const season = COLLECTION_LABEL.seasons[a.season]?.toLowerCase() ?? a.season;
+      const node = section("Per weather", `On a ${season} day with each forecast, of ${a.no_weather} without one. ` +
+        "Some works join only with their weather. Matching works are five times as likely to be chosen.",
+        rows, Math.max(a.no_weather, ...rows.map((r) => r.value)), { matching: true });
+      const legend = el("div", "legend");
+      const left = el("span", "", "Left");
+      left.prepend(el("i", "left"));
+      const match = el("span", "", "Matching the forecast");
+      match.prepend(el("i"));
+      legend.append(match, left);
+      node.append(legend);
+      card.append(node);
+    } else {
+      card.append(section("Per weather", "Weather mode is off: the forecast does not change the choice.", [], 0));
+    }
+
+    const occasions = Object.entries(a.occasions ?? {});
+    if (occasions.length) {
+      const rows = occasions.map(([k, value]) => ({ name: RULE_LABEL[k] ?? k, value }));
+      card.append(section("Occasions", "Works for each occasion that is on; they take over on its day.", rows, Math.max(...rows.map((r) => r.value), 1)));
+    }
+    card.append(el("div", "collection-end"));
+  }
+}
+
+/* A titled list of counts with a bar each, scaled to ``scale``. */
+function section(heading, aside, rows, scale, options = {}) {
+  const node = el("div", "section");
+  node.append(el("h3", "", heading));
+  if (aside) node.append(el("div", "aside", aside));
+  if (!rows.length) return node;
+  const grid = el("div", "counts");
+  for (const row of rows) {
+    const name = el("div", row.current ? "name current" : "name", row.current && options.current ? `${row.name} (${options.current})` : row.name);
+    const meter = el("div", "meter");
+    const width = (n) => `${scale ? Math.min(100, (n / scale) * 100) : 0}%`;
+    if (options.matching) {
+      const left = document.createElement("span");
+      left.className = "left";
+      left.style.width = width(row.value);
+      meter.append(left);
+    }
+    const fill = document.createElement("span");
+    fill.style.width = width(options.matching ? row.matching : row.value);
+    meter.append(fill);
+    const text = options.matching ? `${row.matching} / ${row.value}` : String(row.value);
+    const value = el("div", row.low ? "value low" : "value", text);
+    if (options.matching) value.title = `${row.matching} matching, ${row.value} left`;
+    grid.append(name, meter, value);
+  }
+  node.append(grid);
+  return node;
+}
+
 /* ----- settings --------------------------------------------------------------------------- */
 
 const GROUPS = {
@@ -1173,7 +1337,10 @@ class FrameOfMindPanel extends HTMLElement {
         this._card(FrameOfMindRecentCard, { entity: sensor, count: 8 }),
         this._controls(sensor, ["pick"]),
       );
-      side.append(this._card(FrameOfMindSettingsCard, { entity: sensor, title: "Settings" }));
+      side.append(
+        this._card(FrameOfMindSettingsCard, { entity: sensor, title: "Settings" }),
+        this._card(FrameOfMindCollectionCard, { entity: sensor }),
+      );
       content.append(main, side);
     }
   }
@@ -1243,6 +1410,7 @@ const CARDS = [
   ["frame-of-mind-recent-card", FrameOfMindRecentCard, "Frame of Mind: recently shown", "The works shown lately, newest first."],
   ["frame-of-mind-up-next-card", FrameOfMindUpNextCard, "Frame of Mind: up next", "The works most likely to be chosen next, with their chances."],
   ["frame-of-mind-settings-card", FrameOfMindSettingsCard, "Frame of Mind: settings", "All settings, grouped as general, occasions, seasons and weather."],
+  ["frame-of-mind-collection-card", FrameOfMindCollectionCard, "Frame of Mind: collection", "How many works the settings leave, per season, weather type and occasion."],
 ];
 
 if (!customElements.get("frame-of-mind-panel")) customElements.define("frame-of-mind-panel", FrameOfMindPanel);

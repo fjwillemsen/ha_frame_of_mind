@@ -8,8 +8,9 @@ from __future__ import annotations
 
 import datetime as dt
 import random
+from collections import Counter
 from collections.abc import Iterable, Mapping
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from enum import StrEnum
 
 SEASONS = ("spring", "summer", "autumn", "winter")
@@ -295,6 +296,19 @@ def _permitted(works: Iterable[Work], settings: Settings, excluded: set[str]) ->
     ]
 
 
+def _festive(works: Iterable[Work], occasions: set[str], settings: Settings) -> list[Work]:
+    """The works for these occasions, with the content rules their day relaxes."""
+    return [
+        w
+        for w in works
+        if w.occasions & occasions
+        and (settings.allow_nudity or settings.occasion_nudity or not w.nudity)
+        and (settings.allow_violence or settings.occasion_violence or not w.violence)
+        and (settings.allow_religious or settings.occasion_religious or not w.religious)
+        and (settings.allow_mythology or not w.mythology)
+    ]
+
+
 def _content_ok(work: Work, settings: Settings) -> bool:
     """Whether the content switches allow a work on an ordinary day."""
     return (
@@ -308,6 +322,55 @@ def _content_ok(work: Work, settings: Settings) -> bool:
 def everyday_count(works: Iterable[Work], settings: Settings, exclude: Iterable[str] = ()) -> int:
     """How many works the settings allow on ordinary days, whatever the season, weather or history."""
     return sum(1 for w in _permitted(works, settings, set(exclude)) if not w.occasions and _content_ok(w, settings))
+
+
+def collection(
+    works: Iterable[Work],
+    settings: Settings,
+    *,
+    season: str,
+    exclude: Iterable[str] = (),
+) -> dict:
+    """What the settings leave of the catalogue: the works of an ordinary day and what they are,
+    how many each season leaves, how many each weather type leaves in ``season`` and how many of
+    those match it, and how many works each occasion that is on has. Drawn with the same rules as
+    the choice, without history, so a number here is the most a choice can draw from."""
+    works = list(works)
+    excluded = set(exclude)
+    base = _permitted(works, settings, excluded)
+    everyday = [w for w in base if not w.occasions and _content_ok(w, settings)]
+    ordinary = replace(settings, occasions=dict.fromkeys(settings.occasions, False))
+    day = dt.date(2001, 1, 1)  # any day: with the occasions off it only matters for repeats, and there is no history
+
+    def pool(on: str, forecast: frozenset[str] = frozenset()) -> list[Work]:
+        found = candidates(works, ordinary, today=day, season=on, forecast=forecast, exclude=excluded)
+        return found.works if found else []
+
+    def tally(values: Iterable[str]) -> dict[str, int]:
+        return dict(Counter(values).most_common())
+
+    weather = None
+    if settings.weather_mode:
+        weather = {}
+        for kind in WEATHER_TYPES:
+            left = pool(season, frozenset({kind}))
+            weather[kind] = {"left": len(left), "matching": sum(1 for w in left if kind in w.weather)}
+    return {
+        "everyday": len(everyday),
+        "minimum": max(settings.repeat_days, MIN_WORKS),
+        "repeat_days": settings.repeat_days,
+        "tiers": tally(w.tier for w in everyday),
+        "regions": tally(w.region or "other" for w in everyday),
+        "subjects": tally(s for w in everyday for s in w.subjects),
+        "media": tally(w.medium for w in everyday),
+        "season": season,
+        "season_mode": settings.season_mode,
+        "seasons": {s: len(pool(s)) for s in SEASONS},
+        "weather_mode": settings.weather_mode,
+        "no_weather": len(pool(season)),
+        "weather": weather,
+        "occasions": {o: len(_festive(base, {o}, settings)) for o, on in settings.occasions.items() if on},
+    }
 
 
 def too_few_works(count: int, settings: Settings) -> bool:
@@ -354,15 +417,7 @@ def candidates(
     #    the season narrows them when it can.
     today_occasions = {o for o in occasions_on(today, country) if settings.occasions.get(o)}
     if today_occasions:
-        festive = [
-            w
-            for w in base
-            if w.occasions & today_occasions
-            and (settings.allow_nudity or settings.occasion_nudity or not w.nudity)
-            and (settings.allow_violence or settings.occasion_violence or not w.violence)
-            and (settings.allow_religious or settings.occasion_religious or not w.religious)
-            and (settings.allow_mythology or not w.mythology)
-        ]
+        festive = _festive(base, today_occasions, settings)
         # The season still counts: a snowy Christmas stays out of a southern summer,
         # unless no work for the occasion fits the season.
         if festive and settings.season_mode:
