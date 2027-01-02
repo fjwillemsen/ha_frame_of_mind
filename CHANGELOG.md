@@ -10,6 +10,8 @@ new release.
 
 ## [Unreleased]
 
+## [0.5.0b1] - 2027-01-02
+
 ### Added
 
 - Switches for regions: *Show European works*, *Show works from the
@@ -349,7 +351,8 @@ behaviour may still change between 0.x versions.
 - Catalogue of 145 works with sources, licences, colours and descriptions.
 - Icon and logo for Home Assistant and the Marketplace.
 
-[Unreleased]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.4.1...HEAD
+[Unreleased]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.5.0b1...HEAD
+[0.5.0b1]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.4.1...v0.5.0b1
 [0.4.1]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.1...v0.4.0
 [0.3.1]: https://github.com/fjwillemsen/ha_frame_of_mind/compare/v0.3.0...v0.3.1
